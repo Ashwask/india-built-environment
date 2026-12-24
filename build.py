@@ -110,9 +110,9 @@ ANSWERS = {
     "money": "The PMAY urban housing scheme spent only Rs 5,865 crore in FY25. Since FY18 it has spent 34% less than its budget, on average.",
     "finance": "Home loans reached Rs 40.42 lakh crore in August 2026. Banks hold about 81%. Housing finance companies hold about 19%.",
     "market": "28 listed developers sold about Rs 1.95 lakh crore of homes in FY26. In the top 7 cities, sales fell 14% in 2025.",
-    "institutions": "The Constitution does not list housing or town planning as subjects. Land, local government and water are State subjects.",
+    "institutions": "The Union, State and Concurrent lists do not name housing or town planning. Urban planning is a city function, and rural housing a panchayat function. Land, local government and water are State subjects.",
     "schemes": "The PMAY urban housing scheme sanctioned 129.21 lakh houses. It completed 100.87 lakh by 14 Dec 2026.",
-    "codes": "In April 2026, new national building standards replaced the 2016 code. Reports call the new standards voluntary.",
+    "codes": "In April 2026, the National Building Construction Standards (NBCS) 2026 replaced the 2016 code. Reports call them voluntary.",
     "land": "Only 2,216 of 7,933 towns had an approved master plan in 2021. Nobody has counted again since.",
     "materials": "India made about 450 million tonnes of cement in FY25. Housing and construction use about 43% of India's steel.",
     "carbon": "Buildings cause about 30% of India's greenhouse gas emissions, including cooking. Running buildings and making materials each cause about half.",
@@ -130,7 +130,7 @@ ANSWERS = {
     "heat": "2024 was India's warmest year on record, with 536 heatwave days in summer. Agencies count heat deaths in different ways.",
     "regional": "One survey asked 434 Gujarat families after the 2001 earthquake. Of families who rebuilt their own homes, 93.3% were satisfied. In contractor-built relocation, 22.8% were.",
     "windows": "The 16th Finance Commission gives cities Rs 3,56,257 crore for 2026 to 2031. Its grants set no housing, building or energy code condition.",
-    "commitments": "The register lists 60 promises with future dates. 55 of them have no published progress status.",
+    "commitments": "The register has 60 rows, including 6 placeholders and one pledge India did not sign. 55 rows have no published progress status.",
     "futures": "Official projections put urban India at 594 million people, about 39%, by 2036. Most buildings India will have by 2070 are not built yet.",
     "global": "Indians have about 13 square metres of home per person. People in China had about 40 in 2022.",
     "pioneers": "Baker, Doshi, Correa and Didi Contractor laid the base for low-cost, local building. Earth and bamboo groups have built thousands of homes.",
@@ -201,7 +201,7 @@ GLOSSARY = [
     ("NF", "Not found. We looked for the figure in public sources and did not find it."),
     ("PMAY", "Pradhan Mantri Awas Yojana, the national housing scheme. It has an urban part and a rural part."),
     ("CSR", "Corporate social responsibility. By law, large companies spend part of their profit on social causes."),
-    ("RERA", "The real estate regulator. Each state has one under the 2016 real estate law."),
+    ("RERA", "The real estate regulator set up by states under the 2016 real estate law. Most states and UTs have one."),
     ("NCRB", "National Crime Records Bureau. It also publishes data on accidental deaths."),
     ("NITI Aayog", "The national government's policy think tank."),
     ("PRS", "PRS Legislative Research, an independent group that tracks budgets and laws."),
@@ -213,10 +213,10 @@ GLOSSARY = [
     ("Lakh and crore", "One lakh is 100,000. One crore is 10 million."),
     ("CO2e", "Carbon dioxide equivalent. It counts all greenhouse gases as if they were CO2."),
     ("Pucca and kutcha", "A pucca house has walls and roof of brick, stone or concrete. A kutcha house uses mud, thatch or bamboo."),
-    ("Budget and revised estimate", "The budget estimate is the plan at the start of the year. The revised estimate is the mid-year update."),
+    ("Budget and revised estimate", "The budget estimate is the plan at the start of the year. The revised estimate is the mid-year update. Actual is what was really spent. It is published about two years later."),
     ("Embodied carbon", "Emissions from making materials and building, before anyone moves in."),
     ("GW, MW and TWh", "Units of power and energy. One gigawatt (GW) is 1,000 megawatts (MW). TWh is a terawatt-hour of electricity."),
-    ("Q1 to Q4 and H1", "Quarters and the first half of a year. Q2 2026 means April to June 2026."),
+    ("Q1 to Q4 and H1", "Quarters and the first half of a year. Q2 2026 means April to June 2026. Q1 FY27 means April to June 2026 (financial year quarters)."),
     ("Scope 1 and 2", "A company's own emissions (Scope 1) and emissions from the power it buys (Scope 2)."),
     ("Union and State", "Union means the national government. State means a state government."),
     ("MTPA and Mt", "Million tonnes per annum (a year), a unit of plant capacity. Mt means million tonnes."),
@@ -229,7 +229,20 @@ GLOSSARY = [
     ("CCTS", "Carbon Credit Trading Scheme, India's carbon market."),
     ("FSI and FAR", "Floor space index and floor area ratio. Both mean the floor area allowed per unit of plot area."),
     ("TPD", "Tonnes per day."),
-    ("HFC", "Hydrofluorocarbon, a gas used in air conditioners and fridges. It warms the climate strongly."),
+    ("HFC", "Two meanings. In cooling, a hydrofluorocarbon gas used in air conditioners; it warms the climate strongly. In lending, a housing finance company, a non-bank home lender."),
+    ("ULB", "Urban local body, a city or town government."),
+    ("MoHUA, MoRD and MNRE", "The national ministries of Housing and Urban Affairs, Rural Development, and New and Renewable Energy."),
+    ("BIS", "Bureau of Indian Standards, the national standards body. It publishes the national building code."),
+    ("ECBC and ECSBC", "Energy Conservation Building Code (2017) and its 2024 successor, the Energy Conservation and Sustainable Building Code. They bind only after a state notifies them."),
+    ("CAG", "Comptroller and Auditor General of India, the constitutional auditor."),
+    ("CIRP", "Corporate insolvency resolution process, an insolvency case against a company."),
+    ("DFI", "Development finance institution, a public lender for long-term projects."),
+    ("PSB, RRB and SFB", "Public sector bank, regional rural bank and small finance bank."),
+    ("NCD and ECB", "Non-convertible debenture (a bond) and external commercial borrowing (a loan from abroad)."),
+    ("PSL", "Priority sector lending. Banks must lend a set share to sectors such as small housing loans."),
+    ("EPR", "Extended producer responsibility. Producers must recycle or reuse a share of their waste."),
+    ("NAC", "National Advisory Committee. It approves Urban Challenge Fund projects."),
+    ("MRTS", "Mass rapid transit system (metro rail). Transport is out of scope here."),
     ("SDRF and NDRF", "State and National Disaster Response Funds. They pay for relief after disasters."),
     ("PVTG", "Particularly vulnerable tribal group, a government category for the most at-risk tribal communities."),
     ("IGBC", "Indian Green Building Council, a private green building rating body."),
@@ -271,6 +284,9 @@ def load(path):
 def norm_url(u):
     u = (u or "").strip()
     u = re.sub(r"^https?://(www\.)?", "", u, flags=re.I)
+    u = re.sub(r"^([^/]+)/amp/", r"\1/", u)  # AMP copy of the same article
+    u = re.sub(r"\?(?:reg|lang)=\d+&", "?", u)  # PIB region and language params
+    u = re.sub(r"[&?](?:reg|lang)=\d+", "", u)
     return u.rstrip("/").lower()
 
 

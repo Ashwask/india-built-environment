@@ -95,7 +95,7 @@
   },
   {
    "id": "finance-s8",
-   "label": "National Housing Bank refinance outstanding",
+   "label": "National Housing Bank refinance outstanding (latest found)",
    "value": 107913,
    "unit": "Rs crore",
    "as_of": "2025-06-30",

@@ -2,7 +2,7 @@
  "lens": "commenergy",
  "title": "Energy and carbon in commercial buildings",
  "takeaways": [
-  "Commercial buildings used about 8% of India's grid power in 2023-24.",
+  "27 states/UTs have notified the 2017 commercial energy code (BEE, Nov 2025). No state has adopted the 2024 code.",
   "BEE benchmarks put air-conditioned offices at about 175 to 180 kWh per m2 a year.",
   "A green label does not prove low energy use. Half of 50 rated buildings underperformed.",
   "24 states have notified the 2017 commercial energy code. No state has adopted the 2024 code.",
@@ -83,15 +83,15 @@
   },
   {
    "id": "commenergy-s7",
-   "label": "States that notified ECBC 2017",
-   "value": 24,
-   "unit": "states",
-   "as_of": "2025-08-29",
+   "label": "States/UTs that notified ECBC 2017",
+   "value": 27,
+   "unit": "states/UTs",
+   "as_of": "2025-11-15",
    "source_ids": [
-    "commenergy-src7"
+    "commenergy-src20"
    ],
    "verify": "fetched",
-   "note": "ECBC is the Energy Conservation Building Code."
+   "note": "ECBC is the Energy Conservation Building Code. BEE's earlier index (Aug 2025) said 24 states (see conflicts)."
   },
   {
    "id": "commenergy-s8",
@@ -427,8 +427,8 @@
    "rows": [
     [
      "ECBC 2017",
-     "Notified by 24 states",
-     "Aug 2025"
+     "Notified by 27 states/UTs (24 in the Aug 2025 index)",
+     "Nov 2025"
     ],
     [
      "ECSBC 2024 (Energy Conservation and Sustainable Building Code)",
@@ -450,7 +450,8 @@
     "commenergy-src7",
     "commenergy-src3",
     "commenergy-src6",
-    "commenergy-src5"
+    "commenergy-src5",
+    "commenergy-src20"
    ]
   }
  ],
@@ -475,6 +476,17 @@
    "source_ids": [
     "commenergy-src8",
     "commenergy-src10"
+   ]
+  },
+  {
+   "topic": "States that notified ECBC 2017",
+   "values": [
+    "27 states/UTs (SEEI 2025, data as of 15 Nov 2025)",
+    "24 states (SEEI 2024, PIB 29 Aug 2025)"
+   ],
+   "source_ids": [
+    "commenergy-src20",
+    "commenergy-src7"
    ]
   }
  ],
@@ -659,6 +671,14 @@
    "date": "2026-12",
    "url": "https://www.teriin.org/sites/default/files/2026-12/Grundfos_Whitepaper_Updated.pdf",
    "verify": "fetched"
+  },
+  {
+   "title": "State Energy Efficiency Index 2025, Tables 3-3 and 3-5",
+   "publisher": "BEE and AEEE",
+   "date": "2025-11-15",
+   "url": "https://beeindia.gov.in/WriteReadData/L45218/1386057920042276.pdf",
+   "verify": "fetched",
+   "id": "commenergy-src20"
   }
  ]
 }

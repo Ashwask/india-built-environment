@@ -4,7 +4,7 @@
  "takeaways": [
   "PMAY urban housing scheme spent only Rs 5,865 crore in FY25, and averaged 34% underspend since FY18.",
   "PMAY rural housing scheme is the largest housing line, at Rs 54,917 crore in the FY27 budget.",
-  "Households saved Rs 38.45 lakh crore in physical assets in FY24, far above public lines.",
+  "Households saved Rs 38.45 lakh crore in physical assets in FY24. The share spent on homes is not published.",
   "Company CSR gave slum development only Rs 38.82 crore in FY24, out of about Rs 34,909 crore.",
   "Climate gets about 0.5% of domestic philanthropy; no housing or cooling total exists."
  ],
@@ -56,7 +56,7 @@
     "money-src3"
    ],
    "verify": "snippet",
-   "note": "Up 69% on FY26 revised estimate Rs 32,327 crore."
+   "note": "Up 70% on FY26 revised estimate Rs 32,327 crore."
   },
   {
    "id": "money-s5",
@@ -106,7 +106,7 @@
    "source_ids": [
     "money-src20"
    ],
-   "verify": "snippet",
+   "verify": "fetched",
    "note": "About 0.1% of FY24 company CSR (computed in notes). MCA CDM data gives Rs 39.52 crore (see conflicts)."
   },
   {
@@ -270,7 +270,7 @@
    "source_ids": [
     "money-src1"
    ],
-   "note": "PRS anchor series. 0 means no allocation shown by PRS ('none')."
+   "note": "PRS anchor series. 0 means no allocation shown by PRS ('none'). Metro rail (Rs 30,996 crore FY27 budget estimate) is left out as transport."
   },
   {
    "id": "money-c2",
@@ -318,7 +318,7 @@
     "money-src2",
     "money-src8"
    ],
-   "note": "A budget estimate (BE) is not money that will flow: PMAY urban housing scheme averaged 34% underspend (PRS)."
+   "note": "A budget estimate (BE) is not money that will flow: PMAY urban housing scheme averaged 34% underspend (PRS). Metro rail (Rs 30,996 crore FY27 budget estimate) is left out as transport."
   },
   {
    "id": "money-c3",
@@ -847,7 +847,7 @@
   },
   {
    "from": "Households",
-   "to": "Physical assets (mainly dwellings)",
+   "to": "Physical assets (dwellings, other buildings, machinery; split NF)",
    "amount_cr": 3844515,
    "year": "FY2023-24",
    "source_ids": [
@@ -858,7 +858,7 @@
    "from": "Union (MoHUA, via CNAs)",
    "to": "Home buyers (CLSS interest subsidy, cumulative)",
    "amount_cr": 58868,
-   "year": "Cumulative to Jan 2025",
+   "year": "Cumulative to scheme close (PIB, Aug 2024)",
    "source_ids": [
     "money-src35"
    ]
@@ -1183,7 +1183,7 @@
    "publisher": "PIB",
    "date": "2025-08-04",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244948",
-   "verify": "snippet"
+   "verify": "fetched"
   },
   {
    "id": "money-src21",
@@ -1299,11 +1299,11 @@
   },
   {
    "id": "money-src35",
-   "title": "PMAY-U progress (CLSS cumulative)",
-   "publisher": "PMAY-U (MoHUA)",
-   "date": "2025-01",
-   "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/67908fedd5783-WEB.pdf",
-   "verify": "snippet"
+   "title": "Lok Sabha reply on CLSS under PMAY-U (cumulative interest subsidy)",
+   "publisher": "PIB (MoHUA)",
+   "date": "2024-08-05",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2041579",
+   "verify": "fetched"
   },
   {
    "title": "CSR Expenditure: District and Sector Wise (MCA CDM)",

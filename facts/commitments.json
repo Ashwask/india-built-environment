@@ -2,7 +2,7 @@
  "lens": "commitments",
  "title": "Promises and targets",
  "takeaways": [
-  "The register lists 60 forward commitments; government makes 26 of them.",
+  "The register has 60 rows (53 actual commitments). Government makes 26 of them.",
   "55 of 60 commitments have no published on-track or behind status.",
   "Urban infrastructure mission (AMRUT) 2.0, PM Surya Ghar and fly ash use are the only sourced 'behind' rows.",
   "The 16th Finance Commission urban grants and PMAY rural housing scheme 2.0 are the largest dated public commitments.",
@@ -19,7 +19,7 @@
     "commitments-src1"
    ],
    "verify": "fetched",
-   "note": "6 rows are placeholders where nothing was found."
+   "note": "6 rows are placeholders where nothing was found. One row is a pledge India did not sign."
   },
   {
    "id": "commitments-s2",
@@ -124,11 +124,11 @@
     "commitments-src5"
    ],
    "verify": "snippet",
-   "note": "No sanctions or releases found as of Dec 2026."
+   "note": "Projects approved since mid-2026 (see Rules, urban challenge fund projects approved). Releases NF."
   },
   {
    "id": "commitments-s9",
-   "label": "PM Surya Ghar households with rooftop solar",
+   "label": "PM Surya Ghar beneficiary households (as reported)",
    "value": 75.13,
    "unit": "lakh households",
    "as_of": "2026-12-22",
@@ -1253,7 +1253,7 @@
    "topic": "Urban infrastructure mission (AMRUT) 2.0 outlay",
    "values": [
     "Rs 2,99,000 crore indicative",
-    "about Rs 2.87 lakh crore (other source)"
+    "Rs 2,77,000 crore, of which central Rs 76,760 crore (other sources)"
    ],
    "source_ids": [
     "commitments-src6"

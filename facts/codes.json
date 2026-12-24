@@ -3,7 +3,7 @@
   "title": "Building codes and ratings",
   "takeaways": [
     "Bureau of Indian Standards (BIS) replaced national building code (NBC 2016) with National Building Construction Standards (NBCS) 2026 on 30 Apr 2026. Reports call them voluntary.",
-    "Bureau of Indian Standards (BIS) withdrew the 2025 seismic code in March 2026, so the 2016 code applies again.",
+    "BIS withdrew a seismic standard in March 2026. Reports link it to the 2025 seismic code, so the 2016 code applies again.",
     "Energy codes bind only after state notification; no state has notified energy and sustainable building code (ECSBC) 2024.",
     "Indian Green Building Council (IGBC) lists 20,795 registered projects but only 8,650 certified and operational.",
     "India has no official composite housing adequacy score."
@@ -306,10 +306,6 @@
               "y": 23
             },
             {
-              "x": "2024-12",
-              "y": 25
-            },
-            {
               "x": "2025-08-29",
               "y": 24
             },
@@ -323,11 +319,10 @@
       "source_ids": [
         "codes-src10",
         "codes-src9",
-        "codes-src8",
         "codes-src6",
         "codes-src7"
       ],
-      "note": "Sources count differently (states vs states/UTs). Dec 2024 value (IMPRI) is a snippet. Notification is not enforcement."
+      "note": "Different sources and counting rules (states vs states/UTs). The Aug 2025 index counted 24 states. The Dec 2024 IMPRI figure (25) is left out. Notification is not enforcement."
     },
     {
       "id": "codes-c4",

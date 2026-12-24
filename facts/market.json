@@ -83,7 +83,7 @@
   },
   {
    "id": "market-s7",
-   "label": "Real estate insolvency cases admitted",
+   "label": "Real estate insolvency cases admitted (latest found)",
    "value": 553,
    "unit": "CIRPs",
    "as_of": "2025-09-30",
@@ -95,7 +95,7 @@
   },
   {
    "id": "market-s8",
-   "label": "Homebuyers in real estate insolvency",
+   "label": "Homebuyers in real estate insolvency (latest found)",
    "value": 249087,
    "unit": "homebuyers",
    "as_of": "2025-09-30",
@@ -139,7 +139,7 @@
     "market-src22"
    ],
    "verify": "snippet",
-   "note": "Down 43% from USD 6.7 bn in FY21 (Anarock). Residential about 14% in first half of FY27."
+   "note": "Down 45% from USD 6.7 bn in FY21 (Anarock). Residential about 14% in first half of FY27."
   },
   {
    "id": "market-s12",
@@ -391,7 +391,7 @@
   },
   {
    "id": "market-c6",
-   "title": "Electoral bonds by built-environment firms, 2019 to 2024",
+   "title": "Electoral bonds by construction and real estate firms, 2019 to 2024",
    "type": "hbar",
    "unit": "Rs crore",
    "x_label": "Donor",
@@ -436,7 +436,7 @@
     "market-src19",
     "market-src20"
    ],
-   "note": "Megha about 966 (group incl. associates 1,232). DLF shown at lower bound of 170 to 180. Prestige 'over 45'. Cement sector combined at least 233. Co-occurrence only."
+   "note": "Megha and Navayuga are mainly infrastructure contractors, not home builders. Megha about 966 (group incl. associates 1,232). DLF shown at lower bound of 170 to 180. Prestige 'over 45'. Cement sector combined at least 233. Co-occurrence only."
   },
   {
    "id": "market-c7",

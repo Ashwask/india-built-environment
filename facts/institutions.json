@@ -2,7 +2,7 @@
   "lens": "institutions",
   "title": "Who governs what",
   "takeaways": [
-    "The Constitution does not list housing or town planning as separate subjects.",
+    "The Union, State and Concurrent lists do not name housing or town planning. Urban planning is a city function. Rural housing is a panchayat function.",
     "Land, local government and water are State subjects; electricity and labour are Concurrent.",
     "The 74th Amendment lists 18 municipal functions, but a national auditor (CAG) audit found only 4 fully devolved.",
     "Discoms control meters, connections and rooftop solar approval under state regulators.",
@@ -115,7 +115,7 @@
         "institutions-src18"
       ],
       "verify": "snippet",
-      "note": "Notification by 25 states/UTs reported by the same source."
+      "note": "Notified by 27 states/UTs (SEEI 2025). This source said 25 (Dec 2024)."
     },
     {
       "id": "institutions-s10",
@@ -602,11 +602,13 @@
       "topic": "States that notified energy code for commercial buildings (ECBC)",
       "values": [
         "25 states/UTs by Dec 2024 (IMPRI)",
-        "24 states (SEEI 2024, PIB 29 Aug 2025)"
+        "24 states (SEEI 2024, PIB 29 Aug 2025)",
+        "27 states/UTs (SEEI 2025, data as of 15 Nov 2025)"
       ],
       "source_ids": [
         "institutions-src18",
-        "institutions-src22"
+        "institutions-src22",
+        "institutions-src30"
       ]
     },
     {
@@ -619,15 +621,6 @@
       "source_ids": [
         "institutions-src9",
         "institutions-src10"
-      ]
-    },
-    {
-      "topic": "Where the construction worker welfare cess law (construction worker welfare) maps under labour codes",
-      "values": [
-        "Listed as repealed; sources differ on which Code it maps to"
-      ],
-      "source_ids": [
-        "institutions-src20"
       ]
     }
   ],
@@ -907,6 +900,14 @@
       "date": "2026-08",
       "url": "https://cea.nic.in/wp-content/uploads/f___ca/2026/08/Report_on_rationalising_Fixed_Charge.pdf",
       "verify": "snippet"
+    },
+    {
+      "title": "State Energy Efficiency Index 2025, Tables 3-3 and 3-5",
+      "publisher": "BEE and AEEE",
+      "date": "2025-11-15",
+      "url": "https://beeindia.gov.in/WriteReadData/L45218/1386057920042276.pdf",
+      "verify": "fetched",
+      "id": "institutions-src30"
     }
   ]
 }
