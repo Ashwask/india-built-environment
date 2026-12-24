@@ -197,7 +197,7 @@
    "x_label": "",
    "series": [
     {
-     "name": "Satisfied with housing quality",
+     "name": "Satisfied with their housing (overall)",
      "points": [
       {
        "x": "Owner-driven with NGO material top-up",
@@ -588,10 +588,11 @@
    ]
   },
   {
-   "topic": "Gujarat 2001 earthquake magnitude",
+   "topic": "Gujarat 2001 earthquake magnitude (USGS: Mw 7.7)",
    "values": [
-    "6.9 (Duyne Barenstein paper)",
-    "7.9 (WHO)"
+    "6.9 (Duyne Barenstein paper; other scale or error)",
+    "7.9 (WHO; other scale or error)",
+    "Reference: Mw 7.7 (USGS catalogue)"
    ],
    "source_ids": [
     "regional-src12",

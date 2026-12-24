@@ -78,8 +78,8 @@
    "source_ids": [
     "climate-src2"
    ],
-   "verify": "snippet",
-   "note": "Taken from 16th Finance Commission Table 11.1 via the india-loss-damage repo."
+   "verify": "fetched",
+   "note": "16th Finance Commission Vol. 1, Table 11.1 (source: MHA), page 239. Release till 31 Jul 2025."
   },
   {
    "id": "climate-s13",

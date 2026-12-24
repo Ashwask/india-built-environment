@@ -2,11 +2,11 @@
   "lens": "global",
   "title": "India vs the world",
   "takeaways": [
-    "Indians have about 13 square metres of home per person; Chinese have about 41.",
+    "Indians have about 13 square metres of home per person. People in China had about 40 in 2022.",
     "India used 102.6 kg of finished steel per person in 2024, about half the world average.",
-    "Buildings cause 34% of global CO2 and about 25.6% of India's greenhouse gas emissions.",
+    "Buildings cause 34% of global CO2 and about 30% of India's emissions, counting cooking (NITI 2026).",
     "India's official 5.41% slum share is a national figure and does not compare with peers.",
-    "India ranks 15th of 25 on efficiency because its residential building code is voluntary."
+    "India ranks 15th of 25 on energy efficiency. Its home energy code is voluntary."
   ],
   "headline_stats": [
     {
@@ -19,7 +19,7 @@
         "global-src2"
       ],
       "verify": "snippet",
-      "note": "China 41 m2; IEA data via East Asia Forum."
+      "note": "China 41 m2 (IEA data via East Asia Forum). A peer-reviewed study gives China 39.5 m2 for 2022 (see chart)."
     },
     {
       "id": "global-s2",
@@ -90,8 +90,8 @@
       "source_ids": [
         "global-src9"
       ],
-      "verify": "fetched",
-      "note": "42% of building carbon is embodied."
+      "verify": "snippet",
+      "note": "AEEE (2024) gives 25.6%. NITI (2026) gives 30% counting cooking and 25% without. 42% of building carbon is embodied."
     },
     {
       "id": "global-s8",
@@ -1059,7 +1059,7 @@
       "publisher": "AEEE and Saint-Gobain Research India",
       "date": "Aug 2024",
       "url": "https://aeee.in/",
-      "verify": "fetched"
+      "verify": "snippet"
     },
     {
       "id": "global-src10",

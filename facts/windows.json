@@ -5,7 +5,7 @@
     "The 16th Finance Commission gives cities Rs 3,56,257 crore for 2026 to 2031.",
     "Its grants set no housing, building or energy code condition.",
     "The Urban Challenge Fund includes in-situ slum redevelopment and needs 75% non-central money.",
-    "National codes moved toward deregulation in 2026; national climate pledge (NDC) 3.0 sets no building target.",
+    "Reports say national codes moved toward deregulation in 2026. National climate pledge (NDC) 3.0 sets no building target.",
     "Property cards and co-ownership show gains; distant relocation shows harm."
   ],
   "headline_stats": [
@@ -191,7 +191,7 @@
       "x_label": "Component",
       "series": [
         {
-          "name": "Central support",
+          "name": "Central assistance (Rs 1 lakh crore)",
           "points": [
             {
               "x": "Projects",
@@ -204,7 +204,12 @@
             {
               "x": "Capacity building",
               "y": 5000
-            },
+            }
+          ]
+        },
+        {
+          "name": "Credit repayment guarantee (separate)",
+          "points": [
             {
               "x": "Credit repayment guarantee",
               "y": 5000
@@ -215,7 +220,7 @@
       "source_ids": [
         "windows-src4"
       ],
-      "note": "Target about Rs 4 lakh crore total investment."
+      "note": "The Rs 5,000 crore credit repayment guarantee is in addition to the Rs 1 lakh crore. Target about Rs 4 lakh crore total investment."
     },
     {
       "id": "windows-c3",
@@ -279,7 +284,7 @@
       "source_ids": [
         "windows-src15"
       ],
-      "note": "Recycled content in building projects: 5% in 2026-27 rising to 25% in 2030-31."
+      "note": "Secondary sources; gazette schedule not read. The 2025-26 figure falls before the rules took effect (1 Apr 2026). Recycled content in building projects: 5% in 2026-27 rising to 25% in 2030-31."
     }
   ],
   "tables": [

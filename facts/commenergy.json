@@ -1,0 +1,684 @@
+{
+ "lens": "commenergy",
+ "title": "Energy and carbon in commercial buildings",
+ "takeaways": [
+  "27 states/UTs have notified the 2017 commercial energy code (BEE, Nov 2025). No state has adopted the 2024 code.",
+  "BEE benchmarks put air-conditioned offices at about 175 to 180 kWh per m2 a year.",
+  "A green label does not prove low energy use. Half of 50 rated buildings underperformed.",
+  "24 states have notified the 2017 commercial energy code. No state has adopted the 2024 code.",
+  "Large office owners now buy 43% to 69% of their power from renewable sources."
+ ],
+ "headline_stats": [
+  {
+   "id": "commenergy-s1",
+   "label": "Commercial electricity use, 2023-24",
+   "value": 128.6,
+   "unit": "TWh",
+   "as_of": "FY2023-24",
+   "source_ids": [
+    "commenergy-src1"
+   ],
+   "verify": "snippet",
+   "note": "About 8% of 1,540.6 TWh. Secondary table citing CEA."
+  },
+  {
+   "id": "commenergy-s2",
+   "label": "Commercial share of electricity use",
+   "value": 8,
+   "unit": "%",
+   "as_of": "FY2023-24",
+   "source_ids": [
+    "commenergy-src2"
+   ],
+   "verify": "snippet",
+   "note": "MoSPI. Domestic 24%, industry 42%."
+  },
+  {
+   "id": "commenergy-s3",
+   "label": "Commercial floor area, India",
+   "value": 1.6,
+   "unit": "billion m2",
+   "as_of": "2025",
+   "source_ids": [
+    "commenergy-src3"
+   ],
+   "verify": "fetched",
+   "note": "NITI Aayog estimate. 4.1 billion m2 by 2050."
+  },
+  {
+   "id": "commenergy-s4",
+   "label": "Commercial electricity emissions",
+   "value": 102,
+   "unit": "MtCO2e",
+   "as_of": "2025",
+   "source_ids": [
+    "commenergy-src3"
+   ],
+   "verify": "fetched",
+   "note": "NITI Aayog. Excludes captive fossil power."
+  },
+  {
+   "id": "commenergy-s5",
+   "label": "Benchmark energy use, AC office, composite",
+   "value": 179,
+   "unit": "kWh/m2/yr",
+   "as_of": "undated",
+   "source_ids": [
+    "commenergy-src4"
+   ],
+   "verify": "fetched",
+   "note": "BEE indicative benchmark, offices over 50% air-conditioned."
+  },
+  {
+   "id": "commenergy-s6",
+   "label": "Benchmark energy use, mall, warm humid",
+   "value": 428,
+   "unit": "kWh/m2/yr",
+   "as_of": "undated",
+   "source_ids": [
+    "commenergy-src4"
+   ],
+   "verify": "fetched",
+   "note": "BEE indicative benchmark. Composite zone 327."
+  },
+  {
+   "id": "commenergy-s7",
+   "label": "States/UTs that notified ECBC 2017",
+   "value": 27,
+   "unit": "states/UTs",
+   "as_of": "2025-11-15",
+   "source_ids": [
+    "commenergy-src20"
+   ],
+   "verify": "fetched",
+   "note": "ECBC is the Energy Conservation Building Code. BEE's earlier index (Aug 2025) said 24 states (see conflicts)."
+  },
+  {
+   "id": "commenergy-s8",
+   "label": "IGBC certified and operating projects",
+   "value": 8650,
+   "unit": "projects",
+   "as_of": "2026-12-01",
+   "source_ids": [
+    "commenergy-src8"
+   ],
+   "verify": "fetched",
+   "note": "More than this. 20,795 registered. All building types."
+  },
+  {
+   "id": "commenergy-s9",
+   "label": "LEED projects certified in India, 2025",
+   "value": 611,
+   "unit": "projects",
+   "as_of": "CY2025",
+   "source_ids": [
+    "commenergy-src9"
+   ],
+   "verify": "snippet",
+   "note": "16.1 million gross m2. All building types."
+  },
+  {
+   "id": "commenergy-s10",
+   "label": "Embodied carbon, Infosys office Kolkata",
+   "value": 952,
+   "unit": "kgCO2/m2",
+   "as_of": "2026-02",
+   "source_ids": [
+    "commenergy-src3"
+   ],
+   "verify": "fetched",
+   "note": "Upfront carbon (A1 to A5). 1,276 including end of life."
+  },
+  {
+   "id": "commenergy-s11",
+   "label": "Embassy REIT renewable energy share",
+   "value": 69,
+   "unit": "%",
+   "as_of": "FY2025-26",
+   "source_ids": [
+    "commenergy-src14"
+   ],
+   "verify": "snippet",
+   "note": "Up from 55% in FY25. Target 80% by 2030."
+  },
+  {
+   "id": "commenergy-s12",
+   "label": "Energy rise per 10% more clear glass",
+   "value": 15,
+   "unit": "%",
+   "as_of": "2017",
+   "source_ids": [
+    "commenergy-src12"
+   ],
+   "verify": "snippet",
+   "note": "Delhi office study. 2 to 4% with solar control glass."
+  }
+ ],
+ "charts": [
+  {
+   "id": "commenergy-c1",
+   "title": "BEE benchmark energy use by building type, composite climate",
+   "type": "bar",
+   "unit": "kWh/m2/yr",
+   "x_label": "Building type",
+   "series": [
+    {
+     "name": "Composite climate",
+     "points": [
+      {
+       "x": "BPO office",
+       "y": 437
+      },
+      {
+       "x": "Mall",
+       "y": 327
+      },
+      {
+       "x": "Hotel above 3 star",
+       "y": 290
+      },
+      {
+       "x": "Hospital",
+       "y": 264
+      },
+      {
+       "x": "Office over 50% AC",
+       "y": 179
+      },
+      {
+       "x": "Institute",
+       "y": 117
+      },
+      {
+       "x": "Office under 50% AC",
+       "y": 86
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commenergy-src4"
+   ],
+   "note": "Indicative benchmarks from BEE. Flyer is undated."
+  },
+  {
+   "id": "commenergy-c2",
+   "title": "BEE office benchmarks by climate zone",
+   "type": "bar",
+   "unit": "kWh/m2/yr",
+   "x_label": "Climate zone",
+   "series": [
+    {
+     "name": "Under 50% air-conditioned",
+     "points": [
+      {
+       "x": "Warm humid",
+       "y": 101
+      },
+      {
+       "x": "Composite",
+       "y": 86
+      },
+      {
+       "x": "Hot dry",
+       "y": 90
+      },
+      {
+       "x": "Moderate",
+       "y": 94
+      }
+     ]
+    },
+    {
+     "name": "Over 50% air-conditioned",
+     "points": [
+      {
+       "x": "Warm humid",
+       "y": 182
+      },
+      {
+       "x": "Composite",
+       "y": 179
+      },
+      {
+       "x": "Hot dry",
+       "y": 173
+      },
+      {
+       "x": "Moderate",
+       "y": 179
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commenergy-src4"
+   ],
+   "note": "Indicative. Real buildings often report 200 to 400 (study chapter)."
+  },
+  {
+   "id": "commenergy-c3",
+   "title": "Electricity use by category, 2023-24",
+   "type": "bar",
+   "unit": "TWh",
+   "x_label": "Category",
+   "series": [
+    {
+     "name": "FY2023-24",
+     "points": [
+      {
+       "x": "Industrial",
+       "y": 640.6
+      },
+      {
+       "x": "Domestic",
+       "y": 369.1
+      },
+      {
+       "x": "Agriculture",
+       "y": 275.5
+      },
+      {
+       "x": "Commercial",
+       "y": 128.6
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commenergy-src1"
+   ],
+   "note": "Secondary table citing CEA. Other categories not shown."
+  },
+  {
+   "id": "commenergy-c4",
+   "title": "Renewable share of energy, office REITs, FY26",
+   "type": "bar",
+   "unit": "%",
+   "x_label": "REIT",
+   "series": [
+    {
+     "name": "FY2025-26",
+     "points": [
+      {
+       "x": "Embassy",
+       "y": 69
+      },
+      {
+       "x": "Mindspace",
+       "y": 50.4
+      },
+      {
+       "x": "Brookfield India",
+       "y": 42.9
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commenergy-src14",
+    "commenergy-src15",
+    "commenergy-src16"
+   ],
+   "note": "Company summaries via secondary sources."
+  },
+  {
+   "id": "commenergy-c5",
+   "title": "Scope 1 and Scope 2 emissions, FY26",
+   "type": "bar",
+   "unit": "tCO2e",
+   "x_label": "Company",
+   "series": [
+    {
+     "name": "Scope 1",
+     "points": [
+      {
+       "x": "Embassy REIT",
+       "y": 18220
+      },
+      {
+       "x": "DLF",
+       "y": 27728.57
+      }
+     ]
+    },
+    {
+     "name": "Scope 2",
+     "points": [
+      {
+       "x": "Embassy REIT",
+       "y": 100872
+      },
+      {
+       "x": "DLF",
+       "y": 163181.34
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commenergy-src14",
+    "commenergy-src17"
+   ],
+   "note": "Embassy Scope 2 is market based. DLF is a developer with rentals."
+  }
+ ],
+ "tables": [
+  {
+   "id": "commenergy-t1",
+   "title": "Emissions disclosure by office owners, FY26",
+   "columns": [
+    "Owner",
+    "Scope 1 (tCO2e)",
+    "Scope 2 (tCO2e)",
+    "Renewable share",
+    "Green leases",
+    "Target"
+   ],
+   "rows": [
+    [
+     "Embassy REIT",
+     "18,220",
+     "1,00,872 (market based)",
+     "69%",
+     "93% of new leases",
+     "80% renewable by 2030; net zero operations 2040"
+    ],
+    [
+     "Mindspace REIT",
+     "54,298 (Scope 1 and 2 combined)",
+     "Included in Scope 1 figure",
+     "50.4%",
+     "NF",
+     "Net zero FY2042"
+    ],
+    [
+     "Brookfield India REIT",
+     "2,17,208 total, not split",
+     "Not split",
+     "About 43%",
+     "NF",
+     "100% renewable power by 2027; net zero 2040"
+    ],
+    [
+     "DLF (developer, rental arm)",
+     "27,728.57",
+     "1,63,181.34",
+     "NF",
+     "NF",
+     "90% of rental portfolio green certified by 2030"
+    ]
+   ],
+   "source_ids": [
+    "commenergy-src14",
+    "commenergy-src15",
+    "commenergy-src16",
+    "commenergy-src17"
+   ]
+  },
+  {
+   "id": "commenergy-t2",
+   "title": "Energy codes and labels for commercial buildings",
+   "columns": [
+    "Instrument",
+    "Status",
+    "Source date"
+   ],
+   "rows": [
+    [
+     "ECBC 2017",
+     "Notified by 27 states/UTs (24 in the Aug 2025 index)",
+     "Nov 2025"
+    ],
+    [
+     "ECSBC 2024 (Energy Conservation and Sustainable Building Code)",
+     "Not yet adopted by states; adds voluntary embodied carbon disclosure",
+     "Feb 2026"
+    ],
+    [
+     "BEE star label, commercial",
+     "Over 250 labels including renewals; buildings of 100 kW or more",
+     "Undated page"
+    ],
+    [
+     "BEE office star bands",
+     "1 star in composite zone, 75% AC: 117.5 to 131.25 kWh/m2",
+     "Jul 2023"
+    ]
+   ],
+   "source_ids": [
+    "commenergy-src7",
+    "commenergy-src3",
+    "commenergy-src6",
+    "commenergy-src5",
+    "commenergy-src20"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Typical energy use of Indian commercial buildings",
+   "values": [
+    "BEE benchmark about 173 to 182 kWh/m2/yr for AC offices",
+    "Study chapter: most buildings 200 to 400 kWh/m2/yr"
+   ],
+   "source_ids": [
+    "commenergy-src4",
+    "commenergy-src11"
+   ]
+  },
+  {
+   "topic": "Do green labels cut energy use?",
+   "values": [
+    "IGBC reports 8,650+ certified and operating projects",
+    "CSE 2014: half of 50 LEED-rated buildings underperformed; one third missed a 1-star BEE label"
+   ],
+   "source_ids": [
+    "commenergy-src8",
+    "commenergy-src10"
+   ]
+  },
+  {
+   "topic": "States that notified ECBC 2017",
+   "values": [
+    "27 states/UTs (SEEI 2025, data as of 15 Nov 2025)",
+    "24 states (SEEI 2024, PIB 29 Aug 2025)"
+   ],
+   "source_ids": [
+    "commenergy-src20",
+    "commenergy-src7"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: full BEE 1 to 5 star energy use table for offices (PDF returned an error).",
+  "NF: number of BEE star-rated commercial buildings in 2025-26.",
+  "NF: green certificates for commercial buildings only (IGBC, GRIHA, LEED, EDGE split by type).",
+  "NF: cooling share of office electricity in India from a sourced study.",
+  "NF: embodied carbon of glass and steel towers specifically.",
+  "NF: count of buildings that comply with ECBC in any state."
+ ],
+ "actors_mentioned": [
+  "Bureau of Energy Efficiency (BEE)",
+  "NITI Aayog",
+  "CEA",
+  "MoSPI",
+  "IGBC (CII)",
+  "USGBC / GBCI",
+  "GRIHA Council",
+  "IFC EDGE",
+  "CSE",
+  "TERI",
+  "AEEE",
+  "RMI India",
+  "WRI India",
+  "ULI India",
+  "Embassy REIT",
+  "Mindspace REIT",
+  "Brookfield India REIT",
+  "DLF",
+  "Infosys"
+ ],
+ "sources": [
+  {
+   "id": "commenergy-src1",
+   "title": "Electricity sector in India (consumption by category, citing CEA)",
+   "publisher": "Wikipedia",
+   "date": "2026",
+   "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src2",
+   "title": "Energy Statistics India 2025, Chapter 6",
+   "publisher": "MoSPI",
+   "date": "2025-03-27",
+   "url": "https://mospi.gov.in/sites/default/files/publication_reports/Energy_Statistics_2025/Chapter6_27032025.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src3",
+   "title": "Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights, Buildings",
+   "publisher": "NITI Aayog",
+   "date": "2026-02",
+   "url": "https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "commenergy-src4",
+   "title": "Energy benchmarks for commercial buildings (flyer, UNDP-GEF data study)",
+   "publisher": "Bureau of Energy Efficiency",
+   "date": "NF",
+   "url": "https://www.beeindia.gov.in/sites/default/files/Flyer_22nd%20Jan.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "commenergy-src5",
+   "title": "Schedule for star rating of office buildings",
+   "publisher": "Bureau of Energy Efficiency",
+   "date": "2023-07",
+   "url": "https://beeindia.gov.in/sites/default/files/Schedule%20for%20Office%20Building%20July%202023%20(1).pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src6",
+   "title": "Commercial buildings star labelling",
+   "publisher": "Bureau of Energy Efficiency",
+   "date": "NF",
+   "url": "https://beeindia.gov.in/en/node/39597",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src7",
+   "title": "State Energy Efficiency Index 2024 released",
+   "publisher": "PIB",
+   "date": "2025-08-29",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161803",
+   "verify": "fetched"
+  },
+  {
+   "id": "commenergy-src8",
+   "title": "Indian Green Building Council home page (project counts)",
+   "publisher": "IGBC (CII)",
+   "date": "2026-12-01",
+   "url": "https://igbc.in/",
+   "verify": "fetched"
+  },
+  {
+   "id": "commenergy-src9",
+   "title": "USGBC global LEED green building rankings 2025",
+   "publisher": "ESG Broadcast",
+   "date": "2026-02-03",
+   "url": "https://esgbroadcast.com/broadcast/usgbc-global-leed-green-building-rankings-2025/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src10",
+   "title": "Certified, not certain: green-rated buildings in India are not necessarily energy efficient",
+   "publisher": "Down To Earth (CSE)",
+   "date": "2014",
+   "url": "https://www.downtoearth.org.in/coverage/certified-not-certain-46900",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src11",
+   "title": "Book chapter on energy use of Indian commercial buildings (Sahu et al.)",
+   "publisher": "Zenodo",
+   "date": "NF",
+   "url": "https://zenodo.org/records/7418220/files/Chapter%20V02-21-10%20(Deepali%20Sahu%20et%20al.).pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src12",
+   "title": "Reflections on a shiny facade",
+   "publisher": "IFC EDGE",
+   "date": "2017-08",
+   "url": "https://edgebuildings.com/wp-content/uploads/2017/08/Reflections-on-a-Shiny-Facade.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src13",
+   "title": "Understanding thermal performance of glazed facades",
+   "publisher": "TERI",
+   "date": "NF",
+   "url": "https://teriin.org/opinion/understanding-thermal-performance-glazed-facades",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src14",
+   "title": "Embassy REIT achieves 69% renewable energy in FY26 (ESG report summary)",
+   "publisher": "ScanX",
+   "date": "2026",
+   "url": "https://scanx.trade/stock-market-news/real-estate/embassy-reit-achieves-69-renewable-energy-in-fy26/44381517",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src15",
+   "title": "Mindspace REIT cuts emissions by 33.4% in FY26",
+   "publisher": "ScanX",
+   "date": "2026",
+   "url": "https://scanx.trade/stock-market-news/companies/mindspace-reit-cuts-emissions-by-33-4-in-fy26/44543989",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src16",
+   "title": "Brookfield India REIT Annual Report FY2026: value creation model",
+   "publisher": "Brookfield India REIT",
+   "date": "2026",
+   "url": "https://webview.brookfieldindiareit.in/annualreportFY2026/value-creation-model.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src17",
+   "title": "DLF Business Responsibility and Sustainability Report FY2025-26",
+   "publisher": "DLF via NSE",
+   "date": "2026-07-11",
+   "url": "https://nsearchives.nseindia.com/corporate/DLF_11072026155356_Letter.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "commenergy-src18",
+   "title": "Cooling water demand in India's data centres to surge 139% by 2030",
+   "publisher": "Down To Earth",
+   "date": "2026-12",
+   "url": "https://www.downtoearth.org.in/water/cooling-water-demand-in-indias-data-centres-to-surge-139-by-2030",
+   "verify": "snippet"
+  },
+  {
+   "id": "commenergy-src19",
+   "title": "Managing the Water-Energy Nexus in India's Rapidly Digitalizing Economy",
+   "publisher": "TERI and Grundfos",
+   "date": "2026-12",
+   "url": "https://www.teriin.org/sites/default/files/2026-12/Grundfos_Whitepaper_Updated.pdf",
+   "verify": "fetched"
+  },
+  {
+   "title": "State Energy Efficiency Index 2025, Tables 3-3 and 3-5",
+   "publisher": "BEE and AEEE",
+   "date": "2025-11-15",
+   "url": "https://beeindia.gov.in/WriteReadData/L45218/1386057920042276.pdf",
+   "verify": "fetched",
+   "id": "commenergy-src20"
+  }
+ ]
+}

@@ -291,7 +291,7 @@
   },
   {
    "term": "building or other construction work",
-   "definer": "BOCW Act 1996 s.2(1)(d) (now subsumed in OSH Code 2020, in force 21 Nov 2025)",
+   "definer": "BOCW Act 1996 s.2(1)(d). Safety provisions moved to the OSH Code 2020; welfare boards and the 1% cess moved to the Code on Social Security 2020 (both in force 21 Nov 2025)",
    "definition_text": "the construction, alteration, repairs, maintenance or demolition, of or, in relation to, buildings, streets, roads, railways, tramways, airfields, ...",
    "thresholds": {},
    "source": "https://www.lawyersclubindia.com/section/-definitions--2830.asp",
@@ -325,7 +325,7 @@
   {
    "term": "green building (rating)",
    "definer": "IGBC (CII) / GRIHA (TERI)",
-   "definition_text": "Voluntary third-party rating systems; IGBC 33 rating systems, 20,012 registered projects, 16.33 bn sq ft (Aug 2026). GRIHA described as National Rating System for Green Buildings, developed by TERI with MNRE support.",
+   "definition_text": "Voluntary third-party rating systems; IGBC 33 rating systems, 20,795+ registered projects, 16.60 bn sq ft (1 Dec 2026). GRIHA described as National Rating System for Green Buildings, developed by TERI with MNRE support.",
    "thresholds": {
     "igbc_projects": 20012,
     "igbc_bn_sqft": 16.33
@@ -337,7 +337,7 @@
   {
    "term": "energy-efficient building (code)",
    "definer": "BEE (ECBC 2017 / ECSBC 2024)",
-   "definition_text": "Code compliance, mandatory only after state notification and bye-law incorporation; ECBC notified by 25 states/UTs by Dec 2024; ECSBC 2024 reportedly adopted by no state at time of 2026 NITI assessment.",
+   "definition_text": "Code compliance, mandatory only after state notification and bye-law incorporation; ECBC notified by 27 states/UTs (SEEI 2025, 15 Nov 2025); ECSBC 2024 reportedly adopted by no state at time of 2026 NITI assessment.",
    "thresholds": {
     "states_ecbc_notified_dec2024": 25,
     "ulbs_bye_laws": 476

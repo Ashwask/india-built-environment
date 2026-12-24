@@ -5,7 +5,7 @@
   "2024 was India's warmest year on record, with 536 heatwave days in summer.",
   "Agencies count heat deaths in different ways, so their totals differ by ten times.",
   "Officials claim 250+ heat plans, but counts depend on what each source counts.",
-  "Only about 7% of homes own an air conditioner, so most people face heat without cooling.",
+  "Only about 7 to 13% of homes own an air conditioner, so most people face heat without cooling.",
   "Cool roofs are cheap, but nobody reports how much roof area they cover."
  ],
  "headline_stats": [
@@ -67,7 +67,7 @@
     "heat-src6"
    ],
    "verify": "snippet",
-   "note": "Police records. Up from 804 in 2023. Do not merge with disease control centre (NCDC) or HeatWatch."
+   "note": "NCRB figure via The Quint. Police records. Up from 804 in 2023. Do not merge with disease control centre (NCDC) or HeatWatch."
   },
   {
    "id": "heat-s6",
@@ -127,12 +127,12 @@
    "label": "Households owning an air conditioner",
    "value": "about 7",
    "unit": "%",
-   "as_of": "c.2025",
+   "as_of": "2020 estimate",
    "source_ids": [
-    "heat-src22"
+    "heat-src39"
    ],
-   "verify": "snippet",
-   "note": "India Cooling Action Plan (ICAP) baseline about 8% (2017-18)."
+   "verify": "official",
+   "note": "NITI Aayog estimate for 2020. India Cooling Action Plan (ICAP) baseline about 8% (2017-18). A 2024 sample survey found 13%. No national count since 2020."
   },
   {
    "id": "heat-s10",
@@ -158,7 +158,7 @@
     "heat-src29"
    ],
    "verify": "snippet",
-   "note": "80% cut by 2047 (CEEW cites 85%)."
+   "note": "85% cut by 2047 (Kigali Amendment schedule)."
   },
   {
    "id": "heat-s12",
@@ -247,7 +247,7 @@
     "heat-src12",
     "heat-src13"
    ],
-   "note": "Different definitions. Disease control centre (NCDC) 2025 covers 1 Mar to 24 Jun; NCDC 2026 covers 1 Mar to 26 Jul; HeatWatch 2025 Feb to Jul; HeatWatch 2026 Mar to Jul. NCRB 2022 (730) taken via the india-loss-damage repo."
+   "note": "Different definitions. Disease control centre (NCDC) 2025 covers 1 Mar to 24 Jun; NCDC 2026 covers 1 Mar to 26 Jul; HeatWatch 2025 Feb to Jul; HeatWatch 2026 Mar to Jul. NCRB 2022 (730) read from the NCRB ADSI 2022 report (Table 1.0). NCRB 2024 (1,832) is via The Quint."
   },
   {
    "id": "heat-c2",
@@ -367,7 +367,7 @@
       },
       {
        "x": "2047",
-       "y": 80
+       "y": 85
       }
      ]
     }
@@ -376,7 +376,7 @@
     "heat-src27",
     "heat-src28"
    ],
-   "note": "CEEW cites 85% by 2047 in GWP terms."
+   "note": "Kigali Amendment schedule for Article 5, Group 2 countries."
   },
   {
    "id": "heat-c6",
@@ -563,22 +563,23 @@
    "topic": "Household air conditioner ownership",
    "values": [
     "about 8% in 2017-18 (ICAP)",
-    "about 7% c.2025 (Sunday Guardian)"
+    "about 7% in 2020 (NITI estimate)",
+    "13% of surveyed households in 20 states, 2024 (CLASP and BEE sample survey)"
    ],
    "source_ids": [
     "heat-src23",
-    "heat-src22"
+    "heat-src39"
    ]
   },
   {
-   "topic": "Kigali 2047 reduction step",
+   "topic": "Kigali 2047 reduction step (treaty sets 85%)",
    "values": [
-    "80% (NRDC)",
-    "85% in GWP terms (CEEW)"
+    "85% (Kigali Amendment schedule, cited by CEEW)",
+    "80% (NRDC blog; this is wrong)"
    ],
    "source_ids": [
-    "heat-src27",
-    "heat-src28"
+    "heat-src28",
+    "heat-src27"
    ]
   },
   {
@@ -689,7 +690,7 @@
    "publisher": "NCRB",
    "date": "2023",
    "url": "https://ncrb.gov.in/uploads/nationalcrimerecordsbureau/custom/adsiyearwise2022/1701611156012ADSI2022Publication2022.pdf",
-   "verify": "snippet"
+   "verify": "fetched"
   },
   {
    "id": "heat-src8",
@@ -938,6 +939,14 @@
    "date": "2018",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972",
    "verify": "snippet"
+  },
+  {
+   "id": "heat-src39",
+   "title": "Scenarios Towards Viksit Bharat and Net Zero, Vol. 5 Sectoral Insights: Buildings",
+   "publisher": "NITI Aayog",
+   "date": "Feb 2026",
+   "url": "https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf",
+   "verify": "fetched"
   }
  ]
 }

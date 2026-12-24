@@ -2,8 +2,8 @@
   "lens": "codes",
   "title": "Building codes and ratings",
   "takeaways": [
-    "Bureau of Indian Standards (BIS) replaced national building code (NBC 2016) with national building standards (NBCS 2026) on 30 Apr 2026; reports call it voluntary.",
-    "Bureau of Indian Standards (BIS) withdrew the 2025 seismic code in March 2026, so the 2016 code applies again.",
+    "Bureau of Indian Standards (BIS) replaced national building code (NBC 2016) with National Building Construction Standards (NBCS) 2026 on 30 Apr 2026. Reports call them voluntary.",
+    "BIS withdrew a seismic standard in March 2026. Reports link it to the 2025 seismic code, so the 2016 code applies again.",
     "Energy codes bind only after state notification; no state has notified energy and sustainable building code (ECSBC) 2024.",
     "Indian Green Building Council (IGBC) lists 20,795 registered projects but only 8,650 certified and operational.",
     "India has no official composite housing adequacy score."
@@ -23,7 +23,7 @@
     },
     {
       "id": "codes-s2",
-      "label": "National building standards (NBCS 2026) established, national building code (NBC 2016) withdrawn",
+      "label": "National Building Construction Standards (NBCS) 2026 established, national building code (NBC 2016) withdrawn",
       "value": "30 Apr 2026",
       "unit": "date",
       "as_of": "2026-04-30",
@@ -31,8 +31,8 @@
         "codes-src2",
         "codes-src3"
       ],
-      "verify": "fetched",
-      "note": "Reported as voluntary and advisory; residential fire threshold raised from 15 m to 24 m; 'shall' to 'should' (secondary, Bureau of Indian Standards (BIS) text not seen)."
+      "verify": "snippet",
+      "note": "Reported as voluntary and advisory; residential fire threshold raised from 15 m to 24 m; 'shall' to 'should' (secondary, Bureau of Indian Standards (BIS) text not seen). West Bengal ordered its provisions to be used with immediate effect."
     },
     {
       "id": "codes-s3",
@@ -306,10 +306,6 @@
               "y": 23
             },
             {
-              "x": "2024-12",
-              "y": 25
-            },
-            {
               "x": "2025-08-29",
               "y": 24
             },
@@ -323,11 +319,10 @@
       "source_ids": [
         "codes-src10",
         "codes-src9",
-        "codes-src8",
         "codes-src6",
         "codes-src7"
       ],
-      "note": "Sources count differently (states vs states/UTs). Dec 2024 value (IMPRI) is a snippet. Notification is not enforcement."
+      "note": "Different sources and counting rules (states vs states/UTs). The Aug 2025 index counted 24 states. The Dec 2024 IMPRI figure (25) is left out. Notification is not enforcement."
     },
     {
       "id": "codes-c4",
@@ -715,6 +710,17 @@
         "codes-src31",
         "codes-src32"
       ]
+    },
+    {
+      "topic": "Are the 2026 national building standards (NBCS) voluntary?",
+      "values": [
+        "Voluntary and advisory (Drishti IAS citing TOI, 1 May 2026; BIS text not seen)",
+        "West Bengal ordered NBCS 2026 provisions to be referred to 'with immediate effect' (state order)"
+      ],
+      "source_ids": [
+        "codes-src3",
+        "codes-src34"
+      ]
     }
   ],
   "gaps": [
@@ -1016,6 +1022,14 @@
       "date": "2026-12",
       "url": "https://odisha.plus/2026/12/odisha-govt-bee-talks-energy-efficient-buildings/",
       "verify": "snippet"
+    },
+    {
+      "title": "Order on National Building Construction Standards 2026",
+      "publisher": "West Bengal Urban Development and Municipal Affairs Department",
+      "date": "2026",
+      "url": "https://udma.wb.gov.in/public/uploads/circular_pdf/1781511330_1221orderudma.pdf",
+      "verify": "snippet",
+      "id": "codes-src34"
     }
   ]
 }

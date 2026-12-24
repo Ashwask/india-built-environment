@@ -574,7 +574,7 @@
    "source_url": "https://www.habitat.org/stories/investing-innovation-india",
    "source_url_2": "https://www.habitat.org/ap/newsroom/2023/sheltertech-summit-india",
    "verification": "notes",
-   "group": "R_rainmatter"
+   "group": "E1_ngo"
   },
   {
    "id": "BE020",
@@ -606,7 +606,7 @@
    "source_url": "https://grove.rainmatter.org/t/advancing-sustainable-urban-development-in-assam-jana-urban-space-foundation-s-partnership-with-rainmatter-foundation/5327",
    "source_url_2": "NF",
    "verification": "notes",
-   "group": "R_rainmatter"
+   "group": "E1_ngo"
   },
   {
    "id": "BE021",
@@ -1465,7 +1465,7 @@
    "name": "Comptroller and Auditor General of India",
    "acronym": "CAG",
    "type_group": "State",
-   "type": "regulator",
+   "type": "union agency",
    "sub_sectors": [
     "construction_labour",
     "housing"
@@ -1486,7 +1486,8 @@
    "source_url": "https://cag.gov.in/uploads/PressRelease/PR-Press-brief-Report-2-of-2025-English-068918b81434e28-30498826.pdf",
    "source_url_2": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India",
    "verification": "notes",
-   "group": "A_union"
+   "group": "A_union",
+   "type_note": "constitutional auditor"
   },
   {
    "id": "BE052",
@@ -3702,7 +3703,7 @@
    "name": "JSW One Homes (JSW One Platforms Limited)",
    "acronym": "NF",
    "type_group": "Market",
-   "type": "EPC",
+   "type": "proptech",
    "sub_sectors": [
     "housing",
     "materials"

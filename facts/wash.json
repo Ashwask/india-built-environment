@@ -2,7 +2,7 @@
  "lens": "wash",
  "title": "Water and sanitation",
  "takeaways": [
-  "Rural tap coverage reached 82.73% by December 2026, but only 76% of taps fully work.",
+  "Rural tap coverage reached 82.75% by December 2026. In 2024, only 76% of tap connections fully worked.",
   "Cities split between sewers (3.45 crore homes) and septic systems (2.85 crore homes).",
   "Only 32% of surveyed septic tanks have lined walls and bottoms.",
   "Sewer and septic tank cleaning killed 332 workers from 2021 to June 2026.",
@@ -12,14 +12,14 @@
   {
    "id": "wash-s1",
    "label": "Rural households with tap connection",
-   "value": "82.73",
+   "value": "82.75",
    "unit": "% (16.01 crore of 19.35 crore)",
    "as_of": "2026-12-15",
    "source_ids": [
-    "wash-src3"
+    "wash-src30"
    ],
    "verify": "fetched",
-   "note": "State-reported on JJM-IMIS; counts connections, not working supply. Baseline Aug 2019: 16.7%."
+   "note": "16,01,44,511 of 19,35,26,062 (Lok Sabha annexure). A news report gives 82.73%. State-reported on JJM-IMIS; counts connections, not working supply. Baseline Aug 2019: 16.7%."
   },
   {
    "id": "wash-s2",
@@ -196,7 +196,7 @@
       },
       {
        "x": "2026-12-15",
-       "y": 82.73
+       "y": 82.75
       }
      ]
     }
@@ -204,7 +204,8 @@
    "source_ids": [
     "wash-src1",
     "wash-src2",
-    "wash-src3"
+    "wash-src3",
+    "wash-src30"
    ],
    "note": "Year-end values 2020 to 2025 not retrieved (NF). Counts connections, not functionality."
   },
@@ -2173,6 +2174,14 @@
    "date": "2025",
    "url": "https://www.outlookindia.com/national/indias-sewer-death-crisis-why-fatalities-dont-count-as-manual-scavenging",
    "verify": "snippet"
+  },
+  {
+   "title": "Lok Sabha USQ 860, annexure: Jal Jeevan Mission state-wise tap connections",
+   "publisher": "Lok Sabha / Ministry of Jal Shakti",
+   "date": "2026-12-24",
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU860_3MrbsS.pdf",
+   "verify": "fetched",
+   "id": "wash-src30"
   }
  ]
 }

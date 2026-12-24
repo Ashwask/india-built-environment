@@ -5,8 +5,8 @@
     "PMAY urban housing scheme sanctioned 129.21 lakh urban houses and completed 100.87 lakh by 14 Dec 2026.",
     "PMAY urban housing scheme 2.0 reached 22.72 lakh sanctions against a 1 crore target for 2024 to 2029.",
     "Most PMAY urban housing scheme 2.0 houses are self-built. Owner-led construction (BLC) had 14.40 of 18.38 lakh sanctions.",
-    "PMAY rural housing scheme completed 3.12 crore of 3.91 crore sanctioned rural houses by August 2026.",
-    "PMAY urban housing scheme budget fell from Rs 30,170 crore to Rs 18,625 crore in two years."
+    "PMAY rural housing scheme completed 3.10 crore of 3.91 crore sanctioned rural houses by 16 July 2026.",
+    "PMAY urban spent Rs 5,865 crore in FY25. The FY27 budget estimate is Rs 22,025 crore (PRS)."
   ],
   "headline_stats": [
     {
@@ -121,14 +121,14 @@
     {
       "id": "schemes-s7",
       "label": "PMAY urban housing scheme budget estimate 2026-27",
-      "value": "18,625.05",
+      "value": "22,025",
       "unit": "Rs crore",
       "as_of": "2026-02",
       "source_ids": [
-        "schemes-src16"
+        "schemes-src29"
       ],
-      "verify": "snippet",
-      "note": "Phase I Rs 6,000 crore plus Phase II Rs 12,625.05 crore. Resgov gives Rs 21,625 crore (see conflicts)."
+      "verify": "fetched",
+      "note": "Combined PMAY-U and PMAY-U 2.0 line (PRS). Secondary sources give Rs 18,625 crore and Rs 21,625 crore (see conflicts)."
     },
     {
       "id": "schemes-s8",
@@ -308,13 +308,13 @@
     },
     {
       "id": "schemes-c3",
-      "title": "PMAY urban housing scheme Union budget allocation",
+      "title": "PMAY urban housing scheme budget estimates (BE to BE), secondary sources",
       "type": "bar",
       "unit": "Rs crore",
       "x_label": "Financial year",
       "series": [
         {
-          "name": "PMAY-U allocation",
+          "name": "Budget estimate (secondary)",
           "points": [
             {
               "x": "2024-25",
@@ -334,7 +334,7 @@
       "source_ids": [
         "schemes-src16"
       ],
-      "note": "Secondary sources. Resgov gives Rs 21,625 crore for 2026-27 (see conflicts)."
+      "note": "Secondary sources, budget estimate to budget estimate. PRS gives FY25 actual spend Rs 5,865 crore and FY27 budget estimate Rs 22,025 crore (see Money)."
     },
     {
       "id": "schemes-c4",
@@ -715,7 +715,7 @@
         ],
         [
           "PM Surya Ghar",
-          "75.13 lakh households, about 22 GW; target 1 crore by 31 Mar 2027",
+          "75.13 lakh households (not verified), about 22 GW; target 1 crore by 31 Mar 2027",
           "2026-12-22",
           "snippet"
         ],
@@ -951,7 +951,7 @@
       "title": "11th CSMC, PMAY-U 2.0 sanctions",
       "publisher": "PIB (MoHUA)",
       "date": "2026-11-20",
-      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2339014&lang=2&reg=48",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2339014",
       "verify": "snippet"
     },
     {
@@ -959,7 +959,7 @@
       "title": "PMAY-G progress release",
       "publisher": "PIB (MoRD)",
       "date": "2026-08-07",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296027&reg=22&lang=1",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296027",
       "verify": "snippet"
     },
     {
@@ -1137,6 +1137,14 @@
       "date": "2025-10-12",
       "url": "https://indianinfrastructure.com/2025/10/12/marking-a-decade-mapping-10-years-of-progress-and-achievements-under-amrut/",
       "verify": "snippet"
+    },
+    {
+      "title": "Demand for Grants 2026-27 Analysis: Housing and Urban Affairs",
+      "publisher": "PRS Legislative Research",
+      "date": "2026-02",
+      "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs",
+      "verify": "fetched",
+      "id": "schemes-src29"
     }
   ]
 }

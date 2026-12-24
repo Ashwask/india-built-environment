@@ -115,7 +115,7 @@
     "materials-src19"
    ],
    "verify": "fetched",
-   "note": "5% in 2026-27. Projects of 20,000 m2 or more and all road projects. Gazette text not read."
+   "note": "5% in 2026-27. Projects of 20,000 m2 or more. Gazette text not read."
   },
   {
    "id": "materials-s10",
@@ -345,7 +345,7 @@
    "source_ids": [
     "materials-src8"
    ],
-   "note": "IBEF Feb 2026. Sum about 663 MTPA."
+   "note": "IBEF Feb 2026 regional sum about 663 MTPA; the Economic Survey gives about 690 MTPA. Totals differ by source."
   },
   {
    "id": "materials-c6",
@@ -563,7 +563,7 @@
    "rows": [
     [
      "Fly ash",
-     "307.1 Mt utilised in 2024-25; about 92 Mt used by cement",
+     "307.1 Mt utilised (CEA); about 92 Mt of 333 Mt went to cement (PIB base, via Global Cement)",
      "materials-src14; materials-src78"
     ],
     [
@@ -598,8 +598,8 @@
     ],
     [
      "BMTPC certification",
-     "69 Performance Appraisal Certificates (2020 handbook)",
-     "materials-src47"
+     "88 Performance Appraisal Certificates, 2003 to 2025",
+     "materials-src90"
     ]
    ],
    "source_ids": [
@@ -613,7 +613,7 @@
     "materials-src60",
     "materials-src61",
     "materials-src65",
-    "materials-src47"
+    "materials-src90"
    ]
   },
   {
@@ -1126,7 +1126,7 @@
    "id": "materials-src1",
    "title": "Economic Survey, Industry chapter",
    "publisher": "Ministry of Finance",
-   "date": "NF (FY25 data)",
+   "date": "Jan 2026 (Economic Survey 2025-26)",
    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap08.pdf",
    "verify": "fetched"
   },
@@ -1793,6 +1793,14 @@
    "date": "NF",
    "url": "https://www.kenresearch.com/india-bricks-and-blocks-market",
    "verify": "snippet"
+  },
+  {
+   "id": "materials-src90",
+   "title": "BMTPC list of Performance Appraisal Certificates",
+   "publisher": "BMTPC",
+   "date": "2025",
+   "url": "https://ibmct.bmtpc.org/ctp.html",
+   "verify": "fetched"
   }
  ]
 }

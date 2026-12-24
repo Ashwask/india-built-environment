@@ -32,12 +32,13 @@ TABS = [
     ("start", "Start here", "@start", [("The big picture", ["futures", "global"])]),
     ("map", "Map", "@states", []),
     ("building", "Building", None, [
-        ("Homes", ["housing", "selfbuilt", "rental", "equity", "health", "wash", "public"]),
+        ("Residential", ["housing", "selfbuilt", "rental", "equity", "health", "wash"]),
+        ("Commercial and public", ["commoffice", "commother", "commenergy", "public"]),
         ("People who build", ["workers", "safety", "skills", "education"]),
     ]),
     ("materials", "Materials", None, [("Materials", ["materials", "matfinance", "contech"])]),
     ("climate", "Climate", None, [("Climate", ["carbon", "energy", "heat", "climate", "regional"])]),
-    ("rules", "Rules", None, [("Rules", ["institutions", "schemes", "codes", "land", "windows"])]),
+    ("rules", "Rules", None, [("Rules", ["institutions", "stategov", "schemes", "codes", "land", "windows"])]),
     ("money", "Money", None, [("Money", ["money", "finance", "market", "commitments"])]),
     ("who", "Who's involved", "@actors", [("Pioneers", ["pioneers"])]),
     ("sources", "Sources", "@sources", []),
@@ -50,7 +51,7 @@ REDIRECTS = {"overview": "start", "states": "map", "actors": "who"}
 TAB_BLURBS = {
     "start": "The eight things to know first, and the big picture.",
     "map": "How states compare on homes, water, money and more.",
-    "building": "What India builds, who lives in it, and who builds it.",
+    "building": "Homes, offices, shops, warehouses, data centres and public buildings, and the people who build them.",
     "materials": "What buildings are made of, who pays for better materials, and new building methods.",
     "climate": "How buildings add to climate change, and how climate harms buildings.",
     "rules": "Who is in charge, what schemes deliver, and which rules apply.",
@@ -72,12 +73,16 @@ QUESTIONS = {
     "finance": "Can people get home loans?",
     "market": "What do developers build and sell?",
     "institutions": "Who is in charge of what?",
+    "stategov": "How do states and cities run things, and how does money reach them?",
     "schemes": "What do government schemes deliver?",
     "codes": "Which rules exist, and are they used?",
     "land": "How is land planned and recorded?",
     "materials": "What are buildings made of?",
     "carbon": "How much do buildings pollute?",
     "matfinance": "Who pays for better materials, and does it pay off?",
+    "commoffice": "How big is the office market, and who owns it?",
+    "commother": "What about shops, warehouses, hotels and data centres?",
+    "commenergy": "How much energy do commercial buildings use?",
     "contech": "Is construction modernising?",
     "workers": "Are construction workers protected?",
     "safety": "Are buildings and sites safe?",
@@ -99,33 +104,37 @@ ANSWERS = {
     "housing": "The only official shortage count is from 2012: 18.78 million urban and 43.12 million rural homes. Most of the urban gap is crowded homes.",
     "equity": "Most PMAY rural houses in women's names are joint titles. Women alone hold about one in four.",
     "rental": "About one in three urban households rented in 2018. Most had no written contract.",
-    "selfbuilt": "No current official figure counts self-built homes. In 2018, 84.8% of households that built or bought a home paid mainly from their own funds.",
+    "selfbuilt": "No current official figure counts self-built homes. In 2018, 84.8% of households that built or bought a home used their own money. Many also used other sources.",
     "health": "The last national clean cooking figure is 58.6%, from 2019-21. The newest national health survey dropped this question.",
-    "wash": "Rural tap coverage reached 82.73% by December 2026. But only 76% of taps fully work.",
+    "wash": "Rural tap coverage reached 82.75% by December 2026. In 2024, only 76% of tap connections fully worked.",
     "public": "India has 14.7 lakh schools. Only 36.8% have toilets for disabled children.",
     "money": "The PMAY urban housing scheme spent only Rs 5,865 crore in FY25. Since FY18 it has spent 34% less than its budget, on average.",
     "finance": "Home loans reached Rs 40.42 lakh crore in August 2026. Banks hold about 81%. Housing finance companies hold about 19%.",
     "market": "28 listed developers sold about Rs 1.95 lakh crore of homes in FY26. In the top 7 cities, sales fell 14% in 2025.",
-    "institutions": "The Constitution does not list housing or town planning as subjects. Land, local government and water are State subjects.",
+    "institutions": "The Union, State and Concurrent lists do not name housing or town planning. Urban planning is a city function, and rural housing a panchayat function. Land, local government and water are State subjects.",
+    "stategov": "Central money goes to a state account first. Then it goes to cities, agencies or households.",
     "schemes": "The PMAY urban housing scheme sanctioned 129.21 lakh houses. It completed 100.87 lakh by 14 Dec 2026.",
-    "codes": "In April 2026, new national building standards replaced the 2016 code. Reports call the new standards voluntary.",
+    "codes": "In April 2026, the National Building Construction Standards (NBCS) 2026 replaced the 2016 code. Reports call them voluntary.",
     "land": "Only 2,216 of 7,933 towns had an approved master plan in 2021. Nobody has counted again since.",
-    "materials": "India made about 453 million tonnes of cement in FY25. Housing and construction use about 43% of India's steel.",
+    "materials": "India made about 450 million tonnes of cement in FY25. Housing and construction use about 43% of India's steel.",
     "carbon": "Buildings cause about 30% of India's greenhouse gas emissions, including cooking. Running buildings and making materials each cause about half.",
-    "matfinance": "States reward green ratings, not low-carbon materials. Discounts on foreign green home loans did not reach buyers.",
+    "matfinance": "States reward green ratings, not low-carbon materials. Foreign green home loan lines reached buyers after homes were built. In one line, only 2.4% of borrowers had a verified rate cut.",
+    "commoffice": "Top 7 cities have about 952 million sq ft of Grade A offices. Leasing hit a record in 2026.",
+    "commother": "Data centres run about 1.6 to 1.8 GW of IT load. About 8 GW more is planned.",
+    "commenergy": "Commercial buildings use about 8% of grid power. Green labels do not prove low energy use.",
     "contech": "Factory-made (precast) building is only about 1 to 2% of construction. This is a plant supplier's own estimate.",
-    "workers": "Construction employs about 12% of India's workers, about 70 million people. Welfare boards spent only Rs 68,166 crore of Rs 1,18,060 crore collected.",
+    "workers": "Construction employs about 12% of India's workers, about 70 to 71 million people. Welfare boards spent only Rs 68,166 crore of Rs 1,18,060 crore collected.",
     "safety": "Structure collapses killed 1,525 people in 2024. Homes caused 988 of these deaths.",
     "skills": "State town planning departments had up to 42% of 3,945 posts empty in 2021.",
-    "education": "India has 91,519 registered architects, and 46% are women. Only about 2% work for government.",
+    "education": "The architects' council charts show 91,519 architects, and 46% are women. Only about 2% work for government.",
     "climate": "Disasters damaged 3.70 lakh houses in 2024-25. That is about three times the 2023-24 count.",
     "energy": "Homes used about 24% of India's electricity in 2023-24. Shops and offices used about 8%.",
     "heat": "2024 was India's warmest year on record, with 536 heatwave days in summer. Agencies count heat deaths in different ways.",
-    "regional": "After the 2001 Gujarat earthquake, 93.3% of families who rebuilt their own homes were satisfied. Only 22.8% in contractor-built relocation were.",
+    "regional": "One survey asked 434 Gujarat families after the 2001 earthquake. Of families who rebuilt their own homes, 93.3% were satisfied. In contractor-built relocation, 22.8% were.",
     "windows": "The 16th Finance Commission gives cities Rs 3,56,257 crore for 2026 to 2031. Its grants set no housing, building or energy code condition.",
-    "commitments": "The register lists 60 promises with future dates. 55 of them have no published progress status.",
+    "commitments": "The register has 60 rows, including 6 placeholders and one pledge India did not sign. 55 rows have no published progress status.",
     "futures": "Official projections put urban India at 594 million people, about 39%, by 2036. Most buildings India will have by 2070 are not built yet.",
-    "global": "Indians have about 13 square metres of home per person. People in China have about 41.",
+    "global": "Indians have about 13 square metres of home per person. People in China had about 40 in 2022.",
     "pioneers": "Baker, Doshi, Correa and Didi Contractor laid the base for low-cost, local building. Earth and bamboo groups have built thousands of homes.",
 }
 
@@ -137,10 +146,10 @@ KEY_CHARTS = {
     "health": ["health-c4", "health-c1"], "wash": ["wash-c1", "wash-c2"],
     "public": ["public-c1", "public-c4"], "money": ["money-c2", "money-c1"],
     "finance": ["finance-c1", "finance-c3"], "market": ["market-c2", "market-c4"],
-    "institutions": ["institutions-c3", "institutions-c1"], "schemes": ["schemes-c1", "schemes-c7"],
+    "institutions": ["institutions-c3", "institutions-c1"], "stategov": ["stategov-c1", "stategov-c2"], "schemes": ["schemes-c1", "schemes-c7"],
     "codes": ["codes-c1", "codes-c3"], "land": ["land-c1", "land-c3"],
     "materials": ["materials-c1", "materials-c2"], "carbon": ["carbon-c7", "carbon-c1"],
-    "matfinance": ["matfinance-c2", "matfinance-c1"], "contech": ["contech-c1", "contech-c3"], "workers": ["workers-c1", "workers-c4"],
+    "matfinance": ["matfinance-c3", "matfinance-c1"], "commoffice": ["commoffice-c3", "commoffice-c1"], "commother": ["commother-c4", "commother-c1"], "commenergy": ["commenergy-c1", "commenergy-c4"], "contech": ["contech-c1", "contech-c3"], "workers": ["workers-c1", "workers-c4"],
     "safety": ["safety-c1", "safety-c2"], "skills": ["skills-c5", "skills-c2"],
     "education": ["education-c3", "education-c1"], "climate": ["climate-c1", "climate-c3"],
     "energy": ["energy-c1", "energy-c2"], "heat": ["heat-c1", "heat-c4"],
@@ -157,9 +166,9 @@ START = [
     ("Most buildings India needs are not built yet.",
      "Choices made now on design, materials and rules will last for decades.",
      ["carbon-s5"], "futures"),
-    ("Families build most homes themselves.",
+    ("Most families pay for their homes themselves.",
      "Few use bank loans. Small loans for building in stages are hard to get.",
-     ["selfbuilt-s3"], "selfbuilt"),
+     ["selfbuilt-s2", "selfbuilt-s3"], "selfbuilt"),
     ("A brick-and-concrete (pucca) house is often not a decent home.",
      "Many pucca homes lack a kitchen, toilet, bathroom or drain.",
      ["housing-s7"], "housing"),
@@ -168,23 +177,25 @@ START = [
      ["market-s6"], "market"),
     ("Buildings are a large source of emissions.",
      "Running buildings and making cement, steel and bricks each add about half.",
-     ["carbon-s2", "energy-s1"], "carbon"),
-    ("Rules for better buildings are mostly not in force.",
-     "No state has adopted the 2024 energy codes. The new building standards are voluntary.",
-     ["codes-s5", "codes-s2"], "codes"),
+     ["carbon-s2", "carbon-s3", "carbon-s4"], "carbon"),
+    ("The newest building rules are not in force yet.",
+     "No state is confirmed to have notified the 2024 energy codes. Most states use the older 2017 code. Reports say the 2026 building standards are advisory.",
+     ["codes-s5", "codes-s4", "codes-s2"], "codes"),
     ("Money for construction workers is not reaching them.",
      "Welfare boards hold a large unspent balance from the construction worker cess.",
      ["workers-s5"], "workers"),
-    ("Private giving barely reaches housing.",
-     "Company CSR spending on slums is tiny next to total CSR.",
-     ["money-s8"], "money"),
+    ("Company CSR barely reaches slum housing.",
+     "Company CSR spending on slum areas is tiny next to total CSR.",
+     ["money-s13"], "money"),
 ]
 
 # Display overrides for big-number spots (hero tiles, findings, section anchors).
 # They change only how a stat is shown; the facts value and source stay as is.
 DISPLAY = {
-    "codes-s2": {"display_value": "Voluntary", "display_unit": "",
-                 "display_label": "National building standards 2026 (in force from 30 Apr 2026)"},
+    "codes-s2": {"display_value": "Reported voluntary", "display_unit": "",
+                 "display_label": "National Building Construction Standards (NBCS) 2026. Secondary report; BIS text not seen. West Bengal ordered their use."},
+    "codes-s4": {"display_value": "24 to 27", "display_unit": "states/UTs",
+                 "display_label": "States/UTs that notified the older 2017 energy code (ECBC 2017). BEE's newest count is 27."},
 }
 
 # Words used: short forms that stay on the page, shown on the Sources tab.
@@ -192,7 +203,7 @@ GLOSSARY = [
     ("NF", "Not found. We looked for the figure in public sources and did not find it."),
     ("PMAY", "Pradhan Mantri Awas Yojana, the national housing scheme. It has an urban part and a rural part."),
     ("CSR", "Corporate social responsibility. By law, large companies spend part of their profit on social causes."),
-    ("RERA", "The real estate regulator. Each state has one under the 2016 real estate law."),
+    ("RERA", "The real estate regulator set up by states under the 2016 real estate law. Most states and UTs have one."),
     ("NCRB", "National Crime Records Bureau. It also publishes data on accidental deaths."),
     ("NITI Aayog", "The national government's policy think tank."),
     ("PRS", "PRS Legislative Research, an independent group that tracks budgets and laws."),
@@ -204,12 +215,56 @@ GLOSSARY = [
     ("Lakh and crore", "One lakh is 100,000. One crore is 10 million."),
     ("CO2e", "Carbon dioxide equivalent. It counts all greenhouse gases as if they were CO2."),
     ("Pucca and kutcha", "A pucca house has walls and roof of brick, stone or concrete. A kutcha house uses mud, thatch or bamboo."),
-    ("Budget and revised estimate", "The budget estimate is the plan at the start of the year. The revised estimate is the mid-year update."),
+    ("Budget and revised estimate", "The budget estimate is the plan at the start of the year. The revised estimate is the mid-year update. Actual is what was really spent. It is published about two years later."),
     ("Embodied carbon", "Emissions from making materials and building, before anyone moves in."),
     ("GW, MW and TWh", "Units of power and energy. One gigawatt (GW) is 1,000 megawatts (MW). TWh is a terawatt-hour of electricity."),
-    ("Q1 to Q4 and H1", "Quarters and the first half of a year. Q2 2026 means April to June 2026."),
+    ("Q1 to Q4 and H1", "Quarters and the first half of a year. Q2 2026 means April to June 2026. Q1 FY27 means April to June 2026 (financial year quarters)."),
     ("Scope 1 and 2", "A company's own emissions (Scope 1) and emissions from the power it buys (Scope 2)."),
     ("Union and State", "Union means the national government. State means a state government."),
+    ("MTPA and Mt", "Million tonnes per annum (a year), a unit of plant capacity. Mt means million tonnes."),
+    ("MtCO2e", "Million tonnes of carbon dioxide equivalent."),
+    ("AAC", "Autoclaved aerated concrete, a light, factory-made block."),
+    ("CSEB", "Compressed stabilised earth block, an earth block pressed with a little cement or lime."),
+    ("GFRG", "Glass fibre reinforced gypsum, a factory-made wall panel."),
+    ("SCMs", "Supplementary cementitious materials, such as fly ash and slag. They replace part of the clinker in cement."),
+    ("CCUS", "Carbon capture, utilisation and storage. It catches CO2 at a plant and uses or stores it."),
+    ("CCTS", "Carbon Credit Trading Scheme, India's carbon market."),
+    ("FSI and FAR", "Floor space index and floor area ratio. Both mean the floor area allowed per unit of plot area."),
+    ("TPD", "Tonnes per day."),
+    ("HFC", "Two meanings. In cooling, a hydrofluorocarbon gas used in air conditioners; it warms the climate strongly. In lending, a housing finance company, a non-bank home lender."),
+    ("ULB", "Urban local body, a city or town government."),
+    ("MoHUA, MoRD and MNRE", "The national ministries of Housing and Urban Affairs, Rural Development, and New and Renewable Energy."),
+    ("BIS", "Bureau of Indian Standards, the national standards body. It publishes the national building code."),
+    ("ECBC and ECSBC", "Energy Conservation Building Code (2017) and its 2024 successor, the Energy Conservation and Sustainable Building Code. They bind only after a state notifies them."),
+    ("CAG", "Comptroller and Auditor General of India, the constitutional auditor."),
+    ("CIRP", "Corporate insolvency resolution process, an insolvency case against a company."),
+    ("DFI", "Development finance institution, a public lender for long-term projects."),
+    ("PSB, RRB and SFB", "Public sector bank, regional rural bank and small finance bank."),
+    ("NCD and ECB", "Non-convertible debenture (a bond) and external commercial borrowing (a loan from abroad)."),
+    ("PSL", "Priority sector lending. Banks must lend a set share to sectors such as small housing loans."),
+    ("EPR", "Extended producer responsibility. Producers must recycle or reuse a share of their waste."),
+    ("NAC", "National Advisory Committee. It approves Urban Challenge Fund projects."),
+    ("MRTS", "Mass rapid transit system (metro rail). Transport is out of scope here."),
+    ("SDRF and NDRF", "State and National Disaster Response Funds. They pay for relief after disasters."),
+    ("PVTG", "Particularly vulnerable tribal group, a government category for the most at-risk tribal communities."),
+    ("IGBC", "Indian Green Building Council, a private green building rating body."),
+    ("Grade A", "Top-quality office space with modern services. Property agencies each define it in their own way."),
+    ("BLC, AHP, ISS and ARH", "The four parts of PMAY urban 2.0: owner-led building (beneficiary-led construction), partnership projects, interest subsidy and affordable rental housing."),
+    ("ARHC", "Affordable rental housing complexes, a rental scheme for urban migrants and the poor."),
+    ("CSMC", "Central Sanctioning and Monitoring Committee. It approves PMAY urban projects."),
+    ("CWSN", "Children with special needs. A CWSN toilet is a toilet that disabled children can use."),
+    ("LRS", "Layout regularisation scheme. It makes unapproved plots and layouts legal for a fee."),
+    ("CDMA and HMDA", "Commissioner and Director of Municipal Administration, and Hyderabad Metropolitan Development Authority (Telangana)."),
+    ("lpcd", "Litres per person per day, a unit of water supply."),
+    ("FA 2024", "Functionality Assessment 2024, a national survey of whether rural taps work."),
+    ("RPL", "Recognition of prior learning. It certifies skills that workers learned on the job."),
+    ("MHT", "Mahila Housing Trust, a non-profit that works on housing for poor women."),
+    ("VVGNLI", "V.V. Giri National Labour Institute, the national labour research institute."),
+    ("SNA and SNA-SPARSH", "State Nodal Agency, the state account that receives central scheme money. SNA-SPARSH releases it just in time."),
+    ("SDA", "State Designated Agency. It runs the energy conservation law in a state."),
+    ("DISCOM", "Electricity distribution company. It runs meters, connections and rooftop solar approvals."),
+    ("SBM-U, AMRUT and JJM", "Urban sanitation mission, urban water and sewerage mission, and the rural tap water mission (Jal Jeevan Mission)."),
+    ("BEE", "Bureau of Energy Efficiency, the national agency for energy codes and labels."),
 ]
 
 REQUIRED_LENS_KEYS = ["lens", "title", "takeaways", "headline_stats", "charts",
@@ -235,6 +290,9 @@ def load(path):
 def norm_url(u):
     u = (u or "").strip()
     u = re.sub(r"^https?://(www\.)?", "", u, flags=re.I)
+    u = re.sub(r"^([^/]+)/amp/", r"\1/", u)  # AMP copy of the same article
+    u = re.sub(r"\?(?:reg|lang)=\d+&", "?", u)  # PIB region and language params
+    u = re.sub(r"[&?](?:reg|lang)=\d+", "", u)
     return u.rstrip("/").lower()
 
 
@@ -535,6 +593,25 @@ def build_datasets(book):
 
     # institutions + definitions
     inst = load(os.path.join(DATA, "institutions.json"))
+    # State-level additions (optional file): append nodes and edges, keep ids unique.
+    add_path = os.path.join(DATA, "institutions_state_additions.json")
+    if os.path.exists(add_path):
+        add = load(add_path)
+        ids = {n["id"] for n in inst["nodes"]}
+        for n in add.get("nodes") or []:
+            if n.get("id") in ids:
+                warn("institutions additions: node id %s already used, skipped" % n.get("id"))
+                continue
+            ids.add(n["id"])
+            inst["nodes"].append(n)
+        seen = {(e.get("source"), e.get("target"), e.get("relationship")) for e in inst["edges"]}
+        for e in add.get("edges") or []:
+            k = (e.get("source"), e.get("target"), e.get("relationship"))
+            if e.get("source") not in ids or e.get("target") not in ids:
+                warn("institutions additions: edge %s to %s has an unknown node, skipped" % k[:2])
+            elif k not in seen:
+                seen.add(k)
+                inst["edges"].append(e)
     ds["institutions"] = {"nodes": inst["nodes"], "edges": inst["edges"],
                           "src": [book.add("datasets", inst["meta"]["title"], "Compiled register",
                                            inst["meta"].get("as_of"), "", "notes")]}

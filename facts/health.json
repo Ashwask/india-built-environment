@@ -26,7 +26,7 @@
    "id": "health-s2",
    "label": "Free cooking gas scheme (PMUY) LPG refills per beneficiary a year",
    "value": "4.71",
-   "unit": "14.2 kg cylinders",
+   "unit": "refills a year (14.2 kg)",
    "as_of": "FY 2025-26",
    "source_ids": [
     "health-src5"
@@ -133,7 +133,7 @@
     "health-src22"
    ],
    "verify": "fetched",
-   "note": ""
+   "note": "CRY's share. 5,23,143 of 14,71,473 schools is 35.6%, so CRY's base may differ."
   },
   {
    "id": "health-s10",

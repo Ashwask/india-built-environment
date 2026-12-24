@@ -77,7 +77,7 @@
   },
   {
    "id": "carbon-s5",
-   "label": "Share of 2070 building stock not yet built",
+   "label": "Share of 2070 building floor area not yet built",
    "value": "86",
    "unit": "%",
    "as_of": "Feb 2026",
@@ -85,7 +85,7 @@
     "carbon-src1"
    ],
    "verify": "official",
-   "note": "73% of the 2050 stock is yet to be built. The common '70% by 2040/2047' line is not in NITI in that form."
+   "note": "NITI counts demolition of today's buildings. Floor area grows from 20.0 to 42.5 billion m2. 73% of the 2050 stock is yet to be built. The common '70% by 2040/2047' line is not in NITI in that form."
   },
   {
    "id": "carbon-s6",
@@ -121,11 +121,11 @@
     "carbon-src1"
    ],
    "verify": "official",
-   "note": "Up from 29 TWh in 2020 (NITI Table 3.2). Total residential appliance use 305 to 385 TWh."
+   "note": "Up from 29 TWh in 2020 (NITI Table 3.2). Total residential appliance use rose from 305 TWh (2020) to 385 TWh (2025)."
   },
   {
    "id": "carbon-s9",
-   "label": "Households owning an air conditioner",
+   "label": "Surveyed households owning an air conditioner (20-state sample, 2024)",
    "value": "13",
    "unit": "%",
    "as_of": "2024 survey",
@@ -133,7 +133,7 @@
     "carbon-src3"
    ],
    "verify": "fetched",
-   "note": "17% urban, 4% rural. Survey of 4,321 households in 20 states, not nationally representative."
+   "note": "17% urban, 4% rural. Sample survey of 4,321 households in 20 states, not national. The NITI national estimate is about 7% (2020)."
   },
   {
    "id": "carbon-s10",
@@ -454,7 +454,7 @@
    "source_ids": [
     "carbon-src3"
    ],
-   "note": "CLASP and BEE 2024 survey. Fans: 97% rural, 100% urban."
+   "note": "CLASP and BEE 2024 survey. Sample survey, not national. Fans: 97% rural, 100% urban."
   },
   {
    "id": "carbon-c7",
@@ -624,11 +624,11 @@
        "y": 30.2
       },
       {
-       "x": "CCUS",
+       "x": "Carbon capture (CCUS)",
        "y": 25.1
       },
       {
-       "x": "SCMs",
+       "x": "Fly ash and slag in cement (SCMs)",
        "y": 16.2
       },
       {
@@ -677,7 +677,7 @@
    "rows": [
     [
      "Cement",
-     "451",
+     "451 (NITI, 2025); Economic Survey: about 453 for FY25",
      "73",
      "214"
     ],
@@ -922,8 +922,8 @@
     ],
     [
      "ECBC / ECSBC 2024 / ENS 2024",
-     "ECBC notified in 23 states/UTs; 2024 codes not yet adopted by states; ECSBC adds voluntary embodied carbon disclosure",
-     "carbon-src1"
+     "ECBC notified in 27 states/UTs (BEE, Nov 2025; NITI cites 23); 2024 codes not yet adopted by states; ECSBC adds voluntary embodied carbon disclosure",
+     "carbon-src1; carbon-src29"
     ],
     [
      "BEE star rating and Shunya NZEB labels",
@@ -951,7 +951,8 @@
     "carbon-src16",
     "carbon-src22",
     "carbon-src23",
-    "carbon-src24"
+    "carbon-src24",
+    "carbon-src29"
    ]
   },
   {
@@ -1396,6 +1397,14 @@
    "date": "Apr 2025",
    "url": "https://knnindia.co.in/news/newsdetails/sectors/others/with-15800-registrations-green-building-movement-covers-1356-billion-sq-feet-in-india",
    "verify": "snippet"
+  },
+  {
+   "title": "State Energy Efficiency Index 2025, Tables 3-3 and 3-5",
+   "publisher": "BEE and AEEE",
+   "date": "2025-11-15",
+   "url": "https://beeindia.gov.in/WriteReadData/L45218/1386057920042276.pdf",
+   "verify": "fetched",
+   "id": "carbon-src29"
   }
  ]
 }

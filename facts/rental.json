@@ -4,7 +4,7 @@
   "takeaways": [
     "About one in three urban households rented in 2018, and most had no written contract.",
     "The poorest urban renters are the most informal: 90.4% in the lowest spending decile lacked a contract.",
-    "Big-city rents rose about 14% in a year to early 2026, while official consumer price index (CPI) housing rose about 2%.",
+    "Big-city rents rose about 14% in a year to early 2026. Official housing inflation was about 2% in July 2026.",
     "Only six states adopted the Model Tenancy Act by December 2025; Delhi still uses its 1958 law.",
     "Public rental schemes are small: affordable rental housing complexes (ARHC) completed 36,450 units by February 2026."
   ],
@@ -36,7 +36,7 @@
     },
     {
       "id": "rental-s3",
-      "label": "Urban renters with no written contract",
+      "label": "Urban renters with no written contract (excluding employer housing)",
       "value": "79.2",
       "unit": "% of urban renters",
       "as_of": "2018",
@@ -44,7 +44,7 @@
         "rental-src3"
       ],
       "verify": "fetched",
-      "note": "HUDCO calculation on national sample survey (NSS 76). See conflicts."
+      "note": "HUDCO calculation on national sample survey (NSS 76). Counting employer housing, about 70% (Statistics ministry Report 584). See conflicts."
     },
     {
       "id": "rental-s4",

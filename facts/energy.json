@@ -18,7 +18,7 @@
    "source_ids": [
     "energy-src5"
    ],
-   "verify": "snippet",
+   "verify": "fetched",
    "note": "15:45, solar hours; fourth record in four days."
   },
   {
@@ -128,19 +128,19 @@
     "energy-src18"
    ],
    "verify": "fetched",
-   "note": "About 21 lakh with zero bills; target 1 crore by Mar 2027."
+   "note": "About 21 lakh with zero bills; target 1 crore by Mar 2027. 75.13 lakh by about 22 Dec 2026 (PSU Watch, not verified)."
   },
   {
    "id": "energy-s11",
    "label": "Building stock share of energy use",
    "value": "over 40",
    "unit": "% of total energy",
-   "as_of": "2022",
+   "as_of": "c.2019 (cited in LT-LEDS 2022)",
    "source_ids": [
     "energy-src24"
    ],
    "verify": "fetched",
-   "note": "Rising 8% a year per long-term low-emission strategy (LT-LEDS)."
+   "note": "All energy, including cooking fuels. Electricity share is about 32% (energy-s3 plus energy-s4). Rising 8% a year per long-term low-emission strategy (LT-LEDS), citing academic estimates from 2019 and 2020."
   },
   {
    "id": "energy-s12",
@@ -188,7 +188,7 @@
    "source_ids": [
     "energy-src1"
    ],
-   "note": "Provisional. Remaining sectors not itemised in the source summary. Total 15,43,000 GWh."
+   "note": "Provisional. Remaining sectors not itemised in the source summary. Total about 1,543 TWh."
   },
   {
    "id": "energy-c2",
@@ -684,7 +684,7 @@
   },
   {
    "id": "energy-src9",
-   "title": "Analysis: energy-efficient air conditioning could save Indian homes",
+   "title": "Analysis: energy-efficient air conditioning could save Indian homes 69bn rupees a year",
    "publisher": "Carbon Brief",
    "date": "2026-05",
    "url": "https://www.carbonbrief.org/analysis-energy-efficient-air-conditioning-could-save-indian-homes-69bn-rupees-a-year-",

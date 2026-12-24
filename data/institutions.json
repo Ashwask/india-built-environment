@@ -190,7 +190,7 @@
    "name": "Ministry of Labour and Employment",
    "level": "union",
    "type": "ministry",
-   "mandate": "Four Labour Codes in force 21 Nov 2025 (OSH Code subsumes BOCW Act); e-Shram",
+   "mandate": "Four Labour Codes in force 21 Nov 2025 (BOCW Act safety provisions moved to the OSH Code 2020; welfare boards and the 1% cess moved to the Code on Social Security 2020); e-Shram",
    "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
    "tag": "snippet"
   },
@@ -469,7 +469,7 @@
    "name": "Indian Green Building Council (CII)",
    "level": "market",
    "type": "standard-setter",
-   "mandate": "Private green rating: 20,012 projects, 16.33 bn sq ft (Aug 2026)",
+   "mandate": "Private green rating: 20,795+ projects, 16.60 bn sq ft (1 Dec 2026)",
    "source": "https://www.constructionworld.in/latest-construction-news/real-estate-news/cii-igbc-green-synergy-focuses-on-climate-resilient-development/96971",
    "tag": "snippet"
   },
@@ -822,7 +822,7 @@
    "source": "mole",
    "target": "bocw_boards",
    "relationship": "regulates",
-   "detail": "BOCW Act now subsumed in OSH Code (21 Nov 2025)",
+   "detail": "BOCW Act safety provisions moved to the OSH Code 2020; welfare boards and the 1% cess moved to the Code on Social Security 2020 (both in force 21 Nov 2025)",
    "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
    "tag": "snippet"
   },

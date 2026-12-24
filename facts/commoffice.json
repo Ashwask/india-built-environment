@@ -1,0 +1,818 @@
+{
+ "lens": "commoffice",
+ "title": "Offices and Grade A",
+ "takeaways": [
+  "India has about 952 million sq ft of Grade A offices in its top 7 cities (JLL, Q3 2026).",
+  "Firms leased a record 61 million sq ft of offices from January to September 2026.",
+  "Global capability centres took about 43% of office leasing in 2026, up from about a third.",
+  "About 61% to 66% of Grade A office space has a green certificate.",
+  "Six listed REITs hold over 215 million sq ft and report 90% to 96% occupancy."
+ ],
+ "headline_stats": [
+  {
+   "id": "commoffice-s1",
+   "label": "Grade A office stock, top 7 cities",
+   "value": 952.4,
+   "unit": "million sq ft",
+   "as_of": "Q3 2026",
+   "source_ids": [
+    "commoffice-src1"
+   ],
+   "verify": "fetched",
+   "note": "JLL. Savills says 846.9 for 2025; CRE Matrix says about 1,040."
+  },
+  {
+   "id": "commoffice-s2",
+   "label": "Gross office leasing, Jan to Sep 2026",
+   "value": 61.06,
+   "unit": "million sq ft",
+   "as_of": "Jan to Sep 2026",
+   "source_ids": [
+    "commoffice-src1"
+   ],
+   "verify": "fetched",
+   "note": "Record, JLL top 7 cities. Colliers says 54.4."
+  },
+  {
+   "id": "commoffice-s3",
+   "label": "Gross office leasing, 2025",
+   "value": 83.3,
+   "unit": "million sq ft",
+   "as_of": "CY2025",
+   "source_ids": [
+    "commoffice-src2"
+   ],
+   "verify": "snippet",
+   "note": "JLL. Other firms say 75.2 to 88.7 (see conflicts)."
+  },
+  {
+   "id": "commoffice-s4",
+   "label": "Office vacancy, top 7 cities",
+   "value": 14.8,
+   "unit": "%",
+   "as_of": "2026-09-30",
+   "source_ids": [
+    "commoffice-src1"
+   ],
+   "verify": "fetched",
+   "note": "Down 90 basis points in a year. Colliers says about 16%."
+  },
+  {
+   "id": "commoffice-s5",
+   "label": "GCC share of office leasing",
+   "value": 42.9,
+   "unit": "%",
+   "as_of": "Jan to Sep 2026",
+   "source_ids": [
+    "commoffice-src1"
+   ],
+   "verify": "fetched",
+   "note": "GCC means global capability centre. 33% in 2025 (Cushman and Wakefield)."
+  },
+  {
+   "id": "commoffice-s6",
+   "label": "Flex share of office leasing",
+   "value": 22.7,
+   "unit": "%",
+   "as_of": "Jan to Sep 2026",
+   "source_ids": [
+    "commoffice-src1"
+   ],
+   "verify": "fetched",
+   "note": "Flex operators took 52% of space leased by Indian firms."
+  },
+  {
+   "id": "commoffice-s7",
+   "label": "New office completions, Jan to Sep 2026",
+   "value": 43.66,
+   "unit": "million sq ft",
+   "as_of": "Jan to Sep 2026",
+   "source_ids": [
+    "commoffice-src1"
+   ],
+   "verify": "fetched",
+   "note": "Up 12.4% year on year. Bengaluru 42%, Hyderabad 28%."
+  },
+  {
+   "id": "commoffice-s8",
+   "label": "Green-certified share of Grade A offices",
+   "value": 65,
+   "unit": "%",
+   "as_of": "2025",
+   "source_ids": [
+    "commoffice-src10"
+   ],
+   "verify": "snippet",
+   "note": "Vestian, top 7 cities. Anarock about 61%, Colliers about two thirds."
+  },
+  {
+   "id": "commoffice-s9",
+   "label": "Area held by six listed REITs",
+   "value": 215,
+   "unit": "million sq ft",
+   "as_of": "Q2 FY27",
+   "source_ids": [
+    "commoffice-src11"
+   ],
+   "verify": "snippet",
+   "note": "More than this figure. Office and retail."
+  },
+  {
+   "id": "commoffice-s10",
+   "label": "Market value of listed REITs",
+   "value": 209000,
+   "unit": "Rs crore",
+   "as_of": "2026-11-17",
+   "source_ids": [
+    "commoffice-src11"
+   ],
+   "verify": "snippet",
+   "note": "More than Rs 2.09 lakh crore. Gross assets over Rs 3.30 lakh crore."
+  },
+  {
+   "id": "commoffice-s11",
+   "label": "Office supply, top 8 cities, 2025",
+   "value": 53,
+   "unit": "million sq ft",
+   "as_of": "CY2025",
+   "source_ids": [
+    "commoffice-src3"
+   ],
+   "verify": "fetched",
+   "note": "About figure, a record. CBRE says 58.9."
+  },
+  {
+   "id": "commoffice-s12",
+   "label": "Vacancy, non-premium offices built since 2017",
+   "value": 37,
+   "unit": "%",
+   "as_of": "2026",
+   "source_ids": [
+    "commoffice-src21"
+   ],
+   "verify": "snippet",
+   "note": "Older non-premium stock about 11% (JLL)."
+  }
+ ],
+ "charts": [
+  {
+   "id": "commoffice-c1",
+   "title": "Office gross leasing by city, 2025",
+   "type": "bar",
+   "unit": "million sq ft",
+   "x_label": "City",
+   "series": [
+    {
+     "name": "2025",
+     "points": [
+      {
+       "x": "Bengaluru",
+       "y": 22
+      },
+      {
+       "x": "Mumbai",
+       "y": 16.9
+      },
+      {
+       "x": "Delhi NCR",
+       "y": 15.8
+      },
+      {
+       "x": "Hyderabad",
+       "y": 12.4
+      },
+      {
+       "x": "Pune",
+       "y": 9.9
+      },
+      {
+       "x": "Chennai",
+       "y": 9.0
+      },
+      {
+       "x": "Kolkata",
+       "y": 1.7
+      },
+      {
+       "x": "Ahmedabad",
+       "y": 0.9
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commoffice-src3"
+   ],
+   "note": "Cushman and Wakefield, top 8 cities. Bengaluru is an about figure."
+  },
+  {
+   "id": "commoffice-c2",
+   "title": "Office leasing in 2025: four firms, four numbers",
+   "type": "bar",
+   "unit": "million sq ft",
+   "x_label": "Firm and measure",
+   "series": [
+    {
+     "name": "2025",
+     "points": [
+      {
+       "x": "Cushman and Wakefield gross",
+       "y": 88.7
+      },
+      {
+       "x": "JLL gross",
+       "y": 83.3
+      },
+      {
+       "x": "CBRE absorption",
+       "y": 82.6
+      },
+      {
+       "x": "Savills fresh leases",
+       "y": 75.2
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commoffice-src3",
+    "commoffice-src2",
+    "commoffice-src4",
+    "commoffice-src5"
+   ],
+   "note": "Firms count different things. Do not compare directly."
+  },
+  {
+   "id": "commoffice-c3",
+   "title": "Grade A office stock by city, H1 2025",
+   "type": "bar",
+   "unit": "million sq ft",
+   "x_label": "City",
+   "series": [
+    {
+     "name": "H1 2025",
+     "points": [
+      {
+       "x": "Bengaluru",
+       "y": 223
+      },
+      {
+       "x": "Delhi NCR",
+       "y": 157
+      },
+      {
+       "x": "Mumbai region",
+       "y": 144
+      },
+      {
+       "x": "Hyderabad",
+       "y": 140
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commoffice-src8"
+   ],
+   "note": "Anarock. Bengaluru and Mumbai region are about figures."
+  },
+  {
+   "id": "commoffice-c4",
+   "title": "Office rent growth by city, year to Q3 2026",
+   "type": "bar",
+   "unit": "%",
+   "x_label": "City",
+   "series": [
+    {
+     "name": "Year on year",
+     "points": [
+      {
+       "x": "Hyderabad",
+       "y": 8.9
+      },
+      {
+       "x": "Delhi NCR",
+       "y": 5.9
+      },
+      {
+       "x": "Kolkata",
+       "y": 4.7
+      },
+      {
+       "x": "Bengaluru",
+       "y": 4.2
+      },
+      {
+       "x": "Chennai",
+       "y": 3.8
+      },
+      {
+       "x": "Mumbai",
+       "y": 2.8
+      },
+      {
+       "x": "Pune",
+       "y": 0.9
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commoffice-src1"
+   ],
+   "note": "JLL. Absolute rents not published on the page."
+  },
+  {
+   "id": "commoffice-c5",
+   "title": "REIT occupancy, Q2 FY27",
+   "type": "bar",
+   "unit": "%",
+   "x_label": "REIT",
+   "series": [
+    {
+     "name": "Occupancy",
+     "points": [
+      {
+       "x": "Mindspace (committed)",
+       "y": 96.1
+      },
+      {
+       "x": "Brookfield India (committed)",
+       "y": 93
+      },
+      {
+       "x": "Embassy (by area)",
+       "y": 90
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commoffice-src12",
+    "commoffice-src13",
+    "commoffice-src14"
+   ],
+   "note": "Bases differ: committed, like for like, or by area."
+  }
+ ],
+ "tables": [
+  {
+   "id": "commoffice-t1",
+   "title": "Office REITs: area, occupancy, green share and targets",
+   "columns": [
+    "REIT",
+    "Area",
+    "Occupancy (Q2 FY27)",
+    "Green certified",
+    "Net zero target",
+    "Green or linked bonds"
+   ],
+   "rows": [
+    [
+     "Embassy",
+     "Conflicting: 44.2 msf completed or 52.5 msf total",
+     "90% by area, 93% by value",
+     "All 33.4 msf operating area LEED Platinum O+M (Dec 2022)",
+     "2040 (operations)",
+     "NF"
+    ],
+    [
+     "Mindspace",
+     "About 39 msf (2024)",
+     "96.1% committed, like for like",
+     "99.9% of portfolio (FY26)",
+     "FY2042",
+     "Rs 550 cr green bond (2023); Rs 1,200 cr linked bonds (2024, 2025)"
+    ],
+    [
+     "Brookfield India",
+     "32.9 msf operating",
+     "93% committed",
+     "NF (LEED share)",
+     "2040",
+     "About Rs 2,000 cr linked bonds (2025)"
+    ],
+    [
+     "Knowledge Realty (Sattva, Blackstone)",
+     "About 48 msf",
+     "NF",
+     "NF",
+     "NF",
+     "NF"
+    ]
+   ],
+   "source_ids": [
+    "commoffice-src12",
+    "commoffice-src13",
+    "commoffice-src14",
+    "commoffice-src15",
+    "commoffice-src16",
+    "commoffice-src17",
+    "commoffice-src18",
+    "commoffice-src19",
+    "commoffice-src20",
+    "commoffice-src30",
+    "commoffice-src31",
+    "commoffice-src32"
+   ]
+  },
+  {
+   "id": "commoffice-t2",
+   "title": "Developer office and retail pipelines",
+   "columns": [
+    "Developer",
+    "Operating",
+    "Pipeline",
+    "Green note"
+   ],
+   "rows": [
+    [
+     "DLF",
+     "About 46.8 msf offices (website, undated)",
+     "10.28 msf offices under development",
+     "42.40 msf LEED O+M; target 90% of rental portfolio green by 2030"
+    ],
+    [
+     "Phoenix Mills",
+     "Retail 11.5 msf; offices about 5 msf",
+     "Retail over 14 msf by 2027; offices 7 msf by 2027",
+     "NF"
+    ],
+    [
+     "Prestige, RMZ, Embassy Developments",
+     "NF",
+     "NF",
+     "NF"
+    ]
+   ],
+   "source_ids": [
+    "commoffice-src27",
+    "commoffice-src28",
+    "commoffice-src29"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Office leasing in 2025",
+   "values": [
+    "Cushman and Wakefield 88.7 msf gross",
+    "JLL 83.3 msf gross",
+    "CBRE 82.6 msf absorption",
+    "Savills 75.2 msf fresh leases"
+   ],
+   "source_ids": [
+    "commoffice-src3",
+    "commoffice-src2",
+    "commoffice-src4",
+    "commoffice-src5"
+   ]
+  },
+  {
+   "topic": "Grade A office stock",
+   "values": [
+    "JLL 952.4 msf, top 7 (Q3 2026)",
+    "Savills 846.9 msf (2025)",
+    "CRE Matrix about 1.04 billion sq ft (end 2025)"
+   ],
+   "source_ids": [
+    "commoffice-src1",
+    "commoffice-src5",
+    "commoffice-src7"
+   ]
+  },
+  {
+   "topic": "Office vacancy, Q3 2026",
+   "values": [
+    "JLL 14.8%, top 7",
+    "Colliers about 16%"
+   ],
+   "source_ids": [
+    "commoffice-src1",
+    "commoffice-src6"
+   ]
+  },
+  {
+   "topic": "Green share of Grade A",
+   "values": [
+    "Vestian over 65%, top 7",
+    "Anarock about 61% (530 of 865 msf), top 7",
+    "Colliers about two thirds, top 6, end 2024"
+   ],
+   "source_ids": [
+    "commoffice-src10",
+    "commoffice-src8",
+    "commoffice-src9"
+   ]
+  },
+  {
+   "topic": "Real estate investment in 2025",
+   "values": [
+    "Colliers USD 8.5 bn institutional",
+    "Savills USD 6.7 bn PE",
+    "Knight Frank USD 3.5 bn PE, 58% office"
+   ],
+   "source_ids": [
+    "commoffice-src24",
+    "commoffice-src26",
+    "commoffice-src25"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: absolute Grade A rents by city (Rs per sq ft per month) from a primary report.",
+  "NF: 2024 office leasing from each consultant, read from the primary report.",
+  "NF: Knowledge Realty Trust occupancy, green share and net zero target.",
+  "NF: net zero targets of GIC, CPPIB and CapitaLand for Indian office assets.",
+  "NF: commercial pipelines of Prestige, RMZ and Embassy Developments.",
+  "NF: city-level vacancy in JLL's Q3 2026 page."
+ ],
+ "actors_mentioned": [
+  "JLL",
+  "CBRE",
+  "Cushman and Wakefield",
+  "Colliers",
+  "Knight Frank",
+  "Savills",
+  "Anarock",
+  "Vestian",
+  "CRE Matrix",
+  "Indian REITs Association",
+  "Embassy REIT",
+  "Mindspace REIT",
+  "Brookfield India REIT",
+  "Knowledge Realty Trust",
+  "Sattva Group",
+  "Blackstone",
+  "GIC",
+  "DLF",
+  "Phoenix Mills",
+  "IFC"
+ ],
+ "sources": [
+  {
+   "id": "commoffice-src1",
+   "title": "India Office Market Dynamics Q3 2026",
+   "publisher": "JLL",
+   "date": "2026-10",
+   "url": "https://www.jll.com/en-in/insights/market-dynamics/india-office",
+   "verify": "fetched"
+  },
+  {
+   "id": "commoffice-src2",
+   "title": "India office market scales unprecedented highs, 83.3 million sq ft gross leasing in 2025",
+   "publisher": "JLL",
+   "date": "2026-01",
+   "url": "https://www.jll.com/en-in/newsroom/india-s-office-market-scales-unprecedented-highs-with-gross-leasing-activity-at-83-3-million-sq-ft-for-the-year-2025-jll",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src3",
+   "title": "India office market growth in Q4 2025",
+   "publisher": "Cushman and Wakefield",
+   "date": "2026-01",
+   "url": "https://www.cushmanwakefield.com/en/india/news/2026/01/india-office-market-growth-in-q4-2025",
+   "verify": "fetched"
+  },
+  {
+   "id": "commoffice-src4",
+   "title": "India Office Figures Q4 2025",
+   "publisher": "CBRE",
+   "date": "2026-01",
+   "url": "https://www.cbre.com/insights/figures/india-office-figures-q4-2025",
+   "verify": "fetched"
+  },
+  {
+   "id": "commoffice-src5",
+   "title": "Office leasing in India steady at 75.2 million sq ft in 2025, Bengaluru leads: Savills",
+   "publisher": "Free Press Journal (IANS)",
+   "date": "2025-12-29",
+   "url": "https://www.freepressjournal.in/business/office-leasing-in-india-steady-at-752-million-sq-ft-in-2025-bengaluru-leads-savills",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src6",
+   "title": "India office space demand reaches 54.4 million sq ft in Jan to Sep 2026: Colliers India",
+   "publisher": "The Realty Today",
+   "date": "2026-10",
+   "url": "https://therealtytoday.com/news/market-insights/india-office-space-demand-reaches-544-million-sq-ft-in-jan-sep-2026-colliers-india-report",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src7",
+   "title": "CRE Matrix India Office, January 2026",
+   "publisher": "CREDAI / CRE Matrix",
+   "date": "2026-01",
+   "url": "https://credai.org/knowledge-center/credai-reports/reports/58_CRE_Matrix_India_Office_Jan_26.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src8",
+   "title": "India's green office boom: 65% growth in top 7 cities since 2019 (Anarock)",
+   "publisher": "RP Realty Plus",
+   "date": "2025",
+   "url": "https://www.rprealtyplus.com/index.php/allied/indias-green-office-boom-65-growth-in-top-7-cities-since-2019-121168.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src9",
+   "title": "Colliers: about 80 to 85% of office leasing expected in green-certified buildings",
+   "publisher": "Tribune India",
+   "date": "2025-04",
+   "url": "https://www.tribuneindia.com/news/business/colliers-about-80-85-of-office-leasing-is-expected-in-green-certified-buildings-green-office-inventory-to-reach-700-million-sq-ft-in-next-2-3-years/amp",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src10",
+   "title": "65% of Grade A office space in India is green-certified: Report (Vestian)",
+   "publisher": "Housing.com",
+   "date": "2025",
+   "url": "https://housing.com/news/65-of-grade-a-office-space-in-india-is-green-certified-report",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src11",
+   "title": "India's six listed REITs distribute USD 340.03 million to unitholders in Q2 FY27",
+   "publisher": "IBEF (Indian REITs Association)",
+   "date": "2026-11",
+   "url": "https://www.ibef.org/news/india-s-six-listed-reits-distribute-us-340-03-million-to-unitholders-in-q2-fy27",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src12",
+   "title": "Embassy Office Parks REIT Q2 FY27 earnings summary",
+   "publisher": "Quartr",
+   "date": "2026-10",
+   "url": "https://quartr.com/events/embassy-office-parks-reit-embassy-q2-26-27_oftThBAX",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src13",
+   "title": "Mindspace REIT Q2 FY27 NOI rises 32 percent to Rs 836 crore",
+   "publisher": "Aurum PropTech",
+   "date": "2026-10",
+   "url": "https://www.aurumproptech.in/pulse/media/mindspace-reit-q2-fy27-noi-rises-32-percent-to-rs-836-crore",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src14",
+   "title": "Brookfield India Real Estate Trust Q2 FY27 earnings summary",
+   "publisher": "Quartr",
+   "date": "2026-10",
+   "url": "https://quartr.com/events/brookfield-india-real-estate-trust-biret-q2-26-27_F4ayBTHS",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src15",
+   "title": "Sattva Group and Blackstone file for India's largest REIT (Knowledge Realty Trust)",
+   "publisher": "GRI Institute",
+   "date": "2026-06",
+   "url": "https://news.griinstitute.org/en/real-estate/shivam-agarwal-sattva-group-blackstone-reit-bangalore-commercial-real-estate",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src16",
+   "title": "Embassy REIT certified for the world's largest USGBC LEED Platinum v4.1 O+M office portfolio",
+   "publisher": "Embassy REIT",
+   "date": "2022-12",
+   "url": "https://www.embassyofficeparks.com/newsroom/press/embassy-reit-certified-for-the-worlds-largest-usgbc-leed-platinum-v41-om-office-portfolio/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src17",
+   "title": "Mindspace REIT cuts emissions by 33.4% in FY26",
+   "publisher": "ScanX",
+   "date": "2026",
+   "url": "https://scanx.trade/stock-market-news/companies/mindspace-reit-cuts-emissions-by-33-4-in-fy26/44543989",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src18",
+   "title": "Mindspace REIT sets target to achieve Net Carbon Zero status by 2042",
+   "publisher": "PR Newswire",
+   "date": "2024",
+   "url": "https://prnewswire.com/in/news-releases/mindspace-reit-sets-target-to-achieve-net-carbon-zero-status-by-2042-302186788.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src19",
+   "title": "Brookfield India REIT: Environment",
+   "publisher": "Brookfield India REIT",
+   "date": "2026",
+   "url": "https://www.brookfieldindiareit.in/environment",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src20",
+   "title": "Embassy REIT commits to net zero carbon operations by 2040",
+   "publisher": "Construction Week (Magzter)",
+   "date": "NF",
+   "url": "https://www.magzter.com/fr/stories/Business/Construction-Week/EMBASSY-REIT-COMMITS-TO-NET-ZERO-CARBON-OPERATIONS-BY-2040",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src21",
+   "title": "The Premium Divide",
+   "publisher": "JLL",
+   "date": "2026",
+   "url": "https://www.jll.com/en-in/insights/the-premium-divide",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src22",
+   "title": "India office commercial real estate strategy (Knight Frank grade split)",
+   "publisher": "Free Press Journal",
+   "date": "2026",
+   "url": "https://www.freepressjournal.in/business/india-office-commercial-real-estate-strategy",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src23",
+   "title": "Upgrading India's office buildings: INR 45,000 crore opportunity",
+   "publisher": "JLL",
+   "date": "NF",
+   "url": "https://www.jll.com/en-in/newsroom/upgrading-indias-office-buildings-inr-45000-crore-opportunity",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src24",
+   "title": "Record USD 8.5 billion institutional investments in Indian real estate in 2025: Colliers India",
+   "publisher": "The Realty Today",
+   "date": "2026-01",
+   "url": "https://therealtytoday.com/news/market-insights/remarkable-surge-in-2025-pushes-institutional-investments-in-indian-real-estate-to-usd-85-billion-colliers-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src25",
+   "title": "PE investment in India real estate slips 29% in 2025; office assets lead: Knight Frank",
+   "publisher": "Business Today",
+   "date": "2025-12-28",
+   "url": "https://www.businesstoday.in/amp/personal-finance/real-estate/story/pe-investment-in-india-real-estate-slips-29-in-2025-office-assets-lead-inflows-knight-frank-report-508396-2025-12-28",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src26",
+   "title": "India real estate PE investments jump 59% to USD 6.7 billion in 2025 (Savills)",
+   "publisher": "Kotak Neo",
+   "date": "2026-01",
+   "url": "https://www.kotakneo.com/news/market-news/india-real-estate-pe-inflows-2025-office-data-centres/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src27",
+   "title": "DLF Offices",
+   "publisher": "DLF",
+   "date": "NF",
+   "url": "https://www.dlf.in/offices/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src28",
+   "title": "DLF Business Responsibility and Sustainability Report FY2025-26",
+   "publisher": "DLF via NSE",
+   "date": "2026-07-11",
+   "url": "https://nsearchives.nseindia.com/corporate/DLF_11072026155356_Letter.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "commoffice-src29",
+   "title": "Phoenix Mills to expand retail space to 14 mn sq ft by 2027",
+   "publisher": "Construction World",
+   "date": "2025",
+   "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/phoenix-mills-to-expand-retail-space-to-14-mn-sq-ft-by-2027/73460",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src30",
+   "title": "Mindspace REIT raises Rs 550 crore through green bond",
+   "publisher": "Business Standard",
+   "date": "2023-03-15",
+   "url": "https://www.business-standard.com/article/companies/mindspace-business-parks-raises-rs-5-5-bn-via-issuance-of-first-green-bond-123031501060_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src31",
+   "title": "Mindspace REIT raises Rs 550 crore via sustainability-linked bonds from IFC",
+   "publisher": "Business Standard",
+   "date": "2025-08-20",
+   "url": "https://www.business-standard.com/amp/companies/news/mindspace-reit-raises-rs-550-cr-sustainability-linked-bonds-ifc-125082001243_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src32",
+   "title": "Brookfield India REIT raises Rs 2,000 crore via sustainability-linked bonds",
+   "publisher": "SiliconIndia",
+   "date": "2025",
+   "url": "https://www.siliconindia.com/realestate/news/brookfield-india-reit-raises-rs-2000-crore-via-sustainabilitylinked-bonds-nid-238848.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src33",
+   "title": "Knight Frank India Real Estate: Office and Residential H1 2026",
+   "publisher": "Knight Frank",
+   "date": "2026-07",
+   "url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "verify": "snippet"
+  }
+ ]
+}

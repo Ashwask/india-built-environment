@@ -415,7 +415,7 @@
    "latest_version": "ECBC 2017",
    "legal_status": "mandatory after state notification",
    "scope": "Commercial buildings >=100 kW connected load / 120 kVA",
-   "enforcement_status": "24 states notified ECBC 2017 (SEEI 2024, 29 Aug 2025); 23 (Apr 2023); 11 by Aug 2017. Hyderabad online DPMS compliance with TPAs since Dec 2017",
+   "enforcement_status": "27 states/UTs notified ECBC 2017 (SEEI 2025, 15 Nov 2025); 24 states (SEEI 2024, 29 Aug 2025); 23 (Apr 2023); 11 by Aug 2017. Hyderabad online DPMS compliance with TPAs since Dec 2017",
    "counts": {
     "states_notified": 24,
     "states_notified_as_of": "2025-08-29"

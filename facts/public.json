@@ -31,7 +31,7 @@
     "public-src1"
    ],
    "verify": "fetched",
-   "note": ""
+   "note": "CRY's share. 5,23,143 of 14,71,473 schools is 35.6%, so CRY's base may differ."
   },
   {
    "id": "public-s3",
@@ -43,7 +43,7 @@
     "public-src3"
    ],
    "verify": "snippet",
-   "note": "EFA gives 72.0%; denominators differ (see conflicts)."
+   "note": "Ramps of any kind: 75.5% (EFA). EFA gives 72.0% for ramps with handrails; denominators differ (see conflicts)."
   },
   {
    "id": "public-s4",
@@ -198,7 +198,7 @@
        "y": 93.7
       },
       {
-       "x": "Ramps",
+       "x": "Ramps (with or without handrails)",
        "y": 75.5
       },
       {
