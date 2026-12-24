@@ -157,6 +157,18 @@
    ],
    "verify": "snippet",
    "note": "Of gross household saving Rs 54,61,259 crore (base 2011-12). Revised series: Rs 40,94,766 crore. Dwelling share NF."
+  },
+  {
+   "id": "money-s13",
+   "label": "Company CSR to slum area development, FY25",
+   "value": 38.42,
+   "unit": "Rs crore",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "money-src36"
+   ],
+   "verify": "fetched",
+   "note": "MCA data via India Data Portal. FY24: Rs 39.52 crore. MCA has no housing sector, so this is the closest line."
   }
  ],
  "charts": [
@@ -1292,6 +1304,14 @@
    "date": "2025-01",
    "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/67908fedd5783-WEB.pdf",
    "verify": "snippet"
+  },
+  {
+   "title": "CSR Expenditure: District and Sector Wise (MCA CDM)",
+   "publisher": "India Data Portal (ISB Bharti Institute), from MCA National CSR Portal data",
+   "date": "2026-11-26",
+   "url": "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+   "verify": "fetched",
+   "id": "money-src36"
   }
  ],
  "interest_disclosure": "Interest disclosure: Rainmatter (the dashboard author's organisation) co-invested in CarbonStrong's Rs 12.5 crore seed round (Aug 2026), a low-carbon cement binder startup.",

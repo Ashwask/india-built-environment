@@ -4,7 +4,7 @@
   "takeaways": [
     "Most PMAY rural housing scheme houses in women's names are joint titles; women hold sole title in about one in four.",
     "Muslim and Scheduled Caste neighbourhoods get worse schools, clinics, water and sewerage in the same cities.",
-    "Over 38% of Scheduled Tribe members lived in kutcha houses in 2020-21, against 8.5% of others.",
+    "Over 38% of Scheduled Tribe members lived in kutcha or semi-pucca houses in 2020-21, against 8.5% of others.",
     "Housing and Land Rights Network (HLRN) recorded 5,15,752 people evicted in 2023, the highest since its series began in 2017.",
     "The Supreme Court in November 2024 barred demolition without a 15-day show-cause notice."
   ],
@@ -96,7 +96,7 @@
     },
     {
       "id": "equity-s8",
-      "label": "Scheduled Tribe members in kutcha houses",
+      "label": "Scheduled Tribe members in kutcha or semi-pucca houses",
       "value": "over 38",
       "unit": "%",
       "as_of": "2020-21",
@@ -184,7 +184,7 @@
     },
     {
       "id": "equity-c2",
-      "title": "Persons living in kutcha houses by social group, 2020-21",
+      "title": "Persons in kutcha or semi-pucca houses by social group, 2020-21",
       "type": "bar",
       "unit": "%",
       "x_label": "Social group",

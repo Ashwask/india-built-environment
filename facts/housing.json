@@ -5,8 +5,8 @@
     "India's only official housing shortage figures date from 2012: 18.78 million urban and 43.12 million rural.",
     "Most of the urban shortage comes from crowded homes, not from people without any roof.",
     "In 2020-21, 85% of households lived in pucca houses, but only 28.4% also had basic amenities.",
-    "PMAY has completed about 2.99 crore rural and over 1 crore urban houses by 2026.",
-    "National family health survey (NFHS-6) dropped sanitation and cooking fuel, so the latest national figures for these are from 2019-21."
+    "PMAY has completed about 3.10 crore rural and over 1 crore urban houses by 2026.",
+    "The national family health survey (NFHS-6) dropped sanitation and cooking fuel. So the latest national figures for these are from 2019-21."
   ],
   "headline_stats": [
     {
@@ -18,7 +18,7 @@
       "source_ids": [
         "housing-src1"
       ],
-      "verify": "official",
+      "verify": "snippet",
       "note": "Latest official estimate; about 80% is congestion."
     },
     {
@@ -49,14 +49,14 @@
     {
       "id": "housing-s4",
       "label": "PMAY rural housing scheme houses completed",
-      "value": "2.99",
+      "value": "3.10",
       "unit": "crore",
-      "as_of": "26 Mar 2026",
+      "as_of": "16 Jul 2026",
       "source_ids": [
-        "housing-src5"
+        "housing-src25"
       ],
-      "verify": "official",
-      "note": "Against 4.15 crore allocated, 3.90 crore sanctioned."
+      "verify": "fetched",
+      "note": "3,10,33,500 completed of 3,91,78,533 sanctioned (Lok Sabha USQ 447). Earlier: 2.99 crore by 26 Mar 2026."
     },
     {
       "id": "housing-s5",
@@ -67,7 +67,7 @@
       "source_ids": [
         "housing-src6"
       ],
-      "verify": "official",
+      "verify": "snippet",
       "note": "More than 1.25 crore sanctioned (PMAY-U plus 2.0)."
     },
     {
@@ -372,7 +372,7 @@
     },
     {
       "id": "housing-c5",
-      "title": "PMAY rural housing scheme progress, March 2026",
+      "title": "PMAY rural housing scheme progress, July 2026",
       "type": "bar",
       "unit": "crore houses",
       "x_label": "Stage",
@@ -381,24 +381,25 @@
           "name": "PMAY-G",
           "points": [
             {
-              "x": "Allocated target",
+              "x": "Allocated target (Mar 2026)",
               "y": 4.15
             },
             {
               "x": "Sanctioned",
-              "y": 3.9
+              "y": 3.92
             },
             {
               "x": "Completed",
-              "y": 2.99
+              "y": 3.1
             }
           ]
         }
       ],
       "source_ids": [
-        "housing-src5"
+        "housing-src5",
+        "housing-src25"
       ],
-      "note": "Cumulative target 4.95 crore by 2029."
+      "note": "Sanctioned and completed as on 16 Jul 2026 (Lok Sabha USQ 447). Target from the Mar 2026 PIB document. Cumulative target 4.95 crore by 2029."
     },
     {
       "id": "housing-c6",
@@ -1204,6 +1205,14 @@
       "date": "NF",
       "url": "https://ruralindiaonline.org/pa/library/resource/national-family-health-survey-nfhs-5-2019-21-india/",
       "verify": "snippet"
+    },
+    {
+      "title": "Achievement of target under PMAY-G (Lok Sabha USQ 447, Annexure II)",
+      "publisher": "PIB / MoRD",
+      "date": "2026-07-21",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309",
+      "verify": "fetched",
+      "id": "housing-src25"
     }
   ]
 }

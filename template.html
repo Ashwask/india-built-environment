@@ -1203,7 +1203,7 @@ const HERO = {
   proof: [
     {id: "carbon-s5", lens: "carbon"},
     {id: "energy-s11", lens: "energy", more: [{id: "heat-s9", lens: "heat", pre: ""}, {id: "carbon-s9", lens: "carbon", pre: ""}, {id: "carbon-s7", lens: "carbon", pre: "Rising to "}]},
-    {id: "codes-s5", lens: "codes", more: [{id: "codes-s2", lens: "codes", pre: ""}]}
+    {id: "codes-s5", lens: "codes", more: [{id: "codes-s4", lens: "codes", pre: ""}, {id: "codes-s2", lens: "codes", pre: ""}]}
   ]
 };
 const HERO_IDS = new Set(HERO.proof.flatMap(p => [p.id].concat((p.more || []).map(m => m.id))));

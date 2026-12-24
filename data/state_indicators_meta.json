@@ -16,7 +16,7 @@
       "year": "as on 16.07.2026",
       "source": "Lok Sabha USQ 447 (21.07.2026), MoRD, Annexure-II 'State/UT wise progress under PMAY-G', via PIB 'Achievement of target under PMAY-G'",
       "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309",
-      "notes": "Cumulative since 2016-17. PMAY-G not implemented in Delhi, Chandigarh, Puducherry (blank). Telangana printed as 0. India total 3,91,78,533; state rows sum exactly.",
+      "notes": "Cumulative since 2016-17. PMAY-G not implemented in Delhi, Chandigarh, Puducherry (blank). Telangana: not implemented (printed as 0 in source), left blank. India total 3,91,78,533; state rows sum exactly.",
       "tag": "[fetched]"
     },
     "pmayg_completed": {
@@ -25,7 +25,7 @@
       "year": "as on 16.07.2026",
       "source": "As pmayg_sanctioned",
       "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309",
-      "notes": "India total 3,10,33,500; state rows sum exactly. Telangana printed as 0.",
+      "notes": "India total 3,10,33,500; state rows sum exactly. Telangana: not implemented (printed as 0 in source), left blank.",
       "tag": "[fetched]"
     },
     "pmayu_sanctioned": {
@@ -56,12 +56,12 @@
       "tag": "[fetched]"
     },
     "nfhs5_pucca_house_pct": {
-      "label": "Households living in a pucca house",
+      "label": "Pucca house, strict health survey definition (walls, roof and floor)",
       "unit": "% of households",
       "year": "2019-21",
       "source": "NFHS-5 (2019-21) India Report, IIPS/MoHFW, Table 2.7 'Housing characteristics by state/union territory'",
       "url": "https://www.dhsprogram.com/pubs/pdf/FR375/FR375.pdf",
-      "notes": "Kutcha/semi-pucca share = 100 minus this value (not stored separately). Pucca as defined in NFHS-5 Table 2.6. India 60.3%. Covers all 36 States/UTs incl. Ladakh and Telangana.",
+      "notes": "Kutcha/semi-pucca share = 100 minus this value (not stored separately). Pucca as defined in NFHS-5 Table 2.6. India 60.3%. Covers all 36 States/UTs incl. Ladakh and Telangana. The national sample survey definition gives 85% (2020-21).",
       "tag": "[fetched]"
     },
     "census2011_slum_population": {
@@ -121,11 +121,11 @@
     "csr_slum_area_dev_cr": {
       "label": "CSR spend: Slum Area Development",
       "unit": "Rs crore",
-      "year": "",
-      "source": "MCA National CSR Portal (csr.gov.in)",
-      "url": "https://www.csr.gov.in/",
-      "notes": "NF for all states: portal blocks automated access (HTTP 403) and no state x sector table found in Parliament answers. National only (LS USQ 2501, 04.08.2025, Annexure-II): Slum Area Development Rs 38.82 cr in FY 2023-24 (Rs 94.22 cr FY 2022-23). No housing-specific sector exists on the portal.",
-      "tag": "NF"
+      "year": "FY 2024-25",
+      "source": "MCA National CSR Portal data (MCA CDM cell), as republished by India Data Portal (ISB Bharti Institute): 'CSR Expenditure: District and Sector Wise (MCA CDM)'",
+      "url": "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+      "notes": "Sector 'Slum Area Development', amount spent (PSU plus non-PSU), FY 2024-25, from data/csr_built_env.json. 0.00 = no spend recorded. India total Rs 38.42 cr; Rs 123.09 cr over 2014-15 to 2024-25 was 'Pan India' and is not in any state. No housing sector exists in this data.",
+      "tag": "[fetched]"
     },
     "bocw_workers_registered": {
       "label": "Construction workers registered with BOCW welfare boards (cumulative)",
@@ -160,7 +160,7 @@
       "year": "2023",
       "source": "NCRB, Accidental Deaths and Suicides in India 2023, Table 1.10 (Contd.) 'Collapse of Structure (Total)'",
       "url": "https://www.ncrb.gov.in/uploads/files/1ADSIPublication-2023.pdf",
-      "notes": "India 1,644 deaths (1,587 cases); houses/residential 1,125. Zeros are reported zeros. Breakdown by structure type in scratchpad ncrb_collapse_breakdown_2023.csv. ADSI 2024 not verified.",
+      "notes": "India 1,644 deaths (1,587 cases); houses/residential 1,125. Zeros are reported zeros. Breakdown by structure type in scratchpad ncrb_collapse_breakdown_2023.csv. ADSI 2024 national total is 1,525 deaths (see Safety); a state-wise 2024 table was not found at a fetchable URL, so the map stays on 2023.",
       "tag": "[fetched]"
     },
     "surya_ghar_installations": {
@@ -175,7 +175,7 @@
     "seismic_zone_v_cities": {
       "label": "Cities in seismic Zone V",
       "unit": "categorical",
-      "year": "2021 (BIS IS 1893 Part 1: 2002 zoning)",
+      "year": "2021 list; zones per IS 1893 (Part 1):2016, in force after the 2025 map was withdrawn in Mar 2026",
       "source": "PIB, Ministry of Earth Sciences, 'Earthquake Early Warning System' (15.03.2021, Parliament reply)",
       "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1704836",
       "notes": "'All cities' = AN, AR, AS, ML, MN, MZ, NL, TR; 'Some cities' = BR, GJ, HP, JK (Srinagar), UK, WB (Cooch Behar); 'None listed' = not named. City list, not area share; no state-wise Zone V area share found. Based on 2002 zoning map; any revised BIS map not checked.",
