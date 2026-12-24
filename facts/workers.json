@@ -1,12 +1,12 @@
 {
  "lens": "workers",
- "title": "Workers",
+ "title": "Construction workers",
  "takeaways": [
   "Construction employs about 12% of India's workers, roughly 70 million people.",
   "Welfare boards collected Rs 1,18,060 crore in cess but spent only Rs 68,166 crore.",
   "Boards hold a balance of Rs 71,111 crore as of 30 June 2025.",
   "States may collect less than one third of the cess that builders owe.",
-  "Labour Codes replaced the BOCW Acts on 21 November 2025; 2026 rules removed unions' cess complaint right."
+  "Labour Codes replaced the construction worker laws (construction worker laws (construction worker welfare Acts)) on 21 November 2025. 2026 rules removed unions' right to complain about the cess."
  ],
  "headline_stats": [
   {
@@ -21,7 +21,7 @@
     "workers-src40"
    ],
    "verify": "snippet",
-   "note": "12.3% in 2024. PLFS house-based sampling misses many site-based migrants."
+   "note": "12.3% in 2024. Labour force survey (PLFS) house-based sampling misses many site-based migrants."
   },
   {
    "id": "workers-s2",
@@ -37,7 +37,7 @@
   },
   {
    "id": "workers-s3",
-   "label": "BOCW cess collected since boards formed",
+   "label": "Construction worker welfare cess collected since boards formed",
    "value": "1,18,060",
    "unit": "Rs crore",
    "as_of": "30 Jun 2025",
@@ -45,11 +45,11 @@
     "workers-src1"
    ],
    "verify": "official",
-   "note": "MoLE Annual Report 2025-26, para 8.11. Latest official national figure."
+   "note": "Labour ministry Annual Report 2025-26, para 8.11. Latest official national figure."
   },
   {
    "id": "workers-s4",
-   "label": "BOCW cess spent on welfare",
+   "label": "Construction worker welfare cess spent on welfare",
    "value": "68,166",
    "unit": "Rs crore",
    "as_of": "30 Jun 2025",
@@ -61,7 +61,7 @@
   },
   {
    "id": "workers-s5",
-   "label": "BOCW cess balance with boards",
+   "label": "Construction worker welfare cess balance with boards",
    "value": "71,111",
    "unit": "Rs crore",
    "as_of": "30 Jun 2025",
@@ -69,11 +69,11 @@
     "workers-src1"
    ],
    "verify": "official",
-   "note": "Larger than collected minus spent (Rs 49,894 crore); gap probably interest, MoLE does not say."
+   "note": "Larger than collected minus spent (Rs 49,894 crore); gap probably interest, labour ministry does not say."
   },
   {
    "id": "workers-s13",
-   "label": "BOCW cess spent, share of collected",
+   "label": "Construction worker welfare cess spent, share of collected",
    "value": "57.7",
    "unit": "%",
    "as_of": "30 Jun 2025",
@@ -141,7 +141,7 @@
     "workers-src12"
    ],
    "verify": "official",
-   "note": "BOCW Act and BOCW Cess Act repealed; cess set at 1% of construction cost. Central rules notified 8 May 2026."
+   "note": "Construction worker welfare law and construction worker welfare cess law repealed; cess set at 1% of construction cost. Central rules notified 8 May 2026."
   },
   {
    "id": "workers-s9",
@@ -192,13 +192,13 @@
     "workers-src25"
    ],
    "verify": "snippet",
-   "note": "31.35 crore on 16 Nov 2025 (MoLE AR, fetched). Construction-sector count unverified."
+   "note": "31.35 crore on 16 Nov 2025 (labour ministry AR, fetched). Construction-sector count unverified."
   }
  ],
  "charts": [
   {
    "id": "workers-c1",
-   "title": "BOCW cess: cumulative collected vs spent",
+   "title": "Construction worker welfare cess: cumulative collected vs spent",
    "type": "line",
    "unit": "Rs crore",
    "x_label": "As on",
@@ -252,7 +252,7 @@
     "workers-src16",
     "workers-src1"
    ],
-   "note": "Mar 2018: SC judgment (about, over 22 years). Nov 2022: secondary (GK365). Mar 2024: Rajya Sabha (about). Jun 2025: MoLE AR 2025-26."
+   "note": "Mar 2018: SC judgment (about, over 22 years). Nov 2022: secondary (GK365). Mar 2024: Rajya Sabha (about). Jun 2025: labour ministry AR 2025-26."
   },
   {
    "id": "workers-c2",
@@ -336,7 +336,7 @@
     "workers-src17",
     "workers-src1"
    ],
-   "note": "2018 SC judgment estimated 4.5 crore workers. Last point: MoLE AR 2025-26 (date of count not stated beyond report)."
+   "note": "2018 SC judgment estimated 4.5 crore workers. Last point: labour ministry AR 2025-26 (date of count not stated beyond report)."
   },
   {
    "id": "workers-c4",
@@ -410,7 +410,7 @@
     "workers-src27",
     "workers-src45"
    ],
-   "note": "NCRB ADSI via OpenCity. These are accident counts (cases), not deaths. NCRB ADSI 2023 Table 1.7 gives 1,587 cases and 1,644 deaths."
+   "note": "NCRB accidental deaths report (ADSI) via OpenCity. These are accident counts (cases), not deaths. NCRB ADSI 2023 Table 1.7 gives 1,587 cases and 1,644 deaths."
   },
   {
    "id": "workers-c6",
@@ -448,11 +448,11 @@
    "source_ids": [
     "workers-src1"
    ],
-   "note": "All central labour laws incl. BOCW. Table garbled in extraction; column mapping probable, not certain."
+   "note": "All central labour laws incl. Construction worker welfare. Table garbled in extraction; column mapping probable, not certain."
   },
   {
    "id": "workers-c7",
-   "title": "BOCW cess position, 30 Jun 2025",
+   "title": "Construction worker welfare cess position, 30 Jun 2025",
    "type": "bar",
    "unit": "Rs crore",
    "x_label": "",
@@ -478,7 +478,7 @@
    "source_ids": [
     "workers-src1"
    ],
-   "note": "MoLE Annual Report 2025-26. The reported balance is larger than collected minus spent.",
+   "note": "Labour ministry Annual Report 2025-26. The reported balance is larger than collected minus spent.",
    "auto": "viz1",
    "derived_from": [
     "workers-s3",
@@ -541,7 +541,7 @@
  "tables": [
   {
    "id": "workers-t1",
-   "title": "CAG Delhi BOCW audit findings (Report 2 of 2025)",
+   "title": "National auditor (CAG) Delhi construction worker welfare audit findings (Report 2 of 2025)",
    "columns": [
     "Finding",
     "Value"
@@ -795,7 +795,7 @@
  ],
  "conflicts": [
   {
-   "topic": "National BOCW cess position",
+   "topic": "National construction worker welfare cess position",
    "values": [
     "Rs 1,18,060 cr collected, 68,166 spent, 71,111 balance, 30 Jun 2025 (MoLE AR 2025-26)",
     "Rs 1,17,507.22 cr collected, 67,669.92 used, 70,744.16 unutilised, date not stated (GK365, secondary)",
@@ -903,12 +903,12 @@
   }
  ],
  "gaps": [
-  "NF: PLFS 2025 construction-specific shares (no written contract, no social security, women, casual wage).",
+  "NF: labour force survey (PLFS) 2025 construction-specific shares (no written contract, no social security, women, casual wage).",
   "NF: Official migrant share of the construction workforce (PLFS sampling misses many migrants).",
   "NF: State-wise cess collected, spent and balance for 2025-26 from Parliament answers.",
   "NF: Live (valid) vs cumulative registrations, nationally and by state.",
   "NF: Annual DBT amounts paid by boards in 2024-25 and 2025-26.",
-  "NF: State-by-state status of SS Code and OSH Code rules and board reconstitution, Dec 2026.",
+  "NF: State-by-state status of SS Code and workplace safety code (OSH Code) rules and board reconstitution, Dec 2026.",
   "NF: Gazette number of the 1% cess notification (S.O. 2322(E) vs G.S.R. 344(E) conflict).",
   "NF: Verified e-Shram construction-sector count for 2025 or 2026.",
   "NF: ESIC and EPFO coverage of construction workers.",
@@ -916,7 +916,7 @@
   "NF: Heat deaths among construction workers.",
   "NF: Child labour in construction or brick kilns, national count 2025-26.",
   "NF: CSDCI cumulative certifications to 2026; board-funded skilling totals.",
-  "NF: CAG Rajasthan and Karnataka BOCW audit figures (reports exist, not extracted)."
+  "NF: national auditor (CAG) Rajasthan and Karnataka construction worker welfare audit figures (reports exist, not extracted)."
  ],
  "actors_mentioned": [
   "Ministry of Labour and Employment",

@@ -5,7 +5,7 @@
   "2024 was India's warmest year on record, with 536 heatwave days in summer.",
   "Agencies count heat deaths in different ways, so their totals differ by ten times.",
   "Officials claim 250+ heat plans, but counts depend on what each source counts.",
-  "Only about 7% of homes own an AC, so most people face heat without cooling.",
+  "Only about 7% of homes own an air conditioner, so most people face heat without cooling.",
   "Cool roofs are cheap, but nobody reports how much roof area they cover."
  ],
  "headline_stats": [
@@ -67,7 +67,7 @@
     "heat-src6"
    ],
    "verify": "snippet",
-   "note": "Police records. Up from 804 in 2023. Do not merge with NCDC or HeatWatch."
+   "note": "Police records. Up from 804 in 2023. Do not merge with disease control centre (NCDC) or HeatWatch."
   },
   {
    "id": "heat-s6",
@@ -79,7 +79,7 @@
     "heat-src13"
    ],
    "verify": "snippet",
-   "note": "NCDC confirmed 20 deaths in a similar period."
+   "note": "Disease control centre (NCDC) confirmed 20 deaths in a similar period."
   },
   {
    "id": "heat-s13",
@@ -124,7 +124,7 @@
   },
   {
    "id": "heat-s9",
-   "label": "Households owning an AC",
+   "label": "Households owning an air conditioner",
    "value": "about 7",
    "unit": "%",
    "as_of": "c.2025",
@@ -132,7 +132,7 @@
     "heat-src22"
    ],
    "verify": "snippet",
-   "note": "ICAP baseline about 8% (2017-18)."
+   "note": "India Cooling Action Plan (ICAP) baseline about 8% (2017-18)."
   },
   {
    "id": "heat-s10",
@@ -149,7 +149,7 @@
   },
   {
    "id": "heat-s11",
-   "label": "Kigali HFC freeze year for India",
+   "label": "Kigali HFC (cooling gas) freeze year for India",
    "value": "2028",
    "unit": "",
    "as_of": "ratified 2021",
@@ -247,7 +247,7 @@
     "heat-src12",
     "heat-src13"
    ],
-   "note": "Different definitions. NCDC 2025 covers 1 Mar to 24 Jun; NCDC 2026 covers 1 Mar to 26 Jul; HeatWatch 2025 Feb to Jul; HeatWatch 2026 Mar to Jul. NCRB 2022 (730) taken via the india-loss-damage repo."
+   "note": "Different definitions. Disease control centre (NCDC) 2025 covers 1 Mar to 24 Jun; NCDC 2026 covers 1 Mar to 26 Jul; HeatWatch 2025 Feb to Jul; HeatWatch 2026 Mar to Jul. NCRB 2022 (730) taken via the india-loss-damage repo."
   },
   {
    "id": "heat-c2",
@@ -341,7 +341,7 @@
   },
   {
    "id": "heat-c5",
-   "title": "India HFC phase-down schedule (Kigali, Group 2)",
+   "title": "India HFC (cooling gas) phase-down schedule (Kigali, Group 2)",
    "type": "bar",
    "unit": "% cut from 2024-2026 baseline",
    "x_label": "Year",
@@ -560,7 +560,7 @@
    ]
   },
   {
-   "topic": "Household AC ownership",
+   "topic": "Household air conditioner ownership",
    "values": [
     "about 8% in 2017-18 (ICAP)",
     "about 7% c.2025 (Sunday Guardian)"
@@ -595,14 +595,14 @@
  ],
  "gaps": [
   "NF: IMD national heatwave-day totals for 2025 and 2026.",
-  "NF: NCRB ADSI 2025 heat deaths.",
+  "NF: NCRB accidental deaths report (ADSI) 2025 heat deaths.",
   "NF: Telangana cool roof area achieved, 2023 to 2026.",
-  "NF: final NDMA national heat framework text.",
-  "NF: official MHA gazette text of the SDRF 2026-31 calamity list.",
-  "NF: nationally representative AC, cooler and fan ownership for 2024 to 2026.",
-  "NF: ICAP official progress report.",
-  "NF: formal notification of the 20 to 28 C AC setting range.",
-  "NF: city UHI intensity numbers for Ahmedabad and Hyderabad, 2024 to 2026."
+  "NF: final national disaster authority (NDMA) national heat framework text.",
+  "NF: official MHA gazette text of the state disaster response fund (SDRF) 2026-31 calamity list.",
+  "NF: nationally representative air conditioner, cooler and fan ownership for 2024 to 2026.",
+  "NF: India Cooling Action Plan (ICAP) official progress report.",
+  "NF: formal notification of the 20 to 28 C air conditioner setting range.",
+  "NF: city urban heat island intensity numbers for Ahmedabad and Hyderabad, 2024 to 2026."
  ],
  "actors_mentioned": [
   "NDMA",

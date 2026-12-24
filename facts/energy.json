@@ -4,8 +4,8 @@
  "takeaways": [
   "Homes used about 24% and shops and offices about 8% of India's electricity in 2023-24.",
   "Peak demand rose from 250 GW in May 2024 to 270.82 GW in May 2026.",
-  "Room ACs add 60 to 70 GW at peak, nearly a quarter of the load.",
-  "AC sales hit a record in FY25 and fell 10 to 12% in FY26.",
+  "Room air conditioners add 60 to 70 GW at peak, nearly a quarter of the load.",
+  "Air conditioner sales hit a record in FY25 and fell 10 to 12% in FY26.",
   "PM Surya Ghar put rooftop solar on 72 lakh homes by 9 December 2026."
  ],
  "headline_stats": [
@@ -43,7 +43,7 @@
     "energy-src1"
    ],
    "verify": "snippet",
-   "note": "CEA General Review 2025 gives 23.96%."
+   "note": "Central Electricity Authority (CEA) General Review 2025 gives 23.96%."
   },
   {
    "id": "energy-s4",
@@ -59,7 +59,7 @@
   },
   {
    "id": "energy-s5",
-   "label": "Room AC load at peak",
+   "label": "Room air conditioner load at peak",
    "value": "60 to 70",
    "unit": "GW",
    "as_of": "2025 or 2026",
@@ -84,7 +84,7 @@
   },
   {
    "id": "energy-s7",
-   "label": "Room AC sales, FY25 (record)",
+   "label": "Room air conditioner sales, FY25 (record)",
    "value": "12.5 to 13.0",
    "unit": "million units",
    "as_of": "FY 2024-25",
@@ -96,7 +96,7 @@
   },
   {
    "id": "energy-s8",
-   "label": "Room AC sales, FY26",
+   "label": "Room air conditioner sales, FY26",
    "value": "11.1 to 11.5",
    "unit": "million units",
    "as_of": "FY 2025-26",
@@ -140,7 +140,7 @@
     "energy-src24"
    ],
    "verify": "fetched",
-   "note": "Rising 8% a year per LT-LEDS."
+   "note": "Rising 8% a year per long-term low-emission strategy (LT-LEDS)."
   },
   {
    "id": "energy-s12",
@@ -246,7 +246,7 @@
   },
   {
    "id": "energy-c3",
-   "title": "Room AC sales by fiscal year (ICRA estimate range)",
+   "title": "Room air conditioner sales by fiscal year (ICRA estimate range)",
    "type": "bar",
    "unit": "million units",
    "x_label": "Fiscal year",
@@ -401,7 +401,7 @@
    "source_ids": [
     "energy-src22"
    ],
-   "note": "Brokerage note citing CEA; growth 9.8% in FY25 vs 4.8% in FY24. Official CEA FY25 sector shares: NF."
+   "note": "Brokerage note citing Central Electricity Authority (CEA); growth 9.8% in FY25 vs 4.8% in FY24. Official CEA FY25 sector shares: NF."
   },
   {
    "id": "energy-c7",
@@ -534,7 +534,7 @@
  ],
  "conflicts": [
   {
-   "topic": "Room AC sales FY26",
+   "topic": "Room air conditioner sales FY26",
    "values": [
     "11.1 to 11.5 million (ICRA)",
     "11.0 to 11.5 million forecast (ICRA via Tribune, Sep 2025)",
@@ -549,7 +549,7 @@
    ]
   },
   {
-   "topic": "AC sales by calendar year vs fiscal year",
+   "topic": "Air conditioner sales by calendar year vs fiscal year",
    "values": [
     "10.2 million (2023) and 13.3 million (2024), calendar years (Statista)",
     "9.5 to 10.0 million FY24 and 12.5 to 13.0 million FY25 (ICRA)"
@@ -572,7 +572,7 @@
    ]
   },
   {
-   "topic": "Release date of IECC AC efficiency report",
+   "topic": "Release date of IECC air conditioner efficiency report",
    "values": [
     "March 2025 (PDF path)",
     "May 2026 release (Carbon Brief)"
@@ -595,7 +595,7 @@
   }
  ],
  "gaps": [
-  "NF: CEA FY 2024-25 official sector-wise consumption and commercial share.",
+  "NF: Central Electricity Authority (CEA) FY 2024-25 official sector-wise consumption and commercial share.",
   "NF: independent official estimate of cooling share of the 2025 or 2026 peak (only IECC and IEA).",
   "NF: building energy code savings achieved (only projections).",
   "NF: domestic tariffs by state and energy burden of low-income households.",

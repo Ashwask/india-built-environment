@@ -2,11 +2,11 @@
  "lens": "materials",
  "title": "Materials",
  "takeaways": [
-  "India produced about 453 MT of cement in FY25 and used 163.7 MT of steel in FY26.",
+  "India produced about 453 million tonnes of cement in FY25 and used 163.7 million tonnes of steel in FY26.",
   "Housing and construction use about 43% of India's steel.",
   "Fly ash is the only alternative material in very wide use: 96% of ash was used in 2024-25.",
-  "New C&D rules require 25% recycled content in large buildings by 2030-31.",
-  "PMAY-G eligibility counts mud, thatch and bamboo walls as kutcha, the deficit to replace."
+  "New construction and demolition waste rules require 25% recycled content in large buildings by 2030-31.",
+  "PMAY rural housing scheme eligibility counts mud, thatch and bamboo walls as kutcha, the deficit to replace."
  ],
  "headline_stats": [
   {
@@ -43,7 +43,7 @@
     "materials-src2"
    ],
    "verify": "official",
-   "note": "Up 7.6%. Ministry of Steel note gives 164.19 MT."
+   "note": "Up 7.6%. Ministry of Steel note gives 164.19 million tonnes."
   },
   {
    "id": "materials-s4",
@@ -95,7 +95,7 @@
   },
   {
    "id": "materials-s8",
-   "label": "Official C&D waste generation estimate",
+   "label": "Official construction and demolition waste generation estimate",
    "value": "150",
    "unit": "Mt/yr",
    "as_of": "BMTPC (cited 2020)",
@@ -140,11 +140,11 @@
     "materials-src56"
    ],
    "verify": "official",
-   "note": "83.04 million of 246.69 million households: grass, thatch, bamboo, plastic, mud, unburnt brick or wood walls. PMAY-G eligibility targets kutcha walls and roofs."
+   "note": "83.04 million of 246.69 million households: grass, thatch, bamboo, plastic, mud, unburnt brick or wood walls. PMAY rural housing scheme eligibility targets kutcha walls and roofs."
   },
   {
    "id": "materials-s12",
-   "label": "Commercial LC3 producers in India",
+   "label": "Commercial low-carbon cement (LC3) producers in India",
    "value": "2",
    "unit": "companies",
    "as_of": "Feb 2026",
@@ -153,7 +153,7 @@
     "materials-src38"
    ],
    "verify": "snippet",
-   "note": "JK Cement (Mangrol, 2025) and JK Lakshmi (Jaykaypuram, from 28 Jan 2026). National LC3 capacity: NF."
+   "note": "JK Cement (Mangrol, 2025) and JK Lakshmi (Jaykaypuram, from 28 Jan 2026). National low-carbon cement (LC3) capacity: NF."
   }
  ],
  "charts": [
@@ -272,11 +272,11 @@
     "materials-src16",
     "materials-src15"
    ],
-   "note": "PIB Aug 2025. Fly ash in bricks and blocks fell from 490 to 405 lakh t (2023-24 to 2024-25, CEA via Power Peak Digest)."
+   "note": "PIB Aug 2025. Fly ash in bricks and blocks fell from 490 to 405 lakh t (2023-24 to 2024-25, Central Electricity Authority (CEA) via Power Peak Digest)."
   },
   {
    "id": "materials-c4",
-   "title": "C&D Rules 2025: EPR recycling targets",
+   "title": "Construction and demolition waste Rules 2025: producer responsibility (EPR) recycling targets",
    "type": "line",
    "unit": "% of waste",
    "x_label": "Year",
@@ -436,7 +436,7 @@
  "tables": [
   {
    "id": "materials-t1",
-   "title": "C&D waste generation estimates by agency",
+   "title": "Construction and demolition waste generation estimates by agency",
    "columns": [
     "Agency",
     "Year",
@@ -938,7 +938,7 @@
    ]
   },
   {
-   "topic": "C&D recycling capacity",
+   "topic": "Construction and demolition waste recycling capacity",
    "values": [
     "about 6,500 TPD, about 1% of generation (CSE 2020)",
     "about 14,786 TPD (Rajya Sabha, Feb 2023)"
@@ -980,7 +980,7 @@
    ]
   },
   {
-   "topic": "LC3 CO2 saving vs OPC",
+   "topic": "Low-carbon cement (LC3) CO2 saving vs OPC",
    "values": [
     "30% (Wikipedia)",
     "nearly 40% (IIT Madras)",
@@ -993,7 +993,7 @@
    ]
   },
   {
-   "topic": "JK Cement LC3 commercial start",
+   "topic": "JK Cement low-carbon cement (LC3) commercial start",
    "values": [
     "June 2025 (LeadIT)",
     "Aug 2025 (Construction World)"
@@ -1050,20 +1050,20 @@
  ],
  "gaps": [
   "NF: CMA FY26 all-India cement capacity and production; DPIIT cement index FY26 full year.",
-  "NF: National LC3 capacity or production volume.",
+  "NF: National low-carbon cement (LC3) capacity or production volume.",
   "NF: Official national count of fly ash brick units.",
   "NF: National zig-zag kiln conversion status after Dec 2023 (6,443 converted per Rajya Sabha, scope unclear).",
   "NF: Brick production update after 2020-21.",
   "NF: Ministry of Mines national sand demand estimate; M-sand share of fine aggregate.",
   "NF: Karnataka and Telangana 2025-26 M-sand policies.",
   "NF: Aggregates (crushed stone), flat glass and ceramic tile volumes.",
-  "NF: Current national count of C&D recycling plants and TPD capacity.",
-  "NF: Gazette text check of C&D Rules 2025 recycled-content schedule.",
-  "NF: Final CCTS cement plant count and sectoral average target.",
-  "NF: BIS standards for alternative materials published in 2025-26; current BMTPC PAC count.",
-  "NF: Like-for-like cost per sq ft for CSEB, rammed earth or bamboo vs RCC.",
-  "NF: Whether PMAY-G counts CSEB, rammed earth or bamboo houses as pucca.",
-  "NF: Bank, HFC or insurer policies on earthen or bamboo buildings.",
+  "NF: Current national count of construction and demolition waste recycling plants and tonnes per day capacity.",
+  "NF: Gazette text check of construction and demolition waste Rules 2025 recycled-content schedule.",
+  "NF: Final carbon credit trading scheme (CCTS) cement plant count and sectoral average target.",
+  "NF: Bureau of Indian Standards (BIS) standards for alternative materials published in 2025-26; current building materials council (BMTPC) performance appraisal certificate count.",
+  "NF: Like-for-like cost per sq ft for CSEB, rammed earth or bamboo vs reinforced concrete (RCC).",
+  "NF: Whether PMAY rural housing scheme counts CSEB, rammed earth or bamboo houses as pucca.",
+  "NF: Bank, housing finance company or insurer policies on earthen or bamboo buildings.",
   "NF: Census data on housing materials after 2011 (Census 2021 not held).",
   "NF: Indian CLT or glulam manufacturers and capacity; mass timber code status."
  ],

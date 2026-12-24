@@ -1,11 +1,11 @@
 {
   "lens": "codes",
-  "title": "Codes, standards and ratings",
+  "title": "Building codes and ratings",
   "takeaways": [
-    "BIS replaced NBC 2016 with NBCS 2026 on 30 Apr 2026; reports call it voluntary.",
-    "BIS withdrew the 2025 seismic code in March 2026, so the 2016 code applies again.",
-    "Energy codes bind only after state notification; no state has notified ECSBC 2024.",
-    "IGBC lists 20,795 registered projects but only 8,650 certified and operational.",
+    "Bureau of Indian Standards (BIS) replaced national building code (NBC 2016) with national building standards (NBCS 2026) on 30 Apr 2026; reports call it voluntary.",
+    "Bureau of Indian Standards (BIS) withdrew the 2025 seismic code in March 2026, so the 2016 code applies again.",
+    "Energy codes bind only after state notification; no state has notified energy and sustainable building code (ECSBC) 2024.",
+    "Indian Green Building Council (IGBC) lists 20,795 registered projects but only 8,650 certified and operational.",
     "India has no official composite housing adequacy score."
   ],
   "headline_stats": [
@@ -23,7 +23,7 @@
     },
     {
       "id": "codes-s2",
-      "label": "NBCS 2026 established, NBC 2016 withdrawn",
+      "label": "National building standards (NBCS 2026) established, national building code (NBC 2016) withdrawn",
       "value": "30 Apr 2026",
       "unit": "date",
       "as_of": "2026-04-30",
@@ -32,7 +32,7 @@
         "codes-src3"
       ],
       "verify": "fetched",
-      "note": "Reported as voluntary and advisory; residential fire threshold raised from 15 m to 24 m; 'shall' to 'should' (secondary, BIS text not seen)."
+      "note": "Reported as voluntary and advisory; residential fire threshold raised from 15 m to 24 m; 'shall' to 'should' (secondary, Bureau of Indian Standards (BIS) text not seen)."
     },
     {
       "id": "codes-s3",
@@ -50,7 +50,7 @@
     },
     {
       "id": "codes-s4",
-      "label": "States/UTs that notified ECBC 2017",
+      "label": "States/UTs that notified energy code for commercial buildings (ECBC) 2017",
       "value": "27",
       "unit": "states/UTs",
       "as_of": "2025-11-15",
@@ -62,7 +62,7 @@
     },
     {
       "id": "codes-s5",
-      "label": "States that notified ECSBC 2024",
+      "label": "States that notified energy and sustainable building code (ECSBC) 2024",
       "value": "0",
       "unit": "states",
       "as_of": "2026-02",
@@ -75,7 +75,7 @@
     },
     {
       "id": "codes-s6",
-      "label": "States with Eco Niwas Samhita at draft stage",
+      "label": "States with energy code for homes (Eco Niwas Samhita) at draft stage",
       "value": "21",
       "unit": "states",
       "as_of": "2025-11-15",
@@ -87,7 +87,7 @@
     },
     {
       "id": "codes-s7",
-      "label": "IGBC registered projects",
+      "label": "Indian Green Building Council (IGBC) registered projects",
       "value": "20,795+",
       "unit": "projects",
       "as_of": "2026-12-01",
@@ -99,7 +99,7 @@
     },
     {
       "id": "codes-s8",
-      "label": "IGBC projects certified and fully operational",
+      "label": "Indian Green Building Council (IGBC) projects certified and fully operational",
       "value": "8,650+",
       "unit": "projects",
       "as_of": "2026-12-01",
@@ -111,7 +111,7 @@
     },
     {
       "id": "codes-s9",
-      "label": "BMTPC performance appraisal certificates listed",
+      "label": "Building materials council (BMTPC) performance appraisal certificates listed",
       "value": "88",
       "unit": "PACs (2003 to 2025)",
       "as_of": "accessed 2026-12-24",
@@ -119,7 +119,7 @@
         "codes-src14"
       ],
       "verify": "fetched",
-      "note": "No earth-block PAC listed. Whether all 88 are currently valid: NF."
+      "note": "No earth-block performance appraisal certificate listed. Whether all 88 are currently valid: NF."
     },
     {
       "id": "codes-s10",
@@ -289,7 +289,7 @@
     },
     {
       "id": "codes-c3",
-      "title": "States notifying ECBC 2017 over time",
+      "title": "States notifying energy code for commercial buildings (ECBC) 2017 over time",
       "type": "line",
       "unit": "states or states/UTs",
       "x_label": "As of",
@@ -331,7 +331,7 @@
     },
     {
       "id": "codes-c4",
-      "title": "BMTPC performance appraisal certificates, reported counts",
+      "title": "Building materials council (BMTPC) performance appraisal certificates, reported counts",
       "type": "bar",
       "unit": "PACs",
       "x_label": "Year",
@@ -363,7 +363,7 @@
     },
     {
       "id": "codes-c5",
-      "title": "IGBC projects: registered vs certified",
+      "title": "Indian Green Building Council (IGBC) projects: registered vs certified",
       "type": "bar",
       "unit": "projects",
       "x_label": "Status",
@@ -635,7 +635,7 @@
   ],
   "conflicts": [
     {
-      "topic": "States that notified ECBC 2017",
+      "topic": "States that notified energy code for commercial buildings (ECBC) 2017",
       "values": [
         "24 states (SEEI 2024, PIB 29 Aug 2025)",
         "25 states/UTs by Dec 2024 (IMPRI)",
@@ -648,7 +648,7 @@
       ]
     },
     {
-      "topic": "ECSBC 2024 state adoption",
+      "topic": "Energy and sustainable building code (ECSBC) 2024 state adoption",
       "values": [
         "Yet to be adopted by states (NITI, Feb 2026)",
         "Kerala first to notify (AOPL blog citing Jun 2025 Ministry of Power note)"
@@ -681,7 +681,7 @@
       ]
     },
     {
-      "topic": "IGBC registered projects, 2026",
+      "topic": "Indian Green Building Council (IGBC) registered projects, 2026",
       "values": [
         "20,012 projects, 16.33 bn sq ft (31 Aug 2026)",
         "20,795+ projects, 16.60 bn sq ft (1 Dec 2026)"
@@ -692,7 +692,7 @@
       ]
     },
     {
-      "topic": "BMTPC PAC count",
+      "topic": "Building materials council (BMTPC) performance appraisal certificate count",
       "values": [
         "69 (handbook, 2020)",
         "77 (PIB, 2022)",
@@ -718,14 +718,14 @@
     }
   ],
   "gaps": [
-    "NF: NBCS 2026 full text (fire, structural, sustainability parts) and BIS's own explanation of 'voluntary'.",
-    "NF: Number of states that re-referenced bye-laws to NBCS 2026.",
+    "NF: national building standards (NBCS 2026) full text (fire, structural, sustainability parts) and Bureau of Indian Standards (BIS)'s own explanation of 'voluntary'.",
+    "NF: Number of states that re-referenced bye-laws to national building standards (NBCS 2026).",
     "NF: Final RPwD non-negotiable accessibility rules.",
-    "NF: Measured ECBC compliance rates or count of ECBC-compliant buildings in any state.",
-    "NF: GRIHA registered and rated totals; official EDGE India count; Shunya list; WELL India.",
+    "NF: Measured energy code for commercial buildings (ECBC) compliance rates or count of ECBC-compliant buildings in any state.",
+    "NF: GRIHA green rating registered and rated totals; official EDGE India count; Shunya list; WELL India.",
     "NF: Domestic EPD programme operator or public Indian embodied carbon database.",
     "NF: Latest editions of IS 13920, IS 4326, IS 13827 and IS 13828.",
-    "NF: Valid vs expired BMTPC PACs.",
+    "NF: Valid vs expired building materials council (BMTPC) performance appraisal certificates.",
     "NF: Any official composite housing adequacy score."
   ],
   "actors_mentioned": [

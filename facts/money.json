@@ -1,17 +1,17 @@
 {
  "lens": "money",
- "title": "Money",
+ "title": "Money flows",
  "takeaways": [
-  "PMAY-U spent only Rs 5,865 crore in FY25, and averaged 34% underspend since FY18.",
-  "PMAY-G is the largest housing line, at Rs 54,917 crore in the FY27 budget.",
+  "PMAY urban housing scheme spent only Rs 5,865 crore in FY25, and averaged 34% underspend since FY18.",
+  "PMAY rural housing scheme is the largest housing line, at Rs 54,917 crore in the FY27 budget.",
   "Households saved Rs 38.45 lakh crore in physical assets in FY24, far above public lines.",
-  "CSR gave slum development only Rs 38.82 crore in FY24, out of about Rs 34,909 crore.",
+  "Company CSR gave slum development only Rs 38.82 crore in FY24, out of about Rs 34,909 crore.",
   "Climate gets about 0.5% of domestic philanthropy; no housing or cooling total exists."
  ],
  "headline_stats": [
   {
    "id": "money-s1",
-   "label": "MoHUA budget, FY27 BE",
+   "label": "Housing and urban affairs ministry budget, FY27 budget estimate",
    "value": 85522,
    "unit": "Rs crore",
    "as_of": "2026-02",
@@ -19,11 +19,11 @@
     "money-src1"
    ],
    "verify": "fetched",
-   "note": "Up 50% on FY26 RE of Rs 57,204 crore."
+   "note": "Up 50% on FY26 revised estimate of Rs 57,204 crore."
   },
   {
    "id": "money-s2",
-   "label": "PMAY-U actual spend, FY25",
+   "label": "PMAY urban housing scheme actual spend, FY25",
    "value": 5865,
    "unit": "Rs crore",
    "as_of": "FY2024-25",
@@ -31,11 +31,11 @@
     "money-src1"
    ],
    "verify": "fetched",
-   "note": "PRS combined PMAY-U and PMAY-U 2.0 line. FY26 RE Rs 7,900 crore; FY27 BE Rs 22,025 crore. Other sources conflict (see conflicts)."
+   "note": "PRS combined PMAY urban housing scheme and PMAY urban 2.0 line. FY26 revised estimate Rs 7,900 crore; FY27 budget estimate Rs 22,025 crore. Other sources conflict (see conflicts)."
   },
   {
    "id": "money-s3",
-   "label": "PMAY-U average underspend, FY18 to FY26",
+   "label": "PMAY urban housing scheme average underspend, FY18 to FY26",
    "value": 34,
    "unit": "%",
    "as_of": "2026-02",
@@ -47,7 +47,7 @@
   },
   {
    "id": "money-s4",
-   "label": "PMAY-G allocation, FY27 BE",
+   "label": "PMAY rural housing scheme allocation, FY27 budget estimate",
    "value": 54917,
    "unit": "Rs crore",
    "as_of": "2026-02",
@@ -56,11 +56,11 @@
     "money-src3"
    ],
    "verify": "snippet",
-   "note": "Up 69% on FY26 RE Rs 32,327 crore."
+   "note": "Up 69% on FY26 revised estimate Rs 32,327 crore."
   },
   {
    "id": "money-s5",
-   "label": "PM Surya Ghar allocation, FY27 BE",
+   "label": "PM Surya Ghar allocation, FY27 budget estimate",
    "value": 22000,
    "unit": "Rs crore",
    "as_of": "2026-02",
@@ -86,7 +86,7 @@
   },
   {
    "id": "money-s7",
-   "label": "Total CSR spend, FY25",
+   "label": "Total company CSR spend, FY25",
    "value": 40794,
    "unit": "Rs crore",
    "as_of": "FY2024-25",
@@ -99,7 +99,7 @@
   },
   {
    "id": "money-s8",
-   "label": "CSR to slum area development, FY24",
+   "label": "Company CSR to slum area development, FY24",
    "value": 38.82,
    "unit": "Rs crore",
    "as_of": "FY2023-24",
@@ -107,11 +107,11 @@
     "money-src20"
    ],
    "verify": "snippet",
-   "note": "About 0.1% of FY24 CSR (computed in notes). MCA CDM data gives Rs 39.52 crore (see conflicts)."
+   "note": "About 0.1% of FY24 company CSR (computed in notes). MCA CDM data gives Rs 39.52 crore (see conflicts)."
   },
   {
    "id": "money-s9",
-   "label": "CSR to environmental sustainability, FY25",
+   "label": "Company CSR to environmental sustainability, FY25",
    "value": 3397,
    "unit": "Rs crore",
    "as_of": "FY2024-25",
@@ -120,7 +120,7 @@
     "money-src21"
    ],
    "verify": "snippet",
-   "note": "About 8% of CSR. Broad sector, mostly not buildings. MCA CDM: Rs 3,396.75 crore."
+   "note": "About 8% of company CSR. Broad sector, mostly not buildings. MCA CDM: Rs 3,396.75 crore."
   },
   {
    "id": "money-s10",
@@ -162,7 +162,7 @@
  "charts": [
   {
    "id": "money-c1",
-   "title": "MoHUA scheme spend: FY25 actual, FY26 RE, FY27 BE",
+   "title": "Housing and urban affairs ministry scheme spend: FY25 actual, FY26 revised estimate, FY27 budget estimate",
    "type": "bar",
    "unit": "Rs crore",
    "x_label": "Scheme",
@@ -262,7 +262,7 @@
   },
   {
    "id": "money-c2",
-   "title": "Largest Union built-environment lines, FY27 BE",
+   "title": "Largest Union built-environment lines, FY27 budget estimate",
    "type": "hbar",
    "unit": "Rs crore",
    "x_label": "Budget line",
@@ -306,11 +306,11 @@
     "money-src2",
     "money-src8"
    ],
-   "note": "BE is not money that will flow: PMAY-U averaged 34% underspend (PRS)."
+   "note": "A budget estimate (BE) is not money that will flow: PMAY urban housing scheme averaged 34% underspend (PRS)."
   },
   {
    "id": "money-c3",
-   "title": "CSR to slum area development, all India, by year",
+   "title": "Company CSR to slum area development, all India, by year",
    "type": "line",
    "unit": "Rs crore",
    "x_label": "Financial year",
@@ -372,7 +372,7 @@
   },
   {
    "id": "money-c4",
-   "title": "CSR by sector, FY25 (top five)",
+   "title": "Company CSR by sector, FY25 (top five)",
    "type": "hbar",
    "unit": "Rs crore",
    "x_label": "Sector",
@@ -410,7 +410,7 @@
   },
   {
    "id": "money-c5",
-   "title": "CSR to environmental sustainability by state, FY25 (top 10)",
+   "title": "Company CSR to environmental sustainability by state, FY25 (top 10)",
    "type": "hbar",
    "unit": "Rs crore",
    "x_label": "State",
@@ -499,7 +499,7 @@
   },
   {
    "id": "money-c7",
-   "title": "MoHUA budget: revenue and capital",
+   "title": "Housing and urban affairs ministry budget: revenue and capital",
    "type": "stacked",
    "unit": "Rs crore",
    "x_label": "",
@@ -542,7 +542,7 @@
    "source_ids": [
     "money-src1"
    ],
-   "note": "Bars add to the MoHUA total (53,255; 57,204; 85,522).",
+   "note": "Bars add to the housing and urban affairs ministry total (53,255; 57,204; 85,522).",
    "auto": "viz1",
    "derived_from": [
     "money-t1"
@@ -552,12 +552,12 @@
  "tables": [
   {
    "id": "money-t1",
-   "title": "MoHUA budget totals (Rs crore)",
+   "title": "Housing and urban affairs ministry budget totals (Rs crore)",
    "columns": [
     "Head",
     "FY25 actual",
-    "FY26 RE",
-    "FY27 BE",
+    "FY26 revised estimate",
+    "FY27 budget estimate",
     "Change RE26 to BE27"
    ],
    "rows": [
@@ -665,7 +665,7 @@
   },
   {
    "id": "money-t3",
-   "title": "DFI money in housing and urban (original currency, not converted)",
+   "title": "Development bank money in housing and urban (original currency, not converted)",
    "columns": [
     "Lender",
     "Programme",
@@ -854,7 +854,7 @@
  ],
  "conflicts": [
   {
-   "topic": "PMAY-U Union budget series (PRS is anchor)",
+   "topic": "PMAY urban housing scheme Union budget series (PRS is anchor)",
    "values": [
     "FY25 Rs 5,865 cr actual, FY26 Rs 7,900 cr RE, FY27 Rs 22,025 cr BE (PRS)",
     "FY25 Rs 30,170 cr, FY26 Rs 19,794 cr, FY27 Rs 18,625 cr, likely BE to BE (The Statesman)",
@@ -866,7 +866,7 @@
    ]
   },
   {
-   "topic": "PMAY-G FY27 allocation",
+   "topic": "PMAY rural housing scheme FY27 allocation",
    "values": [
     "Rs 54,917 cr (PRS, PIB)",
     "Rs 32,500 cr (AngelOne, likely wrong)"
@@ -878,7 +878,7 @@
    ]
   },
   {
-   "topic": "SBM-U and AMRUT FY27 change",
+   "topic": "Urban sanitation mission (SBM-U) and urban infrastructure mission (AMRUT) FY27 change",
    "values": [
     "SBM-U Rs 2,000 cr RE to Rs 2,500 cr BE; AMRUT Rs 7,500 cr to Rs 8,000 cr (PRS, RE to BE)",
     "SBM-U halved from Rs 5,000 cr; AMRUT cut from Rs 10,000 cr (The Statesman, BE to BE)"
@@ -889,7 +889,7 @@
    ]
   },
   {
-   "topic": "MoHUA FY26 spend",
+   "topic": "Housing and urban affairs ministry FY26 spend",
    "values": [
     "RE Rs 57,204 cr (PRS)",
     "Spent Rs 57,075.19 cr against RE Rs 57,203.78 cr (Standing Committee via Vision IAS)"
@@ -911,7 +911,7 @@
    ]
   },
   {
-   "topic": "Total CSR FY24",
+   "topic": "Total company CSR FY24",
    "values": [
     "Rs 34,909 cr (Bharat CSR report / csr.gov.in via Taxguru)",
     "Rs 35,917.98 cr (MCA CDM via India Data Portal)"
@@ -923,7 +923,7 @@
    ]
   },
   {
-   "topic": "Total CSR FY23",
+   "topic": "Total company CSR FY23",
    "values": [
     "Rs 29,987 cr (National CSR Portal via CRISIL)",
     "Rs 31,183.27 cr (MCA CDM via India Data Portal)"
@@ -934,7 +934,7 @@
    ]
   },
   {
-   "topic": "CSR to slum area development FY24",
+   "topic": "Company CSR to slum area development FY24",
    "values": [
     "Rs 38.82 cr (Lok Sabha answer, PIB)",
     "Rs 39.52 cr (MCA CDM via India Data Portal)"
@@ -967,17 +967,17 @@
  ],
  "gaps": [
   "NF: aggregate state government spend on housing (RBI State Finances figure not extracted).",
-  "NF: Centre to state sharing ratios for PMAY-U 2.0 and PMAY-G (not re-verified).",
-  "NF: FY25 actuals for PMAY-G; BEE and National Bamboo Mission lines.",
+  "NF: Centre to state sharing ratios for PMAY urban housing scheme 2.0 and PMAY rural housing scheme (not re-verified).",
+  "NF: FY25 actuals for PMAY rural housing scheme; BEE and National Bamboo Mission lines.",
   "NF: DMF funds used for housing.",
-  "NF: state-wise BOCW cess collected vs spent, 2025-26.",
+  "NF: state-wise construction worker welfare cess collected vs spent, 2025-26.",
   "NF: split of HUDCO sanctions between housing and infrastructure.",
-  "NF: CSR for housing as a sector (MCA data has no housing sector); slum area development by company.",
+  "NF: company CSR for housing as a sector (MCA data has no housing sector); slum area development by company.",
   "NF: philanthropy to housing, urban or cooling in rupees; grant totals from ClimateWorks, IKEA Foundation, Tata Trusts and others.",
   "NF: ADB, KfW, UK PACT and GCF building commitments 2024 to 2026.",
   "NF: dwellings share within household physical saving; self-construction share of new housing.",
-  "NF: money figures for state housing boards, ULBs, BMTPC, CPWD.",
-  "NF: DFI flows in rupees (only USD and EUR given; not converted, so not in flows)."
+  "NF: money figures for state housing boards, cities, building materials council (BMTPC), central public works department (CPWD).",
+  "NF: development bank flows in rupees (only USD and EUR given; not converted, so not in flows)."
  ],
  "actors_mentioned": [
   "MoHUA",

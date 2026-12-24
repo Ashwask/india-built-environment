@@ -134,7 +134,7 @@
     "public-src18"
    ],
    "verify": "snippet",
-   "note": "No proposal to make GRIHA or rooftop solar mandatory."
+   "note": "No proposal to make GRIHA green rating or rooftop solar mandatory."
   },
   {
    "id": "public-s10",
@@ -150,7 +150,7 @@
   },
   {
    "id": "public-s11",
-   "label": "ASI centrally protected monuments",
+   "label": "Monuments protected by the Archaeological Survey of India (ASI)",
    "value": "3,686",
    "unit": "monuments",
    "as_of": "date NF (likely 2025-26)",
@@ -212,14 +212,14 @@
     "public-src2",
     "public-src1"
    ],
-   "note": "CWSN toilets from CRY; others from Education for All in India. Functional rates are lower (electricity 92.0%, boys' toilets 90.7%)."
+   "note": "Children with special needs (CWSN) toilets from CRY; others from Education for All in India. Functional rates are lower (electricity 92.0%, boys' toilets 90.7%)."
   },
   {
    "id": "public-c2",
    "title": "Schools with ramps and handrails",
    "type": "line",
    "unit": "% of schools",
-   "x_label": "UDISE+ year",
+   "x_label": "School data (UDISE+) year",
    "series": [
     {
      "name": "Ramps with handrails",
@@ -322,7 +322,7 @@
    "title": "Schools with electricity",
    "type": "bar",
    "unit": "% of schools",
-   "x_label": "UDISE+ year",
+   "x_label": "School data (UDISE+) year",
    "series": [
     {
      "name": "Electricity",
@@ -533,7 +533,7 @@
    ]
   },
   {
-   "topic": "ASI centrally protected monuments",
+   "topic": "Monuments protected by the Archaeological Survey of India (ASI)",
    "values": [
     "3,696 (Lok Sabha, Feb 2023)",
     "3,693 (2023 reply)",
@@ -597,7 +597,7 @@
   "NF: share of Anganwadis in own pucca buildings; Saksham upgrades achieved.",
   "NF: current (2026) OSDMA shelter count.",
   "NF: panchayat bhawan coverage and community building counts.",
-  "NF: current EESL building retrofit counts and savings; any GRIHA mandate for central buildings.",
+  "NF: current EESL building retrofit counts and savings; any GRIHA green rating mandate for central buildings.",
   "NF: state-protected and INTACH-listed building counts.",
   "NF: final Central Vista spend; UNESCO 2026 inscriptions."
  ],

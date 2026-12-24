@@ -1,6 +1,6 @@
 {
  "lens": "climate",
- "title": "Climate and resilience",
+ "title": "Climate risk",
  "takeaways": [
   "Disasters damaged 3.70 lakh houses in 2024-25, about three times the 2023-24 count.",
   "The 2025-26 printed total of 2.02 lakh houses does not match its state rows (1.56 lakh).",
@@ -55,7 +55,7 @@
     "climate-src2"
    ],
    "verify": "fetched",
-   "note": "15th FC period (2021-26) was Rs 68,463 crore."
+   "note": "15th Finance Commission period (2021-26) was Rs 68,463 crore."
   },
   {
    "id": "climate-s5",
@@ -71,7 +71,7 @@
   },
   {
    "id": "climate-s6",
-   "label": "NDRF recovery window released",
+   "label": "National disaster response fund (NDRF) recovery window released",
    "value": "818.74 of 20,539",
    "unit": "Rs crore",
    "as_of": "2025-07-31",
@@ -79,11 +79,11 @@
     "climate-src2"
    ],
    "verify": "snippet",
-   "note": "Taken from 16th FC Table 11.1 via the india-loss-damage repo."
+   "note": "Taken from 16th Finance Commission Table 11.1 via the india-loss-damage repo."
   },
   {
    "id": "climate-s13",
-   "label": "NDRF recovery window released, share of allocation",
+   "label": "National disaster response fund (NDRF) recovery window released, share of allocation",
    "value": "4.0",
    "unit": "%",
    "as_of": "2025-07-31",
@@ -100,7 +100,7 @@
   },
   {
    "id": "climate-s7",
-   "label": "NDMF approvals, 1 Oct 2025",
+   "label": "National disaster mitigation fund (NDMF) approvals, 1 Oct 2025",
    "value": "4,645.60",
    "unit": "Rs crore, 9 states",
    "as_of": "2025-10-01",
@@ -148,7 +148,7 @@
   },
   {
    "id": "climate-s11",
-   "label": "States/UTs with revised SAPCC 2.0",
+   "label": "States/UTs with revised state climate action plan (SAPCC) 2.0",
    "value": "23",
    "unit": "states/UTs",
    "as_of": "2026",
@@ -156,11 +156,11 @@
     "climate-src7"
    ],
    "verify": "fetched",
-   "note": "34 states/UTs have SAPCC 1.0."
+   "note": "34 states/UTs have state climate action plan (SAPCC) 1.0."
   },
   {
    "id": "climate-s12",
-   "label": "Latest BMTPC Vulnerability Atlas edition",
+   "label": "Latest building materials council (BMTPC) Vulnerability Atlas edition",
    "value": "3rd (2019)",
    "unit": "",
    "as_of": "2019-03-02",
@@ -282,7 +282,7 @@
   },
   {
    "id": "climate-c4",
-   "title": "NDRF recovery and reconstruction window: allocated vs released",
+   "title": "National disaster response fund (NDRF) recovery and reconstruction window: allocated vs released",
    "type": "bar",
    "unit": "Rs crore",
    "x_label": "",
@@ -309,7 +309,7 @@
   },
   {
    "id": "climate-c5",
-   "title": "NDMF approvals of 1 Oct 2025: where the money goes",
+   "title": "National disaster mitigation fund (NDMF) approvals of 1 Oct 2025: where the money goes",
    "type": "hbar",
    "unit": "Rs crore",
    "x_label": "",
@@ -474,7 +474,7 @@
    "source_ids": [
     "climate-src13"
    ],
-   "note": "Only the KPIs given in % are plotted. Count targets stay in the table.",
+   "note": "Only the targets given in % are plotted. Count targets stay in the table.",
    "auto": "viz1",
    "derived_from": [
     "climate-t2"
@@ -545,7 +545,7 @@
   },
   {
    "id": "climate-t2",
-   "title": "Chennai Climate Action Plan: Buildings and Energy KPIs",
+   "title": "Chennai Climate Action Plan: Buildings and Energy targets",
    "columns": [
     "KPI",
     "2030",
@@ -666,13 +666,13 @@
   }
  ],
  "gaps": [
-  "NF: NDMP 2019 housing chapter text and NDMA hazard guideline building provisions (earthquake, cyclone, flood, landslide, urban flooding, Himalaya).",
+  "NF: NDMP 2019 housing chapter text and national disaster authority (NDMA) hazard guideline building provisions (earthquake, cyclone, flood, landslide, urban flooding, Himalaya).",
   "NF: CSCAF 3.0 city ratings.",
-  "NF: SAPCC 2.0 habitat and building sections.",
-  "NF: any NDMF or SDMF project that funds retrofits of private houses.",
-  "NF: share of PMAY-G houses built or audited to a disaster-resilient typology.",
+  "NF: state climate action plan (SAPCC) 2.0 habitat and building sections.",
+  "NF: any national disaster mitigation fund (NDMF) or state disaster mitigation fund (SDMF) project that funds retrofits of private houses.",
+  "NF: share of PMAY rural housing scheme houses built or audited to a disaster-resilient typology.",
   "NF: multi-year (2010 onward) national houses-damaged series in one source.",
-  "NF: housing-sector share of PDNA loss totals.",
+  "NF: housing-sector share of post-disaster needs assessment (PDNA) loss totals.",
   "NF: sea-level-rise exposure of buildings (number of structures).",
   "NF: official household home-insurance rate.",
   "NF: school safety retrofit programme counts."

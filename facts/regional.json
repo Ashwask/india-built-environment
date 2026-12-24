@@ -1,12 +1,12 @@
 {
  "lens": "regional",
- "title": "Regions and reconstruction",
+ "title": "Regions and rebuilding",
  "takeaways": [
   "Owner-driven rebuilding in Gujarat satisfied 93.3% of families; contractor relocation satisfied 22.8%.",
   "Contractor-built relocation houses cost about three times more than owner-built houses.",
   "Officials blamed weak building control for Himalayan damage at Joshimath and in Himachal.",
   "Hill and Northeast vernacular houses are giving way to concrete; nobody measures the rate.",
-  "PM-JANMAN finished 2.50 lakh of 4.90 lakh target houses by December 2025."
+  "PM-JANMAN tribal housing scheme finished 2.50 lakh of 4.90 lakh target houses by December 2025."
  ],
  "headline_stats": [
   {
@@ -19,7 +19,7 @@
     "regional-src1"
    ],
    "verify": "snippet",
-   "note": "NDMA assessment as reported: 472 need reconstruction, 931 repairs."
+   "note": "National disaster authority (NDMA) assessment as reported: 472 need reconstruction, 931 repairs."
   },
   {
    "id": "regional-s2",
@@ -95,7 +95,7 @@
   },
   {
    "id": "regional-s8",
-   "label": "PM-JANMAN houses completed",
+   "label": "PM-JANMAN tribal housing scheme houses completed",
    "value": "2,50,374",
    "unit": "houses (target 4.90 lakh)",
    "as_of": "2025-12-31",
@@ -107,7 +107,7 @@
   },
   {
    "id": "regional-s13",
-   "label": "PM-JANMAN houses completed, share of target",
+   "label": "PM-JANMAN tribal housing scheme houses completed, share of target",
    "value": "51.1",
    "unit": "%",
    "as_of": "2025-12-31",
@@ -153,7 +153,7 @@
   },
   {
    "id": "regional-s10",
-   "label": "Sikkim GLOF pucca houses totally damaged",
+   "label": "Sikkim glacial lake flood (GLOF) pucca houses totally damaged",
    "value": "128",
    "unit": "houses",
    "as_of": "2023-10 (PDNA)",
@@ -293,7 +293,7 @@
   },
   {
    "id": "regional-c3",
-   "title": "PM-JANMAN housing for PVTGs (to 31 Dec 2025)",
+   "title": "PM-JANMAN housing for most vulnerable tribal groups (PVTGs) (to 31 Dec 2025)",
    "type": "bar",
    "unit": "houses",
    "x_label": "",
@@ -353,7 +353,7 @@
    "source_ids": [
     "regional-src1"
    ],
-   "note": "Different base from NDMA count of 2,152 houses; do not combine."
+   "note": "Different base from national disaster authority (NDMA) count of 2,152 houses; do not combine."
   },
   {
    "id": "regional-c5",
@@ -599,7 +599,7 @@
    ]
   },
   {
-   "topic": "PM-JANMAN progress Dec 2025",
+   "topic": "PM-JANMAN tribal housing scheme progress Dec 2025",
    "values": [
     "4,73,939 sanctioned, 2,50,374 completed (PIB)",
     "4.71 lakh sanctioned, 2.42 lakh completed (Housivity)"
@@ -610,7 +610,7 @@
    ]
   },
   {
-   "topic": "Sikkim GLOF house damage",
+   "topic": "Sikkim glacial lake flood (GLOF) house damage",
    "values": [
     "PDNA: 128 pucca totally, 303 semi-pucca severely, 858 partially; 138 kutcha completely (DTE)",
     "2,516 houses partly or fully damaged (ACAPS early estimate); do not add"
@@ -665,7 +665,7 @@
   }
  ],
  "gaps": [
-  "NF: original NDMA Joshimath PDNA document.",
+  "NF: original national disaster authority (NDMA) Joshimath post-disaster needs assessment (PDNA) document.",
   "NF: status of carrying-capacity studies for 13 Himalayan states (Supreme Court matter) as of Dec 2026.",
   "NF: number of Kath-Kuni buildings lost; Ladakh earthen and passive solar building data.",
   "NF: share of NE housing in Seismic Zone V; rate of shift from bamboo to concrete.",
@@ -673,9 +673,9 @@
   "NF: Fani houses actually rebuilt as pucca by Dec 2026.",
   "NF: official final Rebuild Kerala housing completion total.",
   "NF: Wayanad status after Sep 2026, cost per house.",
-  "NF: Sikkim GLOF rehousing status.",
+  "NF: Sikkim glacial lake flood (GLOF) rehousing status.",
   "NF: houses rebuilt after Phailin; Hudhud houses damaged and rebuilt.",
-  "NF: PM-JANMAN figures after Dec 2025 and unit cost; evidence on PMAY design fit in tribal areas.",
+  "NF: PM-JANMAN tribal housing scheme figures after Dec 2025 and unit cost; evidence on PMAY design fit in tribal areas.",
   "NF: city-level building-related heat and flood hotspot data (Delhi, Chennai, Bengaluru, Mumbai, Guwahati)."
  ],
  "actors_mentioned": [

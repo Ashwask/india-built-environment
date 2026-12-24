@@ -1,12 +1,12 @@
 {
  "lens": "contech",
- "title": "Construction tech",
+ "title": "New building methods",
  "takeaways": [
   "Precast is only about 1 to 2% of Indian construction, by a plant supplier's own estimate.",
   "Light House Projects promised homes in 12 months; Agartala handed over its first 278 flats in October 2026.",
   "Equipment sales fell 2% in FY26 as infrastructure work slowed.",
   "Infra.Market took about a third of 2025 proptech funding.",
-  "We found no national BIM rule and no final code for 3D printed buildings."
+  "We found no national building information modelling (BIM) rule and no final code for 3D printed buildings."
  ],
  "headline_stats": [
   {
@@ -43,11 +43,11 @@
     "contech-src2"
    ],
    "verify": "official",
-   "note": "Sum of six cities; derived from MoHUA booklet."
+   "note": "Sum of six cities; derived from housing and urban affairs ministry booklet."
   },
   {
    "id": "contech-s4",
-   "label": "Agartala LHP cost per flat",
+   "label": "Agartala showcase housing project (LHP) cost per flat",
    "value": "20",
    "unit": "Rs lakh",
    "as_of": "2026-10-29",
@@ -103,11 +103,11 @@
     "contech-src7"
    ],
    "verify": "snippet",
-   "note": "PMAY-U 2.0 AHP; capped at 30 sq m per unit."
+   "note": "PMAY urban housing scheme 2.0 affordable housing in partnership (AHP); capped at 30 sq m per unit."
   },
   {
    "id": "contech-s9",
-   "label": "BMTPC performance appraisal certificates",
+   "label": "Building materials council (BMTPC) performance appraisal certificates",
    "value": "88",
    "unit": "PACs",
    "as_of": "2025",
@@ -539,7 +539,7 @@
  ],
  "conflicts": [
   {
-   "topic": "Agartala LHP cost per home",
+   "topic": "Agartala showcase housing project (LHP) cost per home",
    "values": [
     "Rs 16.25 lakh, derived from Rs 162.50 cr for 1,000 units (GHTC compendium summary)",
     "Rs 20 lakh per flat (All India Radio, 29 Oct 2026)"
@@ -550,7 +550,7 @@
    ]
   },
   {
-   "topic": "CPWD BIM mandate threshold",
+   "topic": "Central public works department (CPWD) building information modelling (BIM) mandate threshold",
    "values": [
     "Projects above Rs 20 crore from 2024 (Novatr blog)",
     "Large central projects above Rs 500 crore (Studio Matrx)"
@@ -594,10 +594,10 @@
  "gaps": [
   "NF: official share of precast or prefab in construction output.",
   "NF: national count of precast plants.",
-  "NF: LHP occupancy, thermal comfort and defect studies.",
+  "NF: showcase housing project (LHP) occupancy, thermal comfort and defect studies.",
   "NF: how many of the 54 GHTC technologies are used beyond the LHPs.",
-  "NF: official CPWD, MoHUA or NHAI BIM mandate text.",
-  "NF: final BIS code for 3D printed concrete; whether NBCS 2026 includes it.",
+  "NF: official central public works department (CPWD), housing and urban affairs ministry or NHAI building information modelling (BIM) mandate text.",
+  "NF: final Bureau of Indian Standards (BIS) code for 3D printed concrete; whether national building standards (NBCS 2026) includes it.",
   "NF: 3D printing startup funding 2025 to 2026 (Tvasta, Simpliforge).",
   "NF: CBIC notification confirming GST rate on prefab buildings after GST 2.0.",
   "NF: official construction labour productivity series.",

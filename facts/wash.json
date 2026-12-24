@@ -6,7 +6,7 @@
   "Cities split between sewers (3.45 crore homes) and septic systems (2.85 crore homes).",
   "Only 32% of surveyed septic tanks have lined walls and bottoms.",
   "Sewer and septic tank cleaning killed 332 workers from 2021 to June 2026.",
-  "JJM money returns in 2026-27, but the urban sanitation budget halves to Rs 2,500 crore."
+  "Rural tap water mission (JJM) money returns in 2026-27, but the urban sanitation budget halves to Rs 2,500 crore."
  ],
  "headline_stats": [
   {
@@ -83,7 +83,7 @@
   },
   {
    "id": "wash-s7",
-   "label": "AMRUT 2.0 STP capacity operational",
+   "label": "Urban infrastructure mission (AMRUT) 2.0 sewage treatment plant (STP) capacity operational",
    "value": "658 of 6,815",
    "unit": "MLD",
    "as_of": "2026-08",
@@ -91,11 +91,11 @@
     "wash-src5"
    ],
    "verify": "fetched",
-   "note": "AMRUT (first phase): 5,396 of 6,299 MLD operational."
+   "note": "Urban infrastructure mission (AMRUT) (first phase): 5,396 of 6,299 million litres a day operational."
   },
   {
    "id": "wash-s13",
-   "label": "AMRUT 2.0 STP capacity operational, share",
+   "label": "Urban infrastructure mission (AMRUT) 2.0 sewage treatment plant (STP) capacity operational, share",
    "value": "9.7",
    "unit": "%",
    "as_of": "2026-08",
@@ -103,7 +103,7 @@
     "wash-src5"
    ],
    "verify": "fetched",
-   "note": "Computed from 658 MLD operational and 6,815 MLD (Aug 2026).",
+   "note": "Computed from 658 million litres a day operational and 6,815 million litres a day (Aug 2026).",
    "computed": true,
    "derived_from": [
     "wash-s7"
@@ -112,7 +112,7 @@
   },
   {
    "id": "wash-s8",
-   "label": "JJM budget, 2026-27 BE",
+   "label": "Rural tap water mission (JJM) budget, 2026-27 budget estimate",
    "value": "67,670",
    "unit": "Rs crore",
    "as_of": "2026-27 BE",
@@ -120,11 +120,11 @@
     "wash-src4"
    ],
    "verify": "fetched",
-   "note": "Up from Rs 17,000 crore (2025-26 RE). JJM extended to Dec 2028."
+   "note": "Up from Rs 17,000 crore (2025-26 revised estimate). Rural tap water mission (JJM) extended to Dec 2028."
   },
   {
    "id": "wash-s9",
-   "label": "SBM-Urban budget, 2026-27 BE",
+   "label": "Urban sanitation mission (SBM-U) budget, 2026-27 budget estimate",
    "value": "2,500",
    "unit": "Rs crore",
    "as_of": "2026-27 BE",
@@ -132,7 +132,7 @@
     "wash-src18"
    ],
    "verify": "snippet",
-   "note": "Half of 2025-26 BE (Rs 5,000 crore)."
+   "note": "Half of 2025-26 budget estimate (Rs 5,000 crore)."
   },
   {
    "id": "wash-s10",
@@ -148,7 +148,7 @@
   },
   {
    "id": "wash-s11",
-   "label": "Chennai premises with functional RWH",
+   "label": "Chennai premises with functional rainwater harvesting",
    "value": "about 6 lakh of 10 lakh",
    "unit": "premises",
    "as_of": "survey 2025",
@@ -160,7 +160,7 @@
   },
   {
    "id": "wash-s12",
-   "label": "Hyderabad RWH compliance",
+   "label": "Hyderabad rainwater harvesting compliance",
    "value": "33",
    "unit": "% of 23,239 permits requiring RWH",
    "as_of": "2020 to 2025",
@@ -210,7 +210,7 @@
   },
   {
    "id": "wash-c2",
-   "title": "JJM Functionality Assessment 2024: national results",
+   "title": "Rural tap water mission (JJM) Functionality Assessment 2024: national results",
    "type": "hbar",
    "unit": "% of households",
    "x_label": "",
@@ -707,7 +707,7 @@
   },
   {
    "id": "wash-c6",
-   "title": "JJM spending by year",
+   "title": "Rural tap water mission (JJM) spending by year",
    "type": "line",
    "unit": "Rs crore",
    "x_label": "Fiscal year",
@@ -936,7 +936,7 @@
    "source_ids": [
     "wash-src4"
    ],
-   "note": "JJM dashboard column of the table.",
+   "note": "Rural tap water mission (JJM) dashboard column of the table.",
    "auto": "viz1",
    "derived_from": [
     "wash-t1"
@@ -1256,7 +1256,7 @@
    "source_ids": [
     "wash-src21"
    ],
-   "note": "Total CSR (all sectors) is left out of the chart; it is 27,141 to 34,909 Rs crore. See the table.",
+   "note": "Total company CSR (all sectors) is left out of the chart; it is 27,141 to 34,909 Rs crore. See the table.",
    "auto": "viz1",
    "derived_from": [
     "wash-t5"
@@ -1266,10 +1266,10 @@
  "tables": [
   {
    "id": "wash-t1",
-   "title": "JJM functionality by state (FA 2024 and JJM dashboard)",
+   "title": "Rural tap water mission (JJM) functionality by state (FA 2024 and JJM dashboard)",
    "columns": [
     "State/UT",
-    "% with FHTC",
+    "% with household tap connection (FHTC)",
     "% adequate (55 lpcd)",
     "% regular",
     "% potable"
@@ -1642,7 +1642,7 @@
   },
   {
    "id": "wash-t4",
-   "title": "Building water norms (NBC 2016 via CGWA 2020)",
+   "title": "Building water norms (NBC 2016 via groundwater authority (CGWA) 2020)",
    "columns": [
     "Settlement",
     "Litres per head per day"
@@ -1785,7 +1785,7 @@
    "columns": [
     "Scheme",
     "2025-26",
-    "2026-27 BE"
+    "2026-27 budget estimate"
    ],
    "rows": [
     [
@@ -1807,7 +1807,7 @@
  ],
  "conflicts": [
   {
-   "topic": "JJM baseline, Aug 2019",
+   "topic": "Rural tap water mission (JJM) baseline, Aug 2019",
    "values": [
     "3.23 crore (16.7%) (PIB)",
     "3.24 crore (16.72%) (ANI)"
@@ -1818,7 +1818,7 @@
    ]
   },
   {
-   "topic": "JJM coverage, Jan 2026",
+   "topic": "Rural tap water mission (JJM) coverage, Jan 2026",
    "values": [
     "15.79 crore, 81.56% (PIB, 24 Jan 2026)",
     "15.78 crore, 81.53% (DDWS JJM note)"
@@ -1829,7 +1829,7 @@
    ]
   },
   {
-   "topic": "JJM budget 2026-27",
+   "topic": "Rural tap water mission (JJM) budget 2026-27",
    "values": [
     "Rs 67,670 crore BE (PRS)",
     "Rs 67,300 crore (Minister via ThePrint)"
@@ -1873,7 +1873,7 @@
    ]
   },
   {
-   "topic": "AMRUT sewer connections",
+   "topic": "Urban infrastructure mission (AMRUT) sewer connections",
    "values": [
     "149 lakh incl. FSSM households (AMRUT and convergence, PIB)",
     "13.22 lakh household sewer connections (AMRUT 2.0 only, Kashmir Life)"
@@ -1894,7 +1894,7 @@
    ]
   },
   {
-   "topic": "JJM functionality",
+   "topic": "Rural tap water mission (JJM) functionality",
    "values": [
     "76% fully functional (official FA 2024)",
     "'CAG 2024: 40-55% functional' in Ashwask/india-water-canvas repo: no CAG source found, do not reuse"
@@ -1905,17 +1905,17 @@
   }
  ],
  "gaps": [
-  "NF: JJM year-end coverage values 2020 to 2025.",
-  "NF: independent national JJM functionality audit.",
-  "NF: NFHS-6 sanitation access (indicator dropped) and piped-into-dwelling share.",
+  "NF: rural tap water mission (JJM) year-end coverage values 2020 to 2025.",
+  "NF: independent national rural tap water mission (JJM) functionality audit.",
+  "NF: national family health survey (NFHS-6) sanitation access (indicator dropped) and piped-into-dwelling share.",
   "NF: national share of homes with overhead tanks or sumps, and national tanker dependence.",
-  "NF: official count of operational FSTPs nationally.",
+  "NF: official count of operational faecal sludge treatment plants nationally.",
   "NF: official primary reply for 2023 to 2025 year-wise sewer deaths (press only).",
   "NF: state dual plumbing mandates and compliance; urban domestic water metering coverage.",
-  "NF: Delhi RWH compliance count.",
+  "NF: Delhi rainwater harvesting compliance count.",
   "NF: building-level greywater reuse data.",
   "NF: flood damage to building water and sanitation systems, 2024 to 2026.",
-  "NF: CSR water and sanitation split for FY 2024-25."
+  "NF: company CSR water and sanitation split for FY 2024-25."
  ],
  "actors_mentioned": [
   "Ministry of Jal Shakti (DDWS)",

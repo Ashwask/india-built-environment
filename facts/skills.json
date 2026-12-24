@@ -3,7 +3,7 @@
  "title": "Skills and data",
  "takeaways": [
   "State town planning departments had up to 42% of 3,945 posts vacant in 2021.",
-  "PMAY-G certified 3,08,330 rural masons by December 2025.",
+  "PMAY rural housing scheme certified 3,08,330 rural masons by December 2025.",
   "No national building stock database exists; Census 2027 houselisting is the nearest count.",
   "PM Surya Ghar put rooftop solar on 72 lakh homes by December 2026.",
   "We found no readable current count of architects, planners or civil engineers."
@@ -48,7 +48,7 @@
   },
   {
    "id": "skills-s4",
-   "label": "PMAY-G rural masons certified",
+   "label": "PMAY rural housing scheme rural masons certified",
    "value": "3,08,330",
    "unit": "masons",
    "as_of": "9 Dec 2025",
@@ -60,7 +60,7 @@
   },
   {
    "id": "skills-s5",
-   "label": "Architects on the COA register",
+   "label": "Architects on the Council of Architecture (COA) register",
    "value": "91,519",
    "unit": "architects",
    "as_of": "24 Dec 2026",
@@ -69,7 +69,7 @@
     "skills-edu-src3"
    ],
    "verify": "fetched",
-   "note": "Sum of COA gender chart. Older undated figure: 1,05,000."
+   "note": "Sum of Council of Architecture (COA) gender chart. Older undated figure: 1,05,000."
   },
   {
    "id": "skills-s6",
@@ -85,7 +85,7 @@
   },
   {
    "id": "skills-s7",
-   "label": "LEDs distributed under UJALA",
+   "label": "LEDs distributed under LED bulb scheme (UJALA)",
    "value": "36.87",
    "unit": "crore",
    "as_of": "Jan 2025",
@@ -133,7 +133,7 @@
   },
   {
    "id": "skills-s11",
-   "label": "Construction workers given RPL, PMKVY 4.0",
+   "label": "Construction workers whose skills were certified (RPL), skills scheme PMKVY 4.0",
    "value": "8,200",
    "unit": "workers",
    "as_of": "2025",
@@ -205,7 +205,7 @@
   },
   {
    "id": "skills-c2",
-   "title": "PMAY-G Rural Mason Training",
+   "title": "PMAY rural housing scheme Rural Mason Training",
    "type": "bar",
    "unit": "candidates",
    "x_label": "As on",
@@ -272,7 +272,7 @@
   },
   {
    "id": "skills-c4",
-   "title": "Bengaluru residential RWH compliance, Mar 2024",
+   "title": "Bengaluru residential rainwater harvesting compliance, Mar 2024",
    "type": "donut",
    "unit": "buildings",
    "x_label": "Status",
@@ -512,7 +512,7 @@
    ]
   },
   {
-   "topic": "UJALA LED count",
+   "topic": "LED bulb scheme (UJALA) LED count",
    "values": [
     "36.87 crore distributed (PIB, Jan 2025)",
     "over 36.9 crore by Jun 2024 (Lok Sabha)",
@@ -525,7 +525,7 @@
    ]
   },
   {
-   "topic": "Bengaluru RWH mandate threshold",
+   "topic": "Bengaluru rainwater harvesting mandate threshold",
    "values": [
     "1,200 sq ft plots vs 2,400 sq ft plots (outlets differ, 2009 rules)"
    ],
@@ -546,20 +546,20 @@
   }
  ],
  "gaps": [
-  "NF: Registered architects in 2026 from COA (chart data not machine-readable).",
+  "NF: Registered architects in 2026 from Council of Architecture (COA) (chart data not machine-readable).",
   "NF: Number of architecture colleges and sanctioned intake.",
   "NF: Civil engineering graduates or intake per year (AICTE).",
   "NF: Current town planners per capita (post-2021).",
-  "NF: Climate and vernacular content in COA Minimum Standards 2020 or later.",
+  "NF: Climate and vernacular content in Council of Architecture (COA) Minimum Standards 2020 or later.",
   "NF: National statutory licensing body for structural engineers.",
   "NF: Cumulative CSDCI certifications to 2026; official construction skill shortage estimate.",
-  "NF: Women among PMAY-G certified masons.",
+  "NF: Women among PMAY rural housing scheme certified masons.",
   "NF: India-specific building count in Google Open Buildings or Microsoft footprints.",
   "NF: BEE building energy benchmarking database; OBPAS cities live and permits issued.",
   "NF: Bhuvan, NUIS and National Geospatial Policy 2022 building layers.",
-  "NF: Chennai RWH compliance; greywater mandates; cool roof retrofit counts.",
+  "NF: Chennai rainwater harvesting compliance; greywater mandates; cool roof retrofit counts.",
   "NF: EESL BEEP and commercial retrofit market size; lift safety data.",
-  "NF: CBRI, SERC and BMTPC budgets and technology transfers; building-material patents.",
+  "NF: CBRI, SERC and building materials council (BMTPC) budgets and technology transfers; building-material patents.",
   "NF: Primary Tracxn or Inc42 ConTech funding report."
  ],
  "actors_mentioned": [

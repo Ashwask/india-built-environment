@@ -1,12 +1,12 @@
 {
  "lens": "finance",
- "title": "Housing finance",
+ "title": "Home loans",
  "takeaways": [
-  "Individual home loans reached Rs 40.42 lakh crore in August 2026, per NHB.",
+  "Individual home loans reached Rs 40.42 lakh crore in August 2026, per National Housing Bank.",
   "Banks hold about 81% of home loans; housing finance companies hold about 19%.",
   "Loans above Rs 50 lakh now make up 44.7% of housing credit value.",
-  "Affordable HFCs grew 17% to Rs 1,66,716 crore of loans in FY26.",
-  "The PMAY-U 2.0 interest subsidy reached only 70,638 families by February 2026."
+  "Affordable housing finance companies grew 17% to Rs 1,66,716 crore of loans in FY26.",
+  "The PMAY urban housing scheme 2.0 interest subsidy reached only 70,638 families by February 2026."
  ],
  "headline_stats": [
   {
@@ -19,7 +19,7 @@
     "finance-src5"
    ],
    "verify": "fetched",
-   "note": "Rs 40.42 lakh crore. NHB repository, provisional. Covers onboarded lenders."
+   "note": "Rs 40.42 lakh crore. National Housing Bank repository, provisional. Covers onboarded lenders."
   },
   {
    "id": "finance-s2",
@@ -31,7 +31,7 @@
     "finance-src5"
    ],
    "verify": "fetched",
-   "note": "PSBs 46%, private banks 34%, RRBs 1% (NHB rounding). HFCs 19%."
+   "note": "Public sector banks 46%, private banks 34%, regional rural banks 1% (National Housing Bank rounding). Housing finance companies 19%."
   },
   {
    "id": "finance-s3",
@@ -47,7 +47,7 @@
   },
   {
    "id": "finance-s4",
-   "label": "Housing loan gross NPA",
+   "label": "Housing loan gross bad loans (NPA)",
    "value": 0.5,
    "unit": "%",
    "as_of": "2026-06",
@@ -71,7 +71,7 @@
   },
   {
    "id": "finance-s6",
-   "label": "HFC sector AUM",
+   "label": "Housing finance company sector loans outstanding",
    "value": 1100000,
    "unit": "Rs crore",
    "as_of": "2026-06-30",
@@ -83,7 +83,7 @@
   },
   {
    "id": "finance-s7",
-   "label": "Affordable HFC AUM",
+   "label": "Affordable housing finance company loans outstanding",
    "value": 166716,
    "unit": "Rs crore",
    "as_of": "2026-03-31",
@@ -95,7 +95,7 @@
   },
   {
    "id": "finance-s8",
-   "label": "NHB refinance outstanding",
+   "label": "National Housing Bank refinance outstanding",
    "value": 107913,
    "unit": "Rs crore",
    "as_of": "2025-06-30",
@@ -103,11 +103,11 @@
     "finance-src12"
    ],
    "verify": "fetched",
-   "note": "FY25 disbursement Rs 32,308 crore, 85% to HFCs."
+   "note": "FY25 disbursement Rs 32,308 crore, 85% to housing finance companies."
   },
   {
    "id": "finance-s9",
-   "label": "PMAY-U 2.0 interest subsidy released",
+   "label": "PMAY urban housing scheme 2.0 interest subsidy released",
    "value": 312.38,
    "unit": "Rs crore",
    "as_of": "2026-02-09",
@@ -119,7 +119,7 @@
   },
   {
    "id": "finance-s10",
-   "label": "Low-income loan guarantees under CRGFTLIH",
+   "label": "Low-income loan guarantees under low-income housing loan guarantee fund (CRGFTLIH)",
    "value": 614.76,
    "unit": "Rs crore",
    "as_of": "2026-01-31",
@@ -131,7 +131,7 @@
   },
   {
    "id": "finance-s11",
-   "label": "IMGC cumulative mortgage guarantees",
+   "label": "Mortgage guarantee company (IMGC) cumulative mortgage guarantees",
    "value": 50000,
    "unit": "Rs crore",
    "as_of": "2026-08",
@@ -271,7 +271,7 @@
     "finance-src4",
     "finance-src5"
    ],
-   "note": "NHB repository, provisional. Sep and Oct 2026 files not found."
+   "note": "National Housing Bank repository, provisional. Sep and Oct 2026 files not found."
   },
   {
    "id": "finance-c2",
@@ -305,11 +305,11 @@
    "source_ids": [
     "finance-src6"
    ],
-   "note": "Bank only. Differs from NHB bank rows by about Rs 1.6 lakh crore (see conflicts)."
+   "note": "Bank only. Differs from National Housing Bank bank rows by about Rs 1.6 lakh crore (see conflicts)."
   },
   {
    "id": "finance-c3",
-   "title": "Affordable HFC share of HFC AUM",
+   "title": "Affordable housing finance company share of housing finance company loans outstanding",
    "type": "line",
    "unit": "%",
    "x_label": "As on",
@@ -347,7 +347,7 @@
   },
   {
    "id": "finance-c4",
-   "title": "Affordable and housing finance company AUM, Q2 FY27",
+   "title": "Affordable and housing finance company loans outstanding, Q2 FY27",
    "type": "hbar",
    "unit": "Rs crore",
    "x_label": "Lender",
@@ -385,11 +385,11 @@
     "finance-src22",
     "finance-src23"
    ],
-   "note": "30 Sep 2026. Aavas is an about figure. India Shelter is gross AUM."
+   "note": "30 Sep 2026. Aavas is an about figure. India Shelter is gross loans outstanding."
   },
   {
    "id": "finance-c5",
-   "title": "Affordable HFC funding mix, H1 FY26",
+   "title": "Affordable housing finance company funding mix, first half of FY26",
    "type": "donut",
    "unit": "% of borrowings",
    "x_label": "Source",
@@ -423,7 +423,7 @@
   },
   {
    "id": "finance-c6",
-   "title": "NHB refinance disbursed by recipient, FY25",
+   "title": "National Housing Bank refinance disbursed by recipient, FY25",
    "type": "donut",
    "unit": "% of Rs 32,308 crore",
    "x_label": "Recipient",
@@ -449,7 +449,7 @@
    "source_ids": [
     "finance-src12"
    ],
-   "note": "NHB year runs July to June."
+   "note": "National Housing Bank year runs July to June."
   }
  ],
  "tables": [
@@ -538,7 +538,7 @@
   },
   {
    "id": "finance-t2",
-   "title": "PSL housing loan limits (RBI 2025 Directions)",
+   "title": "Priority sector lending (PSL) housing loan limits (RBI 2025 Directions)",
    "columns": [
     "City population",
     "Loan limit",
@@ -571,7 +571,7 @@
   },
   {
    "id": "finance-t3",
-   "title": "DFI debt to affordable HFCs",
+   "title": "Development bank debt to affordable housing finance companies",
    "columns": [
     "Lender",
     "Borrower",
@@ -611,7 +611,7 @@
  ],
  "conflicts": [
   {
-   "topic": "Bank housing loans: RBI vs NHB",
+   "topic": "Bank housing loans: RBI vs National Housing Bank",
    "values": [
     "Rs 34.28 lakh crore (RBI bank series, Jul 2026)",
     "Rs 32.63 lakh crore (NHB PSB + private + RRB rows, Jul 2026, computed in notes)",
@@ -638,7 +638,7 @@
    ]
   },
   {
-   "topic": "Affordable HFC share of HFC loans",
+   "topic": "Affordable housing finance company share of housing finance company loans",
    "values": [
     "15% at Mar 2026 (ICRA, on-book)",
     "18% at Mar 2025 (CareEdge, AUM, different sample)"
@@ -649,7 +649,7 @@
    ]
   },
   {
-   "topic": "SWAMIH homes delivered",
+   "topic": "Stalled housing fund (SWAMIH) homes delivered",
    "values": [
     "about 61,000 homes by 15 Dec 2025 (govt data via Business Today)",
     "58,596 homes (PIB backgrounder 2026)"
@@ -660,7 +660,7 @@
    ]
   },
   {
-   "topic": "SWAMIH project count",
+   "topic": "Stalled housing fund (SWAMIH) project count",
    "values": [
     "Rs 37,400 crore unlocked across 127 projects (Jan 2026)",
     "148 projects committed (Mar 2026 reply)"
@@ -693,16 +693,16 @@
   }
  ],
  "gaps": [
-  "NF: RBI sectoral housing figures for Sep to Nov 2026; NHB IHL tables from Sep 2026.",
+  "NF: RBI sectoral housing figures for Sep to Nov 2026; National Housing Bank IHL tables from Sep 2026.",
   "NF: official 2026 value share of loans below Rs 25 lakh or Rs 35 lakh.",
-  "NF: official mortgage to GDP for FY26 (NHB Trend and Progress PDF is scanned).",
+  "NF: official mortgage to GDP for FY26 (National Housing Bank Trend and Progress PDF is scanned).",
   "NF: housing GNPA by lender type and ticket size from a primary source.",
-  "NF: NHB Annual Report 2025-26 figures; AHF allocation for FY26 and FY27.",
-  "NF: final status of RBI HFC Directions 2025; count of RBI-registered HFCs in 2026.",
-  "NF: ISS released amount after Feb 2026; SWAMIH-2 first close and projects.",
+  "NF: National Housing Bank Annual Report 2025-26 figures; AHF allocation for FY26 and FY27.",
+  "NF: final status of RBI housing finance company Directions 2025; count of RBI-registered housing finance companies in 2026.",
+  "NF: interest subsidy scheme (ISS) released amount after Feb 2026; SWAMIH-2 first close and projects.",
   "NF: housing microfinance or home-improvement loan totals (MFIN, Sa-Dhan) for 2025-26.",
-  "NF: green home loan volumes at any bank; EDGE-certified affordable units financed by HFCs.",
-  "NF: title insurance data; Bharat Griha Raksha policy counts; IMGC 2026 financials.",
+  "NF: green home loan volumes at any bank; EDGE-certified affordable units financed by housing finance companies.",
+  "NF: title insurance data; Bharat Griha Raksha policy counts; mortgage guarantee company (IMGC) 2026 financials.",
   "NF: bank or NBFC lending to rental housing and co-living.",
   "NF: Rainmatter-linked housing finance work."
  ],

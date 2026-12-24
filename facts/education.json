@@ -11,7 +11,7 @@
   "headline_stats": [
     {
       "id": "education-s1",
-      "label": "Architects on the COA register",
+      "label": "Architects on the Council of Architecture (COA) register",
       "value": "91,519",
       "unit": "architects",
       "as_of": "24 Dec 2026",
@@ -20,7 +20,7 @@
         "education-src3"
       ],
       "verify": "fetched",
-      "note": "Sum of gender chart. Other COA charts give 113,684 or 171,119."
+      "note": "Sum of gender chart. Other Council of Architecture (COA) charts give 113,684 or 171,119."
     },
     {
       "id": "education-s2",
@@ -132,7 +132,7 @@
     },
     {
       "id": "education-s11",
-      "label": "IGBC Accredited Professionals",
+      "label": "Indian Green Building Council (IGBC) Accredited Professionals",
       "value": "8,140+",
       "unit": "professionals",
       "as_of": "Apr 2025",
@@ -141,11 +141,11 @@
         "education-src26"
       ],
       "verify": "snippet",
-      "note": "Plus 710+ AP Associates. GRIHA: 972 certified professionals."
+      "note": "Plus 710+ AP Associates. GRIHA green rating: 972 certified professionals."
     },
     {
       "id": "education-s12",
-      "label": "ULB staff trained under AMRUT",
+      "label": "City government staff trained under urban infrastructure mission (AMRUT)",
       "value": "57,134",
       "unit": "functionaries",
       "as_of": "3 Feb 2025",
@@ -333,7 +333,7 @@
       "source_ids": [
         "education-src5"
       ],
-      "note": "COA category 'Others' is not defined."
+      "note": "Council of Architecture (COA) category 'Others' is not defined."
     },
     {
       "id": "education-c4",
@@ -490,7 +490,7 @@
         "education-src8",
         "education-src7"
       ],
-      "note": "2022-23 from COA enrolment report (346 rows); later years from eCOA lists. Methods differ."
+      "note": "2022-23 from Council of Architecture (COA) enrolment report (346 rows); later years from eCOA lists. Methods differ."
     },
     {
       "id": "education-c7",
@@ -769,13 +769,13 @@
     "NF: national B.Plan and M.Plan seats; ITPI school count (site unreachable).",
     "NF: AICTE dashboard civil engineering intake and vacancy, 2025-26.",
     "NF: text of draft MSAER 2025 and its climate, energy code and accessibility content.",
-    "NF: COA mandatory CPD rules.",
+    "NF: Council of Architecture (COA) mandatory CPD rules.",
     "NF: national structural engineer licensing bill.",
     "NF: faculty vacancy or student-teacher ratio in architecture schools.",
     "NF: survey of young architects' pay or jobs, 2024 to 2026.",
     "NF: share of buildings designed by architects or engineers.",
-    "NF: cumulative ECBC or ECSBC master trainers certified.",
-    "NF: trainee counts for CEPT, SPA, IIT, IIHS, NIUA CBUT, BMTPC, Thannal, Hunnarshala, COSTFORD."
+    "NF: total master trainers certified for the building energy codes (ECBC or ECSBC).",
+    "NF: trainee counts for CEPT, SPA, IIT, IIHS, NIUA CBUT, building materials council (BMTPC), Thannal, Hunnarshala, COSTFORD."
   ],
   "actors_mentioned": [
     "Council of Architecture",

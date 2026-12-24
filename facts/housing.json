@@ -1,17 +1,17 @@
 {
   "lens": "housing",
-  "title": "Housing shortage and adequacy",
+  "title": "Housing gap and quality",
   "takeaways": [
     "India's only official housing shortage figures date from 2012: 18.78 million urban and 43.12 million rural.",
     "Most of the urban shortage comes from crowded homes, not from people without any roof.",
     "In 2020-21, 85% of households lived in pucca houses, but only 28.4% also had basic amenities.",
     "PMAY has completed about 2.99 crore rural and over 1 crore urban houses by 2026.",
-    "NFHS-6 dropped sanitation and cooking fuel, so the latest national figures for these are from 2019-21."
+    "National family health survey (NFHS-6) dropped sanitation and cooking fuel, so the latest national figures for these are from 2019-21."
   ],
   "headline_stats": [
     {
       "id": "housing-s1",
-      "label": "Urban housing shortage (official, TG-12)",
+      "label": "Urban housing shortage, official 2012 estimate",
       "value": "18.78",
       "unit": "million households",
       "as_of": "2012",
@@ -23,7 +23,7 @@
     },
     {
       "id": "housing-s2",
-      "label": "Urban housing shortage (ICRIER re-estimate)",
+      "label": "Urban housing shortage (2018 re-estimate by ICRIER)",
       "value": "29",
       "unit": "million",
       "as_of": "2018",
@@ -32,7 +32,7 @@
         "housing-src3"
       ],
       "verify": "snippet",
-      "note": "Same TG-12 method; upper bound about 50 million."
+      "note": "Same 2012 government estimate (TG-12) method; upper bound about 50 million."
     },
     {
       "id": "housing-s3",
@@ -48,7 +48,7 @@
     },
     {
       "id": "housing-s4",
-      "label": "PMAY-G houses completed",
+      "label": "PMAY rural housing scheme houses completed",
       "value": "2.99",
       "unit": "crore",
       "as_of": "26 Mar 2026",
@@ -60,7 +60,7 @@
     },
     {
       "id": "housing-s5",
-      "label": "PMAY-U houses completed and delivered",
+      "label": "PMAY urban housing scheme houses completed and delivered",
       "value": "more than 1",
       "unit": "crore",
       "as_of": "11 Sep 2026",
@@ -80,7 +80,7 @@
         "housing-src10"
       ],
       "verify": "fetched",
-      "note": "NSS 78 MIS; urban 96.7%, rural 79.5%."
+      "note": "National sample survey (NSS 78 MIS); urban 96.7%, rural 79.5%."
     },
     {
       "id": "housing-s7",
@@ -128,7 +128,7 @@
         "housing-src11"
       ],
       "verify": "snippet",
-      "note": "NFHS-6; improved drinking water 96.5%."
+      "note": "National family health survey (NFHS-6); improved drinking water 96.5%."
     },
     {
       "id": "housing-s11",
@@ -144,7 +144,7 @@
     },
     {
       "id": "housing-s12",
-      "label": "Mumbai EMI-to-income ratio",
+      "label": "Mumbai loan-payment-to-income ratio",
       "value": "47",
       "unit": "%",
       "as_of": "2025",
@@ -304,7 +304,7 @@
       "source_ids": [
         "housing-src7"
       ],
-      "note": "NSS 76th round, Statements 21 to 23."
+      "note": "National sample survey (NSS 76th round), Statements 21 to 23."
     },
     {
       "id": "housing-c4",
@@ -368,11 +368,11 @@
         "housing-src7",
         "housing-src8"
       ],
-      "note": "MoSPI flags possible respondent bias on latrine access."
+      "note": "Statistics ministry flags possible respondent bias on latrine access."
     },
     {
       "id": "housing-c5",
-      "title": "PMAY-G progress, March 2026",
+      "title": "PMAY rural housing scheme progress, March 2026",
       "type": "bar",
       "unit": "crore houses",
       "x_label": "Stage",
@@ -648,7 +648,7 @@
       "source_ids": [
         "housing-src7"
       ],
-      "note": "NSS 76th round.",
+      "note": "National sample survey (NSS 76th round).",
       "auto": "viz1",
       "derived_from": [
         "housing-t3"
@@ -949,7 +949,7 @@
       ]
     },
     {
-      "topic": "Improved sanitation, NFHS-5",
+      "topic": "Improved sanitation, national family health survey (NFHS-5)",
       "values": [
         "70.2% (Economic Survey 2021-22)",
         "69% (PARI)"
@@ -960,7 +960,7 @@
       ]
     },
     {
-      "topic": "Electricity access, NFHS-4 (2015-16)",
+      "topic": "Electricity access, national family health survey (NFHS-4) (2015-16)",
       "values": [
         "88% (Economic Survey 2021-22)",
         "99.2% (Down to Earth)"
@@ -988,8 +988,8 @@
     "NF: Any official post-2012 TG-style housing shortage estimate, urban or rural.",
     "NF: NITI Aayog, RBI and Knight Frank/NAREDCO national shortage estimates.",
     "NF: Rural shortage breakdown by kutcha, congestion and homeless.",
-    "NF: Floor area per person (needs NSS 76 microdata).",
-    "NF: NFHS-6 sanitation and clean cooking fuel (left out of fact sheets).",
+    "NF: Floor area per person (needs national sample survey (NSS 76) microdata).",
+    "NF: national family health survey (NFHS-6) sanitation and clean cooking fuel (left out of fact sheets).",
     "NF: Census 2027 provisional housing tables (houselisting ran Apr to Sep 2026).",
     "NF: Slum share of urban population and city slum counts; post-2011 slum estimates.",
     "NF: National official price-to-income ratio.",
