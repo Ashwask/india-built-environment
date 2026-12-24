@@ -1202,7 +1202,7 @@ const HERO = {
   // Each proof tile: one big stat, then smaller linked stats in the same tile.
   proof: [
     {id: "carbon-s5", lens: "carbon"},
-    {id: "energy-s11", lens: "energy", more: [{id: "carbon-s9", lens: "carbon", pre: ""}, {id: "carbon-s7", lens: "carbon", pre: "Rising to "}]},
+    {id: "energy-s11", lens: "energy", more: [{id: "heat-s9", lens: "heat", pre: ""}, {id: "carbon-s9", lens: "carbon", pre: ""}, {id: "carbon-s7", lens: "carbon", pre: "Rising to "}]},
     {id: "codes-s5", lens: "codes", more: [{id: "codes-s2", lens: "codes", pre: ""}]}
   ]
 };
@@ -1233,13 +1233,13 @@ function heroCooling() {
 function heroActs() {
   const g = (l, i) => getStat(l, i);
   const s5 = g("carbon", "carbon-s5"), s4 = g("carbon", "carbon-s4"), s3 = g("carbon", "carbon-s3"), s2 = g("carbon", "carbon-s2"),
-    s7 = g("carbon", "carbon-s7"), s9 = g("carbon", "carbon-s9"), e11 = g("energy", "energy-s11"), h1 = g("heat", "heat-s1");
+    s7 = g("carbon", "carbon-s7"), s9 = g("carbon", "carbon-s9"), h9 = g("heat", "heat-s9"), e11 = g("energy", "energy-s11"), h1 = g("heat", "heat-s1");
   const B = x => "<b>" + esc(x) + "</b>";
   const acts = [];
   const pct = s5 ? num(s5.value) : NaN;
   // Default and dashed outlines: what is not built yet
   if (isFinite(pct)) acts.push({key: "built", stats: [s5],
-    cap: B(dval(s5) + "%") + " of the buildings India will have in " + esc(yearIn(s5.label) || "the future") + " do not exist yet."});
+    cap: B(dval(s5) + "%") + " of the floor space India will have in " + esc(yearIn(s5.label) || "the future") + " is not built yet, counting old buildings that will be torn down."});
   // A built building: its materials
   const mat = heroMaterials();
   if (mat || s4) {
@@ -1250,16 +1250,16 @@ function heroActs() {
   }
   // Windows and AC units: energy
   if (e11 || s7) {
-    const ac = s9 ? num(s9.value) : NaN, cool = s7 ? heroCooling() : null, u = s7 ? unitTxt(s7) : "";
-    acts.push({key: "energy", stats: [e11, s9, s7].filter(Boolean), src: cool ? cool.src : [], ac: isFinite(ac) ? ac : null, s7, cool, s9,
-      cap: (e11 ? "Buildings use " + B(dval(e11) + "%") + " of India's energy. " : "") + (isFinite(ac) ? B(fmtNum(ac) + "%") + " of homes own an air conditioner. " : "") +
+    const acHi = s9 ? num(s9.value) : NaN, acLo = h9 ? num(h9.value) : NaN, ac = isFinite(acLo) ? acLo : acHi, cool = s7 ? heroCooling() : null, u = s7 ? unitTxt(s7) : "";
+    acts.push({key: "energy", stats: [e11, h9, s9, s7].filter(Boolean), src: cool ? cool.src : [], ac: isFinite(ac) ? ac : null, s7, cool, s9,
+      cap: (e11 ? "Buildings use " + B(dval(e11) + "%") + " of India's energy, counting cooking fuel. " : "") + (isFinite(ac) ? B((isFinite(acLo) && isFinite(acHi) && acLo !== acHi ? fmtNum(acLo) + " to " + fmtNum(acHi) : fmtNum(ac)) + "%") + " of homes own an air conditioner (no national count since 2020). " : "") +
         (s7 ? "Cooling electricity could rise " + (cool ? "from " + B(fmtNum(cool.y) + " " + u) + " in " + esc(cool.year) + " " : "") + "to " + B(dval(s7) + " " + u) + (yearIn(s7.label) ? " by " + esc(yearIn(s7.label)) : "") + " under current policy." : "")});
   }
   // The sky: climate
   if (s2 || h1 || (s3 && s4)) {
     const y = h1 ? yearIn(h1.label) : "", since = h1 ? yearIn(h1.label, 1) : "";
     acts.push({key: "climate", stats: [s2, h1, s3, s4].filter(Boolean), src: [], s3, s4, h1,
-      cap: (s2 ? "Buildings cause " + B(dval(s2) + "%") + " of India's emissions. " : "") + (h1 && y ? esc(y) + " was the warmest year" + (since ? " since " + esc(since) : "") + ": " + B(dval(h1) + " deg C") + ". " : "") +
+      cap: (s2 ? "Buildings cause " + B(dval(s2) + "%") + " of India's emissions. " : "") + (h1 && y ? esc(y) + " was India's warmest year" + (since ? " since records began in " + esc(since) : "") + ": " + B(dval(h1) + " deg C") + " above the 1991 to 2020 average. " : "") +
         (s3 && s4 ? "Operational " + B(dval(s3)) + " and embodied " + B(dval(s4) + " " + unitTxt(s4)) + " rise from the skyline." : "")});
   }
   acts.forEach(a => { a.srcIds = uniq(a.stats.flatMap(s => s.source_ids || []).concat(a.src || [])); a.unv = a.stats.some(s => s.verify === "snippet"); });
@@ -1364,7 +1364,7 @@ function heroLegend(a, A, sk) {
   if (a.key === "built") return sw(' class="s"', "Built") + sw(' class="d"', "Not built yet") + '<span class="nt">' + sk.nBuilt + " of " + sk.N + " buildings are solid, to match the " + esc(dval(a.stats[0])) + "% not built yet.</span>";
   if (a.key === "materials") return (a.mat ? a.mat.rows.map(r => sw(' class="st" style="background:' + r.col + ';height:12px;border-radius:2px"', esc(r.name) + " <b>" + esc(fmtNum(r.v)) + "</b>")).join("") + '<span class="nt">' + esc(a.mat.unit) + (a.mat.year ? ", " + esc(a.mat.year) : "") + ". Band height = share.</span>" : "");
   if (a.key === "energy") return sw(' class="wl"', "Lit window = one home") + (a.ac != null ? sw(' class="ac"', "AC: <b>" + esc(fmtNum(a.ac)) + "</b> in 100 homes (" + sk.nAc + " of " + sk.nWin + " windows)") : "") + sw(' class="pl"', "Power line");
-  if (a.key === "climate") return (a.s3 && a.s4 ? sw(' class="st" style="background:var(--c1)"', "Operational <b>" + esc(dval(a.s3)) + "</b>") + sw(' class="st" style="background:var(--c2)"', "Embodied <b>" + esc(dval(a.s4)) + "</b>") + '<span class="nt">' + esc(unitTxt(a.s4)) + ", " + esc(a.s4.as_of || "") + ". Strand width = size.</span>" : "") + (a.h1 ? sw(' class="hz"', "Heat haze: " + esc(yearIn(a.h1.label)) + " at <b>" + esc(dval(a.h1)) + "</b> deg C") : "");
+  if (a.key === "climate") return (a.s3 && a.s4 ? sw(' class="st" style="background:var(--c1)"', "Operational <b>" + esc(dval(a.s3)) + "</b>") + sw(' class="st" style="background:var(--c2)"', "Embodied <b>" + esc(dval(a.s4)) + "</b>") + '<span class="nt">' + esc(unitTxt(a.s4)) + ", " + esc(a.s4.as_of || "") + ". Strand width = size.</span>" : "") + (a.h1 ? sw(' class="hz"', "Heat haze: " + esc(yearIn(a.h1.label)) + " at <b>" + esc(dval(a.h1)) + "</b> deg C above average") : "");
   return "";
 }
 const heroNarrow = () => !!(window.matchMedia && window.matchMedia("(max-width:640px)").matches);

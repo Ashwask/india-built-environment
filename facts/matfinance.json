@@ -71,7 +71,7 @@
   },
   {
    "id": "matfinance-s6",
-   "label": "Buyers who got a real rate cut",
+   "label": "SUNREF green loan borrowers with a verified interest rate cut",
    "value": "2.4",
    "unit": "%",
    "as_of": "2025-04",
@@ -385,7 +385,7 @@
    "source_ids": [
     "matfinance-src44"
    ],
-   "note": "RMI and CAI model, April 2024. Lower values: cement 5% and steel 2% to 3%."
+   "note": "RMI and CAI model, April 2024. Ranges: cement under 4% (25% cut) and 5 to 21% (45% cut); steel 2 to 8% (25% cut) and 3 to 15% (45% cut). Upper values plotted."
   }
  ],
  "tables": [
@@ -450,11 +450,11 @@
      "https://www.adityabirlacapital.com/abc-of-money/chapter-68-gst-rate-hsn-code-for-bricks-and-red-bricks"
     ],
     [
-     "Fly ash use within 300 km of power plants",
+     "Fly ash products in public buildings within 300 km of power plants",
      "MoEFCC notifications (2016, 2021)",
-     "Mandatory fly ash in road works and fly ash products in NH works",
+     "Mandatory fly ash products in public building works within 300 km of power plants",
      "Weak. Manufacturers asked NGT in 2025 to enforce it in tenders",
-     "https://morth.nic.in/sites/default/files/circulars_document/Use%20fly%20ash%20bricks%20blocks%20tilles%20in%20NH%20works%20reg-M.pdf; https://www.greentribunal.gov.in/sites/default/files/news_updates/RESPONSE%20AFFIDAVIT%20BY%20R-22%20ADDL.%20SECRETARY,%20GOVT.%20OF%20UK%20IN%20OA%20NO.%20269%20of%202025%20Association%20of%20Fly%20Ash%20Products%20Manufacturers%20(AFAPM)%20Vs%20MoEF.pdf"
+     "https://www.greentribunal.gov.in/sites/default/files/news_updates/RESPONSE%20AFFIDAVIT%20BY%20R-22%20ADDL.%20SECRETARY,%20GOVT.%20OF%20UK%20IN%20OA%20NO.%20269%20of%202025%20Association%20of%20Fly%20Ash%20Products%20Manufacturers%20(AFAPM)%20Vs%20MoEF.pdf"
     ],
     [
      "Recycled C&D content mandate",
