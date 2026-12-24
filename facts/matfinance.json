@@ -6,7 +6,7 @@
   "The 2025 GST cut helped cement most, from 28% to 18%. Some alternatives fell to 5%. The fly ash brick rate is disputed.",
   "Two foreign green loan lines reached home buyers too late. The low rate did not change what builders built.",
   "Money for new materials is small. The largest 2026 startup round found was Rs 12.5 crore.",
-  "Green offices earn 7% to 24% more rent. No cost study shows earth or panel homes are cheaper than RCC."
+  "Green-certified offices rent for 7% to 24% more, by study. No cost study shows earth or panel homes are cheaper than RCC."
  ],
  "headline_stats": [
   {
@@ -127,7 +127,7 @@
     "matfinance-src38"
    ],
    "verify": "snippet",
-   "note": "Other studies give 7% to 24%."
+   "note": "Vestian. Other studies give 7% to 24% (24% is the Mumbai region)."
   },
   {
    "id": "matfinance-s11",
@@ -151,7 +151,7 @@
     "matfinance-src11"
    ],
    "verify": "fetched",
-   "note": "Fly ash bricks 20 MT. AAC blocks 4.5 MT."
+   "note": "NITI Aayog, 2020-21. NITI uses 800 million tonnes for 2025 (Climate tab). Fly ash bricks 20 MT. AAC blocks 4.5 MT."
   }
  ],
  "charts": [
@@ -203,40 +203,6 @@
    "note": "Official PIB list. AAC blocks with over 50% fly ash are 12% since December 2024. Fly ash brick rate is disputed."
   },
   {
-   "id": "matfinance-c2",
-   "title": "Walling materials made per year, 2020-21",
-   "type": "hbar",
-   "unit": "million tonnes",
-   "x_label": "Material",
-   "series": [
-    {
-     "name": "Production",
-     "points": [
-      {
-       "x": "Red bricks",
-       "y": 750
-      },
-      {
-       "x": "Fly ash bricks",
-       "y": 20
-      },
-      {
-       "x": "AAC blocks",
-       "y": 4.5
-      },
-      {
-       "x": "Hollow clay bricks",
-       "y": 0.2
-      }
-     ]
-    }
-   ],
-   "source_ids": [
-    "matfinance-src11"
-   ],
-   "note": "NITI Aayog Figure 3.4. Alternatives are small next to red bricks."
-  },
-  {
    "id": "matfinance-c3",
    "title": "Building cost per sq ft by method (sourced ranges)",
    "type": "bar",
@@ -261,10 +227,6 @@
       {
        "x": "GFRG, BMTPC Nellore demo",
        "y": 1693
-      },
-      {
-       "x": "Rammed earth or CSEB (blog)",
-       "y": 200
       }
      ]
     },
@@ -286,10 +248,6 @@
       {
        "x": "GFRG, BMTPC Nellore demo",
        "y": 1693
-      },
-      {
-       "x": "Rammed earth or CSEB (blog)",
-       "y": 400
       }
      ]
     }
@@ -298,10 +256,9 @@
     "matfinance-src45",
     "matfinance-src46",
     "matfinance-src47",
-    "matfinance-src48",
-    "matfinance-src51"
+    "matfinance-src48"
    ],
-   "note": "Sources use different scopes. The earth figure comes from an unsourced blog. Do not compare directly."
+   "note": "Sources use different scopes. Do not compare directly. NF: a sourced cost per sq ft for earth homes."
   },
   {
    "id": "matfinance-c4",
@@ -335,11 +292,11 @@
        "y": 14
       },
       {
-       "x": "ANAROCK, H1 2025",
+       "x": "ANAROCK, H1 2025 (up to; Mumbai region 24%)",
        "y": 24
       },
       {
-       "x": "Colliers, 2025",
+       "x": "Colliers, 2025 (Mumbai; up to 25% overall)",
        "y": 24
       }
      ]
@@ -349,9 +306,10 @@
     "matfinance-src37",
     "matfinance-src38",
     "matfinance-src39",
-    "matfinance-src40"
+    "matfinance-src40",
+    "matfinance-src72"
    ],
-   "note": "ANAROCK and Colliers give only an upper value. Offices only. No home price study found."
+   "note": "ANAROCK and Colliers give only an upper value, and their 24% is the Mumbai region. Offices only. No home price study found."
   },
   {
    "id": "matfinance-c5",
@@ -986,17 +944,6 @@
    ]
   },
   {
-   "topic": "PMAY-U 2.0 technology grant rate",
-   "values": [
-    "Rs 1,000 per sq m, up to 30 sq m (AHP)",
-    "Rs 3,000 centre plus Rs 2,000 state per sq m (rental housing)"
-   ],
-   "source_ids": [
-    "matfinance-src5",
-    "matfinance-src6"
-   ]
-  },
-  {
    "topic": "SBI green home loan rate cut",
    "values": [
     "5 basis points",
@@ -1539,14 +1486,6 @@
    "verify": "snippet"
   },
   {
-   "id": "matfinance-src51",
-   "title": "Low-cost sustainable homes in India",
-   "publisher": "AECORD blog",
-   "date": "NF",
-   "url": "https://aecord.com/blog/low-cost-sustainable-homes-in-india-materials-and-design-strategies",
-   "verify": "snippet"
-  },
-  {
    "id": "matfinance-src52",
    "title": "Kerala govt nods LIFE towers at Kattakada",
    "publisher": "Construction World",
@@ -1704,6 +1643,14 @@
    "publisher": "YourStory",
    "date": "2025-02",
    "url": "https://yourstory.com/2025/02/india-first-3d-printed-villa",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src72",
+   "title": "Green-certified office spaces surge 65% since 2019: report (ANAROCK)",
+   "publisher": "Business Standard",
+   "date": "2025-08-04",
+   "url": "https://www.business-standard.com/industry/news/green-certified-office-spaces-surge-65-percent-2019-report-125080401089_1.html",
    "verify": "snippet"
   }
  ]

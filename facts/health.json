@@ -148,18 +148,6 @@
    "note": "Media compilation; no official national count found."
   },
   {
-   "id": "health-s11",
-   "label": "Institutions never fire-audited",
-   "value": "more than 80",
-   "unit": "% of institutions studied",
-   "as_of": "2023",
-   "source_ids": [
-    "health-src26"
-   ],
-   "verify": "snippet",
-   "note": ""
-  },
-  {
    "id": "health-s12",
    "label": "Households with a separate kitchen",
    "value": "about 59",
@@ -291,7 +279,7 @@
    "source_ids": [
     "health-src12"
    ],
-   "note": ""
+   "note": "Toxics Link and IPEN tested 51 cans bought in India in 2023. Shares are of cans or brands tested, not of the market."
   },
   {
    "id": "health-c4",
@@ -355,7 +343,7 @@
    "source_ids": [
     "health-src2"
    ],
-   "note": ""
+   "note": "NFHS-5 phase 1 states only (2019-20), as reported by Deccan Herald. Phase 2 states are not shown."
   },
   {
    "id": "health-c6",
@@ -381,7 +369,7 @@
    "source_ids": [
     "health-src8"
    ],
-   "note": ""
+   "note": "Health Effects Institute model estimate for India. Two years only."
   }
  ],
  "tables": [
@@ -446,17 +434,12 @@
     [
      "Major hospital fires, last decade",
      "104 deaths in 10 fires; zero convictions"
-    ],
-    [
-     "Institutions never fire-audited (study)",
-     "more than 80%"
     ]
    ],
    "source_ids": [
     "health-src23",
     "health-src25",
-    "health-src24",
-    "health-src26"
+    "health-src24"
    ]
   },
   {
@@ -561,7 +544,8 @@
   "NF: official national count of hospital fires 2020 to 2024 and audit results.",
   "NF: final Gazette notification of mandatory building accessibility rules.",
   "NF: elderly and age-friendly housing data.",
-  "NF: Indian Green Building Council (IGBC) Health and Well-being certified count; dated WELL totals."
+  "NF: Indian Green Building Council (IGBC) Health and Well-being certified count; dated WELL totals.",
+  "NF: a checked count of hospitals that were never fire-audited. One study claim (more than 80%) was dropped: its sample and place could not be confirmed."
  ],
  "actors_mentioned": [
   "MoHFW",
@@ -781,14 +765,6 @@
    "publisher": "NPR",
    "date": "2024-11-16",
    "url": "https://www.npr.org/2024/11/16/nx-s1-5193814/india-hospital-fire-kills-10-newborn-babies",
-   "verify": "snippet"
-  },
-  {
-   "id": "health-src26",
-   "title": "Fire safety audit study of health institutions",
-   "publisher": "Journal of Failure Analysis and Prevention (Springer)",
-   "date": "2023",
-   "url": "https://link.springer.com/article/10.1007/s11668-023-01668-x",
    "verify": "snippet"
   },
   {

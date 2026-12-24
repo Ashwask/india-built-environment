@@ -26,7 +26,7 @@
    "label": "Cement use per person",
    "value": "290",
    "unit": "kg/capita",
-   "as_of": "FY25",
+   "as_of": "FY25 (Economic Survey 2025-26)",
    "source_ids": [
     "materials-src1"
    ],
@@ -1300,10 +1300,10 @@
   },
   {
    "id": "materials-src23",
-   "title": "Brick sector energy mapping",
+   "title": "Brick sector energy mapping (archived copy)",
    "publisher": "BEE",
    "date": "2022",
-   "url": "https://beeindia.gov.in/sites/default/files/Brick_sector_Energy_Mapping.pdf",
+   "url": "https://web.archive.org/web/20250526222746/http://beeindia.gov.in/sites/default/files/Brick_sector_Energy_Mapping.pdf",
    "verify": "snippet"
   },
   {

@@ -2,24 +2,23 @@
  "lens": "commenergy",
  "title": "Energy and carbon in commercial buildings",
  "takeaways": [
-  "27 states/UTs have notified the 2017 commercial energy code (BEE, Nov 2025). No state has adopted the 2024 code.",
-  "BEE benchmarks put air-conditioned offices at about 175 to 180 kWh per m2 a year.",
-  "A green label does not prove low energy use. Half of 50 rated buildings underperformed.",
-  "24 states have notified the 2017 commercial energy code. No state has adopted the 2024 code.",
+  "27 states/UTs have notified the 2017 commercial energy code (BEE, Nov 2025). No state is confirmed to have notified the 2024 code (SEEI 2025, NITI Feb 2026).",
+  "BEE benchmarks put air-conditioned offices at about 173 to 182 kWh per m2 a year.",
+  "A green label does not prove low energy use. A 2014 CSE study of 50 LEED-rated buildings found that half underperformed.",
   "Large office owners now buy 43% to 69% of their power from renewable sources."
  ],
  "headline_stats": [
   {
    "id": "commenergy-s1",
    "label": "Commercial electricity use, 2023-24",
-   "value": 128.6,
+   "value": 125,
    "unit": "TWh",
    "as_of": "FY2023-24",
    "source_ids": [
-    "commenergy-src1"
+    "commenergy-src2"
    ],
-   "verify": "snippet",
-   "note": "About 8% of 1,540.6 TWh. Secondary table citing CEA."
+   "verify": "fetched",
+   "note": "Provisional. About 8.1% of 1,543 TWh in total. MoSPI table 6.8, from CEA data."
   },
   {
    "id": "commenergy-s2",
@@ -30,8 +29,8 @@
    "source_ids": [
     "commenergy-src2"
    ],
-   "verify": "snippet",
-   "note": "MoSPI. Domestic 24%, industry 42%."
+   "verify": "fetched",
+   "note": "MoSPI table 6.8 (provisional, CEA data). Domestic 24%, industry 42%."
   },
   {
    "id": "commenergy-s3",
@@ -268,27 +267,27 @@
      "points": [
       {
        "x": "Industrial",
-       "y": 640.6
+       "y": 645
       },
       {
        "x": "Domestic",
-       "y": 369.1
+       "y": 375
       },
       {
        "x": "Agriculture",
-       "y": 275.5
+       "y": 255
       },
       {
        "x": "Commercial",
-       "y": 128.6
+       "y": 125
       }
      ]
     }
    ],
    "source_ids": [
-    "commenergy-src1"
+    "commenergy-src2"
    ],
-   "note": "Secondary table citing CEA. Other categories not shown."
+   "note": "Provisional MoSPI figures from CEA data. Traction 33 TWh and others 110 TWh are not shown. Total 1,543 TWh."
   },
   {
    "id": "commenergy-c4",
@@ -321,46 +320,6 @@
     "commenergy-src16"
    ],
    "note": "Company summaries via secondary sources."
-  },
-  {
-   "id": "commenergy-c5",
-   "title": "Scope 1 and Scope 2 emissions, FY26",
-   "type": "bar",
-   "unit": "tCO2e",
-   "x_label": "Company",
-   "series": [
-    {
-     "name": "Scope 1",
-     "points": [
-      {
-       "x": "Embassy REIT",
-       "y": 18220
-      },
-      {
-       "x": "DLF",
-       "y": 27728.57
-      }
-     ]
-    },
-    {
-     "name": "Scope 2",
-     "points": [
-      {
-       "x": "Embassy REIT",
-       "y": 100872
-      },
-      {
-       "x": "DLF",
-       "y": 163181.34
-      }
-     ]
-    }
-   ],
-   "source_ids": [
-    "commenergy-src14",
-    "commenergy-src17"
-   ],
-   "note": "Embassy Scope 2 is market based. DLF is a developer with rentals."
   }
  ],
  "tables": [
@@ -432,17 +391,17 @@
     ],
     [
      "ECSBC 2024 (Energy Conservation and Sustainable Building Code)",
-     "Not yet adopted by states; adds voluntary embodied carbon disclosure",
+     "No state is confirmed to have notified it; adds voluntary embodied carbon disclosure",
      "Feb 2026"
     ],
     [
      "BEE star label, commercial",
      "Over 250 labels including renewals; buildings of 100 kW or more",
-     "Undated page"
+     "Undated page (link dead on 24 Dec 2026)"
     ],
     [
      "BEE office star bands",
-     "1 star in composite zone, 75% AC: 117.5 to 131.25 kWh/m2",
+     "1 star in composite zone, 75% AC: 117.5 to 131.25 kWh/m2 (archived BEE schedule)",
      "Jul 2023"
     ]
    ],
@@ -496,7 +455,8 @@
   "NF: green certificates for commercial buildings only (IGBC, GRIHA, LEED, EDGE split by type).",
   "NF: cooling share of office electricity in India from a sourced study.",
   "NF: embodied carbon of glass and steel towers specifically.",
-  "NF: count of buildings that comply with ECBC in any state."
+  "NF: count of buildings that comply with ECBC in any state.",
+  "NF: measured energy use of green-rated buildings after 2020."
  ],
  "actors_mentioned": [
   "Bureau of Energy Efficiency (BEE)",
@@ -521,20 +481,12 @@
  ],
  "sources": [
   {
-   "id": "commenergy-src1",
-   "title": "Electricity sector in India (consumption by category, citing CEA)",
-   "publisher": "Wikipedia",
-   "date": "2026",
-   "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India",
-   "verify": "snippet"
-  },
-  {
    "id": "commenergy-src2",
    "title": "Energy Statistics India 2025, Chapter 6",
    "publisher": "MoSPI",
    "date": "2025-03-27",
    "url": "https://mospi.gov.in/sites/default/files/publication_reports/Energy_Statistics_2025/Chapter6_27032025.pdf",
-   "verify": "snippet"
+   "verify": "fetched"
   },
   {
    "id": "commenergy-src3",
@@ -554,11 +506,11 @@
   },
   {
    "id": "commenergy-src5",
-   "title": "Schedule for star rating of office buildings",
+   "title": "Schedule for star rating of office buildings (archived copy; BEE link dead)",
    "publisher": "Bureau of Energy Efficiency",
    "date": "2023-07",
-   "url": "https://beeindia.gov.in/sites/default/files/Schedule%20for%20Office%20Building%20July%202023%20(1).pdf",
-   "verify": "snippet"
+   "url": "https://web.archive.org/web/20241003210352/https://beeindia.gov.in/sites/default/files/Schedule%20for%20Office%20Building%20July%202023%20(1).pdf",
+   "verify": "fetched"
   },
   {
    "id": "commenergy-src6",

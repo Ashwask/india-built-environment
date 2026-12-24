@@ -45,7 +45,7 @@ TABS = [
 ]
 SPECIAL = {"@start": "start", "@states": "states", "@actors": "actors", "@sources": "sources"}
 # Old hash routes that now point somewhere else.
-REDIRECTS = {"overview": "start", "states": "map", "actors": "who"}
+REDIRECTS = {"overview": "start", "states": "map", "actors": "who", "people": "building", "gov": "rules", "world": "start"}
 
 # One line per tab for the "What each tab answers" list on Start here.
 TAB_BLURBS = {
@@ -119,9 +119,9 @@ ANSWERS = {
     "materials": "India made about 450 million tonnes of cement in FY25. Housing and construction use about 43% of India's steel.",
     "carbon": "Buildings cause about 30% of India's greenhouse gas emissions, including cooking. Running buildings and making materials each cause about half.",
     "matfinance": "States reward green ratings, not low-carbon materials. Foreign green home loan lines reached buyers after homes were built. In one line, only 2.4% of borrowers had a verified rate cut.",
-    "commoffice": "Top 7 cities have about 952 million sq ft of Grade A offices. Leasing hit a record in 2026.",
-    "commother": "Data centres run about 1.6 to 1.8 GW of IT load. About 8 GW more is planned.",
-    "commenergy": "Commercial buildings use about 8% of grid power. Green labels do not prove low energy use.",
+    "commoffice": "Top 7 cities have about 952 million sq ft of Grade A offices (JLL). Leasing from January to September 2026 was the highest for any nine months.",
+    "commother": "Data centres have about 1.6 to 1.8 GW of operating capacity. Estimates of new capacity range from about 3.9 GW (to 2030) to 8.3 GW (all announced projects).",
+    "commenergy": "Commercial buildings use about 8% of grid power. A green label does not prove low energy use: a 2014 study of 50 rated buildings found half underperformed.",
     "contech": "Factory-made (precast) building is only about 1 to 2% of construction. This is a plant supplier's own estimate.",
     "workers": "Construction employs about 12% of India's workers, about 70 to 71 million people. Welfare boards spent only Rs 68,166 crore of Rs 1,18,060 crore collected.",
     "safety": "Structure collapses killed 1,525 people in 2024. Homes caused 988 of these deaths.",
@@ -149,7 +149,7 @@ KEY_CHARTS = {
     "institutions": ["institutions-c3", "institutions-c1"], "stategov": ["stategov-c1", "stategov-c2"], "schemes": ["schemes-c1", "schemes-c7"],
     "codes": ["codes-c1", "codes-c3"], "land": ["land-c1", "land-c3"],
     "materials": ["materials-c1", "materials-c2"], "carbon": ["carbon-c7", "carbon-c1"],
-    "matfinance": ["matfinance-c3", "matfinance-c1"], "commoffice": ["commoffice-c3", "commoffice-c1"], "commother": ["commother-c4", "commother-c1"], "commenergy": ["commenergy-c1", "commenergy-c4"], "contech": ["contech-c1", "contech-c3"], "workers": ["workers-c1", "workers-c4"],
+    "matfinance": ["matfinance-c1", "matfinance-c3"], "commoffice": ["commoffice-c3", "commoffice-c1"], "commother": ["commother-c4", "commother-c1"], "commenergy": ["commenergy-c1", "commenergy-c4"], "contech": ["contech-c1", "contech-c3"], "workers": ["workers-c1", "workers-c4"],
     "safety": ["safety-c1", "safety-c2"], "skills": ["skills-c5", "skills-c2"],
     "education": ["education-c3", "education-c1"], "climate": ["climate-c1", "climate-c3"],
     "energy": ["energy-c1", "energy-c2"], "heat": ["heat-c1", "heat-c4"],
@@ -173,7 +173,7 @@ START = [
      "Many pucca homes lack a kitchen, toilet, bathroom or drain.",
      ["housing-s7"], "housing"),
     ("New homes in big cities target richer buyers.",
-     "The share of new homes that low and middle income buyers can afford has fallen.",
+     "Anarock says homes under Rs 40 lakh were about 40% of new launches in 2019. In 2025 and 2026 they were 12% to 16%.",
      ["market-s6"], "market"),
     ("Buildings are a large source of emissions.",
      "Running buildings and making cement, steel and bricks each add about half.",
@@ -184,8 +184,8 @@ START = [
     ("Money for construction workers is not reaching them.",
      "Welfare boards hold a large unspent balance from the construction worker cess.",
      ["workers-s5"], "workers"),
-    ("Company CSR barely reaches slum housing.",
-     "Company CSR spending on slum areas is tiny next to total CSR.",
+    ("Company CSR barely reaches slum areas.",
+     "Company CSR spending on slum areas is tiny next to total CSR of Rs 34,909 crore in FY24.",
      ["money-s13"], "money"),
 ]
 
@@ -193,7 +193,7 @@ START = [
 # They change only how a stat is shown; the facts value and source stay as is.
 DISPLAY = {
     "codes-s2": {"display_value": "Reported voluntary", "display_unit": "",
-                 "display_label": "National Building Construction Standards (NBCS) 2026. Secondary report; BIS text not seen. West Bengal ordered their use."},
+                 "display_label": "National Building Construction Standards (NBCS) 2026. Secondary report; BIS text not seen. West Bengal ordered their use. TERI calls the data centre annex a mandate."},
     "codes-s4": {"display_value": "24 to 27", "display_unit": "states/UTs",
                  "display_label": "States/UTs that notified the older 2017 energy code (ECBC 2017). BEE's newest count is 27."},
 }
@@ -265,6 +265,48 @@ GLOSSARY = [
     ("DISCOM", "Electricity distribution company. It runs meters, connections and rooftop solar approvals."),
     ("SBM-U, AMRUT and JJM", "Urban sanitation mission, urban water and sewerage mission, and the rural tap water mission (Jal Jeevan Mission)."),
     ("BEE", "Bureau of Energy Efficiency, the national agency for energy codes and labels."),
+    ("REIT", "Real estate investment trust. It owns rented buildings, such as offices and malls, and is listed on the stock market."),
+    ("msf", "Million square feet, a unit of floor area."),
+    ("GRIHA, LEED and EDGE", "Green building ratings. GRIHA is India's national rating. LEED (from the US) and EDGE (from IFC, part of the World Bank group) are international ratings."),
+    ("LC3", "Limestone calcined clay cement. It uses less clinker than ordinary cement, so it emits less CO2."),
+    ("RCC", "Reinforced cement concrete, concrete with steel bars inside. Most new Indian buildings use an RCC frame."),
+    ("kWh and kWh/m2", "Kilowatt-hour, a unit of electricity. kWh per m2 a year measures how much energy a building uses for each square metre of floor."),
+    ("BRSR", "Business Responsibility and Sustainability Report. Large listed companies must publish it each year."),
+    ("PE", "Private equity, money from investment funds that buy stakes in companies or property."),
+    ("bps", "Basis points. One basis point is one hundredth of a percentage point (0.01%)."),
+    ("O+M", "Operations and maintenance. A LEED O+M rating covers how an existing building is run."),
+    ("GCC", "Global capability centre, an office in India that a foreign company runs for its own work."),
+    ("Flex space", "Offices rented by the seat or for short terms, run by co-working operators."),
+    ("EMI", "Equated monthly instalment, the fixed monthly payment on a loan."),
+    ("PUE and WUE", "Power usage effectiveness and water usage effectiveness. They show how much power or water a data centre uses for each unit of computing power."),
+    ("SEEI", "State Energy Efficiency Index, BEE's yearly ranking of states."),
+    ("NOI", "Net operating income, the rent a building earns after running costs."),
+    ("ADR", "Average daily rate, the average price of a hotel room per night."),
+    ("BOCW", "Building and Other Construction Workers. Under the 1996 BOCW laws, each state has a welfare board funded by a cess on construction."),
+    ("DBT", "Direct benefit transfer. The government pays money straight into a person's bank account."),
+    ("PFMS and AwaasSoft", "PFMS is the Public Financial Management System that tracks central payments. AwaasSoft is the online system for the PMAY rural housing scheme."),
+    ("CFA", "Central financial assistance, the subsidy the national government pays under a scheme."),
+    ("NPIA", "National Programme Implementation Agency. REC Ltd is the NPIA for PM Surya Ghar."),
+    ("SLSMC", "State Level Sanctioning and Monitoring Committee. It approves PMAY urban projects in a state."),
+    ("SHPSC", "State High Powered Steering Committee, chaired by the Chief Secretary. It recommends AMRUT state water plans."),
+    ("NARC", "National Advisory and Review Committee. It approves state action plans under the urban sanitation mission (SBM-U)."),
+    ("TPQMA", "Third party quality monitoring agency. It checks the quality of PMAY urban houses."),
+    ("SDMA", "State Disaster Management Authority."),
+    ("PM-JANMAN", "A national mission for particularly vulnerable tribal groups (PVTGs). It includes houses under the PMAY rural scheme."),
+    ("Parastatal", "A government agency that works outside the city government, such as a development authority or a water board."),
+    ("Lintel stage", "The building stage when walls reach the top of doors and windows. PMAY pays an instalment at this stage."),
+    ("PMAY-U and PMAY-G", "The urban (PMAY-U) and rural (PMAY-G, Gramin) parts of the national housing scheme."),
+    ("GST", "Goods and Services Tax, the national tax on the sale of goods and services."),
+    ("NHB", "National Housing Bank. It refinances home lenders and publishes housing price data."),
+    ("GDP", "Gross domestic product, the value of everything an economy produces in a year."),
+    ("MCA and CDM", "MCA is the Ministry of Corporate Affairs. It runs the national CSR portal. Its Corporate Data Management (CDM) cell publishes the CSR data. In carbon markets, CDM also means the Clean Development Mechanism of the Kyoto Protocol."),
+    ("NBC and NBCS", "National Building Code of India (2016), replaced in 2026 by the National Building Construction Standards (NBCS 2026)."),
+    ("EAC-PM", "Economic Advisory Council to the Prime Minister."),
+    ("PMKVY", "Pradhan Mantri Kaushal Vikas Yojana, the national skills training scheme."),
+    ("MHA", "Ministry of Home Affairs. It also oversees disaster management."),
+    ("NGT", "National Green Tribunal, the court for environment cases."),
+    ("EWS", "Economically weaker section, a low-income group that housing schemes target."),
+    ("IS", "Indian Standard, a standard published by BIS (for example IS 1893 for earthquake design)."),
 ]
 
 REQUIRED_LENS_KEYS = ["lens", "title", "takeaways", "headline_stats", "charts",
@@ -296,6 +338,21 @@ def norm_url(u):
     return u.rstrip("/").lower()
 
 
+# Different URLs for the same document: alternate (normalised) -> canonical (normalised).
+SAME_DOC = {
+    "iea.org/reports/india-energy-outlook-2021":
+        "iea.blob.core.windows.net/assets/1de6d91e-e23f-4e02-b1fb-51fdd6283b22/india_energy_outlook_2021.pdf",
+    "aeee.in": "aeee.in/wp-content/uploads/2024/08/life-cycle-assessment-of-carbon-emissions.pdf",
+    "ceda.ashoka.edu.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities":
+        "ceda.ifre.org.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities",
+    "mohua.gov.in/upload/uploadfiles/files/housing_in_india_compendium_english_version2.pdf":
+        "pmay-urban.gov.in/material/component4/housing_in_india_compendium_english_version2.pdf",
+    "vikalpsangam.org/article/hunnarshala-builds-homes-and-entrepreneurs":
+        "knowledge.wharton.upenn.edu/article/in-a-quakes-wake-hunnarshala-builds-homes-and-entrepreneurs",
+    "wider.unu.edu/node/20553": "www3.wider.unu.edu/sites/default/files/wp2016-55.pdf",
+}
+
+
 # ---------------------------------------------------------------- sources
 class SourceBook:
     """Deduplicates sources by URL across lenses and datasets."""
@@ -306,6 +363,7 @@ class SourceBook:
 
     def add(self, group, title, publisher, date, url, verify):
         key = norm_url(url) or ("nourl:" + group + ":" + title)
+        key = SAME_DOC.get(key, key)
         if key in self.by_url:
             e = self.by_url[key]
             if group not in e["groups"]:
@@ -325,7 +383,9 @@ class SourceBook:
         for e in self.entries:
             v = e.pop("verify_all")
             # A source counts as checked if any lens opened it.
-            if any(x in ("fetched", "official", "notes") for x in v):
+            if "compiled" in v:
+                e["verify"] = "compiled"
+            elif any(x in ("fetched", "official", "notes") for x in v):
                 e["verify"] = "fetched"
             elif v:
                 e["verify"] = "snippet"
@@ -333,6 +393,85 @@ class SourceBook:
                 e["verify"] = "NF"
         return self.entries
 
+
+
+def sync_network_facts(lenses, inst):
+    """Recompute the institution map counts in the institutions lens from the merged network."""
+    lens = lenses.get("institutions")
+    if not lens:
+        return
+    nodes, edges = inst["nodes"], inst["edges"]
+    order = ["constitutional", "union", "state", "local", "market", "civil-society"]
+    lv = {}
+    for n in nodes:
+        lv[n.get("level")] = lv.get(n.get("level"), 0) + 1
+    levels = [x for x in order if x in lv] + sorted(x for x in lv if x not in order)
+    rel = {}
+    for e in edges:
+        rel[e.get("relationship")] = rel.get(e.get("relationship"), 0) + 1
+    top = sorted(rel.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+    for st in lens.get("headline_stats", []):
+        if st.get("id") == "institutions-s4":
+            st["value"] = str(lv.get("union", 0))
+            st["unit"] = "of %d nodes" % len(nodes)
+            st["note"] = "%d mapped relationships across constitutional, union, state, local, market and civil-society levels. Counted at build time." % len(edges)
+    for ch in lens.get("charts", []):
+        if ch.get("id") == "institutions-c1":
+            ch["series"][0]["points"] = [{"x": x, "y": lv[x]} for x in levels]
+        elif ch.get("id") == "institutions-c2":
+            ch["series"][0]["points"] = [{"x": k, "y": v} for k, v in top]
+            ch["note"] = "Top 8 of %d edges. Counted at build time." % len(edges)
+
+
+ACTOR_CSV_COLS = ["id", "name", "acronym", "type_group", "type", "sub_sectors", "roles", "hq_city",
+                  "hq_state", "states_of_operation", "founding_year", "what_they_do", "scale_metric",
+                  "rainmatter_partner", "website", "source_url", "source_url_2", "verification",
+                  "group", "status", "aliases"]
+
+
+def write_actors_csv(actors):
+    """Rewrite data/actors.csv from actors.json so the published CSV never goes stale."""
+    def cell(v):
+        if isinstance(v, list):
+            return "; ".join(str(x) for x in v)
+        return "" if v is None else str(v)
+    with open(os.path.join(DATA, "actors.csv"), "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(ACTOR_CSV_COLS)
+        for x in actors:
+            w.writerow([cell(x.get(k)) for k in ACTOR_CSV_COLS])
+
+
+URL_CELL = re.compile(r"^\s*https?://\S+(\s*;\s*https?://\S+)*\s*$")
+
+
+def link_source_cells(t, key, book):
+    """Turn bare URLs in a table's Source column into source chips (marker '@src:S1 S2')."""
+    cols = [str(c).strip().lower() for c in t.get("columns") or []]
+    idx = [i for i, c in enumerate(cols) if c in ("source", "sources")]
+    if not idx:
+        return
+    used = []
+    for r in t.get("rows") or []:
+        for i in idx:
+            if i >= len(r) or not isinstance(r[i], str) or not URL_CELL.match(r[i]):
+                continue
+            urls = [u.strip() for u in r[i].split(";") if u.strip()]
+            ids = []
+            for u in urls:
+                e = book.by_url.get(norm_url(u))
+                if not e:
+                    host = re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
+                    body = r[cols.index("body")] if "body" in cols and len(urls) == 1 else ""
+                    title = (str(body) + " (official site)") if body else "Page on " + host
+                    ids.append(book.add(key, title, host, "NF", u, "snippet"))
+                else:
+                    if key not in e["groups"]:
+                        e["groups"].append(key)
+                    ids.append(e["id"])
+            r[i] = "@src:" + " ".join(ids)
+            used.extend(x for x in ids if x not in used)
+    t["cell_src"] = used
 
 # ---------------------------------------------------------------- facts
 def validate_lens(d, path):
@@ -454,6 +593,7 @@ def build_facts(book):
         d["charts"] = charts
         for t in d["tables"]:
             remap(t, t.get("id"))
+            link_source_cells(t, key, book)
             ncol = len(t.get("columns") or [])
             for r in t.get("rows") or []:
                 if len(r) != ncol:
@@ -539,10 +679,14 @@ def build_datasets(book):
     ind = {}
     for c in numeric + categorical:
         m = meta["indicators"].get(c, {})
-        sid = book.add("datasets", m.get("source", c), "State indicators", m.get("year"),
-                       m.get("url"), "fetched" if "fetched" in (m.get("tag") or "") else "snippet")
+        vtag = "fetched" if "fetched" in (m.get("tag") or "") else "snippet"
+        urls = [u.strip() for u in (m.get("url") or "").split(" ; ")] or [""]
+        sids = []
+        for n, u in enumerate(urls):
+            title = m.get("source", c) + (" (part %d of %d)" % (n + 1, len(urls)) if len(urls) > 1 else "")
+            sids.append(book.add("datasets", title, "State indicators", m.get("year"), u, vtag))
         ind[c] = {"label": short_plain(plain(m.get("label", c))), "unit": m.get("unit", ""), "year": m.get("year") or "NF",
-                  "note": m.get("notes", ""), "src": [sid], "kind": "num" if c in numeric else "cat"}
+                  "note": m.get("notes", ""), "src": sids, "kind": "num" if c in numeric else "cat"}
     srows = []
     for r in rows:
         o = {"state": r["state"]}
@@ -583,10 +727,11 @@ def build_datasets(book):
     a = load(os.path.join(DATA, "actors.json"))
     am = a["meta"]
     ds_actor_sid = book.add("datasets", am.get("title", "Actor directory"), "Compiled register",
-                            am.get("as_of"), "", "notes")
+                            am.get("as_of"), "data/actors.json", "compiled")
     keep = ["id", "name", "acronym", "type_group", "type", "sub_sectors", "roles", "hq_city",
             "hq_state", "states_of_operation", "what_they_do", "scale_metric",
-            "rainmatter_partner", "website", "source_url", "verification"]
+            "rainmatter_partner", "website", "source_url", "verification", "status"]
+    write_actors_csv(a["actors"])
     ds["actors"] = {"rows": [{k: x.get(k) for k in keep} for x in a["actors"]],
                     "src": [ds_actor_sid], "method": am.get("method", ""),
                     "rule": am.get("states_of_operation_rule", "")}
@@ -604,27 +749,37 @@ def build_datasets(book):
                 continue
             ids.add(n["id"])
             inst["nodes"].append(n)
-        seen = {(e.get("source"), e.get("target"), e.get("relationship")) for e in inst["edges"]}
+        # One edge per (source, target) pair, whatever its label.
+        seen = {(e.get("source"), e.get("target")) for e in inst["edges"]}
         for e in add.get("edges") or []:
-            k = (e.get("source"), e.get("target"), e.get("relationship"))
+            k = (e.get("source"), e.get("target"))
             if e.get("source") not in ids or e.get("target") not in ids:
-                warn("institutions additions: edge %s to %s has an unknown node, skipped" % k[:2])
-            elif k not in seen:
+                warn("institutions additions: edge %s to %s has an unknown node, skipped" % k)
+            elif k in seen:
+                warn("institutions additions: edge %s to %s already mapped, skipped" % k)
+            else:
                 seen.add(k)
                 inst["edges"].append(e)
+        # State bodies with no sourced link stay in the departments table only.
+        linked = {e.get("source") for e in inst["edges"]} | {e.get("target") for e in inst["edges"]}
+        add_ids = {n.get("id") for n in add.get("nodes") or []}
+        before = len(inst["nodes"])
+        inst["nodes"] = [n for n in inst["nodes"] if n["id"] not in add_ids or n["id"] in linked]
+        if before != len(inst["nodes"]):
+            print("institutions additions: %d unlinked state bodies kept out of the network" % (before - len(inst["nodes"])))
     ds["institutions"] = {"nodes": inst["nodes"], "edges": inst["edges"],
                           "src": [book.add("datasets", inst["meta"]["title"], "Compiled register",
-                                           inst["meta"].get("as_of"), "", "notes")]}
+                                           inst["meta"].get("as_of"), "data/institutions.json", "compiled")]}
     df = load(os.path.join(DATA, "definitions.json"))
     ds["definitions"] = {"rows": df["definitions"],
                          "src": [book.add("datasets", df["meta"]["title"], "Compiled register",
-                                          df["meta"].get("as_of"), "", "notes")]}
+                                          df["meta"].get("as_of"), "data/definitions.json", "compiled")]}
 
     # codes register
     cs = load(os.path.join(DATA, "codes_standards.json"))
     ds["codes"] = {"rows": cs["items"], "not_found": cs.get("not_found", []),
                    "src": [book.add("datasets", cs["meta"]["title"], "Compiled register",
-                                    cs["meta"].get("compiled"), "", "notes")]}
+                                    cs["meta"].get("compiled"), "data/codes_standards.json", "compiled")]}
 
     # commitments register
     cr = load(os.path.join(DATA, "commitments.json"))
@@ -643,7 +798,7 @@ def build_datasets(book):
             r["status_group"] = "Other"
     ds["commitments"] = {"rows": cr["rows"],
                          "src": [book.add("datasets", cr["title"], "Compiled register",
-                                          cr.get("as_of"), "", "notes")]}
+                                          cr.get("as_of"), "data/commitments.json", "compiled")]}
 
     # schemes register (trimmed fields)
     sc = load(os.path.join(DATA, "schemes_built_env.json"))
@@ -702,22 +857,60 @@ def tag_women(lenses):
     return total, tabs
 
 
+def _actor_key(name):
+    """Lower case, no brackets, no company suffixes, single spaces."""
+    k = re.sub(r"\s*\(.*?\)\s*", " ", str(name)).lower().replace("&", " and ")
+    k = re.sub(r"[.,]", " ", k)
+    k = re.sub(r"\b(limited|ltd|private|pvt|the)\b", " ", k)
+    return re.sub(r"\s+", " ", k).strip()
+
+
 def match_actors(lenses, actors):
-    names = {}
+    names, clash = {}, set()
+
+    def put(key, name):
+        if not key:
+            return
+        if key in names and names[key] != name:
+            clash.add(key)
+        else:
+            names[key] = name
+
     for x in actors:
-        names[x["name"].lower()] = x["name"]
+        put(x["name"].lower(), x["name"])
+        put(_actor_key(x["name"]), x["name"])
         ac = (x.get("acronym") or "").strip()
         if ac and ac != "NF":
-            names.setdefault(ac.lower(), x["name"])
+            put(ac.lower(), x["name"])
+        for al in x.get("aliases") or []:
+            put(al.lower(), x["name"])
+            put(_actor_key(al), x["name"])
+    for k in clash:
+        warn("actor name or acronym '%s' fits more than one organisation, not linked" % k)
+        names.pop(k, None)
+    keys = sorted(names)
+
+    def find(m):
+        hit = names.get(str(m).lower().strip()) or names.get(_actor_key(m))
+        if hit:
+            return hit
+        # A mention that starts one organisation's name, and only one, links to it.
+        k = _actor_key(m)
+        if len(k) < 4:
+            return None
+        cands = {names[n] for n in keys if n.startswith(k + " ")}
+        return cands.pop() if len(cands) == 1 else None
+
+    linked = total = 0
     for d in lenses.values():
         out = []
         for m in d.get("actors_mentioned") or []:
-            hit = names.get(str(m).lower().strip())
-            if not hit:
-                base = re.sub(r"\s*\(.*?\)\s*", " ", str(m)).strip().lower()
-                hit = names.get(base)
+            hit = find(m)
+            total += 1
+            linked += bool(hit)
             out.append({"name": str(m), "actor": hit})
         d["actors_mentioned"] = out
+    print("actor mentions linked: %d of %d" % (linked, total))
 
 
 # ---------------------------------------------------------------- nav
@@ -751,7 +944,7 @@ def collect_ids(obj, acc):
     """Collect every source id referenced anywhere in the model."""
     if isinstance(obj, dict):
         for k, v in obj.items():
-            if k in ("source_ids", "src", "interest_disclosure_source_ids") and isinstance(v, list):
+            if k in ("source_ids", "src", "interest_disclosure_source_ids", "cell_src") and isinstance(v, list):
                 acc.update(v)
             else:
                 collect_ids(v, acc)
@@ -764,6 +957,7 @@ def main():
     book = SourceBook()
     lenses = build_facts(book)
     datasets = build_datasets(book)
+    sync_network_facts(lenses, datasets["institutions"])
     match_actors(lenses, datasets["actors"]["rows"])
     women_total, women_tabs = tag_women(lenses) if WOMEN_MARKER else (0, 0)
     sources = book.finish()
@@ -827,6 +1021,10 @@ def main():
     # chip check: every referenced id must exist in the Sources tab
     ids = set()
     collect_ids(model, ids)
+    unused = [s["id"] for s in sources if s["id"] not in ids]
+    if unused:
+        warn("%d sources cited nowhere on the page were left out of the Sources tab" % len(unused))
+        sources[:] = [s for s in sources if s["id"] in ids]
     known = {s["id"] for s in sources}
     missing = sorted(ids - known)
     assert not missing, "source chips without a Sources entry: %s" % missing

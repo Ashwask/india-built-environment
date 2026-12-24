@@ -704,7 +704,7 @@
    "source_ids": [
     "wash-src4"
    ],
-   "note": ""
+   "note": "Union budget only (PRS, Feb 2026). State spending is not included. RE is the revised estimate; BE is the budget estimate."
   },
   {
    "id": "wash-c6",
@@ -1189,7 +1189,7 @@
    "source_ids": [
     "wash-src15"
    ],
-   "note": "",
+   "note": "Deaths reported Jan 2021 to Jun 2026, as compiled by ThePrint. Top states only; total 332.",
    "auto": "viz1",
    "derived_from": [
     "wash-t2"

@@ -715,11 +715,13 @@
       "topic": "Are the 2026 national building standards (NBCS) voluntary?",
       "values": [
         "Voluntary and advisory (Drishti IAS citing TOI, 1 May 2026; BIS text not seen)",
-        "West Bengal ordered NBCS 2026 provisions to be referred to 'with immediate effect' (state order)"
+        "West Bengal ordered NBCS 2026 provisions to be referred to 'with immediate effect' (state order)",
+        "TERI and Grundfos (Dec 2026) call NBCS 2026 Annexure F 'the country's first building-code-level mandate' for data centre sustainability (BIS text not seen)"
       ],
       "source_ids": [
         "codes-src3",
-        "codes-src34"
+        "codes-src34",
+        "codes-src35"
       ]
     }
   ],
@@ -1030,6 +1032,14 @@
       "url": "https://udma.wb.gov.in/public/uploads/circular_pdf/1781511330_1221orderudma.pdf",
       "verify": "snippet",
       "id": "codes-src34"
+    },
+    {
+      "id": "codes-src35",
+      "title": "Managing the Water-Energy Nexus in India's Rapidly Digitalizing Economy",
+      "publisher": "TERI and Grundfos",
+      "date": "2026-12",
+      "url": "https://www.teriin.org/sites/default/files/2026-12/Grundfos_Whitepaper_Updated.pdf",
+      "verify": "fetched"
     }
   ]
 }

@@ -289,7 +289,7 @@
    "name": "State Level Nodal Agency (PMAY-U 2.0)",
    "level": "state",
    "type": "agency",
-   "mandate": "Designated by State to implement PMAY-U 2.0",
+   "mandate": "Designated by State to implement PMAY-U 2.0. Central and state shares pass through the State Nodal Agency (SNA-SPARSH) account",
    "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
    "tag": "fetched"
   },
@@ -614,7 +614,7 @@
    "source": "mohua",
    "target": "slna",
    "relationship": "funds",
-   "detail": "Central assistance BLC/AHP Rs 1.5-2.5 lakh/unit by state category",
+   "detail": "Central assistance BLC/AHP Rs 1.5 to 2.5 lakh/unit, released to the state's SNA account in 40:40:20 after CSMC approval",
    "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
    "tag": "fetched"
   },

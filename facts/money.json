@@ -53,10 +53,11 @@
    "as_of": "2026-02",
    "source_ids": [
     "money-src2",
-    "money-src3"
+    "money-src3",
+    "money-src37"
    ],
-   "verify": "snippet",
-   "note": "Up 70% on FY26 revised estimate Rs 32,327 crore."
+   "verify": "fetched",
+   "note": "Up 69% on the FY26 revised estimate of Rs 32,500 crore (PRS). FY25 actual spending was Rs 32,327 crore."
   },
   {
    "id": "money-s5",
@@ -728,7 +729,7 @@
  "flows": [
   {
    "from": "Union (MoHUA)",
-   "to": "PMAY-U (urban housing)",
+   "to": "PMAY-U (urban housing), via state accounts",
    "amount_cr": 5865,
    "year": "FY2024-25 actual",
    "source_ids": [
@@ -746,7 +747,7 @@
   },
   {
    "from": "Union (MoHUA)",
-   "to": "AMRUT (water, sewerage)",
+   "to": "AMRUT (water, sewerage), via states",
    "amount_cr": 5647,
    "year": "FY2024-25 actual",
    "source_ids": [
@@ -755,7 +756,7 @@
   },
   {
    "from": "Union (MoHUA)",
-   "to": "SBM-Urban",
+   "to": "SBM-Urban, via states",
    "amount_cr": 1893,
    "year": "FY2024-25 actual",
    "source_ids": [
@@ -764,26 +765,16 @@
   },
   {
    "from": "Union (MoRD)",
-   "to": "PMAY-G (rural housing)",
-   "amount_cr": 54917,
-   "year": "FY2026-27 BE",
+   "to": "PMAY-G (rural housing), via state accounts",
+   "amount_cr": 32327,
+   "year": "FY2024-25 actual",
    "source_ids": [
-    "money-src2",
-    "money-src3"
-   ]
-  },
-  {
-   "from": "Union (MoRD)",
-   "to": "States (PMAY-G first instalment, 12 states)",
-   "amount_cr": 10021,
-   "year": "FY2026-27 released",
-   "source_ids": [
-    "money-src7"
+    "money-src37"
    ]
   },
   {
    "from": "Union (MNRE)",
-   "to": "PM Surya Ghar (household rooftop solar)",
+   "to": "PM Surya Ghar, paid direct to households",
    "amount_cr": 14585,
    "year": "FY2025-26 utilised",
    "source_ids": [
@@ -1039,7 +1030,7 @@
    "publisher": "PRS Legislative Research",
    "date": "2026-02",
    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-rural-development",
-   "verify": "snippet"
+   "verify": "fetched"
   },
   {
    "id": "money-src3",
@@ -1047,7 +1038,7 @@
    "publisher": "PIB",
    "date": "2026",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227484",
-   "verify": "snippet"
+   "verify": "fetched"
   },
   {
    "id": "money-src4",
@@ -1312,6 +1303,14 @@
    "url": "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
    "verify": "fetched",
    "id": "money-src36"
+  },
+  {
+   "id": "money-src37",
+   "title": "Demand for Grants 2026-27 Analysis: Rural Development (PDF, Table 2)",
+   "publisher": "PRS Legislative Research",
+   "date": "2026-02",
+   "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Rural_Development.pdf",
+   "verify": "fetched"
   }
  ],
  "interest_disclosure": "Interest disclosure: Rainmatter (the dashboard author's organisation) co-invested in CarbonStrong's Rs 12.5 crore seed round (Aug 2026), a low-carbon cement binder startup.",

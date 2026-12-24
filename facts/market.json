@@ -71,15 +71,16 @@
   },
   {
    "id": "market-s6",
-   "label": "Affordable share of new launches, top 7 cities",
-   "value": 16,
+   "label": "Share of new launches under Rs 40 lakh, top 7 cities",
+   "value": 14,
    "unit": "%",
-   "as_of": "Q3 2025",
+   "as_of": "Q3 2026",
    "source_ids": [
+    "market-src52",
     "market-src51"
    ],
    "verify": "fetched",
-   "note": "Below Rs 40 lakh (Anarock). Q1 2025: 12% (snippet). Anarock's chairman said 40% in 2019 (secondary, via Upstox)."
+   "note": "Anarock data via a news report; primary PDF not seen. 16% in Q3 2025 (Anarock PDF) and 12% in Q1 2025 (snippet). Anarock's chairman said 40% in 2019 (secondary, via Upstox)."
   },
   {
    "id": "market-s7",
@@ -1195,6 +1196,14 @@
    "url": "https://websitemedia.anarock.com/media/Q3_2025_PAN_India_Residential_Market_Viewpoints_5aec3baa0f.pdf",
    "verify": "fetched",
    "id": "market-src51"
+  },
+  {
+   "id": "market-src52",
+   "title": "Q3 2026 housing sales rise 3% y-o-y in top 7 cities, new launches up 18% (Anarock data)",
+   "publisher": "The Realty Today",
+   "date": "2026-09-28",
+   "url": "https://therealtytoday.com/news/news/q3-2026-housing-sales-rise-3-y-o-y-in-top-7-cities-new-launches-up-18/",
+   "verify": "fetched"
   }
  ]
 }

@@ -450,7 +450,7 @@
       "source_ids": [
         "equity-src20"
       ],
-      "note": "",
+      "note": "Selected states as of January 2018, as reported in a news story. Not a full national count.",
       "auto": "viz1",
       "derived_from": [
         "equity-t4"
@@ -885,7 +885,7 @@
       "title": "Lok Sabha AU739 (SUH 2022)",
       "publisher": "Lok Sabha",
       "date": "2022",
-      "url": "https://eparlib.nic.in/bitstream/123456789/968097/1/AU739.pdf",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/968097/1/AU739.pdf",
       "verify": "snippet"
     },
     {
@@ -1037,7 +1037,7 @@
       "title": "Lok Sabha AS368 (SUH 2019)",
       "publisher": "Lok Sabha",
       "date": "2019",
-      "url": "https://eparlib.nic.in/bitstream/123456789/953214/1/AS368.pdf",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/953214/1/AS368.pdf",
       "verify": "snippet"
     },
     {
@@ -1085,7 +1085,7 @@
       "title": "Lok Sabha reply on houseless population (Census 2011)",
       "publisher": "Lok Sabha",
       "date": "NF",
-      "url": "https://eparlib.nic.in/bitstream/123456789/650030/1/149249.pdf",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/650030/1/149249.pdf",
       "verify": "snippet"
     },
     {

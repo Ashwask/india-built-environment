@@ -355,6 +355,10 @@
        "y": 24
       },
       {
+       "x": "2026-03-19",
+       "y": 26.2
+      },
+      {
        "x": "2026-08-04",
        "y": 50
       },
@@ -373,9 +377,10 @@
     "energy-src19",
     "energy-src20",
     "energy-src18",
-    "energy-src21"
+    "energy-src21",
+    "energy-src27"
    ],
-   "note": "Aug 2026 point is 'more than 50 lakh'. Sources mix households and installations. Target 100 lakh by Mar 2027."
+   "note": "Mar 2026 point is the official installation count (PIB, 26.2 lakh). The Dec 2025 media figure (24 lakh) is above the official count for that date (about 20.9 lakh by 31 Dec 2025). Aug 2026 point is 'more than 50 lakh'. Sources mix households and installations. Target 100 lakh by Mar 2027."
   },
   {
    "id": "energy-c6",
@@ -825,6 +830,14 @@
    "date": "",
    "url": "https://www.saurenergy.com/solar-energy-news/3x-gap-fossil-fuel-subsidies-outpace-clean-energy-as-power-support-hits-24-lakh-cr-11778122",
    "verify": "snippet"
+  },
+  {
+   "id": "energy-src27",
+   "title": "PM Surya Ghar: installations and subsidy released by state (Lok Sabha reply annexure)",
+   "publisher": "PIB",
+   "date": "2026-03",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244670",
+   "verify": "fetched"
   }
  ]
 }

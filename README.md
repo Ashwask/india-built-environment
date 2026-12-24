@@ -51,7 +51,7 @@ Navigation, questions, plain answers, Start findings, key charts, display overri
 python3 -I build.py
 ```
 
-Needs Python 3 and `shapely` (for the state map). The build reads every `facts/*.json`. Add a new topic key to a chapter in `TABS` and give it a question in `QUESTIONS`, or it goes under an extra "More" tab. If `data/institutions_state_additions.json` exists, its nodes and edges are added to the institutions network (duplicate ids are skipped).
+Needs Python 3 and `shapely` (for the state map). The build reads every `facts/*.json`. Add a new topic key to a chapter in `TABS` and give it a question in `QUESTIONS`, or it goes under an extra "More" tab. If `data/institutions_state_additions.json` exists, its nodes and edges are added to the institutions network. Duplicate ids are skipped, there is one edge per pair of bodies, and state bodies with no sourced link stay in the departments table only. The institution map counts are worked out at build time. The build also rewrites `data/actors.csv` from `data/actors.json`, and leaves out of the Sources tab any source that nothing on the page cites.
 
 The build fails if:
 
@@ -66,5 +66,18 @@ Changes go through a branch and a pull request. Do not push to `main`.
 ## Review
 
 The dashboard had an adversarial review in Dec 2026 (Start here, Map and Building; Materials, Climate and the hero; Rules, Money, Who's involved and Sources). The findings and a fix log (status of each finding and what changed) are kept in the research notes, outside this repo.
+
+### Review round 2
+
+A second adversarial review (Dec 2026, parts A, B and C, 93 findings) was fixed in the `round-3` branch. What changed:
+
+- Figures: stale or mixed figures were updated at their source or marked. Examples: commercial power from MoSPI, steel per person for 2025-26, the Haryana label on the CAG devolution audit, the newer construction worker cess totals, and FY25 actuals in the money flows.
+- Honesty: an unsourced blog cost bar and an unclear hospital fire audit figure were dropped. New "Figures disagree" rows include the TERI paper that calls the NBCS 2026 data centre annex a mandate. Undivided Andhra Pradesh, J&K with Ladakh and the disputed Delhi BOCW value are blank on the map.
+- Charts: line charts now space points by date.
+- Network: duplicate bodies and edges are merged, PMAY-G money goes through the state account, and unlinked state bodies stay in the table.
+- Who's involved: three Rainmatter partners were confirmed on rainmatter.org/partners. RBI, SEBI, IBBI, DFS and NABARD were added. USAID is marked closed. Name matching is better.
+- Page and sources: doctype and charset, print styles, a glossary of about 40 more short forms, real titles for commitment sources, chips for URL cells, and archive copies for dead links.
+
+Still open: the primary Anarock Q3 2026 PDF, the latest BLC completion count, the Tamil Nadu housing department's own site, the eparlib.sansad.in links (the host timed out when tested), the ITPI website (DNS failure), one dead oaji.net link, and a build check against the Rainmatter partner list. The fix log is kept in the research notes.
 
 Interest disclosure: Rainmatter Foundation co-invested in CarbonStrong (materials).

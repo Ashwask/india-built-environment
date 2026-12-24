@@ -86,16 +86,6 @@
    "tag": "fetched"
   },
   {
-   "id": "st-mh-meda",
-   "name": "MEDA (Maharashtra Energy Development Agency)",
-   "level": "state",
-   "type": "agency",
-   "mandate": "State Designated Agency (SDA) for the energy conservation law",
-   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
-   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
-   "tag": "fetched"
-  },
-  {
    "id": "st-mh-pwd",
    "name": "Public Works Department (Maharashtra)",
    "level": "state",
@@ -121,8 +111,8 @@
    "level": "state",
    "type": "department",
    "mandate": "State department for housing and urban planning; parent: Government of Uttar Pradesh",
-   "citation": "https://www.up-rera.in",
-   "source": "https://www.up-rera.in",
+   "citation": "https://awasbandhu.in",
+   "source": "https://awasbandhu.in",
    "tag": "fetched"
   },
   {
@@ -213,7 +203,7 @@
    "mandate": "State department for housing and urban development; parent: Government of Tamil Nadu",
    "citation": "https://rera.tn.gov.in",
    "source": "https://rera.tn.gov.in",
-   "tag": "fetched"
+   "tag": "snippet"
   },
   {
    "id": "st-tn-tnuhdb",
@@ -481,8 +471,8 @@
    "level": "state",
    "type": "department",
    "mandate": "State department for cities and municipalities; parent: Government of West Bengal",
-   "citation": "https://kmda.wb.gov.in",
-   "source": "https://kmda.wb.gov.in",
+   "citation": "https://udma.wb.gov.in",
+   "source": "https://udma.wb.gov.in",
    "tag": "fetched"
   },
   {
@@ -491,8 +481,8 @@
    "level": "state",
    "type": "department",
    "mandate": "State department for housing; parent: Government of West Bengal",
-   "citation": "https://rera.wb.gov.in",
-   "source": "https://rera.wb.gov.in",
+   "citation": "https://housing.wb.gov.in",
+   "source": "https://housing.wb.gov.in",
    "tag": "fetched"
   },
   {
@@ -626,16 +616,6 @@
    "tag": "fetched"
   },
   {
-   "id": "st-sna",
-   "name": "State Nodal Agency account (SNA-SPARSH)",
-   "level": "state",
-   "type": "fund-account",
-   "mandate": "Holds central plus state share for PMAY-U 2.0; releases to agencies or households",
-   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
-   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
-   "tag": "fetched"
-  },
-  {
    "id": "st-shpsc",
    "name": "State High Power Steering Committee (AMRUT 2.0)",
    "level": "state",
@@ -684,19 +664,21 @@
    "citation": "https://suda.up.gov.in",
    "source": "https://suda.up.gov.in",
    "tag": "fetched"
+  },
+  {
+   "id": "st-rd",
+   "name": "State rural development departments (PMAY-G)",
+   "level": "state",
+   "type": "department",
+   "mandate": "Receive the PMAY-G central share in the state account, add the state share and pay households",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+   "tag": "fetched"
   }
  ],
  "edges": [
   {
-   "source": "mohua",
-   "target": "st-sna",
-   "relationship": "funds",
-   "detail": "PMAY-U 2.0 central assistance released to SNA account in 40:40:20 after CSMC approval",
-   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
-   "tag": "fetched"
-  },
-  {
-   "source": "st-sna",
+   "source": "slna",
    "target": "ulb",
    "relationship": "funds",
    "detail": "Central plus state share released to cities or agencies; state adds share preferably within 15 days",
@@ -704,7 +686,7 @@
    "tag": "fetched"
   },
   {
-   "source": "st-sna",
+   "source": "slna",
    "target": "dev_auth",
    "relationship": "funds",
    "detail": "AHP central assistance to public agencies and parastatals in 40:40:20",
@@ -712,7 +694,7 @@
    "tag": "fetched"
   },
   {
-   "source": "st-sna",
+   "source": "slna",
    "target": "housing_boards",
    "relationship": "funds",
    "detail": "AHP central assistance to public agencies and parastatals in 40:40:20",
@@ -723,13 +705,13 @@
    "source": "ulb",
    "target": "st-household",
    "relationship": "funds",
-   "detail": "BLC instalments by DBT within 15 days of receipt; 2nd at lintel, 3rd at completion",
+   "detail": "BLC instalments by DBT: within 7 days of each geo-tag approval (city approves geo-tags within 15 days, else auto-approved); 2nd at lintel, 3rd at completion",
    "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
    "tag": "fetched"
   },
   {
    "source": "slsmc",
-   "target": "st-sna",
+   "target": "slna",
    "relationship": "oversees",
    "detail": "SLSMC approves beneficiary lists and TPQMA action reports before 50% and 90% releases",
    "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
@@ -737,10 +719,18 @@
   },
   {
    "source": "mord",
+   "target": "st-rd",
+   "relationship": "funds",
+   "detail": "PMAY-G central share to the state: 60% in plains, 90% in North Eastern and Himalayan states, 100% in UTs without a legislature",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-rd",
    "target": "st-household",
    "relationship": "funds",
-   "detail": "PMAY-G Rs 1.20 lakh (plains) or Rs 1.30 lakh (hill) via AwaasSoft-PFMS Aadhaar-based DBT; 60:40 or 90:10 with states",
-   "citation": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+   "detail": "Unit assistance Rs 1.20 lakh (plains) or Rs 1.30 lakh (hill states), Centre 60% and State 40% in plains, paid by Aadhaar-based DBT through AwaasSoft-PFMS",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2170447",
    "tag": "fetched"
   },
   {
@@ -755,7 +745,7 @@
    "source": "st-mh-rdd",
    "target": "st-household",
    "relationship": "funds",
-   "detail": "State top-up Rs 50,000 per PMAY-G house (total Rs 2.1 lakh), Feb 2025",
+   "detail": "State top-up Rs 50,000 per PMAY-G house (Feb 2025). The reported total of Rs 2.1 lakh includes other funds; base unit assistance is Rs 1.20 lakh",
    "citation": "https://theprint.in/india/maharashtra-govt-to-give-additional-rs-50k-subsidy-for-rural-homes-under-pmay/2508175",
    "tag": "snippet"
   },
@@ -768,17 +758,9 @@
    "tag": "fetched"
   },
   {
-   "source": "mnre",
-   "target": "rec",
-   "relationship": "implements-via",
-   "detail": "REC Ltd is National Programme Implementing Agency for PM Surya Ghar",
-   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244670",
-   "tag": "fetched"
-  },
-  {
    "source": "mohua",
    "target": "st-shpsc",
-   "relationship": "implements-via",
+   "relationship": "oversees",
    "detail": "MoHUA approves AMRUT 2.0 State Water Action Plans on SHPSC recommendation",
    "citation": "https://eparlib.sansad.in/bitstream/123456789/3018616/1/AU3193_O8nwGM.pdf",
    "tag": "snippet"
@@ -833,8 +815,8 @@
   },
   {
    "source": "bee",
-   "target": "st-mh-meda",
-   "relationship": "implements-via",
+   "target": "sda_mh",
+   "relationship": "coordinates",
    "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
    "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
    "tag": "fetched"
@@ -842,7 +824,7 @@
   {
    "source": "bee",
    "target": "st-up-upneda",
-   "relationship": "implements-via",
+   "relationship": "coordinates",
    "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
    "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
    "tag": "fetched"
@@ -850,7 +832,7 @@
   {
    "source": "bee",
    "target": "st-tn-cei",
-   "relationship": "implements-via",
+   "relationship": "coordinates",
    "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
    "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
    "tag": "fetched"
@@ -858,7 +840,7 @@
   {
    "source": "bee",
    "target": "st-ka-kredl",
-   "relationship": "implements-via",
+   "relationship": "coordinates",
    "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
    "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
    "tag": "fetched"
@@ -866,7 +848,7 @@
   {
    "source": "bee",
    "target": "st-gj-geda",
-   "relationship": "implements-via",
+   "relationship": "coordinates",
    "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
    "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
    "tag": "fetched"
@@ -874,7 +856,7 @@
   {
    "source": "bee",
    "target": "st-wb-sda",
-   "relationship": "implements-via",
+   "relationship": "coordinates",
    "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
    "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
    "tag": "fetched"
@@ -882,7 +864,7 @@
   {
    "source": "bee",
    "target": "st-as-cei",
-   "relationship": "implements-via",
+   "relationship": "coordinates",
    "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
    "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
    "tag": "fetched"

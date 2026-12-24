@@ -132,7 +132,7 @@
       "source_ids": [
         "windows-src41"
       ],
-      "verify": "snippet",
+      "verify": "fetched",
       "note": "Down from Rs 94.22 crore in FY2022-23."
     },
     {
@@ -250,7 +250,7 @@
       "source_ids": [
         "windows-src41"
       ],
-      "note": "Total company CSR FY2023-24 was Rs 34,908.75 crore."
+      "note": "All three years come from one PIB table (Lok Sabha reply, Aug 2025). MCA portal data give Rs 39.52 crore for FY2023-24 (Money tab). Total company CSR FY2023-24 was Rs 34,908.75 crore."
     },
     {
       "id": "windows-c4",
@@ -1016,9 +1016,9 @@
       "id": "windows-src41",
       "title": "CSR slum area development spend",
       "publisher": "PIB",
-      "date": "",
+      "date": "2025-08-04",
       "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244948",
-      "verify": "snippet"
+      "verify": "fetched"
     },
     {
       "id": "windows-src42",

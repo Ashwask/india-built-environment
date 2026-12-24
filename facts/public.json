@@ -4,7 +4,7 @@
  "takeaways": [
   "India has 14.7 lakh schools, but only 36.8% have toilets for disabled children.",
   "About 3.36 lakh Anganwadi centres ran in rented buildings in 2023.",
-  "Odisha's 879 shelters helped move about 1.2 million people before Cyclone Fani.",
+  "Odisha moved about 1.2 million people in 24 hours before Cyclone Fani, using 9,177 shelters and other buildings. It has 814 to 879 purpose-built multipurpose shelters.",
   "Government rooftops carry 1,825 MW of solar, but no green rating is mandatory.",
   "Heritage counts move year to year, so every count needs its date."
  ],
@@ -102,7 +102,7 @@
   {
    "id": "public-s7",
    "label": "Odisha multipurpose cyclone/flood shelters",
-   "value": "879",
+   "value": "814 to 879",
    "unit": "shelters",
    "as_of": "2019",
    "source_ids": [
@@ -110,7 +110,7 @@
     "public-src13"
    ],
    "verify": "snippet",
-   "note": "Other counts: 814 and 844 (see conflicts). 2026 count: NF."
+   "note": "879 is from a district directory (Kalahandi). Other counts: 814 and 844 (see conflicts). 2026 count: NF."
   },
   {
    "id": "public-s8",
@@ -341,7 +341,7 @@
    "source_ids": [
     "public-src3"
    ],
-   "note": ""
+   "note": "UDISE+ data via PIB, all schools. 2023-24 not shown."
   }
  ],
  "tables": [
@@ -355,7 +355,7 @@
    "rows": [
     [
      "Multipurpose cyclone/flood shelters",
-     "879 (2019)"
+     "814 to 879 (2019; 879 from a district directory)"
     ],
     [
      "Fani 2019 evacuation",
@@ -674,7 +674,7 @@
    "title": "Lok Sabha answer on Anganwadi centre buildings",
    "publisher": "Lok Sabha",
    "date": "2023-08",
-   "url": "https://eparlib.nic.in/bitstream/123456789/2501903/1/AU3708.pdf",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/2501903/1/AU3708.pdf",
    "verify": "snippet"
   },
   {
@@ -682,7 +682,7 @@
    "title": "Rajya Sabha answer on AWCs in own buildings (Poshan Tracker)",
    "publisher": "Rajya Sabha",
    "date": "2025-04-02",
-   "url": "https://eparlib.nic.in/bitstream/123456789/2977769/1/AU734_DIQESO.pdf",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/2977769/1/AU734_DIQESO.pdf",
    "verify": "snippet"
   },
   {
@@ -762,7 +762,7 @@
    "title": "Lok Sabha reply on GRIHA and rooftop solar for government buildings",
    "publisher": "Lok Sabha",
    "date": "",
-   "url": "https://eparlib.nic.in/bitstream/123456789/993608/1/AU3723.pdf",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/993608/1/AU3723.pdf",
    "verify": "snippet"
   },
   {
@@ -802,7 +802,7 @@
    "title": "Lok Sabha annexure: centrally protected monuments",
    "publisher": "Lok Sabha",
    "date": "2023-02",
-   "url": "https://eparlib.nic.in/bitstream/123456789/707702/1/6056.pdf",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/707702/1/6056.pdf",
    "verify": "snippet"
   },
   {
@@ -842,7 +842,7 @@
    "title": "Lok Sabha reply on HRIDAY funds released",
    "publisher": "Lok Sabha",
    "date": "",
-   "url": "https://eparlib.nic.in/bitstream/123456789/804110/1/AU3440.pdf",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/804110/1/AU3440.pdf",
    "verify": "snippet"
   },
   {

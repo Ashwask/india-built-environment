@@ -7,7 +7,7 @@
       "year": "2012",
       "source": "Report of the Technical Group on Estimation of Urban Housing Shortage (TG-12), NBO/MoHUPA; reproduced in MoHUPA 'State of Housing in India: A Statistical Compendium 2013', Table 27",
       "url": "https://pmay-urban.gov.in/material/component4/Housing_in_India_Compendium_English_Version2.pdf",
-      "notes": "Andhra Pradesh value is undivided AP (includes Telangana); Telangana left blank. Jammu and Kashmir value includes Ladakh; Ladakh blank. Dadra and Nagar Haveli and Daman and Diu = DNH 0.05 + DD 0.01 (sum of two source rows). A&N printed as 0.00. Source rows sum to 18.78 (India total). Rural housing shortage (MoRD Working Group, 12th Plan) state table: NF.",
+      "notes": "Andhra Pradesh and Jammu and Kashmir are left blank on the map: the source gives undivided AP 1.27 (includes Telangana) and J&K 0.13 (includes Ladakh), which do not match today's borders. Telangana and Ladakh blank. Dadra and Nagar Haveli and Daman and Diu = DNH 0.05 + DD 0.01 (sum of two source rows). A&N printed as 0.00. Source rows sum to 18.78 (India total). Rural housing shortage (MoRD Working Group, 12th Plan) state table: NF.",
       "tag": "[fetched]"
     },
     "pmayg_sanctioned": {
@@ -70,7 +70,7 @@
       "year": "2011",
       "source": "ORGI, Primary Census Abstract for Slum 2011 (presentation, 30.09.2013), 'Number of statutory and slum reported towns with type wise slum population'",
       "url": "https://asiaconverge.com/wp-content/uploads/2018/09/2013-09-26_Census-Slums.pdf",
-      "notes": "Official ORGI deck, retrieved from a third-party mirror (asiaconverge.com) because censusindia.gov.in original link was dead. Manipur, Daman and Diu, DNH and Lakshadweep reported no slums (0). AP undivided (incl. Telangana) and J&K incl. Ladakh; Telangana and Ladakh blank. India 6,54,94,604.",
+      "notes": "Official ORGI deck, retrieved from a third-party mirror (asiaconverge.com) because censusindia.gov.in original link was dead. Manipur, Daman and Diu, DNH and Lakshadweep reported no slums (0). Andhra Pradesh and Jammu and Kashmir are left blank on the map: the source gives undivided AP 1,01,86,934 (includes Telangana) and J&K 6,62,062 (includes Ladakh). Telangana and Ladakh blank. India 6,54,94,604.",
       "tag": "[fetched]"
     },
     "census2011_slum_pct_of_pop": {
@@ -79,7 +79,7 @@
       "year": "2011",
       "source": "Computed: ORGI slum population / Census 2011 A-01 total population (both official)",
       "url": "https://asiaconverge.com/wp-content/uploads/2018/09/2013-09-26_Census-Slums.pdf",
-      "notes": "Division of two official counts, rounded to 2 dp. Cross-checked against NHSRC 'Analysis: Slum Population, Census 2011' (Oct 2013), which matches within 0.1 pt (Delhi 10.7, Sikkim 5.2 there). AP 12.04 is undivided AP; J&K 5.28 incl. Ladakh. India 5.4%.",
+      "notes": "Division of two official counts, rounded to 2 dp. Cross-checked against NHSRC 'Analysis: Slum Population, Census 2011' (Oct 2013), which matches within 0.1 pt (Delhi 10.7, Sikkim 5.2 there). Andhra Pradesh and Jammu and Kashmir are left blank on the map: undivided AP was 12.04% and J&K with Ladakh 5.28%. India 5.4%.",
       "tag": "[fetched]"
     },
     "nfhs5_clean_fuel_pct": {
@@ -133,7 +133,7 @@
       "year": "as on 31.03.2024",
       "source": "Rajya Sabha USQ 411 (25.07.2024), MoLE, Annexure-I",
       "url": "https://sansad.in/getFile/annex/265/AU411_2gQqdt.pdf?source=pqars",
-      "notes": "Cumulative since boards set up. West Bengal as of Jan 2024; Sikkim as on 31.03.2022. Ladakh not in table (J&K row 'excluding Ladakh'). DNH&DD = source row 'Dadra & Nagar Haveli' (Daman and Diu row empty in source). Delhi 91,987 conflicts sharply with RS USQ 1539 (12.02.2026): 14,96,933 registered as on 31.01.2026; use with care. India 5,65,16,292. No newer state-wise table found; BOCW Act subsumed into Labour Codes from 21.11.2025.",
+      "notes": "Cumulative since boards set up. West Bengal as of Jan 2024; Sikkim as on 31.03.2022. Ladakh not in table (J&K row 'excluding Ladakh'). DNH&DD = source row 'Dadra & Nagar Haveli' (Daman and Diu row empty in source). Delhi is left blank: this table gives 91,987, but RS USQ 1539 (12.02.2026) gives 14,96,933 registered as on 31.01.2026. India 5,65,16,292. No newer state-wise table found; BOCW Act subsumed into Labour Codes from 21.11.2025.",
       "tag": "[fetched]"
     },
     "bocw_cess_collected_cr": {

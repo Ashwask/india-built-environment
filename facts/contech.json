@@ -275,6 +275,10 @@
        "y": 126.7
       },
       {
+       "x": "2024 (NF)",
+       "y": null
+      },
+      {
        "x": "2025",
        "y": 552
       }
@@ -284,7 +288,7 @@
    "source_ids": [
     "contech-src5"
    ],
-   "note": "2024 given only as above USD 500 mn, so omitted."
+   "note": "2024 has no bar: the source gives only 'above USD 500 mn'."
   },
   {
    "id": "contech-c5",
@@ -363,7 +367,7 @@
     "contech-src12",
     "contech-src3"
    ],
-   "note": "",
+   "note": "Sanctioned project cost per city from MoHUA documents. Cost includes the full project, not only the houses.",
    "auto": "viz1",
    "derived_from": [
     "contech-t1"
