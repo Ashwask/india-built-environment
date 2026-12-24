@@ -263,6 +263,10 @@ svg.dim .node.on{opacity:1}
 .proof .v small{font:700 14px var(--body);color:var(--accent-ink);margin-left:6px}
 .proof .l{font-size:13.5px;color:var(--ink2);line-height:1.3}
 .proof .m{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:11px;color:var(--muted);margin-top:4px}
+.proof .pmore{border-top:1px solid var(--line);margin-top:8px;padding-top:8px;display:flex;flex-direction:column;gap:2px}
+.proof .pmore a{font-size:13.5px;color:var(--ink2);text-decoration:none;line-height:1.3}
+.proof .pmore a b{color:var(--ink);font:700 15px var(--num);margin-right:2px}
+.proof .pmore a:hover{color:var(--accent-ink)}
 
 /* ---- start: floors ---- */
 .floors{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
@@ -1052,8 +1056,14 @@ const HERO = {
   l1: "Most of India is still to be built.",
   l2: "The rules to shape it are mostly voluntary.",
   sky: {id: "carbon-s5", lens: "carbon"},
-  proof: [{id: "carbon-s5", lens: "carbon"}, {id: "codes-s5", lens: "codes"}, {id: "codes-s2", lens: "codes"}]
+  // Each proof tile: one big stat, then smaller linked stats in the same tile.
+  proof: [
+    {id: "carbon-s5", lens: "carbon"},
+    {id: "energy-s11", lens: "energy", more: [{id: "carbon-s9", lens: "carbon", pre: ""}, {id: "carbon-s7", lens: "carbon", pre: "Rising to "}]},
+    {id: "codes-s5", lens: "codes", more: [{id: "codes-s2", lens: "codes", pre: ""}]}
+  ]
 };
+const HERO_IDS = new Set(HERO.proof.flatMap(p => [p.id].concat((p.more || []).map(m => m.id))));
 function skyline(unbuiltPct) {
   const W = 1200, H = 130, G = 128, N = 46;
   let seed = 7; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
@@ -1088,12 +1098,17 @@ function proofRow() {
   return '<div class="proofs">' + HERO.proof.map(p => {
     const s = getStat(p.lens, p.id); if (!s) return "";
     const u = unitTxt(s);
-    return '<div class="proof"><a class="pv" href="#q-' + p.lens + '"><span class="v' + (isDate(s) ? " date" : "") + '">' + esc(dval(s)) + (u ? "<small>" + esc(u) + "</small>" : "") + '</span><span class="l">' + esc(dlab(s)) + '</span></a><span class="m">' + metaH(s) + "</span></div>";
+    const more = (p.more || []).map(m => {
+      const x = getStat(m.lens, m.id); if (!x) return "";
+      const xu = unitTxt(x);
+      return '<div class="pmore"><a href="#q-' + m.lens + '"><b>' + esc(m.pre || "") + esc(dval(x)) + (xu ? " " + esc(xu) : "") + "</b> " + esc(dlab(x)) + '</a><span class="m">' + metaH(x) + "</span></div>";
+    }).join("");
+    return '<div class="proof"><a class="pv" href="#q-' + p.lens + '"><span class="v' + (isDate(s) ? " date" : "") + '">' + esc(dval(s)) + (u ? "<small>" + esc(u) + "</small>" : "") + '</span><span class="l">' + esc(dlab(s)) + '</span></a><span class="m">' + metaH(s) + "</span>" + more + "</div>";
   }).join("") + "</div>";
 }
 function floorsHTML() {
   return '<ol class="floors">' + M.start.map((f, i) => {
-    const inHero = new Set(HERO.proof.map(p => p.id));
+    const inHero = HERO_IDS;
     const all = f.stats.map(t => getStat(t.lens, t.id)).filter(Boolean);
     const sts = all.filter(x => !inHero.has(x.id));
     return '<li class="floor"><div class="fn" aria-hidden="true">' + String(i + 1).padStart(2, "0") + '</div><div><h3><a href="#q-' + f.lens + '">' + esc(f.head) + "</a></h3><p>" + esc(f.line) + '</p><a class="go" href="#q-' + f.lens + '">Go to: ' + esc(M.sections[f.lens] ? M.sections[f.lens].q : LABEL(f.lens)) + '</a></div><div class="fstats">' +
