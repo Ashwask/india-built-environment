@@ -2,11 +2,11 @@
  "lens": "commoffice",
  "title": "Offices and Grade A",
  "takeaways": [
-  "India has about 952 million sq ft of Grade A offices in its top 7 cities (JLL, Q3 2026).",
-  "Firms leased a record 61 million sq ft of offices from January to September 2026.",
-  "Global capability centres took about 43% of office leasing in 2026, up from about a third.",
+  "India has about 952 million sq ft of Grade A offices (JLL, Q3 2026). JLL tracks the top 7 cities.",
+  "Firms leased 61 million sq ft of offices from January to September 2026. JLL says this is the highest for any nine months.",
+  "Global capability centres (GCCs) took 42.9% of office leasing from January to September 2026 (JLL). Another firm put their 2025 share at 33% (Cushman and Wakefield).",
   "About 61% to 66% of Grade A office space has a green certificate.",
-  "Six listed REITs hold over 215 million sq ft and report 90% to 96% occupancy."
+  "Six listed REITs hold over 215 million sq ft of offices and malls. The three largest office REITs report 90% to 96% occupancy, on different bases."
  ],
  "headline_stats": [
   {
@@ -16,10 +16,11 @@
    "unit": "million sq ft",
    "as_of": "Q3 2026",
    "source_ids": [
-    "commoffice-src1"
+    "commoffice-src1",
+    "commoffice-src21"
    ],
    "verify": "fetched",
-   "note": "JLL. Savills says 846.9 for 2025; CRE Matrix says about 1,040."
+   "note": "JLL tracks the top 7 markets (Premium Divide, Nov 2026). Savills says 846.9 for 2025; CRE Matrix says about 1,040."
   },
   {
    "id": "commoffice-s2",
@@ -31,7 +32,7 @@
     "commoffice-src1"
    ],
    "verify": "fetched",
-   "note": "Record, JLL top 7 cities. Colliers says 54.4."
+   "note": "JLL top 7 cities: the highest for any nine-month period. Colliers says 54.4."
   },
   {
    "id": "commoffice-s3",
@@ -59,12 +60,13 @@
   },
   {
    "id": "commoffice-s5",
-   "label": "GCC share of office leasing",
+   "label": "GCC share of office leasing, Jan to Sep 2026",
    "value": 42.9,
    "unit": "%",
    "as_of": "Jan to Sep 2026",
    "source_ids": [
-    "commoffice-src1"
+    "commoffice-src1",
+    "commoffice-src3"
    ],
    "verify": "fetched",
    "note": "GCC means global capability centre. 33% in 2025 (Cushman and Wakefield)."
@@ -382,7 +384,7 @@
      "96.1% committed, like for like",
      "99.9% of portfolio (FY26)",
      "FY2042",
-     "Rs 550 cr green bond (2023); Rs 1,200 cr linked bonds (2024, 2025)"
+     "Rs 550 cr green bond (2023); linked bonds Rs 650 cr (2024) and Rs 550 cr (2025)"
     ],
     [
      "Brookfield India",
@@ -413,7 +415,8 @@
     "commoffice-src20",
     "commoffice-src30",
     "commoffice-src31",
-    "commoffice-src32"
+    "commoffice-src32",
+    "commoffice-src34"
    ]
   },
   {
@@ -812,6 +815,14 @@
    "publisher": "Knight Frank",
    "date": "2026-07",
    "url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commoffice-src34",
+   "title": "Mindspace becomes first Indian REIT to issue sustainability-linked bonds",
+   "publisher": "Business Standard",
+   "date": "2024-06-25",
+   "url": "https://www.business-standard.com/markets/news/mindspace-becomes-first-indian-reit-to-issue-sustainability-linked-bonds-124062500860_1.html",
    "verify": "snippet"
   }
  ]

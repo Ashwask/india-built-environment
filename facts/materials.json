@@ -26,7 +26,7 @@
    "label": "Cement use per person",
    "value": "290",
    "unit": "kg/capita",
-   "as_of": "FY25",
+   "as_of": "FY25 (Economic Survey 2025-26)",
    "source_ids": [
     "materials-src1"
    ],

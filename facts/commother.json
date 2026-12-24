@@ -2,11 +2,11 @@
  "lens": "commother",
  "title": "Shops, warehouses, hotels and data centres",
  "takeaways": [
-  "Data centres run about 1.6 to 1.8 GW of IT load. The pipeline is about 8 GW.",
-  "About 75% of data centres sit in water-short areas. No state makes them report water use.",
+  "Data centres have about 1.6 to 1.8 GW of operating capacity. Estimates of new capacity range from about 3.9 GW (to 2030) to 8.3 GW (all announced projects).",
+  "About 75% of data centres sit in water-short areas. Operators rarely disclose water use, and no state requires it in practice. TERI reads the 2026 national building standards (NBCS 2026, Annexure F) as setting water metrics for data centres.",
   "Data centre cooling water may rise from 150 to 358 billion litres a year by 2030.",
   "Grade A malls are about 95% full, but 74 of 365 shopping centres are over 40% empty.",
-  "Warehouse stock is about 610 million sq ft. Leasing hit records in 2025 and 2026."
+  "Warehouse stock is about 610 million sq ft. Leasing hit a record in 2025 and rose about 15% in H1 2026."
  ],
  "headline_stats": [
   {
@@ -18,7 +18,7 @@
    "source_ids": [
     "commother-src3"
    ],
-   "verify": "snippet",
+   "verify": "fetched",
    "note": "Cushman and Wakefield. Mumbai has 890 MW, half the total."
   },
   {
@@ -31,7 +31,7 @@
     "commother-src2"
    ],
    "verify": "fetched",
-   "note": "TERI and Grundfos, citing MeitY. About 8 GW projected by 2030."
+   "note": "TERI and Grundfos, citing MeitY. About 8 GW in total projected by 2030, so about 6.4 GW more."
   },
   {
    "id": "commother-s3",
@@ -43,7 +43,7 @@
     "commother-src4"
    ],
    "verify": "snippet",
-   "note": "Knight Frank. Mumbai 3.75, Hyderabad 1.93, Chennai 1.36 GW."
+   "note": "Knight Frank: all announced projects. Mumbai 3.75, Hyderabad 1.93, Chennai 1.36 GW."
   },
   {
    "id": "commother-s4",
@@ -83,7 +83,7 @@
   },
   {
    "id": "commother-s7",
-   "label": "Sourced data centre facilities, user repo",
+   "label": "Sourced data centre facilities, India Datacenter Watch (our open dataset)",
    "value": 191,
    "unit": "facilities",
    "as_of": "2026-07-21",
@@ -217,7 +217,7 @@
   },
   {
    "id": "commother-c3",
-   "title": "Operating data centres by state, user repo",
+   "title": "Operating data centres by state, India Datacenter Watch (our open dataset)",
    "type": "bar",
    "unit": "facilities",
    "x_label": "State",
@@ -289,7 +289,7 @@
    "source_ids": [
     "commother-src2"
    ],
-   "note": "TERI and Grundfos citing MeitY. 2030 is a projection."
+   "note": "TERI and Grundfos citing MeitY. Total operating capacity. 2030 is a projection. The x axis is spaced by date."
   },
   {
    "id": "commother-c5",
@@ -456,14 +456,16 @@
    ]
   },
   {
-   "topic": "Data centre pipeline",
+   "topic": "Data centre capacity to come",
    "values": [
-    "8.33 GW (Knight Frank)",
-    "3,860 MW to 2030 (Cushman and Wakefield)"
+    "8.33 GW pipeline, all announced projects (Knight Frank)",
+    "3,860 MW of new supply to 2030 (Cushman and Wakefield)",
+    "About 8 GW in total by 2030, from 1.575 GW in Aug 2026 (TERI)"
    ],
    "source_ids": [
     "commother-src4",
-    "commother-src3"
+    "commother-src3",
+    "commother-src2"
    ]
   },
   {
@@ -499,6 +501,17 @@
    "source_ids": [
     "commother-src18",
     "commother-src19"
+   ]
+  },
+  {
+   "topic": "Must data centres report water use?",
+   "values": [
+    "No state requires it in practice; operators rarely disclose (Down To Earth)",
+    "TERI (Dec 2026) reads NBCS 2026 Annexure F as a building-code mandate with water usage effectiveness (WUE) among seven metrics. BIS text not seen."
+   ],
+   "source_ids": [
+    "commother-src20",
+    "commother-src2"
    ]
   }
  ],

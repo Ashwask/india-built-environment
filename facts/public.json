@@ -4,7 +4,7 @@
  "takeaways": [
   "India has 14.7 lakh schools, but only 36.8% have toilets for disabled children.",
   "About 3.36 lakh Anganwadi centres ran in rented buildings in 2023.",
-  "Odisha's 879 shelters helped move about 1.2 million people before Cyclone Fani.",
+  "Odisha moved about 1.2 million people in 24 hours before Cyclone Fani, using 9,177 shelters and other buildings. It has 814 to 879 purpose-built multipurpose shelters.",
   "Government rooftops carry 1,825 MW of solar, but no green rating is mandatory.",
   "Heritage counts move year to year, so every count needs its date."
  ],
@@ -102,7 +102,7 @@
   {
    "id": "public-s7",
    "label": "Odisha multipurpose cyclone/flood shelters",
-   "value": "879",
+   "value": "814 to 879",
    "unit": "shelters",
    "as_of": "2019",
    "source_ids": [
@@ -110,7 +110,7 @@
     "public-src13"
    ],
    "verify": "snippet",
-   "note": "Other counts: 814 and 844 (see conflicts). 2026 count: NF."
+   "note": "879 is from a district directory (Kalahandi). Other counts: 814 and 844 (see conflicts). 2026 count: NF."
   },
   {
    "id": "public-s8",
@@ -341,7 +341,7 @@
    "source_ids": [
     "public-src3"
    ],
-   "note": ""
+   "note": "UDISE+ data via PIB, all schools. 2023-24 not shown."
   }
  ],
  "tables": [
@@ -355,7 +355,7 @@
    "rows": [
     [
      "Multipurpose cyclone/flood shelters",
-     "879 (2019)"
+     "814 to 879 (2019; 879 from a district directory)"
     ],
     [
      "Fani 2019 evacuation",

@@ -3,7 +3,7 @@
   "title": "India vs the world",
   "takeaways": [
     "Indians have about 13 square metres of home per person. People in China had about 40 in 2022.",
-    "India used 102.6 kg of finished steel per person in 2024, about half the world average.",
+    "India used 115.7 kg of finished steel per person in 2025-26, about half the world average of 209 kg.",
     "Buildings cause 34% of global CO2 and about 30% of India's emissions, counting cooking (NITI 2026).",
     "India's official 5.41% slum share is a national figure and does not compare with peers.",
     "India ranks 15th of 25 on energy efficiency. Its home energy code is voluntary."
@@ -48,21 +48,22 @@
     {
       "id": "global-s4",
       "label": "Finished steel use per person, India",
-      "value": "102.6",
+      "value": "115.7",
       "unit": "kg",
-      "as_of": "2024",
+      "as_of": "2025-26",
       "source_ids": [
+        "global-src41",
         "global-src4"
       ],
       "verify": "fetched",
-      "note": "World 214.7 kg; China 601.1 kg."
+      "note": "Ministry of Steel: world 209 kg, China 562.1 kg (2025). worldsteel gave 102.6 kg for India in 2024 (world 214.7 kg)."
     },
     {
       "id": "global-s5",
       "label": "Cement use per person, India",
       "value": "about 290",
       "unit": "kg",
-      "as_of": "2025-26 (Economic Survey)",
+      "as_of": "FY25 (Economic Survey 2025-26)",
       "source_ids": [
         "global-src5"
       ],
@@ -199,7 +200,7 @@
       "source_ids": [
         "global-src4"
       ],
-      "note": "worldsteel, apparent finished steel use."
+      "note": "worldsteel, apparent finished steel use, 2024. The Ministry of Steel gives 115.7 kg for India in 2025-26."
     },
     {
       "id": "global-c2",
@@ -879,10 +880,12 @@
       "topic": "India steel per capita, by basis",
       "values": [
         "102.6 kg finished steel, 2024 (worldsteel table)",
-        "125.3 kg crude steel equivalent (worldsteel infographic)"
+        "125.3 kg crude steel equivalent (worldsteel infographic)",
+        "115.7 kg finished steel, 2025-26; world 209 kg (Ministry of Steel, Jul 2026)"
       ],
       "source_ids": [
-        "global-src4"
+        "global-src4",
+        "global-src41"
       ]
     },
     {
@@ -1308,6 +1311,14 @@
       "date": "NF",
       "url": "https://help.oneclicklca.com/en/articles/275707-denmark-bygningsreglementet-br18-and-lca",
       "verify": "snippet"
+    },
+    {
+      "id": "global-src41",
+      "title": "Overview of Steel Sector, July 2026",
+      "publisher": "Ministry of Steel",
+      "date": "Jul 2026",
+      "url": "https://steel.gov.in/sites/default/files/2026-08/Overview%20of%20Steel%20Sector%2C%20July%2C%202026.pdf",
+      "verify": "fetched"
     }
   ]
 }

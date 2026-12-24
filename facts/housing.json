@@ -503,7 +503,7 @@
       "source_ids": [
         "housing-src1"
       ],
-      "note": "",
+      "note": "NBO estimate for 2012, top states only. Andhra Pradesh is undivided (includes Telangana).",
       "auto": "viz1",
       "derived_from": [
         "housing-t1"
@@ -520,7 +520,7 @@
           "name": "Slum share",
           "points": [
             {
-              "x": "Andhra Pradesh",
+              "x": "Andhra Pradesh (undivided)",
               "y": 12.0
             },
             {
@@ -581,7 +581,7 @@
       "source_ids": [
         "housing-src14"
       ],
-      "note": "",
+      "note": "Census 2011, as compiled by NHSRC (2013). Andhra Pradesh is undivided (includes Telangana).",
       "auto": "viz1",
       "derived_from": [
         "housing-t2"
@@ -683,7 +683,7 @@
       "source_ids": [
         "housing-src20"
       ],
-      "note": "",
+      "note": "Indicators change between editions, so scores do not compare over time.",
       "auto": "viz1",
       "derived_from": [
         "housing-t4"

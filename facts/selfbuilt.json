@@ -47,7 +47,7 @@
     },
     {
       "id": "selfbuilt-s4",
-      "label": "PMAY self-constructed houses (combined target)",
+      "label": "PMAY self-constructed houses completed (two parts, different dates)",
       "value": "about 3.2",
       "unit": "crore",
       "as_of": "Jan 2025",
@@ -55,7 +55,7 @@
         "selfbuilt-src5"
       ],
       "verify": "fetched",
-      "note": "50.77 lakh owner-led construction (BLC) and 2.65 crore PMAY rural housing scheme completed."
+      "note": "50.77 lakh owner-led construction (BLC, urban) completed as of Jan 2025, and 2.65 crore PMAY rural houses completed as of Jan 2025. The rural count reached 3.10 crore by 16 Jul 2026 (Lok Sabha)."
     },
     {
       "id": "selfbuilt-s5",
