@@ -12,6 +12,7 @@
   --c1:#2a78d6; --c2:#1baf7a; --c3:#6250d6; --c4:#e87ba4; --c5:#eb6834; --c6:#eda100;
   --lit:#f2b632; --ac:#eef2f7; --heat:#d9622b; --sky:#dde7f3; --far:#d6e0ec;
   --s1:#cde2fb; --s2:#9ec5f4; --s3:#5598e7; --s4:#256abf; --s5:#0d366b;
+  --sk3:#0a1424; --sk4:#ffffff; --sk5:#ffffff; --rfc:#159a6a;
   --nf:#c5ced9; --nf-bg:#eef1f5; --w-ink:#0a5a63; --w-bg:#e2f3f4; --w-line:#2c8f99; --conf:#5a4bc4; --conf-bg:#efedfb; --gap-bg:#eef2f6;
   --display:"Avenir Next Condensed","DIN Condensed","Bahnschrift SemiCondensed","Bahnschrift","Roboto Condensed","Arial Narrow",sans-serif;
   --body:"Avenir Next","Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
@@ -29,6 +30,7 @@
     --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#d95926; --c6:#c98500;
     --lit:#ffd46e; --ac:#dfe7f1; --heat:#f08a4b; --sky:#0f1c2c; --far:#15222f;
     --s1:#1d3550; --s2:#1c5cab; --s3:#2a78d6; --s4:#6da7ec; --s5:#b7d3f6;
+    --sk3:#ffffff; --sk4:#08121f; --sk5:#08121f; --rfc:#2cc28a;
     --nf:#3a4655; --nf-bg:#1d2632; --w-ink:#93dbe1; --w-bg:#123238; --w-line:#4fb3bc; --conf:#b2a9f2; --conf-bg:#211f38; --gap-bg:#172130;
     color-scheme:dark;
   }
@@ -41,6 +43,7 @@
   --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#d95926; --c6:#c98500;
     --lit:#ffd46e; --ac:#dfe7f1; --heat:#f08a4b; --sky:#0f1c2c; --far:#15222f;
   --s1:#1d3550; --s2:#1c5cab; --s3:#2a78d6; --s4:#6da7ec; --s5:#b7d3f6;
+    --sk3:#ffffff; --sk4:#08121f; --sk5:#08121f; --rfc:#2cc28a;
   --nf:#3a4655; --nf-bg:#1d2632; --w-ink:#93dbe1; --w-bg:#123238; --w-line:#4fb3bc; --conf:#b2a9f2; --conf-bg:#211f38; --gap-bg:#172130;
   color-scheme:dark;
 }
@@ -397,15 +400,80 @@ svg.dim .node.on{opacity:1}
 .leg-seq i{display:inline-block;width:14px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px;border:1px solid var(--line)}
 
 /* ---- who ---- */
-.agrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
-.acard{background:var(--card);border-radius:var(--r2);box-shadow:var(--shadow);padding:13px 14px;display:flex;flex-direction:column;gap:5px;min-width:0}
-.acard b{font-size:14.5px;line-height:1.25}
-.acard .ty{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-.acard p{margin:0;font-size:13px;color:var(--ink2);line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.acard .ft{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:auto;padding-top:4px}
-.agroup{display:flex;flex-direction:column;gap:10px}
-.agroup h3{display:flex;align-items:baseline;gap:10px;margin:0;font:800 22px/1 var(--display);text-transform:uppercase}
-.agroup h3 span{font:500 13px var(--body);color:var(--muted);text-transform:none}
+/* who's involved: role map, compartments, compact rows */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.whomap{background:var(--card);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;padding:16px}
+.rmap{display:grid;grid-template-columns:minmax(92px,1.5fr) repeat(4,minmax(0,1fr));gap:3px;align-items:stretch}
+.rm-corner{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;align-self:end;padding:0 4px 6px}
+.rm-col{font:600 12px/1.2 var(--body);color:var(--ink2);background:transparent;border:0;border-bottom:2px solid var(--line);padding:4px 4px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;text-align:center;min-height:44px;min-width:0}
+.rm-col .n{font:500 11px var(--num);color:var(--muted);font-variant-numeric:tabular-nums}
+.rm-col .sh{display:none}
+.rm-col:hover{color:var(--ink);border-color:var(--accent)}
+.rm-col[aria-pressed="true"]{color:var(--accent-ink);border-color:var(--accent)}
+.rm-row{font-size:12.5px;color:var(--ink2);line-height:1.2;display:flex;align-items:center;padding:0 6px 0 0;min-width:0}
+.rm-cell{font:700 15px/1 var(--num);font-variant-numeric:tabular-nums;border:1px solid transparent;border-radius:6px;min-height:40px;cursor:pointer;color:var(--ink);background:var(--s1);transition:transform .12s,box-shadow .12s}
+.rm-cell.s0{background:transparent;border:1px dashed var(--line);color:var(--muted);font-weight:500}
+.rm-cell.s2{background:var(--s2)}
+.rm-cell.s3{background:var(--s3);color:var(--sk3)}
+.rm-cell.s4{background:var(--s4);color:var(--sk4)}
+.rm-cell.s5{background:var(--s5);color:var(--sk5)}
+.rm-cell:hover{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--accent)}
+.rm-cell[aria-pressed="true"]{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--ink);transform:scale(1.04)}
+.rm-cell:focus-visible,.rm-col:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.rm-foot{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between}
+.rm-thin{margin:0;font-size:13.5px;color:var(--ink2);max-width:62ch}
+.rm-leg{display:flex;align-items:center;gap:3px;font:500 11px var(--num);color:var(--muted)}
+.rm-leg i{width:16px;height:10px;border-radius:2px;background:var(--s1)}
+.rm-leg i.s0{background:transparent;border:1px dashed var(--line)}.rm-leg i.s2{background:var(--s2)}.rm-leg i.s3{background:var(--s3)}.rm-leg i.s4{background:var(--s4)}.rm-leg i.s5{background:var(--s5)}
+.actool{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.actool input[type=search]{flex:1 1 220px;min-width:0;max-width:340px;min-height:40px}
+.actool .tog{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink2);min-height:40px;cursor:pointer}
+.actool .count{margin-left:auto}
+.aclink{font:600 13px var(--body);color:var(--accent-ink);background:none;border:0;padding:0 2px;min-height:40px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.acout{display:flex;flex-direction:column;gap:10px}
+.agrp{background:var(--card);border-radius:var(--r2);box-shadow:var(--shadow)}
+.agrp>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:baseline;padding:14px 16px 14px 44px;position:relative}
+.agrp>summary::-webkit-details-marker{display:none}
+.agrp>summary::before{content:"+";position:absolute;left:14px;top:13px;width:22px;height:22px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font:700 15px/1 var(--body);color:var(--ink2)}
+.agrp[open]>summary::before{content:"\2212"}
+.agrp>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:var(--r2)}
+.agt{font:800 20px/1.1 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.agn{font:600 14px var(--num);color:var(--muted);font-variant-numeric:tabular-nums}
+.agb{grid-column:1/-1;font-size:13px;color:var(--ink2)}
+.asub{padding:4px 16px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.asub h4{margin:10px 0 0;font:600 13px/1.3 var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
+.asub h4 span{color:var(--muted);font-weight:500}
+.asx{margin:0 0 4px;font-size:12.5px;color:var(--muted)}
+.aclist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+.acrow{padding:8px 0;border-bottom:1px solid var(--soft);min-width:0;display:flex;flex-direction:column;gap:2px}
+.ach{display:flex;align-items:center;gap:6px;min-width:0}
+.ach b{font-size:14px;line-height:1.3;min-width:0}
+.acw{margin:0;font-size:13px;line-height:1.4;color:var(--ink2)}
+.acp{font-size:12px;color:var(--muted)}
+.acmore{font:600 12px var(--body);color:var(--accent-ink);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.aclk{display:inline-grid;place-items:center;width:26px;height:26px;margin-left:auto;flex:none;border-radius:6px;color:var(--muted)}
+.aclk:hover,.aclk:focus-visible{color:var(--accent-ink);background:var(--soft)}
+.rfdot,.uvdot{display:inline-block;flex:none;width:8px;height:8px;border-radius:50%;background:var(--rfc);vertical-align:middle}
+.uvdot{background:transparent;border:1.5px solid var(--muted)}
+.acfoot{display:flex;flex-direction:column;gap:6px;padding-top:4px}
+.pion .ans{margin:0;font-size:15px;color:var(--ink2);max-width:62ch}
+.plist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+.plist li{display:grid;grid-template-columns:116px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);min-width:0}
+.plist li>div{min-width:0}
+.pty{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:2px}
+.plist b{font-size:14.5px}
+.pm{margin-left:8px;font:500 12px var(--num);color:var(--muted)}
+.plist p{margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--ink2)}
+.pion>.btn{align-self:flex-start;min-height:40px}
+@media (max-width:720px){
+  .aclist,.plist{grid-template-columns:1fr}
+  .rm-col .lg{display:none}.rm-col .sh{display:block}
+  .rmap{grid-template-columns:minmax(84px,1.3fr) repeat(4,minmax(0,1fr))}
+  .rm-row{font-size:11.5px}
+  .whomap{padding:12px}
+  .plist li{grid-template-columns:1fr;gap:2px}
+  .actool .count{margin-left:0;flex-basis:100%}
+}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%}
 
 /* ---- sources ---- */
@@ -1496,59 +1564,192 @@ function stTable() {
 DRAW.map = () => stUpdate();
 
 /* ---------- who's involved ---------- */
-const AC = {group: "", q: "", rf: false, view: "cards", all: false};
+/* Role map (themes x roles) on top, then the list grouped by role and sub-type, then the pioneers. */
+const AC = {q: "", rf: false, theme: "", group: "", open: null, more: new Set(), pall: false};
 const AGROUPS = ["State", "Market", "Society", "Funder"];
-const AGCOL = {State: "var(--c1)", Market: "var(--c3)", Society: "var(--c2)", Funder: "var(--c4)"};
-const AGNAME = {State: "Government", Market: "Companies and markets", Society: "Civil society and research", Funder: "Funders"};
-function whoTab(t) {
-  const A = M.datasets.actors, rows = A.rows;
-  const cnt = {}; rows.forEach(r => { cnt[r.type_group] = (cnt[r.type_group] || 0) + 1; });
-  const groups = AGROUPS.filter(g => cnt[g]).concat(Object.keys(cnt).filter(g => !AGROUPS.includes(g)));
-  let h = tabHead(t, '<ul class="jump"><li><a href="#who">' + rows.length + ' organisations</a></li><li><a href="#q-pioneers">' + esc(M.sections.pioneers ? M.sections.pioneers.q : "Pioneers") + "</a></li></ul>");
-  h += '<div class="filters" role="group" aria-label="Filter organisations"><div class="pgroup" style="gap:6px">' +
-    '<button type="button" class="pill" data-ag="" aria-pressed="' + (!AC.group) + '">All ' + rows.length + "</button>" +
-    groups.map(g => '<button type="button" class="pill" data-ag="' + esc(g) + '" aria-pressed="' + (AC.group === g) + '"><span class="dot" style="background:' + (AGCOL[g] || "var(--muted)") + '"></span> ' + esc(AGNAME[g] || g) + " " + cnt[g] + "</button>").join("") + "</div>" +
-    '<label for="ac-q">Search<input type="search" id="ac-q" placeholder="Name or work" value="' + esc(AC.q) + '"></label>' +
-    '<label for="ac-rf" style="flex-direction:row;gap:6px;align-items:center;min-height:40px"><input type="checkbox" id="ac-rf"' + (AC.rf ? " checked" : "") + '> Rainmatter partners only</label>' +
-    '<div class="pgroup" style="gap:6px"><button type="button" class="pill" data-view="cards" aria-pressed="' + (AC.view === "cards") + '">Cards</button><button type="button" class="pill" data-view="table" aria-pressed="' + (AC.view === "table") + '">Table</button></div>' +
-    '<span class="count" id="ac-count"></span></div>';
-  h += '<p class="note-s">' + chips(A.src) + " States appear only where the source names them. NF means the source does not say.</p>";
-  h += '<div id="ac-out" style="display:flex;flex-direction:column;gap:22px"></div>';
-  const byGroup = {}, bySub = {}, byHq = {}; let hqNF = 0;
-  rows.forEach(r => { byGroup[r.type_group] = (byGroup[r.type_group] || 0) + 1; (r.sub_sectors || []).forEach(s => { const k = s.replace(/_/g, " "); bySub[k] = (bySub[k] || 0) + 1; }); const s = r.hq_state; if (!s || s === "NF") hqNF++; else byHq[s] = (byHq[s] || 0) + 1; });
-  const hq = countChart("Organisations by state of headquarters (top 15)", Object.fromEntries(Object.entries(byHq).sort((a, b) => b[1] - a[1]).slice(0, 15)), A.src);
-  hq.note = hqNF + " organisations have no HQ state in their source (NF) and are not shown.";
-  h += '<details class="more"><summary>See charts about these organisations <span class="n">3 charts</span></summary><div class="morebody"><section class="charts">' + chartCard(countChart("Organisations by type", byGroup, A.src)) + chartCard(countChart("Organisations by sub-sector (one can have several)", bySub, A.src)) + chartCard(hq) + "</section></div></details>";
-  h += t.chapters.map(c => '<section class="chapter"><header><h2>' + esc(c.title) + "</h2></header>" + c.sections.map(section).join("") + "</section>").join("");
+const AGNAME = {State: "Government", Market: "Companies", Society: "Civil society and research", Funder: "Funders"};
+const AGSHORT = {State: "Govt", Market: "Firms", Society: "Civil soc.", Funder: "Funders"};
+const AGBLURB = {
+  State: "Make the rules, run the schemes and approve buildings. Union, state and city levels.",
+  Market: "Design, build, supply and lend for buildings, mostly for sale or rent.",
+  Society: "Research, train, advocate and build with communities, often where markets do not go.",
+  Funder: "Give grants, loans or CSR money to housing and building work."
+};
+/* Sub-types: [label, types, one-line explainer]. Order is the display order. */
+const ASUB = {
+  State: [["Union ministries", ["union ministry"], "Set national policy and fund the big schemes."],
+    ["Union agencies", ["union agency"], "Run codes, standards, research and finance for the ministries."],
+    ["Regulators", ["regulator"], "Register projects and watch over developers and lenders."],
+    ["State bodies", ["state body"], "Build homes, plan cities and run schemes in each state."],
+    ["City governments", ["ULB"], "Approve building plans and serve the people in a city."]],
+  Market: [["Developers", ["developer"], "Build and sell homes and offices."],
+    ["Materials makers", ["materials major"], "Make cement, steel, glass and other building materials."],
+    ["Housing finance and banks", ["HFC", "bank", "MFI"], "Lend money to buy, build or repair homes."],
+    ["Construction and engineering", ["EPC"], "Design and build large projects under contract."],
+    ["Startups", ["startup", "proptech"], "New firms with new materials, methods or software."],
+    ["Industry associations", ["industry association"], "Speak for firms in one part of the sector."]],
+  Society: [["NGOs", ["NGO"], "Build, train and support people on the ground."],
+    ["Worker and community groups", ["union", "federation", "CBO"], "Groups that the workers or residents run themselves."],
+    ["Practitioners", ["practitioner"], "Architects and builders who show other ways to build."],
+    ["Universities and research", ["academia"], "Teach and test materials, design and policy."],
+    ["Think tanks", ["think tank"], "Study the data and advise on policy."],
+    ["Networks", ["network"], "Connect many groups that work on one topic."]],
+  Funder: [["Philanthropies", ["philanthropy"], "Private foundations that give grants."],
+    ["Company CSR", ["CSR"], "Companies that spend their legal CSR money on this work."],
+    ["Multilateral and development banks", ["multilateral", "DFI"], "Lend to and advise governments on large programmes."],
+    ["Bilateral agencies", ["bilateral"], "Aid agencies of other governments."]]
+};
+const ATHEMES = [["homes", "Homes and housing", ["housing", "habitat"]],
+  ["buildings", "Commercial and public buildings", ["buildings"]],
+  ["materials", "Materials and methods", ["materials"]],
+  ["workers", "Workers and skills", ["construction_labour"]],
+  ["energy", "Energy and cooling", ["cooling_energy_efficiency"]],
+  ["money", "Money and finance", ["housing_finance"]],
+  ["planning", "Planning and rules", ["urban_planning"]],
+  ["disasters", "Disasters and rebuilding", ["resilience_reconstruction"]]];
+const isRF = r => /^yes/i.test(r.rainmatter_partner || "");
+const nf = v => !v || v === "NF";
+const inTheme = (r, key) => { const th = ATHEMES.find(t => t[0] === key); return !!th && (r.sub_sectors || []).some(s => th[2].includes(s)); };
+const acName = r => r.name + (nf(r.acronym) ? "" : " (" + r.acronym + ")");
+
+function acCounts(rows) {
+  const c = {}; ATHEMES.forEach(t => { c[t[0]] = {}; AGROUPS.forEach(g => { c[t[0]][g] = 0; }); });
+  rows.forEach(r => ATHEMES.forEach(t => { if (inTheme(r, t[0]) && c[t[0]][r.type_group] != null) c[t[0]][r.type_group]++; }));
+  return c;
+}
+function acStep(n, max) { return n <= 0 ? 0 : Math.min(5, Math.max(1, Math.ceil(5 * n / max))); }
+function roleMap(rows) {
+  const c = acCounts(rows), max = Math.max(1, ...ATHEMES.flatMap(t => AGROUPS.map(g => c[t[0]][g])));
+  const tot = {}; AGROUPS.forEach(g => { tot[g] = rows.filter(r => r.type_group === g).length; });
+  let h = '<div class="rmap" role="group" aria-label="Role map: organisations by theme and role. Select a cell to filter the list.">';
+  h += '<span class="rm-corner">Theme</span>' + AGROUPS.map(g => '<button type="button" class="rm-col" data-rg="' + g + '" aria-pressed="' + (!AC.theme && AC.group === g) + '"><span class="lg">' + esc(AGNAME[g]) + '</span><span class="sh" aria-hidden="true">' + esc(AGSHORT[g]) + '</span><span class="n">' + tot[g] + "</span></button>").join("");
+  ATHEMES.forEach(t => {
+    h += '<span class="rm-row">' + esc(t[1]) + "</span>";
+    AGROUPS.forEach(g => {
+      const n = c[t[0]][g], st = acStep(n, max), on = AC.theme === t[0] && AC.group === g;
+      const lab = AGNAME[g] + " working on " + t[1].toLowerCase() + ": " + n + (n === 1 ? " organisation" : " organisations");
+      h += '<button type="button" class="rm-cell s' + st + '" data-rt="' + t[0] + '" data-rg="' + g + '" aria-pressed="' + on + '" aria-label="' + esc(lab) + '" data-tip="' + esc(lab) + '">' + n + "</button>";
+    });
+  });
+  h += "</div>";
+  const cells = ATHEMES.flatMap(t => AGROUPS.map(g => ({t: t[1], g, n: c[t[0]][g]}))).sort((a, b) => a.n - b.n).slice(0, 3);
+  const thin = cells.map(x => AGNAME[x.g].toLowerCase() + " on " + x.t.toLowerCase() + " (" + x.n + ")");
+  h += '<div class="rm-foot"><p class="rm-thin"><b>Thinnest:</b> ' + esc(thin.slice(0, -1).join(", ") + " and " + thin[thin.length - 1]) + ".</p>" +
+    '<div class="rm-leg" aria-hidden="true"><span>0</span><i class="s0"></i><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><span>' + max + "</span></div></div>" +
+    '<p class="note-s">One organisation can work on several themes, so a column can add up to more than its total.</p>';
   return h;
 }
-function acCard(r) {
-  const rf = /^yes/i.test(r.rainmatter_partner || "") ? '<span class="rf" title="' + esc(r.rainmatter_partner) + '">Rainmatter partner</span>' : "";
-  const hq = [r.hq_city, r.hq_state].filter(x => x && x !== "NF").join(", ");
-  return '<div class="acard"><span class="ty">' + esc(r.type || r.type_group) + "</span><b>" + esc(r.name) + (r.acronym && r.acronym !== "NF" ? ' <span class="muted" style="font-weight:500">' + esc(r.acronym) + "</span>" : "") + "</b><p>" + esc(r.what_they_do || "NF") + '</p><div class="ft"><span>' + esc(hq || "HQ: NF") + "</span>" + rf + (r.website && r.website !== "NF" ? '<a href="' + esc(r.website) + '" target="_blank" rel="noopener">' + esc(hostOf(r.website)) + "</a>" : "") + linkTag(r.source_url, r.verification) + "</div></div>";
+function whoTab(t) {
+  const A = M.datasets.actors, rows = A.rows, P = M.sections.pioneers;
+  let h = tabHead(Object.assign({}, t, {blurb: "Who works on India's buildings, by role."}), '<ul class="jump"><li><a href="#who">' + rows.length + ' organisations</a></li><li><a href="#q-pioneers">' + esc(P ? P.q : "Pioneers") + "</a></li></ul>");
+  h += '<section class="card whomap"><div class="sec-h"><h3>Role map</h3><span class="hint">Rows are themes, columns are roles. Darker means more organisations.</span></div><div id="ac-map"></div></section>';
+  h += '<div class="actool" role="group" aria-label="Find organisations"><label for="ac-q" class="vh">Search organisations</label><input type="search" id="ac-q" placeholder="Search name or work" value="' + esc(AC.q) + '">' +
+    '<label for="ac-rf" class="tog"><input type="checkbox" id="ac-rf"' + (AC.rf ? " checked" : "") + '><span class="rfdot" aria-hidden="true"></span> Rainmatter partners</label>' +
+    '<span class="count" id="ac-count" aria-live="polite"></span><button type="button" class="btn" id="ac-clear" hidden>Clear filter</button><button type="button" class="aclink" id="ac-csv">Download CSV</button></div>';
+  h += '<div id="ac-out" class="acout"></div>';
+  const byHq = {}; let hqNF = 0;
+  rows.forEach(r => { const s = r.hq_state; if (nf(s)) hqNF++; else byHq[s] = (byHq[s] || 0) + 1; });
+  const hq = countChart("Organisations by state of headquarters (top 15)", Object.fromEntries(Object.entries(byHq).sort((a, b) => b[1] - a[1]).slice(0, 15)), A.src);
+  hq.note = hqNF + " organisations have no HQ state in their source and are not shown.";
+  h += '<footer class="acfoot"><p class="note-s">' + chips(A.src) + ' A grey dot <span class="uvdot" aria-hidden="true"></span> means the source page was not opened: the line comes from a search summary. A green dot <span class="rfdot" aria-hidden="true"></span> marks a Rainmatter partner. Place is left out when the source does not say.</p>' +
+    '<details class="more"><summary>Where they are based <span class="n">1 chart</span></summary><div class="morebody"><section class="charts">' + chartCard(hq) + "</section></div></details></footer>";
+  if (P) h += pioneersBlock();
+  return h;
+}
+function pioneersBlock() {
+  const d = LENS.pioneers, S = M.sections.pioneers, tb = (d.tables || [])[0], rest = (d.tables || []).slice(1);
+  const rows = tb ? tb.rows : [], lim = AC.pall ? rows.length : 8;
+  const col = n => tb ? tb.columns.indexOf(n) : -1, ci = {n: col("Name"), t: col("Type"), p: col("Place"), y: col("Year"), w: col("What")};
+  const v = (r, i) => (i < 0 || nf(r[i]) ? "" : String(r[i]));
+  let h = '<section class="chapter pion" id="q-pioneers" data-sec="pioneers"><header><h2>' + esc(S.q) + "</h2><span>" + rows.length + " people, groups and firms</span></header>";
+  h += '<p class="ans">' + esc(S.a) + "</p>";
+  h += '<ol class="plist">' + rows.slice(0, lim).map(r => {
+    const meta = [v(r, ci.y), v(r, ci.p)].filter(Boolean).join(" · ");
+    return '<li><span class="pty">' + esc(v(r, ci.t)) + '</span><div><b>' + esc(v(r, ci.n)) + "</b>" + (meta ? '<span class="pm">' + esc(meta) + "</span>" : "") + "<p>" + esc(v(r, ci.w)) + "</p></div></li>";
+  }).join("") + "</ol>";
+  if (rows.length > 8) h += '<button type="button" class="btn" id="pi-all" aria-expanded="' + AC.pall + '">' + (AC.pall ? "Show fewer" : "Show all " + rows.length) + "</button>";
+  let more = "";
+  if (d.takeaways && d.takeaways.length) more += '<ul class="takes">' + d.takeaways.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>";
+  if (d.charts && d.charts.length) more += '<section class="charts">' + d.charts.map(chartCard).join("") + "</section>";
+  if (rest.length) more += '<section class="tables">' + rest.map(factTable).join("") + "</section>";
+  const blocks = conflictsBlock(d.conflicts) + gapsBlock(d.gaps);
+  if (blocks) more += '<div class="blocks">' + blocks + "</div>";
+  h += '<p class="note-s">' + chips(tb ? tb.source_ids : []) + "</p>";
+  if (more) h += '<details class="more"><summary>Awards, funding and corrections <span class="n">' + ((d.charts || []).length + rest.length) + " more</span></summary><div class=\"morebody\">" + more + "</div></details>";
+  return h + "</section>";
+}
+function acFiltered() {
+  const q = AC.q.toLowerCase().trim();
+  return M.datasets.actors.rows.filter(r => (!AC.group || r.type_group === AC.group) && (!AC.theme || inTheme(r, AC.theme)) && (!AC.rf || isRF(r)) &&
+    (!q || (r.name + " " + (r.acronym || "") + " " + (r.what_they_do || "") + " " + (r.hq_city || "") + " " + (r.hq_state || "")).toLowerCase().includes(q)));
+}
+function acClip(s) {
+  if (s.length <= 96) return null;
+  const cut = s.slice(0, 90), sp = cut.lastIndexOf(" ");
+  return (sp > 50 ? cut.slice(0, sp) : cut).replace(/[\s,;:.(]+$/, "");
+}
+function acRow(r) {
+  const w = nf(r.what_they_do) ? "" : r.what_they_do, short = acClip(w), open = AC.more.has(r.id);
+  const place = [r.hq_city, r.hq_state].filter(x => !nf(x)).filter((x, i, a) => a.indexOf(x) === i).join(", ");
+  const url = !nf(r.website) ? r.website : (!nf(r.source_url) ? r.source_url : "");
+  const lk = url ? '<a class="aclk" href="' + esc(url) + '" target="_blank" rel="noopener" aria-label="' + esc((!nf(r.website) ? "Website of " : "Source for ") + r.name) + '" title="' + esc(hostOf(url)) + '"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M9 2.5h4.5V7M13.5 2.5 7 9M11.5 9.5v3a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>' : "";
+  const rf = isRF(r) ? '<span class="rfdot" tabindex="0" role="img" aria-label="Rainmatter partner" data-tip="' + esc(r.rainmatter_partner) + '"></span>' : "";
+  const uv = r.verification === "snippet" ? '<span class="uvdot" tabindex="0" role="img" aria-label="Unverified: source page not opened" data-tip="Unverified. From a search summary; source page not opened."></span>' : "";
+  const line = !w ? '<span class="muted">Role not stated in the source.</span>' : short && !open ? esc(short) + '<span aria-hidden="true">…</span> <button type="button" class="acmore" data-more="' + esc(r.id) + '" aria-expanded="false">more</button>' :
+    esc(w) + (short ? ' <button type="button" class="acmore" data-more="' + esc(r.id) + '" aria-expanded="true">less</button>' : "");
+  return '<li class="acrow"><div class="ach"><b>' + esc(acName(r)) + "</b>" + rf + uv + lk + '</div><p class="acw">' + line + "</p>" + (place ? '<span class="acp">' + esc(place) + "</span>" : "") + "</li>";
 }
 function acRender() {
-  const q = AC.q.toLowerCase().trim(), all = M.datasets.actors.rows;
-  const rows = all.filter(r => (!AC.group || r.type_group === AC.group) && (!AC.rf || /^yes/i.test(r.rainmatter_partner || "")) &&
-    (!q || (r.name + " " + (r.acronym || "") + " " + (r.what_they_do || "")).toLowerCase().includes(q)));
-  $("#ac-count").textContent = rows.length + " of " + all.length + " shown";
-  const out = $("#ac-out");
-  if (AC.view === "table") {
-    out.innerHTML = '<div class="scroll" style="max-height:640px;overflow-y:auto"><table class="t"><thead><tr><th>Name</th><th>Type</th><th>Sub-sectors</th><th>HQ</th><th>States</th><th>What they do</th><th>Rainmatter</th><th>Source</th></tr></thead><tbody>' + rows.map(r => {
-      const rf = /^yes/i.test(r.rainmatter_partner || "") ? '<span class="rf">Partner</span>' : '<span class="muted">No</span>';
-      const sts = (r.states_of_operation || []).map(s => s === "NF" ? '<span class="nfb">NF</span>' : esc(s)).join(", ");
-      return "<tr" + (q && r.name.toLowerCase() === q ? ' class="hl"' : "") + "><td><b>" + esc(r.name) + "</b></td><td>" + esc(r.type_group) + '<div class="muted">' + esc(r.type) + "</div></td><td>" + esc((r.sub_sectors || []).map(s => s.replace(/_/g, " ")).join(", ")) + "</td><td>" + esc([r.hq_city, r.hq_state].filter(x => x && x !== "NF").join(", ") || "NF") + "</td><td>" + sts + "</td><td>" + esc(r.what_they_do || "NF") + "</td><td>" + rf + "</td><td>" + linkTag(r.source_url, r.verification) + "</td></tr>";
-    }).join("") + "</tbody></table></div>";
-    return;
+  const all = M.datasets.actors.rows, rows = acFiltered(), q = AC.q.trim();
+  $("#ac-map").innerHTML = roleMap(AC.rf ? all.filter(isRF) : all);
+  const th = ATHEMES.find(t => t[0] === AC.theme);
+  const what = (AC.group ? AGNAME[AC.group] : "") + (th ? (AC.group ? " on " : "") + th[1].toLowerCase() : "");
+  $("#ac-count").textContent = rows.length + " of " + all.length + " organisations" + (what ? ": " + what : "");
+  $("#ac-clear").hidden = !(AC.group || AC.theme);
+  if (!AC.open) {
+    const hit = AGROUPS.filter(g => rows.some(r => r.type_group === g));
+    AC.open = new Set(AC.group ? [AC.group] : (q || AC.rf ? hit : hit.slice(0, 1)));
   }
-  const filtered = !!(q || AC.rf || AC.group);
-  const groups = AGROUPS.concat(uniq(rows.map(r => r.type_group)).filter(g => !AGROUPS.includes(g)));
-  out.innerHTML = groups.map(g => {
+  $("#ac-out").innerHTML = AGROUPS.map(g => {
     const gr = rows.filter(r => r.type_group === g); if (!gr.length) return "";
-    const lim = AC.all || filtered ? gr.length : 12;
-    return '<section class="agroup"><h3><span class="dot" style="background:' + (AGCOL[g] || "var(--muted)") + '"></span>' + esc(AGNAME[g] || g) + "<span>" + gr.length + '</span></h3><div class="agrid">' + gr.slice(0, lim).map(acCard).join("") + "</div>" + (gr.length > lim ? '<button type="button" class="btn" data-acall style="align-self:flex-start;min-height:40px">Show all ' + gr.length + "</button>" : "") + "</section>";
-  }).join("") || '<p class="intro">No organisation matches. Clear the search or filters.</p>';
+    const used = new Set();
+    const subs = (ASUB[g] || []).map(s => { const m = gr.filter(r => s[1].includes(r.type)); m.forEach(r => used.add(r)); return [s[0], s[2], m]; });
+    const other = gr.filter(r => !used.has(r)); if (other.length) subs.push(["Other", "", other]);
+    return '<details class="agrp" data-g="' + g + '"' + (AC.open.has(g) ? " open" : "") + '><summary><span class="agt">' + esc(AGNAME[g]) + '</span><span class="agn">' + gr.length + '</span><span class="agb">' + esc(AGBLURB[g] || "") + "</span></summary>" +
+      subs.filter(s => s[2].length).map(s => '<section class="asub"><h4>' + esc(s[0]) + " <span>" + s[2].length + "</span></h4>" + (s[1] ? '<p class="asx">' + esc(s[1]) + "</p>" : "") + '<ul class="aclist">' + s[2].map(acRow).join("") + "</ul></section>").join("") + "</details>";
+  }).join("") || '<p class="intro">No organisation matches. Clear the search or the filter.</p>';
 }
+function acCSV() {
+  const cols = ["name", "acronym", "type_group", "type", "sub_sectors", "hq_city", "hq_state", "states_of_operation", "what_they_do", "scale_metric", "rainmatter_partner", "website", "source_url", "verification"];
+  const cell = v => { const s = Array.isArray(v) ? v.join("; ") : (v == null ? "" : String(v)); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+  const csv = [cols.join(",")].concat(acFiltered().map(r => cols.map(c => cell(r[c])).join(","))).join("\n");
+  const url = URL.createObjectURL(new Blob(["﻿" + csv], {type: "text/csv;charset=utf-8"}));
+  const a = document.createElement("a"); a.href = url; a.download = "india-built-environment-organisations.csv";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+function whoInit() {
+  const reset = () => { AC.open = null; acRender(); };
+  bind("ac-q", AC, "q", reset, "input"); bind("ac-rf", AC, "rf", reset);
+  $("#ac-csv").addEventListener("click", acCSV);
+  $("#ac-clear").addEventListener("click", () => { AC.theme = ""; AC.group = ""; reset(); });
+  $("#ac-map").addEventListener("click", e => {
+    const b = e.target.closest("button[data-rg]"); if (!b) return;
+    const g = b.getAttribute("data-rg"), t = b.getAttribute("data-rt") || "";
+    const same = AC.group === g && AC.theme === t;
+    AC.group = same ? "" : g; AC.theme = same ? "" : t; reset();
+    const nb = $('#ac-map button[data-rg="' + g + '"]' + (t ? '[data-rt="' + t + '"]' : ":not([data-rt])")); if (nb) nb.focus();
+  });
+  const out = $("#ac-out");
+  out.addEventListener("click", e => {
+    const m = e.target.closest("[data-more]"); if (!m) return;
+    const id = m.getAttribute("data-more"); AC.more.has(id) ? AC.more.delete(id) : AC.more.add(id); acRender();
+    const nb = $('#ac-out [data-more="' + id + '"]'); if (nb) nb.focus();
+  });
+  out.addEventListener("toggle", e => { const d = e.target; if (d.classList && d.classList.contains("agrp") && AC.open) { d.open ? AC.open.add(d.dataset.g) : AC.open.delete(d.dataset.g); } }, true);
+  whoInit.pion(true);
+  acRender();
+}
+whoInit.pion = first => { const pv = $("#q-pioneers"); if (!pv) return; if (!first) hydrate(pv); pv.addEventListener("click", e => { if (e.target.closest("#pi-all")) { AC.pall = !AC.pall; pv.outerHTML = pioneersBlock(); whoInit.pion(); const b = $("#pi-all"); if (b) b.focus(); } }); };
 
 /* ---------- sources ---------- */
 function sourcesTab(t) {
@@ -1585,13 +1786,7 @@ function afterRender(key) {
   if ($("#co-body")) { bind("co-cat", CO, "cat", coRender); coRender(); }
   if (key === "map") $$(".ptab").forEach(b => b.addEventListener("click", () => { ST.theme = b.getAttribute("data-theme"); $$(".ptab").forEach(x => x.setAttribute("aria-selected", x === b ? "true" : "false")); $$(".pgroup[data-pg]").forEach(g => { g.hidden = g.getAttribute("data-pg") !== ST.theme; }); }));
   if (key === "map") $$(".pill[data-ind]").forEach(b => b.addEventListener("click", () => { ST.ind = b.getAttribute("data-ind"); $$(".pill[data-ind]").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); stUpdate(); }));
-  if (key === "who") {
-    bind("ac-q", AC, "q", acRender, "input"); bind("ac-rf", AC, "rf", acRender);
-    $$(".pill[data-ag]").forEach(b => b.addEventListener("click", () => { AC.group = b.getAttribute("data-ag"); $$(".pill[data-ag]").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); acRender(); }));
-    $$(".pill[data-view]").forEach(b => b.addEventListener("click", () => { AC.view = b.getAttribute("data-view"); $$(".pill[data-view]").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); acRender(); }));
-    $("#ac-out").addEventListener("click", e => { if (e.target.closest("[data-acall]")) { AC.all = true; acRender(); } });
-    acRender();
-  }
+  if (key === "who") whoInit();
   if (key === "sources") {
     const q = $("#src-q");
     const f = () => { const v = q.value.toLowerCase().trim(); let n = 0; $$(".src").forEach(e => { const hit = !v || e.getAttribute("data-q").includes(v); e.hidden = !hit; if (hit) n++; }); $$(".srcgroup").forEach(gp => { gp.hidden = !$$(".src", gp).some(e => !e.hidden); }); $("#src-count").textContent = n + " shown"; };
@@ -1643,7 +1838,7 @@ document.addEventListener("toggle", e => {
 }, true);
 document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest("a[data-actor]");
-  if (a) { AC.q = a.getAttribute("data-actor"); AC.group = ""; AC.rf = false; AC.view = "cards"; }
+  if (a) { AC.q = a.getAttribute("data-actor"); AC.group = ""; AC.theme = ""; AC.rf = false; AC.open = null; }
   const hw = $("#how"); if (hw.open && !e.target.closest("#how")) hw.open = false;
 });
 try { localStorage.removeItem("ibe-women"); } catch (e) {}
