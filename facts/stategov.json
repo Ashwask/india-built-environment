@@ -1,0 +1,1929 @@
+{
+ "lens": "stategov",
+ "title": "States, cities and how money moves",
+ "takeaways": [
+  "Central money goes to a state account first, then to cities, agencies or households.",
+  "PMAY-U 2.0 sets 15-day limits at each hop and pays houses in 40:40:20 instalments.",
+  "PM Surya Ghar pays households directly; the construction worker cess stays with state boards.",
+  "States pay 40% of PMAY-G in plains but 75% of SBM-U in million-plus cities.",
+  "Auditors found city governments fully control only a few of their 18 functions."
+ ],
+ "headline_stats": [
+  {
+   "id": "stategov-s1",
+   "label": "PMAY-G central share released to states",
+   "value": "1,34,242",
+   "unit": "Rs crore (FY 2021-22 to 2025-26)",
+   "as_of": "2026-07-21",
+   "source_ids": [
+    "stategov-src3"
+   ],
+   "verify": "fetched",
+   "note": "Assam got 24,232 crore; West Bengal got 688 crore."
+  },
+  {
+   "id": "stategov-s2",
+   "label": "PMAY-U 2.0 time limit at each hop",
+   "value": "15 + 15",
+   "unit": "days (state to nodal account; agency to household)",
+   "as_of": "2024-12",
+   "source_ids": [
+    "stategov-src1"
+   ],
+   "verify": "fetched",
+   "note": "The guideline says \"preferably\" for the state hop."
+  },
+  {
+   "id": "stategov-s3",
+   "label": "PMAY-U 2.0 instalment split",
+   "value": "40 : 40 : 20",
+   "unit": "% of central assistance",
+   "as_of": "2024-12",
+   "source_ids": [
+    "stategov-src1"
+   ],
+   "verify": "fetched",
+   "note": "Second at lintel stage, third at completion, both geo-tagged."
+  },
+  {
+   "id": "stategov-s4",
+   "label": "PM Surya Ghar subsidy paid direct to households",
+   "value": "17,968",
+   "unit": "Rs crore for 26.2 lakh systems",
+   "as_of": "2026-03-19",
+   "source_ids": [
+    "stategov-src16"
+   ],
+   "verify": "fetched",
+   "note": "No state share. Over Rs 28,000 crore by Aug 2026 (reported)."
+  },
+  {
+   "id": "stategov-s5",
+   "label": "Jal Jeevan Mission central assistance",
+   "value": "3.59",
+   "unit": "Rs lakh crore of 8.69 lakh crore total",
+   "as_of": "2026-03-10",
+   "source_ids": [
+    "stategov-src7"
+   ],
+   "verify": "fetched",
+   "note": "Up from Rs 2.08 lakh crore. Mission runs to Dec 2028."
+  },
+  {
+   "id": "stategov-s6",
+   "label": "Construction worker cess collected vs spent",
+   "value": "1,12,331 vs 64,194",
+   "unit": "Rs crore, all states, cumulative",
+   "as_of": "2024-03-31",
+   "source_ids": [
+    "stategov-src19"
+   ],
+   "verify": "snippet",
+   "note": "About 57% spent. State boards hold the rest."
+  },
+  {
+   "id": "stategov-s7",
+   "label": "Karnataka worker board money in fixed deposits",
+   "value": "6,398",
+   "unit": "Rs crore",
+   "as_of": "2023-03",
+   "source_ids": [
+    "stategov-src20"
+   ],
+   "verify": "fetched",
+   "note": "Board spent Rs 6,198 crore of Rs 10,154 crore budget (2018-23)."
+  },
+  {
+   "id": "stategov-s8",
+   "label": "Uttar Pradesh: functions run by city bodies alone",
+   "value": "1 of 18",
+   "unit": "functions (CAG)",
+   "as_of": "2024",
+   "source_ids": [
+    "stategov-src21"
+   ],
+   "verify": "fetched",
+   "note": "The state lists 15 as fully devolved."
+  },
+  {
+   "id": "stategov-s9",
+   "label": "Karnataka: functions with full city control",
+   "value": "3 of 18",
+   "unit": "functions (CAG)",
+   "as_of": "2020",
+   "source_ids": [
+    "stategov-src22"
+   ],
+   "verify": "fetched",
+   "note": "Parastatals hold planning, slums and water."
+  },
+  {
+   "id": "stategov-s10",
+   "label": "Maharashtra PMAY-G assistance per house",
+   "value": "2.1",
+   "unit": "Rs lakh with Rs 50,000 state top-up",
+   "as_of": "2025-02",
+   "source_ids": [
+    "stategov-src6"
+   ],
+   "verify": "snippet",
+   "note": "Only state top-up found in this pass."
+  },
+  {
+   "id": "stategov-s11",
+   "label": "SBM-U 2.0 central share in million-plus cities",
+   "value": "25",
+   "unit": "% (state pays 75%)",
+   "as_of": "2021-10-12",
+   "source_ids": [
+    "stategov-src9"
+   ],
+   "verify": "fetched",
+   "note": "Central share is 50% in towns under 1 lakh people."
+  },
+  {
+   "id": "stategov-s12",
+   "label": "AMRUT 2.0 projects approved under state water plans",
+   "value": "8,804",
+   "unit": "projects worth Rs 1,93,427 crore",
+   "as_of": "2025-11-20",
+   "source_ids": [
+    "stategov-src13"
+   ],
+   "verify": "snippet",
+   "note": "Chief Secretary committees recommend the plans."
+  }
+ ],
+ "charts": [
+  {
+   "id": "stategov-c1",
+   "title": "Centre vs state share by scheme",
+   "type": "stacked",
+   "unit": "% of public cost",
+   "x_label": "Scheme and state group",
+   "series": [
+    {
+     "name": "Centre",
+     "points": [
+      {
+       "x": "PMAY-G plains",
+       "y": 60
+      },
+      {
+       "x": "PMAY-G NE and hill",
+       "y": 90
+      },
+      {
+       "x": "Jal Jeevan general",
+       "y": 50
+      },
+      {
+       "x": "Jal Jeevan NE and hill",
+       "y": 90
+      },
+      {
+       "x": "SBM-U million-plus",
+       "y": 25
+      },
+      {
+       "x": "SBM-U 1 to 10 lakh",
+       "y": 33
+      },
+      {
+       "x": "SBM-U under 1 lakh",
+       "y": 50
+      },
+      {
+       "x": "PM Surya Ghar",
+       "y": 100
+      }
+     ]
+    },
+    {
+     "name": "State",
+     "points": [
+      {
+       "x": "PMAY-G plains",
+       "y": 40
+      },
+      {
+       "x": "PMAY-G NE and hill",
+       "y": 10
+      },
+      {
+       "x": "Jal Jeevan general",
+       "y": 50
+      },
+      {
+       "x": "Jal Jeevan NE and hill",
+       "y": 10
+      },
+      {
+       "x": "SBM-U million-plus",
+       "y": 75
+      },
+      {
+       "x": "SBM-U 1 to 10 lakh",
+       "y": 67
+      },
+      {
+       "x": "SBM-U under 1 lakh",
+       "y": 50
+      },
+      {
+       "x": "PM Surya Ghar",
+       "y": 0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "stategov-src2",
+    "stategov-src8",
+    "stategov-src9",
+    "stategov-src16"
+   ],
+   "note": "Jal Jeevan ratio from a secondary source. AMRUT 2.0 city ratios not found."
+  },
+  {
+   "id": "stategov-c2",
+   "title": "PMAY-U 2.0 public money per house",
+   "type": "stacked",
+   "unit": "Rs lakh",
+   "x_label": "State group",
+   "series": [
+    {
+     "name": "Centre",
+     "points": [
+      {
+       "x": "General states",
+       "y": 1.5
+      },
+      {
+       "x": "NE and hill states",
+       "y": 2.25
+      },
+      {
+       "x": "Other UTs",
+       "y": 2.5
+      }
+     ]
+    },
+    {
+     "name": "State (minimum)",
+     "points": [
+      {
+       "x": "General states",
+       "y": 1.0
+      },
+      {
+       "x": "NE and hill states",
+       "y": 0.25
+      },
+      {
+       "x": "Other UTs",
+       "y": 0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "stategov-src1"
+   ],
+   "note": "Beneficiary pays at least 25% of house cost on top."
+  },
+  {
+   "id": "stategov-c3",
+   "title": "PMAY-G central share released, FY 2021-22 to 2025-26",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "State",
+   "series": [
+    {
+     "name": "Released",
+     "points": [
+      {
+       "x": "Assam",
+       "y": 24232.4
+      },
+      {
+       "x": "Maharashtra",
+       "y": 14898.43
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 11257.33
+      },
+      {
+       "x": "Gujarat",
+       "y": 3565.74
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 3159.29
+      },
+      {
+       "x": "West Bengal",
+       "y": 687.84
+      },
+      {
+       "x": "Karnataka",
+       "y": 669.17
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "stategov-src3"
+   ],
+   "note": "Includes PM-JANMAN. Lok Sabha reply, 21 Jul 2026."
+  },
+  {
+   "id": "stategov-c4",
+   "title": "PM Surya Ghar subsidy paid by state, to 19 Mar 2026",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "State",
+   "series": [
+    {
+     "name": "Subsidy paid",
+     "points": [
+      {
+       "x": "Gujarat",
+       "y": 4330.68
+      },
+      {
+       "x": "Maharashtra",
+       "y": 3456.05
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 2753.63
+      },
+      {
+       "x": "Assam",
+       "y": 684.11
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 410.59
+      },
+      {
+       "x": "Karnataka",
+       "y": 126.13
+      },
+      {
+       "x": "West Bengal",
+       "y": 3.67
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "stategov-src16"
+   ],
+   "note": "Sum of three periods in the PIB annexure."
+  },
+  {
+   "id": "stategov-c5",
+   "title": "State urban development budget 2026-27",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "State",
+   "series": [
+    {
+     "name": "Budget 2026-27",
+     "points": [
+      {
+       "x": "Uttar Pradesh",
+       "y": 27532
+      },
+      {
+       "x": "Maharashtra",
+       "y": 26277
+      },
+      {
+       "x": "West Bengal",
+       "y": 12068
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "stategov-src26",
+    "stategov-src25",
+    "stategov-src27"
+   ],
+   "note": "Search summaries of PRS analyses. Tamil Nadu, Karnataka, Gujarat, Assam not found."
+  }
+ ],
+ "tables": [
+  {
+   "id": "stategov-t1",
+   "title": "How money moves, scheme by scheme",
+   "columns": [
+    "Scheme",
+    "Centre share",
+    "State share",
+    "Who releases",
+    "Who spends",
+    "Paid to",
+    "Source"
+   ],
+   "rows": [
+    [
+     "PMAY-U 2.0 (urban housing, BLC)",
+     "Rs 1.5 lakh per house (Rs 2.25 lakh NE and hill; Rs 2.5 lakh other UTs)",
+     "Minimum Rs 1.0 lakh per house (Rs 0.25 lakh NE and hill); top-ups allowed",
+     "MoHUA to State Nodal Agency account via SNA-SPARSH after CSMC approval; state adds its share within 15 days",
+     "Urban local body or implementing agency",
+     "Household bank account by DBT in 40:40:20 (lintel, completion); agency pays within 15 days",
+     "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf"
+    ],
+    [
+     "PMAY-U 2.0 (AHP projects)",
+     "Same unit assistance as BLC",
+     "Same as BLC",
+     "MoHUA to state, then to agency in 40:40:20 on progress and compliances",
+     "Public agency or parastatal (housing board, development authority)",
+     "Project; beneficiary pays at least 25%",
+     "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf"
+    ],
+    [
+     "PMAY-G (rural housing)",
+     "60% plains; 90% NE and Himalayan; 100% UTs without legislature",
+     "40% plains; 10% NE and Himalayan",
+     "MoRD to states; payments through AwaasSoft-PFMS",
+     "State rural development department and block administration (NF for named agency by state)",
+     "Household account by Aadhaar-based DBT, in instalments, geo-tagged stages",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170447"
+    ],
+    [
+     "AMRUT 2.0 (urban water, sewerage)",
+     "Project share by city size: NF; national central share Rs 76,760 to 86,760 crore",
+     "NF",
+     "MoHUA approves State Water Action Plans on recommendation of the Chief Secretary committee (SHPSC); funds go to states",
+     "Urban local bodies and parastatals (projects)",
+     "Projects, not households",
+     "https://eparlib.sansad.in/bitstream/123456789/3018616/1/AU3193_O8nwGM.pdf"
+    ],
+    [
+     "SBM-U 2.0 (urban sanitation, waste)",
+     "25% (million-plus cities), 33% (1 to 10 lakh), 50% (under 1 lakh), 100% UTs without legislature, 80% UTs with legislature",
+     "75%, 67%, 50%, 0%, 20%",
+     "MoHUA releases after NARC approves state action plans",
+     "Urban local bodies",
+     "Projects; some household toilets",
+     "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-the-continuation-of-swachh-bharat-mission-urban-sbm-u-till-2025-26-for-sustainable-outcomes/"
+    ],
+    [
+     "Jal Jeevan Mission (rural tap water)",
+     "50% general; 90% Himalayan and NE; 100% UTs (secondary source)",
+     "50%; 10%",
+     "Ministry of Jal Shakti to states under separate MoUs (JJM 2.0)",
+     "State water departments and gram panchayats (NF for named agency by state)",
+     "Projects; household tap connections",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2237550"
+    ],
+    [
+     "PM Surya Ghar (rooftop solar)",
+     "100% of Central Financial Assistance (up to Rs 78,000)",
+     "None found",
+     "MNRE via National Portal; REC Ltd is national implementing agency; DISCOM verifies",
+     "DISCOM (inspection, net meter)",
+     "Household bank account directly; about 15 days after request",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ],
+    [
+     "Construction worker welfare cess (BOCW)",
+     "None (no central share)",
+     "100% state board",
+     "Cess at 1% of construction cost, collected and paid to state welfare board",
+     "State BOCW welfare board",
+     "Registered workers (welfare benefits)",
+     "https://www.labour.gov.in/static/uploads/2026/06/4b7ec0e8206aa4860576d6f75b432e97.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "stategov-t2",
+   "title": "State departments and agencies",
+   "columns": [
+    "State",
+    "Body",
+    "Parent department",
+    "Role",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Maharashtra",
+     "Housing Department",
+     "Government of Maharashtra",
+     "State department for housing",
+     "https://housing.maharashtra.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "Urban Development Department",
+     "Government of Maharashtra",
+     "State department for cities and towns",
+     "https://urban.maharashtra.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "Rural Development and Panchayat Raj Department",
+     "Government of Maharashtra",
+     "State department for rural development and panchayats, incl. PMAY-G",
+     "https://rdd.maharashtra.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "MHADA (Maharashtra Housing and Area Development Authority)",
+     "NF",
+     "State housing authority",
+     "https://mhada.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "Slum Rehabilitation Authority, Brihanmumbai",
+     "NF",
+     "Slum redevelopment and rehabilitation in Mumbai",
+     "https://sra.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "MMRDA (Mumbai Metropolitan Region Development Authority)",
+     "NF",
+     "Development authority for the Mumbai region",
+     "https://mmrda.maharashtra.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "MahaRERA",
+     "NF",
+     "Registers projects and agents; hears complaints",
+     "https://maharera.maharashtra.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "Maharashtra BOCW Welfare Board",
+     "NF",
+     "Registers construction workers; runs welfare schemes",
+     "https://mahabocw.in"
+    ],
+    [
+     "Maharashtra",
+     "MEDA (Maharashtra Energy Development Agency)",
+     "NF",
+     "State Designated Agency (SDA) for the energy conservation law",
+     "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf"
+    ],
+    [
+     "Maharashtra",
+     "Public Works Department",
+     "Government of Maharashtra",
+     "State public works",
+     "https://pwd.maharashtra.gov.in"
+    ],
+    [
+     "Maharashtra",
+     "Maharashtra State Disaster Management Authority",
+     "Government of Maharashtra",
+     "State disaster management",
+     "https://sdma.maharashtra.gov.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "Housing and Urban Planning Department (Awas Bandhu)",
+     "Government of Uttar Pradesh",
+     "State department for housing and urban planning",
+     "https://www.up-rera.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "State Urban Development Agency (SUDA)",
+     "Dept of Urban Development, Urban Employment and Poverty Alleviation Programme",
+     "State agency for urban poverty and urban schemes",
+     "https://suda.up.gov.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "Directorate of Local Bodies",
+     "Government of Uttar Pradesh",
+     "Oversees urban local bodies",
+     "https://localbodies.up.nic.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "UP Avas Vikas Parishad (UP Housing and Development Board)",
+     "NF",
+     "State housing board; sells and books properties",
+     "https://upavp.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "Lucknow Development Authority",
+     "NF",
+     "Development authority for Lucknow",
+     "https://ldalucknow.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "UP RERA",
+     "NF",
+     "Real estate regulator",
+     "https://www.up-rera.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "UP BOCW Welfare Board",
+     "NF",
+     "Construction worker welfare board",
+     "https://upbocw.in"
+    ],
+    [
+     "Uttar Pradesh",
+     "UPNEDA",
+     "NF",
+     "SDA for the energy conservation law",
+     "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf"
+    ],
+    [
+     "Uttar Pradesh",
+     "UP State Disaster Management Authority",
+     "Government of Uttar Pradesh",
+     "State disaster management",
+     "https://upsdma.up.nic.in"
+    ],
+    [
+     "Tamil Nadu",
+     "Housing and Urban Development Department",
+     "Government of Tamil Nadu",
+     "State department for housing and urban development",
+     "https://rera.tn.gov.in"
+    ],
+    [
+     "Tamil Nadu",
+     "TNUHDB (Tamil Nadu Urban Habitat Development Board)",
+     "NF",
+     "State board for urban habitat and slum housing",
+     "https://tnuhdb.tn.gov.in"
+    ],
+    [
+     "Tamil Nadu",
+     "Tamil Nadu Housing Board",
+     "NF",
+     "State housing board",
+     "https://tnhb.tn.gov.in"
+    ],
+    [
+     "Tamil Nadu",
+     "CMDA (Chennai Metropolitan Development Authority)",
+     "Housing and Urban Development Department",
+     "Development authority for Chennai region",
+     "https://www.cmdachennai.gov.in"
+    ],
+    [
+     "Tamil Nadu",
+     "TNRERA",
+     "NF",
+     "Real estate regulator",
+     "https://rera.tn.gov.in"
+    ],
+    [
+     "Tamil Nadu",
+     "Tamil Nadu Unorganised Worker Welfare Boards",
+     "NF",
+     "Welfare boards for unorganised workers (portal)",
+     "https://tnuwwb.tn.gov.in"
+    ],
+    [
+     "Tamil Nadu",
+     "Chief Electrical Inspector, Electrical Inspectorate",
+     "Government of Tamil Nadu",
+     "SDA for the energy conservation law",
+     "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf"
+    ],
+    [
+     "Tamil Nadu",
+     "Rural Development and Panchayat Raj Department",
+     "Government of Tamil Nadu",
+     "State department for rural development and panchayats",
+     "https://www.tnrd.tn.gov.in"
+    ],
+    [
+     "Tamil Nadu",
+     "Tamil Nadu State Disaster Management Authority",
+     "NF",
+     "State disaster management",
+     "https://tnsdma.tn.gov.in"
+    ],
+    [
+     "Karnataka",
+     "Housing Department",
+     "Government of Karnataka",
+     "State department for housing",
+     "https://housing.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "Urban Development Department",
+     "Government of Karnataka",
+     "State department for cities and towns",
+     "https://udd.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "Rural Development and Panchayat Raj Department",
+     "Government of Karnataka",
+     "State department for rural development and panchayats",
+     "https://rdpr.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "Karnataka Housing Board",
+     "NF",
+     "State housing board",
+     "https://khb.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "RGRHCL (Rajiv Gandhi Rural Housing Corporation)",
+     "NF",
+     "State housing corporation",
+     "https://ashraya.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "Karnataka Slum Development Board",
+     "NF",
+     "State slum board",
+     "https://ksdb.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "K-RERA",
+     "NF",
+     "Real estate regulator",
+     "https://rera.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "KBOCWWB (Karnataka BOCW Welfare Board)",
+     "NF",
+     "Construction worker welfare board; Rs 6,398 crore in fixed deposits (Mar 2023)",
+     "https://kbocwwb.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "KREDL",
+     "NF",
+     "SDA for the energy conservation law",
+     "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf"
+    ],
+    [
+     "Karnataka",
+     "Karnataka State Disaster Management Authority",
+     "NF",
+     "State disaster management",
+     "https://ksdma.karnataka.gov.in"
+    ],
+    [
+     "Karnataka",
+     "Public Works Department",
+     "Government of Karnataka",
+     "State public works",
+     "https://kpwd.karnataka.gov.in"
+    ],
+    [
+     "Gujarat",
+     "Urban Development and Urban Housing Department (UD&UHD)",
+     "Government of Gujarat",
+     "State department for cities and urban housing",
+     "https://udd.gujarat.gov.in"
+    ],
+    [
+     "Gujarat",
+     "Gujarat Housing Board",
+     "NF",
+     "State housing board",
+     "https://gujarathousingboard.gujarat.gov.in"
+    ],
+    [
+     "Gujarat",
+     "GUDC (Gujarat Urban Development Company)",
+     "NF (Government of Gujarat undertaking)",
+     "State company for urban development",
+     "https://gudc.gujarat.gov.in"
+    ],
+    [
+     "Gujarat",
+     "AUDA (Ahmedabad Urban Development Authority)",
+     "NF",
+     "Long-term development schemes outside Ahmedabad corporation limits (since 1978)",
+     "https://www.auda.org.in"
+    ],
+    [
+     "Gujarat",
+     "GujRERA",
+     "NF",
+     "Real estate regulator",
+     "https://gujrera.gujarat.gov.in"
+    ],
+    [
+     "Gujarat",
+     "GEDA (Gujarat Energy Development Agency)",
+     "Climate Change Department",
+     "SDA for the energy conservation law",
+     "https://geda.gujarat.gov.in"
+    ],
+    [
+     "Gujarat",
+     "Gujarat State Disaster Management Authority",
+     "NF",
+     "State disaster management",
+     "https://gsdma.org"
+    ],
+    [
+     "West Bengal",
+     "Urban Development and Municipal Affairs Department",
+     "Government of West Bengal",
+     "State department for cities and municipalities",
+     "https://kmda.wb.gov.in"
+    ],
+    [
+     "West Bengal",
+     "Housing Department",
+     "Government of West Bengal",
+     "State department for housing",
+     "https://rera.wb.gov.in"
+    ],
+    [
+     "West Bengal",
+     "KMDA (Kolkata Metropolitan Development Authority)",
+     "Urban Development and Municipal Affairs Department",
+     "Statutory development authority for Kolkata region",
+     "https://kmda.wb.gov.in"
+    ],
+    [
+     "West Bengal",
+     "WBHIDCO",
+     "NF (Government of West Bengal undertaking)",
+     "Public sector undertaking; New Town development",
+     "https://www.wbhidcoltd.com"
+    ],
+    [
+     "West Bengal",
+     "WBRERA",
+     "NF",
+     "Real estate regulator",
+     "https://rera.wb.gov.in"
+    ],
+    [
+     "West Bengal",
+     "West Bengal SDA (Chief Engineer, PID, Vidyut Bhavan)",
+     "NF",
+     "SDA for the energy conservation law",
+     "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf"
+    ],
+    [
+     "West Bengal",
+     "Public Works Department",
+     "Government of West Bengal",
+     "State public works",
+     "https://wbpwd.gov.in"
+    ],
+    [
+     "Assam",
+     "Guwahati Development Department",
+     "Government of Assam",
+     "Administrative department for GMDA",
+     "https://gdd.assam.gov.in"
+    ],
+    [
+     "Assam",
+     "GMDA (Guwahati Metropolitan Development Authority)",
+     "Guwahati Development Department",
+     "Planned development of Guwahati area; set up 1992 under GMDA Act 1985",
+     "https://gmda.assam.gov.in"
+    ],
+    [
+     "Assam",
+     "Assam State Housing Board",
+     "NF",
+     "State housing board",
+     "https://ashb.assam.gov.in"
+    ],
+    [
+     "Assam",
+     "AssamRERA",
+     "NF",
+     "Real estate regulator",
+     "https://rera.assam.gov.in"
+    ],
+    [
+     "Assam",
+     "ABOCWWB (Assam BOCW Welfare Board)",
+     "Labour Welfare Department",
+     "Construction worker welfare board",
+     "https://abocwwb.assam.gov.in"
+    ],
+    [
+     "Assam",
+     "Chief Electrical Inspector-cum-Adviser",
+     "Government of Assam",
+     "SDA for the energy conservation law",
+     "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf"
+    ],
+    [
+     "Assam",
+     "Panchayat and Rural Development Department",
+     "Government of Assam",
+     "State department for rural development and panchayats",
+     "https://pnrd.assam.gov.in"
+    ],
+    [
+     "Assam",
+     "Assam State Disaster Management Authority",
+     "NF",
+     "State disaster management",
+     "https://asdma.assam.gov.in"
+    ]
+   ]
+  },
+  {
+   "id": "stategov-t3",
+   "title": "State top-ups to central schemes",
+   "columns": [
+    "State",
+    "Scheme",
+    "Top-up",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Maharashtra",
+     "PMAY-G",
+     "Rs 50,000 extra per house, state-funded; total Rs 2.1 lakh (Feb 2025)",
+     "https://theprint.in/india/maharashtra-govt-to-give-additional-rs-50k-subsidy-for-rural-homes-under-pmay/2508175"
+    ],
+    [
+     "Maharashtra",
+     "PMAY-G",
+     "Rs 50,000 for solar panels on PMAY-G houses, announced by Chief Minister (3 Jun 2025)",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2133642"
+    ],
+    [
+     "All states (rule)",
+     "PMAY-U 2.0",
+     "Minimum state share Rs 1.0 lakh per house (Rs 0.25 lakh NE and hill); extra top-up allowed; higher PMAY-U shares must continue",
+     "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf"
+    ],
+    [
+     "Uttar Pradesh",
+     "PMAY-U",
+     "Rs 6,842 crore in state budget 2026-27 (state and central share not split)",
+     "https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2026-27"
+    ],
+    [
+     "West Bengal",
+     "PMAY-G",
+     "Rs 13,000 crore in state budget 2026-27; Centre lists no 2026-27 allocation",
+     "https://prsindia.org/files/budget/budget_state/west-bengal/2026/West_Bengal_Budget_Analysis_2026-27.pdf"
+    ],
+    [
+     "Tamil Nadu, Karnataka, Gujarat, Assam",
+     "PMAY-U 2.0, PMAY-G",
+     "NF",
+     "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "stategov-t4",
+   "title": "Central money released by state",
+   "columns": [
+    "State",
+    "PMAY-G central share FY22 to FY26 (Rs crore)",
+    "PMAY-G allocation FY27 (Rs crore)",
+    "PM Surya Ghar systems installed",
+    "PM Surya Ghar subsidy (Rs crore)",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Assam",
+     "24,232.40",
+     "4,769.00",
+     "1,02,187",
+     "684.11",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ],
+    [
+     "Maharashtra",
+     "14,898.43",
+     "10,201.09",
+     "4,90,489",
+     "3,456.05",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ],
+    [
+     "Uttar Pradesh",
+     "11,257.33",
+     "377.53",
+     "4,20,823",
+     "2,753.63",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ],
+    [
+     "Gujarat",
+     "3,565.74",
+     "947.77",
+     "5,94,899",
+     "4,330.68",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ],
+    [
+     "Tamil Nadu",
+     "3,159.29",
+     "1,041.91",
+     "60,142",
+     "410.59",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ],
+    [
+     "West Bengal",
+     "687.84",
+     "None listed",
+     "1,352",
+     "3.67",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ],
+    [
+     "Karnataka",
+     "669.17",
+     "4,652.55",
+     "17,207",
+     "126.13",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2244670"
+    ]
+   ]
+  },
+  {
+   "id": "stategov-t5",
+   "title": "Do city governments hold their 18 functions?",
+   "columns": [
+    "State",
+    "Legal status",
+    "What auditors found",
+    "Period",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Uttar Pradesh",
+     "15 of 18 fully, 1 partly devolved",
+     "ULBs alone responsible for 1 function; 43% staff shortfall; no metropolitan planning committee; grants sent to parastatals",
+     "2015 to 2020",
+     "https://cag.gov.in/uploads/download_audit_report/2024/04-Executive-Summary-066ab8f79da6da1.93803508.pdf"
+    ],
+    [
+     "Karnataka",
+     "17 of 18 transferred (not fire)",
+     "Full jurisdiction 3; no role 2; implementing only 3; dual 1; minimal or overlapping 8; parastatals hold planning, slums, water",
+     "2014-15 to 2018-19",
+     "https://cag.gov.in/uploads/download_audit_report/2020/Highlights-05f757c1f9c7517.97593377.pdf"
+    ],
+    [
+     "National (CAG chapter)",
+     "4 of 18 fully devolved",
+     "Plans shared between state town planning and ULBs",
+     "2022",
+     "https://cag.gov.in/uploads/download_audit_report/2022/Chapter-IV-06239c581d1cd26.54306180.pdf"
+    ],
+    [
+     "Maharashtra, Tamil Nadu, Gujarat, West Bengal, Assam",
+     "NF",
+     "NF",
+     "NF",
+     "https://saiindia.gov.in/uploads/StudyReports/SR-Compendium-067346fdd7000e9-76046538.pdf"
+    ]
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "AMRUT 2.0 central share",
+   "values": [
+    "Rs 86,760 crore incl. Rs 10,000 crore for old AMRUT projects (PIB, 27 Oct 2021)",
+    "Rs 76,760 crore (PIB, 31 Mar 2022)"
+   ],
+   "source_ids": [
+    "stategov-src11",
+    "stategov-src12"
+   ]
+  },
+  {
+   "topic": "Maharashtra Rs 50,000 PMAY-G top-up",
+   "values": [
+    "Rs 50,000 extra per house, total Rs 2.1 lakh (Feb 2025)",
+    "Rs 50,000 for solar panels (Jun 2025); unclear if separate"
+   ],
+   "source_ids": [
+    "stategov-src6",
+    "stategov-src5"
+   ]
+  },
+  {
+   "topic": "How many urban functions are devolved",
+   "values": [
+    "4 of 18 (CAG chapter, 2022)",
+    "UP: 15 of 18 fully, but ULBs alone run 1 (CAG 2024)",
+    "Karnataka: 17 of 18 transferred, 3 with full control (CAG 2020)"
+   ],
+   "source_ids": [
+    "stategov-src23",
+    "stategov-src21",
+    "stategov-src22"
+   ]
+  },
+  {
+   "topic": "PM Surya Ghar subsidy totals",
+   "values": [
+    "Rs 17,967.53 crore to 19 Mar 2026",
+    "Over Rs 28,000 crore by Aug 2026 (reported)"
+   ],
+   "source_ids": [
+    "stategov-src16",
+    "stategov-src17"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: Primary text of AMRUT 2.0, SBM-U 2.0 and Jal Jeevan Mission guidelines (city-size project shares, NE ratios, tranche rules).",
+  "NF: Central funds released vs used by state for AMRUT 2.0, SBM-U 2.0 and Jal Jeevan Mission.",
+  "NF: PMAY-U 2.0 central releases summed by state (sanction letters exist but not summed).",
+  "NF: RBI state-wise housing and urban development spend (appendix tables blocked).",
+  "NF: 2026-27 housing and urban budgets for Tamil Nadu, Karnataka, Gujarat, Assam.",
+  "NF: State top-ups to PMAY for Tamil Nadu, Karnataka, Gujarat, West Bengal, Assam.",
+  "NF: Parent department for most housing boards and development authorities.",
+  "NF: CAG 74th Amendment findings for Maharashtra, Tamil Nadu, Gujarat, West Bengal, Assam.",
+  "NF: State BOCW cess collected and spent in 2025-26, except Karnataka (to 2022-23).",
+  "NF: Gujarat and West Bengal construction worker board sites; UP and Tamil Nadu PWD sites.",
+  "NF: BEE State Designated Agency list newer than May 2019."
+ ],
+ "actors_mentioned": [
+  "ABOCWWB (Assam BOCW Welfare Board)",
+  "AUDA (Ahmedabad Urban Development Authority)",
+  "Assam State Disaster Management Authority",
+  "Assam State Housing Board",
+  "AssamRERA",
+  "BEE",
+  "CAG",
+  "CMDA (Chennai Metropolitan Development Authority)",
+  "CSMC",
+  "Chief Electrical Inspector, Electrical Inspectorate",
+  "Chief Electrical Inspector-cum-Adviser",
+  "Directorate of Local Bodies",
+  "GEDA (Gujarat Energy Development Agency)",
+  "GMDA (Guwahati Metropolitan Development Authority)",
+  "GUDC (Gujarat Urban Development Company)",
+  "GujRERA",
+  "Gujarat Housing Board",
+  "Gujarat State Disaster Management Authority",
+  "Guwahati Development Department",
+  "Housing Department",
+  "Housing and Urban Development Department",
+  "Housing and Urban Planning Department (Awas Bandhu)",
+  "K-RERA",
+  "KBOCWWB (Karnataka BOCW Welfare Board)",
+  "KMDA (Kolkata Metropolitan Development Authority)",
+  "KREDL",
+  "Karnataka Housing Board",
+  "Karnataka Slum Development Board",
+  "Karnataka State Disaster Management Authority",
+  "Lucknow Development Authority",
+  "MEDA (Maharashtra Energy Development Agency)",
+  "MHADA (Maharashtra Housing and Area Development Authority)",
+  "MMRDA (Mumbai Metropolitan Region Development Authority)",
+  "MNRE",
+  "MahaRERA",
+  "Maharashtra BOCW Welfare Board",
+  "Maharashtra State Disaster Management Authority",
+  "Ministry of Jal Shakti",
+  "MoHUA",
+  "MoLE",
+  "MoRD",
+  "NARC",
+  "PRS",
+  "Panchayat and Rural Development Department",
+  "Public Works Department",
+  "RBI",
+  "REC Ltd",
+  "RGRHCL (Rajiv Gandhi Rural Housing Corporation)",
+  "Rural Development and Panchayat Raj Department",
+  "SHPSC",
+  "SLSMC",
+  "Slum Rehabilitation Authority, Brihanmumbai",
+  "State Urban Development Agency (SUDA)",
+  "TNRERA",
+  "TNUHDB (Tamil Nadu Urban Habitat Development Board)",
+  "Tamil Nadu Housing Board",
+  "Tamil Nadu State Disaster Management Authority",
+  "Tamil Nadu Unorganised Worker Welfare Boards",
+  "UP Avas Vikas Parishad (UP Housing and Development Board)",
+  "UP BOCW Welfare Board",
+  "UP RERA",
+  "UP State Disaster Management Authority",
+  "UPNEDA",
+  "Urban Development Department",
+  "Urban Development and Municipal Affairs Department",
+  "Urban Development and Urban Housing Department (UD&UHD)",
+  "WBHIDCO",
+  "WBRERA",
+  "West Bengal SDA (Chief Engineer, PID, Vidyut Bhavan)"
+ ],
+ "sources": [
+  {
+   "id": "stategov-src1",
+   "title": "PMAY-U 2.0 Scheme Guidelines",
+   "publisher": "MoHUA",
+   "date": "2024-12",
+   "url": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src2",
+   "title": "PIB Backgrounder: Sapno Ka Ghar (PMAY-G)",
+   "publisher": "PIB, MoRD",
+   "date": "2025-09-24",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src3",
+   "title": "Achievement of target under PMAY-G (Lok Sabha USQ 447)",
+   "publisher": "PIB, MoRD",
+   "date": "2026-07-21",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src4",
+   "title": "Rs 8,368.50 crore PMAY-G central share for Maharashtra FY 2026-27",
+   "publisher": "PIB, MoRD",
+   "date": "2026-05-15",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2261411",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src5",
+   "title": "PMAY-G beneficiary gathering, Pune: Rs 50,000 for solar",
+   "publisher": "PIB Mumbai",
+   "date": "2025-06-03",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2133642",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src6",
+   "title": "Maharashtra govt to give additional Rs 50k subsidy for rural homes under PMAY",
+   "publisher": "ThePrint",
+   "date": "2025-02",
+   "url": "https://theprint.in/india/maharashtra-govt-to-give-additional-rs-50k-subsidy-for-rural-homes-under-pmay/2508175",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src7",
+   "title": "Cabinet approves extension of JJM to December 2028 (JJM 2.0)",
+   "publisher": "PIB, Ministry of Jal Shakti",
+   "date": "2026-03-10",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2237550",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src8",
+   "title": "JJM extended till 2028 (funding pattern)",
+   "publisher": "Vision IAS",
+   "date": "2025-02-03",
+   "url": "https://visionias.in/current-affairs/news-today/2025-02-03/economics-(indian-economy)/jal-jeevan-mission-jjm-extended-till-2028-with-enhanced-budget-outlay-in-union-budget-2025-26",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src9",
+   "title": "Cabinet approves continuation of SBM-U till 2025-26",
+   "publisher": "PM India",
+   "date": "2021-10-12",
+   "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-the-continuation-of-swachh-bharat-mission-urban-sbm-u-till-2025-26-for-sustainable-outcomes/",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src10",
+   "title": "SBM-U 2.0 NARC meeting minutes",
+   "publisher": "SUDA West Bengal (MoHUA minutes)",
+   "date": "",
+   "url": "https://sudawb.org/adminpanel/uploads/meet_doc/559a95199f0a979a5a4572687cd05a5d.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src11",
+   "title": "Launch of SBM-U 2.0 and AMRUT 2.0 operational guidelines",
+   "publisher": "PIB, MoHUA",
+   "date": "2021-10-27",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1766973",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src12",
+   "title": "AMRUT 2.0 (Parliament reply)",
+   "publisher": "PIB, MoHUA",
+   "date": "2022-03-31",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1811880",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src13",
+   "title": "Lok Sabha Unstarred Q 3193 (AMRUT 2.0 SWAPs)",
+   "publisher": "Lok Sabha",
+   "date": "2025",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/3018616/1/AU3193_O8nwGM.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src14",
+   "title": "Rajya Sabha PQ 3583 (AMRUT 2.0 allocation)",
+   "publisher": "Rajya Sabha",
+   "date": "2022-04-04",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/727003/1/PQ_256_04042022_U3583_p179_p181.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src15",
+   "title": "Minutes of 2nd SHPSC, AMRUT 2.0, Gujarat",
+   "publisher": "Gujarat Urban Development Mission",
+   "date": "2022-06-30",
+   "url": "https://gudm.gujarat.gov.in/writereaddata/portal/images/pdf/MOM_2ndSHPSC_30_06_2022.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src16",
+   "title": "PM Surya Ghar: 26 lakh installations and Rs 17,967 crore support",
+   "publisher": "PIB, MNRE",
+   "date": "2026-03-24",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244670",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src17",
+   "title": "Over 50 lakh households benefit under PM Surya Ghar",
+   "publisher": "News On AIR",
+   "date": "2026-08-11",
+   "url": "https://newsonair.gov.in/over-50-lakh-households-benefit-under-pm-surya-ghar-muft-bijli-yojana-pralhad-joshi/",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src18",
+   "title": "MoLE Annual Report 2025-26",
+   "publisher": "Ministry of Labour and Employment",
+   "date": "2026-06",
+   "url": "https://www.labour.gov.in/static/uploads/2026/06/4b7ec0e8206aa4860576d6f75b432e97.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src19",
+   "title": "Rajya Sabha PQ 411 (BOCW cess collected and spent)",
+   "publisher": "Rajya Sabha",
+   "date": "2024-07-25",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/749657/1/PQ_265_25072024_U411_p363_p364.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src20",
+   "title": "Chapter VI: Functioning of KBOCWWB",
+   "publisher": "CAG",
+   "date": "2025-08",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2025/Chapter-VI--Functioning-of-KBOCWWB-068a5aa5ccfd4e1.76581141.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src21",
+   "title": "Performance Audit on 74th CAA, Uttar Pradesh (Report 5 of 2024): Executive Summary",
+   "publisher": "CAG",
+   "date": "2024",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2024/04-Executive-Summary-066ab8f79da6da1.93803508.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src22",
+   "title": "Performance Audit on 74th CAA, Karnataka (Report 2 of 2020): Highlights",
+   "publisher": "CAG",
+   "date": "2020",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2020/Highlights-05f757c1f9c7517.97593377.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src23",
+   "title": "CAG audit chapter on 74th CAA devolution",
+   "publisher": "CAG",
+   "date": "2022",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2022/Chapter-IV-06239c581d1cd26.54306180.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src24",
+   "title": "List of State Designated Agencies",
+   "publisher": "Bureau of Energy Efficiency",
+   "date": "2019-05-20",
+   "url": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src25",
+   "title": "Maharashtra Budget Analysis 2026-27",
+   "publisher": "PRS Legislative Research",
+   "date": "2026",
+   "url": "https://prsindia.org/budgets/states/maharashtra-budget-analysis-2026-27",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src26",
+   "title": "Uttar Pradesh Budget Analysis 2026-27",
+   "publisher": "PRS Legislative Research",
+   "date": "2026",
+   "url": "https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2026-27",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src27",
+   "title": "West Bengal Budget Analysis 2026-27",
+   "publisher": "PRS Legislative Research",
+   "date": "2026",
+   "url": "https://prsindia.org/files/budget/budget_state/west-bengal/2026/West_Bengal_Budget_Analysis_2026-27.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src28",
+   "title": "State Finances 2025-26: Appendix Table 4",
+   "publisher": "RBI",
+   "date": "2026-01-23",
+   "url": "https://website.rbi.org.in/documents/d/rbi/appendix-table-4_sf2026",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src29",
+   "title": "State Finances: A Study of Budgets (publication page)",
+   "publisher": "RBI",
+   "date": "2026-01-23",
+   "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23689",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src30",
+   "title": "PMAY-U 2.0 sanction and release letter, Bihar 2026-27",
+   "publisher": "MoHUA",
+   "date": "2026",
+   "url": "https://pmay-urban.gov.in/uploads/sanction-releases/2026-2027/Bihar-1574220000.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src31",
+   "title": "Lok Sabha Starred Q 278 (PMAY-U 2.0 state share)",
+   "publisher": "Lok Sabha",
+   "date": "2025-08-07",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/2993494/1/AS278_TVE9yy.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "stategov-src32",
+   "title": "Houses under PMAY-G (West Bengal)",
+   "publisher": "PIB, MoRD",
+   "date": "2025-07-29",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2149726",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src33",
+   "title": "Housing Department (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://housing.maharashtra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src34",
+   "title": "Urban Development Department (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://urban.maharashtra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src35",
+   "title": "Rural Development and Panchayat Raj Department (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://rdd.maharashtra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src36",
+   "title": "MHADA (Maharashtra Housing and Area Development Authority) (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://mhada.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src37",
+   "title": "Slum Rehabilitation Authority, Brihanmumbai (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://sra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src38",
+   "title": "MMRDA (Mumbai Metropolitan Region Development Authority) (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://mmrda.maharashtra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src39",
+   "title": "MahaRERA (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://maharera.maharashtra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src40",
+   "title": "Maharashtra BOCW Welfare Board (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://mahabocw.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src41",
+   "title": "Public Works Department (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://pwd.maharashtra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src42",
+   "title": "Maharashtra State Disaster Management Authority (official site)",
+   "publisher": "Maharashtra government",
+   "date": "2026-12-24",
+   "url": "https://sdma.maharashtra.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src43",
+   "title": "Housing and Urban Planning Department (Awas Bandhu) (official site)",
+   "publisher": "Uttar Pradesh government",
+   "date": "2026-12-24",
+   "url": "https://www.up-rera.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src44",
+   "title": "State Urban Development Agency (SUDA) (official site)",
+   "publisher": "Uttar Pradesh government",
+   "date": "2026-12-24",
+   "url": "https://suda.up.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src45",
+   "title": "Directorate of Local Bodies (official site)",
+   "publisher": "Uttar Pradesh government",
+   "date": "2026-12-24",
+   "url": "https://localbodies.up.nic.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src46",
+   "title": "UP Avas Vikas Parishad (UP Housing and Development Board) (official site)",
+   "publisher": "Uttar Pradesh government",
+   "date": "2026-12-24",
+   "url": "https://upavp.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src47",
+   "title": "Lucknow Development Authority (official site)",
+   "publisher": "Uttar Pradesh government",
+   "date": "2026-12-24",
+   "url": "https://ldalucknow.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src48",
+   "title": "UP BOCW Welfare Board (official site)",
+   "publisher": "Uttar Pradesh government",
+   "date": "2026-12-24",
+   "url": "https://upbocw.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src49",
+   "title": "UP State Disaster Management Authority (official site)",
+   "publisher": "Uttar Pradesh government",
+   "date": "2026-12-24",
+   "url": "https://upsdma.up.nic.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src50",
+   "title": "Housing and Urban Development Department (official site)",
+   "publisher": "Tamil Nadu government",
+   "date": "2026-12-24",
+   "url": "https://rera.tn.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src51",
+   "title": "TNUHDB (Tamil Nadu Urban Habitat Development Board) (official site)",
+   "publisher": "Tamil Nadu government",
+   "date": "2026-12-24",
+   "url": "https://tnuhdb.tn.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src52",
+   "title": "Tamil Nadu Housing Board (official site)",
+   "publisher": "Tamil Nadu government",
+   "date": "2026-12-24",
+   "url": "https://tnhb.tn.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src53",
+   "title": "CMDA (Chennai Metropolitan Development Authority) (official site)",
+   "publisher": "Tamil Nadu government",
+   "date": "2026-12-24",
+   "url": "https://www.cmdachennai.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src54",
+   "title": "Tamil Nadu Unorganised Worker Welfare Boards (official site)",
+   "publisher": "Tamil Nadu government",
+   "date": "2026-12-24",
+   "url": "https://tnuwwb.tn.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src55",
+   "title": "Rural Development and Panchayat Raj Department (official site)",
+   "publisher": "Tamil Nadu government",
+   "date": "2026-12-24",
+   "url": "https://www.tnrd.tn.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src56",
+   "title": "Tamil Nadu State Disaster Management Authority (official site)",
+   "publisher": "Tamil Nadu government",
+   "date": "2026-12-24",
+   "url": "https://tnsdma.tn.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src57",
+   "title": "Housing Department (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://housing.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src58",
+   "title": "Urban Development Department (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://udd.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src59",
+   "title": "Rural Development and Panchayat Raj Department (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://rdpr.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src60",
+   "title": "Karnataka Housing Board (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://khb.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src61",
+   "title": "RGRHCL (Rajiv Gandhi Rural Housing Corporation) (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://ashraya.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src62",
+   "title": "Karnataka Slum Development Board (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://ksdb.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src63",
+   "title": "K-RERA (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://rera.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src64",
+   "title": "KBOCWWB (Karnataka BOCW Welfare Board) (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://kbocwwb.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src65",
+   "title": "Karnataka State Disaster Management Authority (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://ksdma.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src66",
+   "title": "Public Works Department (official site)",
+   "publisher": "Karnataka government",
+   "date": "2026-12-24",
+   "url": "https://kpwd.karnataka.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src67",
+   "title": "Urban Development and Urban Housing Department (UD&UHD) (official site)",
+   "publisher": "Gujarat government",
+   "date": "2026-12-24",
+   "url": "https://udd.gujarat.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src68",
+   "title": "Gujarat Housing Board (official site)",
+   "publisher": "Gujarat government",
+   "date": "2026-12-24",
+   "url": "https://gujarathousingboard.gujarat.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src69",
+   "title": "GUDC (Gujarat Urban Development Company) (official site)",
+   "publisher": "Gujarat government",
+   "date": "2026-12-24",
+   "url": "https://gudc.gujarat.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src70",
+   "title": "AUDA (Ahmedabad Urban Development Authority) (official site)",
+   "publisher": "Gujarat government",
+   "date": "2026-12-24",
+   "url": "https://www.auda.org.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src71",
+   "title": "GujRERA (official site)",
+   "publisher": "Gujarat government",
+   "date": "2026-12-24",
+   "url": "https://gujrera.gujarat.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src72",
+   "title": "GEDA (Gujarat Energy Development Agency) (official site)",
+   "publisher": "Gujarat government",
+   "date": "2026-12-24",
+   "url": "https://geda.gujarat.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src73",
+   "title": "Gujarat State Disaster Management Authority (official site)",
+   "publisher": "Gujarat government",
+   "date": "2026-12-24",
+   "url": "https://gsdma.org",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src74",
+   "title": "Urban Development and Municipal Affairs Department (official site)",
+   "publisher": "West Bengal government",
+   "date": "2026-12-24",
+   "url": "https://kmda.wb.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src75",
+   "title": "Housing Department (official site)",
+   "publisher": "West Bengal government",
+   "date": "2026-12-24",
+   "url": "https://rera.wb.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src76",
+   "title": "WBHIDCO (official site)",
+   "publisher": "West Bengal government",
+   "date": "2026-12-24",
+   "url": "https://www.wbhidcoltd.com",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src77",
+   "title": "Public Works Department (official site)",
+   "publisher": "West Bengal government",
+   "date": "2026-12-24",
+   "url": "https://wbpwd.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src78",
+   "title": "Guwahati Development Department (official site)",
+   "publisher": "Assam government",
+   "date": "2026-12-24",
+   "url": "https://gdd.assam.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src79",
+   "title": "GMDA (Guwahati Metropolitan Development Authority) (official site)",
+   "publisher": "Assam government",
+   "date": "2026-12-24",
+   "url": "https://gmda.assam.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src80",
+   "title": "Assam State Housing Board (official site)",
+   "publisher": "Assam government",
+   "date": "2026-12-24",
+   "url": "https://ashb.assam.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src81",
+   "title": "AssamRERA (official site)",
+   "publisher": "Assam government",
+   "date": "2026-12-24",
+   "url": "https://rera.assam.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src82",
+   "title": "ABOCWWB (Assam BOCW Welfare Board) (official site)",
+   "publisher": "Assam government",
+   "date": "2026-12-24",
+   "url": "https://abocwwb.assam.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src83",
+   "title": "Panchayat and Rural Development Department (official site)",
+   "publisher": "Assam government",
+   "date": "2026-12-24",
+   "url": "https://pnrd.assam.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src84",
+   "title": "Assam State Disaster Management Authority (official site)",
+   "publisher": "Assam government",
+   "date": "2026-12-24",
+   "url": "https://asdma.assam.gov.in",
+   "verify": "fetched"
+  },
+  {
+   "id": "stategov-src85",
+   "title": "Compendium of CAG performance audits on 74th CAA",
+   "publisher": "SAI India (CAG)",
+   "date": "2024",
+   "url": "https://saiindia.gov.in/uploads/StudyReports/SR-Compendium-067346fdd7000e9-76046538.pdf",
+   "verify": "snippet"
+  }
+ ]
+}

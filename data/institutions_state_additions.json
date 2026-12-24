@@ -1,0 +1,891 @@
+{
+ "meta": {
+  "title": "State-level additions to institution map",
+  "as_of": "2026-12-24",
+  "notes": "Merge into data/institutions.json. New ids use prefix st-. Edges may reference existing ids (mohua, mord, mnre, rec, bee, slsmc, ulb, dev_auth, housing_boards). citation and source carry the same URL. Companion notes: research_notes/India built environment state/state_govt_flows.md."
+ },
+ "nodes": [
+  {
+   "id": "st-mh-housing",
+   "name": "Housing Department (Maharashtra)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for housing; parent: Government of Maharashtra",
+   "citation": "https://housing.maharashtra.gov.in",
+   "source": "https://housing.maharashtra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-udd",
+   "name": "Urban Development Department (Maharashtra)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for cities and towns; parent: Government of Maharashtra",
+   "citation": "https://urban.maharashtra.gov.in",
+   "source": "https://urban.maharashtra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-rdd",
+   "name": "Rural Development and Panchayat Raj Department (Maharashtra)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for rural development and panchayats, incl. PMAY-G; parent: Government of Maharashtra",
+   "citation": "https://rdd.maharashtra.gov.in",
+   "source": "https://rdd.maharashtra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-mhada",
+   "name": "MHADA (Maharashtra Housing and Area Development Authority)",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State housing authority",
+   "citation": "https://mhada.gov.in",
+   "source": "https://mhada.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-sra",
+   "name": "Slum Rehabilitation Authority, Brihanmumbai (Maharashtra)",
+   "level": "local",
+   "type": "slum-authority",
+   "mandate": "Slum redevelopment and rehabilitation in Mumbai",
+   "citation": "https://sra.gov.in",
+   "source": "https://sra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-mmrda",
+   "name": "MMRDA (Mumbai Metropolitan Region Development Authority) (Maharashtra)",
+   "level": "local",
+   "type": "development-authority",
+   "mandate": "Development authority for the Mumbai region",
+   "citation": "https://mmrda.maharashtra.gov.in",
+   "source": "https://mmrda.maharashtra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-rera",
+   "name": "MahaRERA (Maharashtra)",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Registers projects and agents; hears complaints",
+   "citation": "https://maharera.maharashtra.gov.in",
+   "source": "https://maharera.maharashtra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-bocw",
+   "name": "Maharashtra BOCW Welfare Board",
+   "level": "state",
+   "type": "welfare-board",
+   "mandate": "Registers construction workers; runs welfare schemes",
+   "citation": "https://mahabocw.in",
+   "source": "https://mahabocw.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-meda",
+   "name": "MEDA (Maharashtra Energy Development Agency)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "State Designated Agency (SDA) for the energy conservation law",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-pwd",
+   "name": "Public Works Department (Maharashtra)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State public works; parent: Government of Maharashtra",
+   "citation": "https://pwd.maharashtra.gov.in",
+   "source": "https://pwd.maharashtra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-mh-sdma",
+   "name": "Maharashtra State Disaster Management Authority",
+   "level": "state",
+   "type": "statutory-body",
+   "mandate": "State disaster management; parent: Government of Maharashtra",
+   "citation": "https://sdma.maharashtra.gov.in",
+   "source": "https://sdma.maharashtra.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-housing",
+   "name": "Housing and Urban Planning Department (Awas Bandhu) (Uttar Pradesh)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for housing and urban planning; parent: Government of Uttar Pradesh",
+   "citation": "https://www.up-rera.in",
+   "source": "https://www.up-rera.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-suda",
+   "name": "State Urban Development Agency (SUDA) (Uttar Pradesh)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "State agency for urban poverty and urban schemes; parent: Dept of Urban Development, Urban Employment and Poverty Alleviation Programme",
+   "citation": "https://suda.up.gov.in",
+   "source": "https://suda.up.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-dlb",
+   "name": "Directorate of Local Bodies (Uttar Pradesh)",
+   "level": "state",
+   "type": "directorate",
+   "mandate": "Oversees urban local bodies; parent: Government of Uttar Pradesh",
+   "citation": "https://localbodies.up.nic.in",
+   "source": "https://localbodies.up.nic.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-avp",
+   "name": "UP Avas Vikas Parishad (UP Housing and Development Board) (Uttar Pradesh)",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State housing board; sells and books properties",
+   "citation": "https://upavp.in",
+   "source": "https://upavp.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-lda",
+   "name": "Lucknow Development Authority (Uttar Pradesh)",
+   "level": "local",
+   "type": "development-authority",
+   "mandate": "Development authority for Lucknow",
+   "citation": "https://ldalucknow.in",
+   "source": "https://ldalucknow.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-rera",
+   "name": "UP RERA (Uttar Pradesh)",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Real estate regulator",
+   "citation": "https://www.up-rera.in",
+   "source": "https://www.up-rera.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-bocw",
+   "name": "UP BOCW Welfare Board (Uttar Pradesh)",
+   "level": "state",
+   "type": "welfare-board",
+   "mandate": "Construction worker welfare board",
+   "citation": "https://upbocw.in",
+   "source": "https://upbocw.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-upneda",
+   "name": "UPNEDA (Uttar Pradesh)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "SDA for the energy conservation law",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-sdma",
+   "name": "UP State Disaster Management Authority (Uttar Pradesh)",
+   "level": "state",
+   "type": "statutory-body",
+   "mandate": "State disaster management; parent: Government of Uttar Pradesh",
+   "citation": "https://upsdma.up.nic.in",
+   "source": "https://upsdma.up.nic.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-hudd",
+   "name": "Housing and Urban Development Department (Tamil Nadu)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for housing and urban development; parent: Government of Tamil Nadu",
+   "citation": "https://rera.tn.gov.in",
+   "source": "https://rera.tn.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-tnuhdb",
+   "name": "TNUHDB (Tamil Nadu Urban Habitat Development Board)",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State board for urban habitat and slum housing",
+   "citation": "https://tnuhdb.tn.gov.in",
+   "source": "https://tnuhdb.tn.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-tnhb",
+   "name": "Tamil Nadu Housing Board",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State housing board",
+   "citation": "https://tnhb.tn.gov.in",
+   "source": "https://tnhb.tn.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-cmda",
+   "name": "CMDA (Chennai Metropolitan Development Authority) (Tamil Nadu)",
+   "level": "local",
+   "type": "development-authority",
+   "mandate": "Development authority for Chennai region; parent: Housing and Urban Development Department",
+   "citation": "https://www.cmdachennai.gov.in",
+   "source": "https://www.cmdachennai.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-rera",
+   "name": "TNRERA (Tamil Nadu)",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Real estate regulator",
+   "citation": "https://rera.tn.gov.in",
+   "source": "https://rera.tn.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-uwwb",
+   "name": "Tamil Nadu Unorganised Worker Welfare Boards",
+   "level": "state",
+   "type": "welfare-board",
+   "mandate": "Welfare boards for unorganised workers (portal)",
+   "citation": "https://tnuwwb.tn.gov.in",
+   "source": "https://tnuwwb.tn.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-cei",
+   "name": "Chief Electrical Inspector, Electrical Inspectorate (Tamil Nadu)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "SDA for the energy conservation law; parent: Government of Tamil Nadu",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-rdpr",
+   "name": "Rural Development and Panchayat Raj Department (Tamil Nadu)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for rural development and panchayats; parent: Government of Tamil Nadu",
+   "citation": "https://www.tnrd.tn.gov.in",
+   "source": "https://www.tnrd.tn.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-tn-sdma",
+   "name": "Tamil Nadu State Disaster Management Authority",
+   "level": "state",
+   "type": "statutory-body",
+   "mandate": "State disaster management",
+   "citation": "https://tnsdma.tn.gov.in",
+   "source": "https://tnsdma.tn.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-housing",
+   "name": "Housing Department (Karnataka)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for housing; parent: Government of Karnataka",
+   "citation": "https://housing.karnataka.gov.in",
+   "source": "https://housing.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-udd",
+   "name": "Urban Development Department (Karnataka)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for cities and towns; parent: Government of Karnataka",
+   "citation": "https://udd.karnataka.gov.in",
+   "source": "https://udd.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-rdpr",
+   "name": "Rural Development and Panchayat Raj Department (Karnataka)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for rural development and panchayats; parent: Government of Karnataka",
+   "citation": "https://rdpr.karnataka.gov.in",
+   "source": "https://rdpr.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-khb",
+   "name": "Karnataka Housing Board",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State housing board",
+   "citation": "https://khb.karnataka.gov.in",
+   "source": "https://khb.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-rgrhcl",
+   "name": "RGRHCL (Rajiv Gandhi Rural Housing Corporation) (Karnataka)",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State housing corporation",
+   "citation": "https://ashraya.karnataka.gov.in",
+   "source": "https://ashraya.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-ksdb",
+   "name": "Karnataka Slum Development Board",
+   "level": "state",
+   "type": "slum-authority",
+   "mandate": "State slum board",
+   "citation": "https://ksdb.karnataka.gov.in",
+   "source": "https://ksdb.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-rera",
+   "name": "K-RERA (Karnataka)",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Real estate regulator",
+   "citation": "https://rera.karnataka.gov.in",
+   "source": "https://rera.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-bocw",
+   "name": "KBOCWWB (Karnataka BOCW Welfare Board)",
+   "level": "state",
+   "type": "welfare-board",
+   "mandate": "Construction worker welfare board; Rs 6,398 crore in fixed deposits (Mar 2023)",
+   "citation": "https://kbocwwb.karnataka.gov.in",
+   "source": "https://kbocwwb.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-kredl",
+   "name": "KREDL (Karnataka)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "SDA for the energy conservation law",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-sdma",
+   "name": "Karnataka State Disaster Management Authority",
+   "level": "state",
+   "type": "statutory-body",
+   "mandate": "State disaster management",
+   "citation": "https://ksdma.karnataka.gov.in",
+   "source": "https://ksdma.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-ka-pwd",
+   "name": "Public Works Department (Karnataka)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State public works; parent: Government of Karnataka",
+   "citation": "https://kpwd.karnataka.gov.in",
+   "source": "https://kpwd.karnataka.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-udd",
+   "name": "Urban Development and Urban Housing Department (UD&UHD) (Gujarat)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for cities and urban housing; parent: Government of Gujarat",
+   "citation": "https://udd.gujarat.gov.in",
+   "source": "https://udd.gujarat.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-ghb",
+   "name": "Gujarat Housing Board",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State housing board",
+   "citation": "https://gujarathousingboard.gujarat.gov.in",
+   "source": "https://gujarathousingboard.gujarat.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-gudc",
+   "name": "GUDC (Gujarat Urban Development Company)",
+   "level": "state",
+   "type": "company",
+   "mandate": "State company for urban development; parent: NF (Government of Gujarat undertaking)",
+   "citation": "https://gudc.gujarat.gov.in",
+   "source": "https://gudc.gujarat.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-auda",
+   "name": "AUDA (Ahmedabad Urban Development Authority) (Gujarat)",
+   "level": "local",
+   "type": "development-authority",
+   "mandate": "Long-term development schemes outside Ahmedabad corporation limits (since 1978)",
+   "citation": "https://www.auda.org.in",
+   "source": "https://www.auda.org.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-rera",
+   "name": "GujRERA (Gujarat)",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Real estate regulator",
+   "citation": "https://gujrera.gujarat.gov.in",
+   "source": "https://gujrera.gujarat.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-geda",
+   "name": "GEDA (Gujarat Energy Development Agency)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "SDA for the energy conservation law; parent: Climate Change Department",
+   "citation": "https://geda.gujarat.gov.in",
+   "source": "https://geda.gujarat.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-sdma",
+   "name": "Gujarat State Disaster Management Authority",
+   "level": "state",
+   "type": "statutory-body",
+   "mandate": "State disaster management",
+   "citation": "https://gsdma.org",
+   "source": "https://gsdma.org",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-wb-udma",
+   "name": "Urban Development and Municipal Affairs Department (West Bengal)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for cities and municipalities; parent: Government of West Bengal",
+   "citation": "https://kmda.wb.gov.in",
+   "source": "https://kmda.wb.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-wb-housing",
+   "name": "Housing Department (West Bengal)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for housing; parent: Government of West Bengal",
+   "citation": "https://rera.wb.gov.in",
+   "source": "https://rera.wb.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-wb-kmda",
+   "name": "KMDA (Kolkata Metropolitan Development Authority) (West Bengal)",
+   "level": "local",
+   "type": "development-authority",
+   "mandate": "Statutory development authority for Kolkata region; parent: Urban Development and Municipal Affairs Department",
+   "citation": "https://kmda.wb.gov.in",
+   "source": "https://kmda.wb.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-wb-hidco",
+   "name": "WBHIDCO (West Bengal)",
+   "level": "state",
+   "type": "company",
+   "mandate": "Public sector undertaking; New Town development; parent: NF (Government of West Bengal undertaking)",
+   "citation": "https://www.wbhidcoltd.com",
+   "source": "https://www.wbhidcoltd.com",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-wb-rera",
+   "name": "WBRERA (West Bengal)",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Real estate regulator",
+   "citation": "https://rera.wb.gov.in",
+   "source": "https://rera.wb.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-wb-sda",
+   "name": "West Bengal SDA (Chief Engineer, PID, Vidyut Bhavan)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "SDA for the energy conservation law",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-wb-pwd",
+   "name": "Public Works Department (West Bengal)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State public works; parent: Government of West Bengal",
+   "citation": "https://wbpwd.gov.in",
+   "source": "https://wbpwd.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-gdd",
+   "name": "Guwahati Development Department (Assam)",
+   "level": "state",
+   "type": "department",
+   "mandate": "Administrative department for GMDA; parent: Government of Assam",
+   "citation": "https://gdd.assam.gov.in",
+   "source": "https://gdd.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-gmda",
+   "name": "GMDA (Guwahati Metropolitan Development Authority) (Assam)",
+   "level": "local",
+   "type": "development-authority",
+   "mandate": "Planned development of Guwahati area; set up 1992 under GMDA Act 1985; parent: Guwahati Development Department",
+   "citation": "https://gmda.assam.gov.in",
+   "source": "https://gmda.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-ashb",
+   "name": "Assam State Housing Board",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "State housing board",
+   "citation": "https://ashb.assam.gov.in",
+   "source": "https://ashb.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-rera",
+   "name": "AssamRERA",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Real estate regulator",
+   "citation": "https://rera.assam.gov.in",
+   "source": "https://rera.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-bocw",
+   "name": "ABOCWWB (Assam BOCW Welfare Board)",
+   "level": "state",
+   "type": "welfare-board",
+   "mandate": "Construction worker welfare board; parent: Labour Welfare Department",
+   "citation": "https://abocwwb.assam.gov.in",
+   "source": "https://abocwwb.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-cei",
+   "name": "Chief Electrical Inspector-cum-Adviser (Assam)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "SDA for the energy conservation law; parent: Government of Assam",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-pnrd",
+   "name": "Panchayat and Rural Development Department (Assam)",
+   "level": "state",
+   "type": "department",
+   "mandate": "State department for rural development and panchayats; parent: Government of Assam",
+   "citation": "https://pnrd.assam.gov.in",
+   "source": "https://pnrd.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-sdma",
+   "name": "Assam State Disaster Management Authority",
+   "level": "state",
+   "type": "statutory-body",
+   "mandate": "State disaster management",
+   "citation": "https://asdma.assam.gov.in",
+   "source": "https://asdma.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-sna",
+   "name": "State Nodal Agency account (SNA-SPARSH)",
+   "level": "state",
+   "type": "fund-account",
+   "mandate": "Holds central plus state share for PMAY-U 2.0; releases to agencies or households",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-shpsc",
+   "name": "State High Power Steering Committee (AMRUT 2.0)",
+   "level": "state",
+   "type": "committee",
+   "mandate": "Chaired by Chief Secretary; recommends State Water Action Plans to MoHUA",
+   "citation": "https://eparlib.sansad.in/bitstream/123456789/3018616/1/AU3193_O8nwGM.pdf",
+   "source": "https://eparlib.sansad.in/bitstream/123456789/3018616/1/AU3193_O8nwGM.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "st-household",
+   "name": "Beneficiary household",
+   "level": "local",
+   "type": "beneficiary",
+   "mandate": "Receives DBT instalments (PMAY-U BLC, PMAY-G) and rooftop solar subsidy",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-gj-ccd",
+   "name": "Climate Change Department (Gujarat)",
+   "level": "state",
+   "type": "department",
+   "mandate": "Parent department of GEDA per GEDA site",
+   "citation": "https://geda.gujarat.gov.in",
+   "source": "https://geda.gujarat.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-as-lwd",
+   "name": "Labour Welfare Department (Assam)",
+   "level": "state",
+   "type": "department",
+   "mandate": "Parent department of Assam BOCW board per board site",
+   "citation": "https://abocwwb.assam.gov.in",
+   "source": "https://abocwwb.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "id": "st-up-udd",
+   "name": "Dept of Urban Development, Urban Employment and Poverty Alleviation Programme (UP)",
+   "level": "state",
+   "type": "department",
+   "mandate": "Parent department of SUDA per SUDA site",
+   "citation": "https://suda.up.gov.in",
+   "source": "https://suda.up.gov.in",
+   "tag": "fetched"
+  }
+ ],
+ "edges": [
+  {
+   "source": "mohua",
+   "target": "st-sna",
+   "relationship": "funds",
+   "detail": "PMAY-U 2.0 central assistance released to SNA account in 40:40:20 after CSMC approval",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-sna",
+   "target": "ulb",
+   "relationship": "funds",
+   "detail": "Central plus state share released to cities or agencies; state adds share preferably within 15 days",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-sna",
+   "target": "dev_auth",
+   "relationship": "funds",
+   "detail": "AHP central assistance to public agencies and parastatals in 40:40:20",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-sna",
+   "target": "housing_boards",
+   "relationship": "funds",
+   "detail": "AHP central assistance to public agencies and parastatals in 40:40:20",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "ulb",
+   "target": "st-household",
+   "relationship": "funds",
+   "detail": "BLC instalments by DBT within 15 days of receipt; 2nd at lintel, 3rd at completion",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "slsmc",
+   "target": "st-sna",
+   "relationship": "oversees",
+   "detail": "SLSMC approves beneficiary lists and TPQMA action reports before 50% and 90% releases",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mord",
+   "target": "st-household",
+   "relationship": "funds",
+   "detail": "PMAY-G Rs 1.20 lakh (plains) or Rs 1.30 lakh (hill) via AwaasSoft-PFMS Aadhaar-based DBT; 60:40 or 90:10 with states",
+   "citation": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170447",
+   "tag": "fetched"
+  },
+  {
+   "source": "mord",
+   "target": "st-mh-rdd",
+   "relationship": "funds",
+   "detail": "PMAY-G central share Rs 8,368.50 crore for Maharashtra FY 2026-27 (target department not named in release)",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2261411",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-mh-rdd",
+   "target": "st-household",
+   "relationship": "funds",
+   "detail": "State top-up Rs 50,000 per PMAY-G house (total Rs 2.1 lakh), Feb 2025",
+   "citation": "https://theprint.in/india/maharashtra-govt-to-give-additional-rs-50k-subsidy-for-rural-homes-under-pmay/2508175",
+   "tag": "snippet"
+  },
+  {
+   "source": "mnre",
+   "target": "st-household",
+   "relationship": "funds",
+   "detail": "PM Surya Ghar CFA paid directly to consumer bank account via National Portal; Rs 17,967.53 crore to 19 Mar 2026",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244670",
+   "tag": "fetched"
+  },
+  {
+   "source": "mnre",
+   "target": "rec",
+   "relationship": "implements-via",
+   "detail": "REC Ltd is National Programme Implementing Agency for PM Surya Ghar",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244670",
+   "tag": "fetched"
+  },
+  {
+   "source": "mohua",
+   "target": "st-shpsc",
+   "relationship": "implements-via",
+   "detail": "MoHUA approves AMRUT 2.0 State Water Action Plans on SHPSC recommendation",
+   "citation": "https://eparlib.sansad.in/bitstream/123456789/3018616/1/AU3193_O8nwGM.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "st-tn-hudd",
+   "target": "st-tn-cmda",
+   "relationship": "oversees",
+   "detail": "CMDA site places it under the Housing and Urban Development Department",
+   "citation": "https://www.cmdachennai.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-wb-udma",
+   "target": "st-wb-kmda",
+   "relationship": "oversees",
+   "detail": "KMDA is a statutory authority under UD&MA Department",
+   "citation": "https://kmda.wb.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-as-gdd",
+   "target": "st-as-gmda",
+   "relationship": "oversees",
+   "detail": "GDD is the administrative department for GMDA",
+   "citation": "https://gdd.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-up-udd",
+   "target": "st-up-suda",
+   "relationship": "oversees",
+   "detail": "SUDA site names the parent department",
+   "citation": "https://suda.up.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-gj-ccd",
+   "target": "st-gj-geda",
+   "relationship": "oversees",
+   "detail": "GEDA site names Climate Change Department",
+   "citation": "https://geda.gujarat.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "source": "st-as-lwd",
+   "target": "st-as-bocw",
+   "relationship": "oversees",
+   "detail": "Board site names Labour Welfare Department",
+   "citation": "https://abocwwb.assam.gov.in",
+   "tag": "fetched"
+  },
+  {
+   "source": "bee",
+   "target": "st-mh-meda",
+   "relationship": "implements-via",
+   "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "bee",
+   "target": "st-up-upneda",
+   "relationship": "implements-via",
+   "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "bee",
+   "target": "st-tn-cei",
+   "relationship": "implements-via",
+   "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "bee",
+   "target": "st-ka-kredl",
+   "relationship": "implements-via",
+   "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "bee",
+   "target": "st-gj-geda",
+   "relationship": "implements-via",
+   "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "bee",
+   "target": "st-wb-sda",
+   "relationship": "implements-via",
+   "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "bee",
+   "target": "st-as-cei",
+   "relationship": "implements-via",
+   "detail": "State Designated Agency under the Energy Conservation Act (BEE list, May 2019)",
+   "citation": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "fetched"
+  }
+ ]
+}
