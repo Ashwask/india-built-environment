@@ -282,6 +282,19 @@ GLOSSARY = [
     ("SEEI", "State Energy Efficiency Index, BEE's yearly ranking of states."),
     ("NOI", "Net operating income, the rent a building earns after running costs."),
     ("ADR", "Average daily rate, the average price of a hotel room per night."),
+    ("BOCW", "Building and Other Construction Workers. Under the 1996 BOCW laws, each state has a welfare board funded by a cess on construction."),
+    ("DBT", "Direct benefit transfer. The government pays money straight into a person's bank account."),
+    ("PFMS and AwaasSoft", "PFMS is the Public Financial Management System that tracks central payments. AwaasSoft is the online system for the PMAY rural housing scheme."),
+    ("CFA", "Central financial assistance, the subsidy the national government pays under a scheme."),
+    ("NPIA", "National Programme Implementation Agency. REC Ltd is the NPIA for PM Surya Ghar."),
+    ("SLSMC", "State Level Sanctioning and Monitoring Committee. It approves PMAY urban projects in a state."),
+    ("SHPSC", "State High Powered Steering Committee, chaired by the Chief Secretary. It recommends AMRUT state water plans."),
+    ("NARC", "National Advisory and Review Committee. It approves state action plans under the urban sanitation mission (SBM-U)."),
+    ("TPQMA", "Third party quality monitoring agency. It checks the quality of PMAY urban houses."),
+    ("SDMA", "State Disaster Management Authority."),
+    ("PM-JANMAN", "A national mission for particularly vulnerable tribal groups (PVTGs). It includes houses under the PMAY rural scheme."),
+    ("Parastatal", "A government agency that works outside the city government, such as a development authority or a water board."),
+    ("Lintel stage", "The building stage when walls reach the top of doors and windows. PMAY pays an instalment at this stage."),
 ]
 
 REQUIRED_LENS_KEYS = ["lens", "title", "takeaways", "headline_stats", "charts",
@@ -350,6 +363,34 @@ class SourceBook:
                 e["verify"] = "NF"
         return self.entries
 
+
+
+def sync_network_facts(lenses, inst):
+    """Recompute the institution map counts in the institutions lens from the merged network."""
+    lens = lenses.get("institutions")
+    if not lens:
+        return
+    nodes, edges = inst["nodes"], inst["edges"]
+    order = ["constitutional", "union", "state", "local", "market", "civil-society"]
+    lv = {}
+    for n in nodes:
+        lv[n.get("level")] = lv.get(n.get("level"), 0) + 1
+    levels = [x for x in order if x in lv] + sorted(x for x in lv if x not in order)
+    rel = {}
+    for e in edges:
+        rel[e.get("relationship")] = rel.get(e.get("relationship"), 0) + 1
+    top = sorted(rel.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+    for st in lens.get("headline_stats", []):
+        if st.get("id") == "institutions-s4":
+            st["value"] = str(lv.get("union", 0))
+            st["unit"] = "of %d nodes" % len(nodes)
+            st["note"] = "%d mapped relationships across constitutional, union, state, local, market and civil-society levels. Counted at build time." % len(edges)
+    for ch in lens.get("charts", []):
+        if ch.get("id") == "institutions-c1":
+            ch["series"][0]["points"] = [{"x": x, "y": lv[x]} for x in levels]
+        elif ch.get("id") == "institutions-c2":
+            ch["series"][0]["points"] = [{"x": k, "y": v} for k, v in top]
+            ch["note"] = "Top 8 of %d edges. Counted at build time." % len(edges)
 
 # ---------------------------------------------------------------- facts
 def validate_lens(d, path):
@@ -621,14 +662,24 @@ def build_datasets(book):
                 continue
             ids.add(n["id"])
             inst["nodes"].append(n)
-        seen = {(e.get("source"), e.get("target"), e.get("relationship")) for e in inst["edges"]}
+        # One edge per (source, target) pair, whatever its label.
+        seen = {(e.get("source"), e.get("target")) for e in inst["edges"]}
         for e in add.get("edges") or []:
-            k = (e.get("source"), e.get("target"), e.get("relationship"))
+            k = (e.get("source"), e.get("target"))
             if e.get("source") not in ids or e.get("target") not in ids:
-                warn("institutions additions: edge %s to %s has an unknown node, skipped" % k[:2])
-            elif k not in seen:
+                warn("institutions additions: edge %s to %s has an unknown node, skipped" % k)
+            elif k in seen:
+                warn("institutions additions: edge %s to %s already mapped, skipped" % k)
+            else:
                 seen.add(k)
                 inst["edges"].append(e)
+        # State bodies with no sourced link stay in the departments table only.
+        linked = {e.get("source") for e in inst["edges"]} | {e.get("target") for e in inst["edges"]}
+        add_ids = {n.get("id") for n in add.get("nodes") or []}
+        before = len(inst["nodes"])
+        inst["nodes"] = [n for n in inst["nodes"] if n["id"] not in add_ids or n["id"] in linked]
+        if before != len(inst["nodes"]):
+            print("institutions additions: %d unlinked state bodies kept out of the network" % (before - len(inst["nodes"])))
     ds["institutions"] = {"nodes": inst["nodes"], "edges": inst["edges"],
                           "src": [book.add("datasets", inst["meta"]["title"], "Compiled register",
                                            inst["meta"].get("as_of"), "", "notes")]}
@@ -781,6 +832,7 @@ def main():
     book = SourceBook()
     lenses = build_facts(book)
     datasets = build_datasets(book)
+    sync_network_facts(lenses, datasets["institutions"])
     match_actors(lenses, datasets["actors"]["rows"])
     women_total, women_tabs = tag_women(lenses) if WOMEN_MARKER else (0, 0)
     sources = book.finish()

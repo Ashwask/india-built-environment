@@ -4,7 +4,7 @@
   "takeaways": [
     "The Union, State and Concurrent lists do not name housing or town planning. Urban planning is a city function. Rural housing is a panchayat function.",
     "Land, local government and water are State subjects; electricity and labour are Concurrent.",
-    "The 74th Amendment lists 18 municipal functions, but a national auditor (CAG) audit found only 4 fully devolved.",
+    "The 74th Amendment lists 18 municipal functions. State audits by CAG found few run by cities alone: Haryana 4 fully devolved, Karnataka 3 with full control, and in UP cities alone run 1.",
     "Discoms control meters, connections and rooftop solar approval under state regulators.",
     "Affordable housing has at least five different price definitions across agencies."
   ],
@@ -23,15 +23,15 @@
     },
     {
       "id": "institutions-s2",
-      "label": "Municipal functions fully devolved (CAG audit)",
+      "label": "Municipal functions fully devolved, Haryana (CAG audit)",
       "value": "4 of 18",
       "unit": "functions (22.2%)",
       "as_of": "2022",
       "source_ids": [
         "institutions-src4"
       ],
-      "verify": "snippet",
-      "note": "Devolution depends on state law."
+      "verify": "fetched",
+      "note": "Haryana only, not national. Karnataka: 3 with full control (CAG 2020). Devolution depends on state law."
     },
     {
       "id": "institutions-s3",
@@ -237,7 +237,7 @@
     },
     {
       "id": "institutions-c3",
-      "title": "Twelfth Schedule functions vs fully devolved",
+      "title": "Twelfth Schedule functions vs fully devolved, Haryana",
       "type": "bar",
       "unit": "functions",
       "x_label": "Measure",
@@ -250,7 +250,7 @@
               "y": 18
             },
             {
-              "x": "Fully devolved (CAG)",
+              "x": "Fully devolved, Haryana (CAG 2022)",
               "y": 4
             }
           ]
@@ -260,7 +260,7 @@
         "institutions-src2",
         "institutions-src4"
       ],
-      "note": ""
+      "note": "One state audit, not a national count. Other states differ (see the States and cities section)."
     },
     {
       "id": "institutions-c4",
@@ -695,11 +695,11 @@
     },
     {
       "id": "institutions-src4",
-      "title": "CAG performance audit chapter on 74th CAA devolution",
+      "title": "CAG performance audit chapter on 74th CAA devolution, Haryana",
       "publisher": "CAG",
       "date": "2022",
       "url": "https://cag.gov.in/uploads/download_audit_report/2022/Chapter-IV-06239c581d1cd26.54306180.pdf",
-      "verify": "snippet"
+      "verify": "fetched"
     },
     {
       "id": "institutions-src5",

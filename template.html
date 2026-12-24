@@ -945,7 +945,7 @@ const NF_COLOR = {"No amount stated (NF or n/a)": "var(--nf)", "Index, scheme ru
 
 const EXTRAS = {};
 /* money: flow diagram */
-EXTRAS.money = d => (d.flows && d.flows.length ? '<section class="card chart-card"><div class="sec-h"><h3>Where the money goes</h3><span class="hint">Rs crore, by year and money type</span></div><div class="scroll"><div data-draw="flows"></div></div><p class="note-s">Line width follows a square root scale. Years and money types differ, so do not add the flows.</p><div>' + chips(uniq(d.flows.flatMap(f => f.source_ids))) + "</div></section>" : "");
+EXTRAS.money = d => (d.flows && d.flows.length ? '<section class="card chart-card"><div class="sec-h"><h3>Where the money goes</h3><span class="hint">Rs crore, by year and money type</span></div><div class="scroll"><div data-draw="flows"></div></div><p class="note-s">Line width follows a square root scale. Years and money types differ (budget, actual, released, cumulative), so do not add or compare the flows. Scheme money goes to a state account first, except PM Surya Ghar.</p><div>' + chips(uniq(d.flows.flatMap(f => f.source_ids))) + "</div></section>" : "");
 DRAW.flows = el => {
   const flows = LENS.money.flows.slice();
   const srcs = []; flows.forEach(f => { if (!srcs.includes(f.from)) srcs.push(f.from); });
