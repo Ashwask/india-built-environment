@@ -2,7 +2,7 @@
  "meta": {
   "title": "India built environment actor directory",
   "as_of": "2026-12-24",
-  "count": 329,
+  "count": 334,
   "method": "Harvested from research notes in research_notes/India built environment state/ and rf_partners_built_env.json, then extended by web search; every record carries a source_url. NF = not found in sources checked; no inference.",
   "verification_values": {
    "fetched": "source page opened this session",
@@ -229,8 +229,7 @@
    "type_group": "Society",
    "type": "NGO",
    "sub_sectors": [
-    "urban_planning",
-    "materials"
+    "urban_planning"
    ],
    "roles": [
     "advocate",
@@ -688,7 +687,7 @@
    "what_they_do": "Union ministry for renewable energy, including the PM Surya Ghar rooftop solar scheme for homes.",
    "scale_metric": "PM Surya Ghar allocation Rs 22,000 cr BE (FY27); FY27 target 39 lakh rooftop systems",
    "rainmatter_partner": "No",
-   "website": "NF",
+   "website": "https://mnre.gov.in",
    "source_url": "https://www.business-standard.com/industry/news/govt-targets-installing-39-lakh-rooftop-solar-systems-under-pmsgmby-in-fy27-126031301076_1.html",
    "source_url_2": "https://en.wikipedia.org/wiki/Ministry_of_New_and_Renewable_Energy",
    "verification": "notes",
@@ -817,8 +816,7 @@
    "type_group": "State",
    "type": "regulator",
    "sub_sectors": [
-    "materials",
-    "construction_labour"
+    "materials"
    ],
    "roles": [
     "regulate",
@@ -846,7 +844,6 @@
    "type_group": "State",
    "type": "regulator",
    "sub_sectors": [
-    "construction_labour",
     "materials"
    ],
    "roles": [
@@ -916,7 +913,7 @@
    "what_they_do": "Union ministry for the steel industry, a core construction material.",
    "scale_metric": "NF",
    "rainmatter_partner": "No",
-   "website": "NF",
+   "website": "https://steel.gov.in",
    "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Steel",
    "source_url_2": "NF",
    "verification": "fetched",
@@ -1354,7 +1351,6 @@
    "type_group": "State",
    "type": "regulator",
    "sub_sectors": [
-    "materials",
     "cooling_energy_efficiency"
    ],
    "roles": [
@@ -4100,8 +4096,8 @@
    "roles": [
     "build"
    ],
-   "hq_city": "Mumbai",
-   "hq_state": "Maharashtra",
+   "hq_city": "Ahmedabad",
+   "hq_state": "Gujarat",
    "states_of_operation": [
     "NF"
    ],
@@ -4111,7 +4107,7 @@
    "rainmatter_partner": "No",
    "website": "https://www.ambujacement.com",
    "source_url": "https://en.wikipedia.org/wiki/Ambuja_Cements",
-   "source_url_2": "NF",
+   "source_url_2": "https://nsearchives.nseindia.com/corporate/ACC_1_29072026200048_NCLT_Merger_Disclosure.pdf",
    "verification": "fetched",
    "group": "C_market_build"
   },
@@ -4127,8 +4123,8 @@
    "roles": [
     "build"
    ],
-   "hq_city": "Mumbai",
-   "hq_state": "Maharashtra",
+   "hq_city": "Ahmedabad",
+   "hq_state": "Gujarat",
    "states_of_operation": [
     "NF"
    ],
@@ -4138,7 +4134,7 @@
    "rainmatter_partner": "No",
    "website": "https://www.acclimited.com/",
    "source_url": "https://en.wikipedia.org/wiki/ACC_(company)",
-   "source_url_2": "NF",
+   "source_url_2": "https://nsearchives.nseindia.com/corporate/ACC_16022024152228_ACC_Intimation_RD_Order_16022024.pdf",
    "verification": "fetched",
    "group": "C_market_build"
   },
@@ -4159,13 +4155,13 @@
    "states_of_operation": [
     "NF"
    ],
-   "founding_year": "NF",
+   "founding_year": 1979,
    "what_they_do": "Cement and ready-mix concrete maker with large integrated plants in Rajasthan.",
    "scale_metric": "Installed cement capacity 69.30 MTPA (company site, accessed 2026)",
    "rainmatter_partner": "No",
    "website": "https://www.shreecement.com",
    "source_url": "https://www.shreecement.com/about-us",
-   "source_url_2": "https://en.wikipedia.org/wiki/Shree_Cement",
+   "source_url_2": "https://www.shreecement.com/about-us",
    "verification": "fetched",
    "group": "C_market_build"
   },
@@ -5442,7 +5438,7 @@
    "name": "HDFC Capital Advisors Limited",
    "acronym": "HDFC Capital",
    "type_group": "Market",
-   "type": "HFC",
+   "type": "fund",
    "sub_sectors": [
     "housing_finance",
     "housing"
@@ -5471,7 +5467,7 @@
    "name": "Special Window for Affordable and Mid-Income Housing Investment Fund I",
    "acronym": "SWAMIH",
    "type_group": "Market",
-   "type": "HFC",
+   "type": "fund",
    "sub_sectors": [
     "housing_finance",
     "housing"
@@ -5644,7 +5640,10 @@
    "source_url": "https://knowledge.wharton.upenn.edu/article/in-a-quakes-wake-hunnarshala-builds-homes-and-entrepreneurs/",
    "source_url_2": "https://30stades.com/enterprise/hunnarshala-artisans-revive-traditional-building-architecture-techniques-india-abu-dhabi",
    "verification": "notes",
-   "group": "E1_ngo"
+   "group": "E1_ngo",
+   "aliases": [
+    "Hunnarshala Foundation"
+   ]
   },
   {
    "id": "BE200",
@@ -5677,7 +5676,10 @@
    "source_url": "https://www.devex.com/organizations/mahila-housing-trust-115833",
    "source_url_2": "https://blog.mygov.in/?p=40473",
    "verification": "notes",
-   "group": "E1_ngo"
+   "group": "E1_ngo",
+   "aliases": [
+    "Mahila Housing Trust"
+   ]
   },
   {
    "id": "BE201",
@@ -6128,8 +6130,8 @@
    "roles": [
     "advocate"
    ],
-   "hq_city": "Pune",
-   "hq_state": "Maharashtra",
+   "hq_city": "Ahmedabad",
+   "hq_state": "Gujarat",
    "states_of_operation": [
     "NF"
    ],
@@ -6139,7 +6141,7 @@
    "rainmatter_partner": "No",
    "website": "https://www.inhaf.org",
    "source_url": "https://www.inhaf.org/",
-   "source_url_2": "https://www.inhaf.org/governing-councils/",
+   "source_url_2": "https://www.inhaf.org",
    "verification": "notes",
    "group": "E1_ngo"
   },
@@ -7056,7 +7058,7 @@
    "founding_year": 1979,
    "what_they_do": "Rural development NGO; socio-technical partner for owner-driven post-Phailin housing under the Odisha Disaster Recovery Project.",
    "scale_metric": "16,568 houses built under the Odisha Disaster Recovery Project (Gram Vikas, project 2014 to 2017)",
-   "rainmatter_partner": "No",
+   "rainmatter_partner": "Yes (adjacent; listed on rainmatter.org/partners, read 24 Dec 2026)",
    "website": "https://www.gramvikas.org",
    "source_url": "https://www.gramvikas.org/history-page/",
    "source_url_2": "https://www.gramvikas.org/project/odisha-disaster-recovery-project-2/",
@@ -7211,7 +7213,7 @@
   {
    "id": "BE254",
    "name": "Socio Economic and Education Development Society (Jharkhand)",
-   "acronym": "SEEDS",
+   "acronym": "NF",
    "type_group": "Society",
    "type": "NGO",
    "sub_sectors": [
@@ -7524,10 +7526,10 @@
    "founding_year": "NF",
    "what_they_do": "Independent research organisation on climate, energy and environment; co-authored a 2025 study of heat resilience measures in Indian cities.",
    "scale_metric": "Heat resilience study covers cities with 11% of India's urban population (2025)",
-   "rainmatter_partner": "No",
+   "rainmatter_partner": "Yes (adjacent; listed on rainmatter.org/partners, read 24 Dec 2026)",
    "website": "NF",
    "source_url": "https://heathealth.info/wp-content/uploads/Is-India-Ready-for-a-Warming-World-How-Heat-Resilience-Measures-Are-Being-Implemented-for-11-Percent-of-Indias-Urban-Population-in-Some-of-Its-Most-At-Risk-Cities-compressed.pdf",
-   "source_url_2": "NF",
+   "source_url_2": "https://rainmatter.org/partners",
    "verification": "notes",
    "group": "E2_academia"
   },
@@ -7855,7 +7857,10 @@
    "source_url": "https://iiphg.edu.in/",
    "source_url_2": "https://www.nrdc.org/press-releases/indian-city-launches-first-ever-heat-wave-preparation-and-warning-system",
    "verification": "fetched",
-   "group": "E2_academia"
+   "group": "E2_academia",
+   "aliases": [
+    "IIPH Gandhinagar"
+   ]
   },
   {
    "id": "BE276",
@@ -8282,7 +8287,7 @@
     "NF"
    ],
    "founding_year": 1951,
-   "what_they_do": "National professional body of town and country planners, operating through regional chapters and centres.",
+   "what_they_do": "National professional body of town and country planners, operating through regional chapters and centres. (Website did not resolve on 24 Dec 2026.)",
    "scale_metric": "Over 6,530 registered planners; 24 regional chapters and 5 centres (council 2025 to 27 page)",
    "rainmatter_partner": "No",
    "website": "https://itpi.org.in",
@@ -8663,14 +8668,15 @@
     "NF"
    ],
    "founding_year": "NF",
-   "what_they_do": "Historical: ECO-III programme with the Government of India supported Energy Conservation Building Code implementation.",
+   "what_they_do": "Closed in July 2025; its remaining programmes moved to the US State Department. Past funder of the ECO-III building energy code project (2000s). Left out of the role map counts. Historical: ECO-III programme with the Government of India supported Energy Conservation Building Code implementation.",
    "scale_metric": "NF",
    "rainmatter_partner": "No",
    "website": "NF",
    "source_url": "https://eta.lbl.gov/sites/default/files/seminars/eco-iii_presentation_at_lbnl-dc_7_july_10-_final.pdf",
-   "source_url_2": "NF",
+   "source_url_2": "https://www.npr.org/2025/07/01/nx-s1-5451372/usaid-officially-shuts-down-and-merges-remaining-operations-with-state-department",
    "verification": "snippet",
-   "group": "F_funders"
+   "group": "F_funders",
+   "status": "closed"
   },
   {
    "id": "BE304",
@@ -9220,7 +9226,7 @@
    "founding_year": "NF",
    "what_they_do": "Climate philanthropy collaborative with a heat resilience programme; partners HCL on the ClimaForce Fund for cooling and buildings.",
    "scale_metric": "Urban and rural resilience 17.6% of mapped climate philanthropy, 65 funders (2018 to 2023)",
-   "rainmatter_partner": "No",
+   "rainmatter_partner": "Yes (adjacent; listed on rainmatter.org/partners, read 24 Dec 2026)",
    "website": "https://indiaclimatecollaborative.org",
    "source_url": "https://indiaclimatecollaborative.org/blog/the-giving-gap-on-extreme-heat",
    "source_url_2": "https://idronline.org/?p=60688",
@@ -9430,6 +9436,143 @@
    "source_url": "https://rainmatter.org/partners",
    "source_url_2": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328",
    "verification": "notes",
+   "group": "F_funders"
+  },
+  {
+   "id": "BE330",
+   "name": "Reserve Bank of India",
+   "acronym": "RBI",
+   "type_group": "State",
+   "type": "regulator",
+   "sub_sectors": [
+    "housing_finance"
+   ],
+   "roles": [
+    "regulate"
+   ],
+   "hq_city": "Mumbai",
+   "hq_state": "Maharashtra",
+   "states_of_operation": [
+    "Pan-India"
+   ],
+   "founding_year": 1935,
+   "what_they_do": "India's central bank. It regulates banks and other lenders, and sets the priority sector lending rules that cover small housing loans.",
+   "scale_metric": "NF",
+   "rainmatter_partner": "No",
+   "website": "https://www.rbi.org.in",
+   "source_url": "https://www.rbi.org.in/Scripts/AboutusDisplay.aspx",
+   "source_url_2": "NF",
+   "verification": "fetched",
+   "group": "A_union"
+  },
+  {
+   "id": "BE331",
+   "name": "Securities and Exchange Board of India",
+   "acronym": "SEBI",
+   "type_group": "State",
+   "type": "regulator",
+   "sub_sectors": [
+    "housing_finance",
+    "buildings"
+   ],
+   "roles": [
+    "regulate"
+   ],
+   "hq_city": "Mumbai",
+   "hq_state": "Maharashtra",
+   "states_of_operation": [
+    "Pan-India"
+   ],
+   "founding_year": 1992,
+   "what_they_do": "Securities market regulator. It regulates listed real estate investment trusts (REITs).",
+   "scale_metric": "NF",
+   "rainmatter_partner": "No",
+   "website": "https://www.sebi.gov.in",
+   "source_url": "https://www.sebi.gov.in/about-sebi.html",
+   "source_url_2": "NF",
+   "verification": "fetched",
+   "group": "A_union"
+  },
+  {
+   "id": "BE332",
+   "name": "Insolvency and Bankruptcy Board of India",
+   "acronym": "IBBI",
+   "type_group": "State",
+   "type": "regulator",
+   "sub_sectors": [
+    "housing_finance"
+   ],
+   "roles": [
+    "regulate"
+   ],
+   "hq_city": "New Delhi",
+   "hq_state": "Delhi",
+   "states_of_operation": [
+    "Pan-India"
+   ],
+   "founding_year": 2016,
+   "what_they_do": "Regulator under the Insolvency and Bankruptcy Code, 2016. Insolvency cases against real estate developers run under this code.",
+   "scale_metric": "NF",
+   "rainmatter_partner": "No",
+   "website": "https://ibbi.gov.in",
+   "source_url": "https://ibbi.gov.in/en/about",
+   "source_url_2": "NF",
+   "verification": "fetched",
+   "group": "A_union"
+  },
+  {
+   "id": "BE333",
+   "name": "Department of Financial Services, Ministry of Finance",
+   "acronym": "DFS",
+   "type_group": "State",
+   "type": "union ministry",
+   "sub_sectors": [
+    "housing_finance"
+   ],
+   "roles": [
+    "regulate",
+    "finance"
+   ],
+   "hq_city": "New Delhi",
+   "hq_state": "Delhi",
+   "states_of_operation": [
+    "Pan-India"
+   ],
+   "founding_year": "NF",
+   "what_they_do": "Department of the Ministry of Finance for banks, insurance and financial inclusion.",
+   "scale_metric": "NF",
+   "rainmatter_partner": "No",
+   "website": "https://financialservices.gov.in",
+   "source_url": "https://financialservices.gov.in",
+   "source_url_2": "NF",
+   "verification": "fetched",
+   "group": "A_union"
+  },
+  {
+   "id": "BE334",
+   "name": "National Bank for Agriculture and Rural Development",
+   "acronym": "NABARD",
+   "type_group": "Funder",
+   "type": "DFI",
+   "sub_sectors": [
+    "housing_finance"
+   ],
+   "roles": [
+    "finance"
+   ],
+   "hq_city": "Mumbai",
+   "hq_state": "Maharashtra",
+   "states_of_operation": [
+    "Pan-India"
+   ],
+   "founding_year": "NF",
+   "what_they_do": "National development bank for agriculture and rural areas. It refinances rural lenders and funds rural infrastructure.",
+   "scale_metric": "NF",
+   "rainmatter_partner": "No",
+   "website": "https://www.nabard.org",
+   "source_url": "https://www.nabard.org",
+   "source_url_2": "NF",
+   "verification": "snippet",
    "group": "F_funders"
   }
  ]

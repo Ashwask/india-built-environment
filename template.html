@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>India Built Environment</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -29,7 +34,7 @@
     --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
     --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#d95926; --c6:#c98500;
     --lit:#ffd46e; --ac:#dfe7f1; --heat:#f08a4b; --sky:#0f1c2c; --far:#15222f;
-    --s1:#1d3550; --s2:#1c5cab; --s3:#2a78d6; --s4:#6da7ec; --s5:#b7d3f6;
+    --s1:#1d3550; --s2:#1c5cab; --s3:#2668c0; --s4:#6da7ec; --s5:#b7d3f6;
     --sk3:#ffffff; --sk4:#08121f; --sk5:#08121f; --rfc:#2cc28a;
     --nf:#3a4655; --nf-bg:#1d2632; --w-ink:#93dbe1; --w-bg:#123238; --w-line:#4fb3bc; --conf:#b2a9f2; --conf-bg:#211f38; --gap-bg:#172130;
     color-scheme:dark;
@@ -42,7 +47,7 @@
   --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
   --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#d95926; --c6:#c98500;
     --lit:#ffd46e; --ac:#dfe7f1; --heat:#f08a4b; --sky:#0f1c2c; --far:#15222f;
-  --s1:#1d3550; --s2:#1c5cab; --s3:#2a78d6; --s4:#6da7ec; --s5:#b7d3f6;
+  --s1:#1d3550; --s2:#1c5cab; --s3:#2668c0; --s4:#6da7ec; --s5:#b7d3f6;
     --sk3:#ffffff; --sk4:#08121f; --sk5:#08121f; --rfc:#2cc28a;
   --nf:#3a4655; --nf-bg:#1d2632; --w-ink:#93dbe1; --w-bg:#123238; --w-line:#4fb3bc; --conf:#b2a9f2; --conf-bg:#211f38; --gap-bg:#172130;
   color-scheme:dark;
@@ -498,6 +503,12 @@ footer{border-top:1px solid var(--line);background:var(--card)}
   .jump a{box-shadow:none;border:1px solid var(--line)}
 }
 footer .wrap{padding-block:16px 20px;font-size:12.5px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+/* Print: no sticky bar or dock, all folded blocks open (see beforeprint), cards kept whole. */
+@media print{
+  .bar,.dock,.tip,.rail,#theme{display:none!important}
+  body{background:#fff}
+  .card,.stat,.proof,.floor,figure{break-inside:avoid}
+}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -900,7 +911,7 @@ function factTable(t) {
   const wr = new Set(t.women_rows || []);
   return '<div class="card chart-card' + wc(t) + '"><h3>' + esc(t.title) + '</h3><div class="sub">' + wb(t) + chips(t.source_ids) + '</div><div class="scroll"><table class="t"><thead><tr>' +
     (t.columns || []).map(c => "<th>" + esc(c) + "</th>").join("") + "</tr></thead><tbody>" +
-    (t.rows || []).map((r, ri) => "<tr" + (wr.has(ri) ? ' class="wr"' : "") + ">" + r.map(v => { const s = v == null || v === "" ? "NF" : String(v); return s === "NF" ? '<td><span class="nfb">NF</span></td>' : "<td>" + esc(fmtNum(s)) + "</td>"; }).join("") + "</tr>").join("") +
+    (t.rows || []).map((r, ri) => "<tr" + (wr.has(ri) ? ' class="wr"' : "") + ">" + r.map(v => { const s = v == null || v === "" ? "NF" : String(v); return s === "NF" ? '<td><span class="nfb">NF</span></td>' : s.startsWith("@src:") ? "<td>" + chips(s.slice(5).split(" ").filter(Boolean)) + "</td>" : "<td>" + esc(fmtNum(s)) + "</td>"; }).join("") + "</tr>").join("") +
     "</tbody></table></div></div>";
 }
 function conflictsBlock(list) {
@@ -1617,6 +1628,7 @@ const ASUB = {
     ["Materials makers", ["materials major"], "Make cement, steel, glass and other building materials."],
     ["Housing finance and banks", ["HFC", "bank", "MFI"], "Lend money to buy, build or repair homes."],
     ["Construction and engineering", ["EPC"], "Design and build large projects under contract."],
+    ["Investment funds", ["fund"], "Invest money in housing and real estate projects."],
     ["Startups", ["startup", "proptech"], "New firms with new materials, methods or software."],
     ["Industry associations", ["industry association"], "Speak for firms in one part of the sector."]],
   Society: [["NGOs", ["NGO"], "Build, train and support people on the ground."],
@@ -1645,13 +1657,13 @@ const acName = r => r.name + (nf(r.acronym) ? "" : " (" + r.acronym + ")");
 
 function acCounts(rows) {
   const c = {}; ATHEMES.forEach(t => { c[t[0]] = {}; AGROUPS.forEach(g => { c[t[0]][g] = 0; }); });
-  rows.forEach(r => ATHEMES.forEach(t => { if (inTheme(r, t[0]) && c[t[0]][r.type_group] != null) c[t[0]][r.type_group]++; }));
+  rows.forEach(r => ATHEMES.forEach(t => { if (r.status !== "closed" && inTheme(r, t[0]) && c[t[0]][r.type_group] != null) c[t[0]][r.type_group]++; }));
   return c;
 }
 function acStep(n, max) { return n <= 0 ? 0 : Math.min(5, Math.max(1, Math.ceil(5 * n / max))); }
 function roleMap(rows) {
   const c = acCounts(rows), max = Math.max(1, ...ATHEMES.flatMap(t => AGROUPS.map(g => c[t[0]][g])));
-  const tot = {}; AGROUPS.forEach(g => { tot[g] = rows.filter(r => r.type_group === g).length; });
+  const tot = {}; AGROUPS.forEach(g => { tot[g] = rows.filter(r => r.type_group === g && r.status !== "closed").length; });
   let h = '<div class="rmap" role="group" aria-label="Role map: organisations by theme and role. Select a cell to filter the list.">';
   h += '<span class="rm-corner">Theme</span>' + AGROUPS.map(g => '<button type="button" class="rm-col" data-rg="' + g + '" aria-pressed="' + (!AC.theme && AC.group === g) + '"><span class="lg">' + esc(AGNAME[g]) + '</span><span class="sh" aria-hidden="true">' + esc(AGSHORT[g]) + '</span><span class="n">' + tot[g] + "</span></button>").join("");
   ATHEMES.forEach(t => {
@@ -1665,7 +1677,7 @@ function roleMap(rows) {
   h += "</div>";
   const cells = ATHEMES.flatMap(t => AGROUPS.map(g => ({t: t[1], g, n: c[t[0]][g]}))).sort((a, b) => a.n - b.n).slice(0, 3);
   const thin = cells.map(x => AGNAME[x.g].toLowerCase() + " on " + x.t.toLowerCase() + " (" + x.n + ")");
-  h += '<div class="rm-foot"><p class="rm-thin"><b>Thinnest:</b> ' + esc(thin.slice(0, -1).join(", ") + " and " + thin[thin.length - 1]) + ".</p>" +
+  h += '<div class="rm-foot"><p class="rm-thin"><b>Fewest in this list:</b> ' + esc(thin.slice(0, -1).join(", ") + " and " + thin[thin.length - 1]) + ". The list is not a census, so a low count can mean a gap in our list, not in the sector.</p>" +
     '<div class="rm-leg" aria-hidden="true"><span>0</span><i class="s0"></i><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><span>' + max + "</span></div></div>" +
     '<p class="note-s">One organisation can work on several themes, so a column can add up to more than its total.</p>';
   return h;
@@ -1754,7 +1766,7 @@ function acCSV() {
   const cols = ["name", "acronym", "type_group", "type", "sub_sectors", "hq_city", "hq_state", "states_of_operation", "what_they_do", "scale_metric", "rainmatter_partner", "website", "source_url", "verification"];
   const cell = v => { const s = Array.isArray(v) ? v.join("; ") : (v == null ? "" : String(v)); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
   const csv = [cols.join(",")].concat(acFiltered().map(r => cols.map(c => cell(r[c])).join(","))).join("\n");
-  const url = URL.createObjectURL(new Blob(["﻿" + csv], {type: "text/csv;charset=utf-8"}));
+  const url = URL.createObjectURL(new Blob(["\uFEFF" + csv], {type: "text/csv;charset=utf-8"}));
   const a = document.createElement("a"); a.href = url; a.download = "india-built-environment-organisations.csv";
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
@@ -1796,7 +1808,7 @@ function sourcesTab(t) {
     h += '<section class="srcgroup" data-g="' + k + '"><h3>' + esc(LABEL(k)) + ' <span class="count">' + groups[k].length + "</span></h3>";
     groups[k].forEach(s => {
       const also = s.groups.slice(1).map(g => '<a href="#' + (g === "datasets" ? "map" : "q-" + g) + '">' + esc(LABEL(g)) + "</a>").join(", ");
-      h += '<div class="src" id="src-' + s.id + '" data-q="' + esc((s.title + " " + s.publisher + " " + s.url).toLowerCase()) + '"><span class="id">' + s.id.slice(1) + '</span><div><div class="tt">' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + "</a>" : esc(s.title)) + '</div><div class="mm"><span>' + esc(s.publisher) + "</span><span>" + esc(s.date) + "</span>" + (s.verify === "snippet" ? badge("snippet") : s.verify === "fetched" ? '<span class="ok">opened</span>' : "") + (s.url ? '<span class="muted">' + esc(hostOf(s.url)) + "</span>" : "") + (also ? "<span>Also in: " + also + "</span>" : "") + "</div></div></div>";
+      h += '<div class="src" id="src-' + s.id + '" data-q="' + esc((s.title + " " + s.publisher + " " + s.url).toLowerCase()) + '"><span class="id">' + s.id.slice(1) + '</span><div><div class="tt">' + (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + "</a>" : esc(s.title)) + '</div><div class="mm"><span>' + esc(s.publisher) + "</span><span>" + esc(s.date) + "</span>" + (s.verify === "snippet" ? badge("snippet") : s.verify === "fetched" ? '<span class="ok">opened</span>' : s.verify === "compiled" ? '<span class="cmp">our compilation</span>' : "") + (s.url ? '<span class="muted">' + esc(hostOf(s.url)) + "</span>" : "") + (also ? "<span>Also in: " + also + "</span>" : "") + "</div></div></div>";
     });
     h += "</section>";
   });
@@ -1876,4 +1888,8 @@ try { localStorage.removeItem("ibe-women"); } catch (e) {}
 window.addEventListener("hashchange", route);
 if (M.disclosure) $("#disclosure").textContent = M.disclosure;
 route();
+// Print: open every folded block, then close the ones that were closed.
+let PRINT_OPENED = [];
+window.addEventListener("beforeprint", () => { PRINT_OPENED = [...document.querySelectorAll("details:not([open]):not(#how)")]; PRINT_OPENED.forEach(d => { d.open = true; }); });
+window.addEventListener("afterprint", () => { PRINT_OPENED.forEach(d => { d.open = false; }); PRINT_OPENED = []; });
 </script>

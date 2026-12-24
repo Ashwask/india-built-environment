@@ -401,7 +401,7 @@
     ],
     [
      "BEE office star bands",
-     "1 star in composite zone, 75% AC: 117.5 to 131.25 kWh/m2 (not rechecked: BEE link dead on 24 Dec 2026)",
+     "1 star in composite zone, 75% AC: 117.5 to 131.25 kWh/m2 (archived BEE schedule)",
      "Jul 2023"
     ]
    ],
@@ -506,11 +506,11 @@
   },
   {
    "id": "commenergy-src5",
-   "title": "Schedule for star rating of office buildings",
+   "title": "Schedule for star rating of office buildings (archived copy; BEE link dead)",
    "publisher": "Bureau of Energy Efficiency",
    "date": "2023-07",
-   "url": "https://beeindia.gov.in/sites/default/files/Schedule%20for%20Office%20Building%20July%202023%20(1).pdf",
-   "verify": "snippet"
+   "url": "https://web.archive.org/web/20241003210352/https://beeindia.gov.in/sites/default/files/Schedule%20for%20Office%20Building%20July%202023%20(1).pdf",
+   "verify": "fetched"
   },
   {
    "id": "commenergy-src6",

@@ -1393,435 +1393,489 @@
   },
   {
    "id": "commitments-src2",
-   "title": "C001: MoHUA (Union Cabinet)",
+   "title": "Cabinet approves Pradhan Mantri Awas Yojana-Urban 2.0 Scheme",
    "publisher": "pib.gov.in",
    "date": "2024-08-09",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C001: MoHUA (Union Cabinet)"
   },
   {
    "id": "commitments-src3",
-   "title": "C002: MoRD (Union Cabinet)",
+   "title": "PMAY-G: Advancing Housing for All in Rural India (PIB backgrounder, 31 Mar 2026)",
    "publisher": "static.pib.gov.in",
    "date": "2024-08 (Cabinet)",
    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026331836801.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C002: MoRD (Union Cabinet)"
   },
   {
    "id": "commitments-src4",
-   "title": "C003: Ministry of Tribal Affairs / MoRD (PM-JANMAN)",
+   "title": "Implementation of PM-JANMAN Scheme",
    "publisher": "pib.gov.in",
    "date": "2023-11",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226306",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C003: Ministry of Tribal Affairs / MoRD (PM-JANMAN)"
   },
   {
    "id": "commitments-src5",
-   "title": "C004: MoHUA (Union Cabinet)",
+   "title": "Cabinet approves Rs One Lakh Crore Urban Challenge Fund to Drive Market-Led Urban Transformation",
    "publisher": "pib.gov.in",
    "date": "2026-02-14",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227986",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C004: MoHUA (Union Cabinet)"
   },
   {
    "id": "commitments-src6",
-   "title": "C005: MoHUA",
+   "title": "Rajya Sabha unstarred question 691 (2 Dec 2024), AMRUT 2.0 progress",
    "publisher": "rsdebate.nic.in",
    "date": "2021-10-01",
    "url": "https://rsdebate.nic.in/bitstream/123456789/754126/1/PQ_266_02122024_U691_p144_p145.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C005: MoHUA"
   },
   {
    "id": "commitments-src7",
-   "title": "C006: MoHUA",
+   "title": "Achievements and status of SBM-U",
    "publisher": "pib.gov.in",
    "date": "2021-10-01",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2220345",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C006: MoHUA"
   },
   {
    "id": "commitments-src8",
-   "title": "C007: 16th Finance Commission (accepted by Union)",
+   "title": "Report of the 16th Finance Commission for 2026-31 (report summary)",
    "publisher": "prsindia.org",
    "date": "2026-02-01",
    "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C007: 16th Finance Commission (accepted by Union)"
   },
   {
    "id": "commitments-src9",
-   "title": "C008: MNRE",
+   "title": "PM Surya Ghar scheme crosses 75 lakh beneficiary households, installs 22 GW rooftop solar capacity",
    "publisher": "psuwatch.com",
    "date": "2024-02-29",
    "url": "https://psuwatch.com/newsupdates/pm-surya-ghar-scheme-crosses-75-lakh-beneficiary-households-installs-22-gw-rooftop-solar-capacity",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C008: MNRE"
   },
   {
    "id": "commitments-src10",
-   "title": "C009: Government of India (MoEFCC) to UNFCCC",
+   "title": "India's Nationally Determined Contribution 2031-35 (submission to UNFCCC)",
    "publisher": "unfccc.int",
    "date": "2026-04-24 (Cabinet 2026-03-25)",
    "url": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C009: Government of India (MoEFCC) to UNFCCC"
   },
   {
    "id": "commitments-src11",
-   "title": "C010: Government of India (LT-LEDS, 2022)",
+   "title": "Decarbonize Existing Buildings (PIB)",
    "publisher": "pib.gov.in",
    "date": "2022-11-14",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2086106",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C010: Government of India (LT-LEDS, 2022)"
   },
   {
    "id": "commitments-src12",
-   "title": "C011: MoEFCC Ozone Cell (India Cooling Action Plan, 2019)",
+   "title": "India Cooling Action Plan (IEA policies database)",
    "publisher": "iea.org",
    "date": "2019-03-08",
    "url": "https://www.iea.org/policies/7455",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C011: MoEFCC Ozone Cell (India Cooling Action Plan, 2019)"
   },
   {
    "id": "commitments-src13",
-   "title": "C012: MoEFCC / BEE (Carbon Credit Trading Scheme)",
+   "title": "India notifies GHG emission intensity targets for four sectors: Delay derails ambition further",
    "publisher": "downtoearth.org.in",
    "date": "2025-10-08",
    "url": "https://www.downtoearth.org.in/climate-change/india-notifies-ghg-emission-intensity-targets-for-four-sectors-delay-derails-ambition-further",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C012: MoEFCC / BEE (Carbon Credit Trading Scheme)"
   },
   {
    "id": "commitments-src14",
-   "title": "C013: Ministry of Steel",
+   "title": "Green Steel Initiative (Ministry of Steel)",
    "publisher": "steel.gov.in",
    "date": "2024-12-12 (notified 2024-12-23)",
    "url": "https://steel.gov.in/node/680",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C013: Ministry of Steel"
   },
   {
    "id": "commitments-src15",
-   "title": "C014: Ministry of Steel (National Steel Policy 2017)",
+   "title": "Overview of Steel Sector, July 2026",
    "publisher": "steel.gov.in",
    "date": "2017-05",
    "url": "https://steel.gov.in/sites/default/files/2026-08/Overview%20of%20Steel%20Sector%2C%20July%2C%202026.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C014: Ministry of Steel (National Steel Policy 2017)"
   },
   {
    "id": "commitments-src16",
-   "title": "C015: MoEFCC (Environment (C&D) Waste Management Rules 2025)",
+   "title": "C&D waste rules 2025 welcome move, but codes need an update now more than ever",
    "publisher": "downtoearth.org.in",
    "date": "2025-04-02",
    "url": "https://www.downtoearth.org.in/waste/cd-waste-rules-2025-welcome-move-but-codes-need-an-update-now-more-than-ever",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C015: MoEFCC (Environment (C&D) Waste Management Rules 2025)"
   },
   {
    "id": "commitments-src17",
-   "title": "C016: MoEFCC (Fly Ash Utilisation Notification, 31 Dec 2021)",
+   "title": "Report on Ash Generation and Utilization for Grid-Connected Thermal Power Stations for the Year 2024-25",
    "publisher": "powerline.net.in",
    "date": "2021-12-31",
    "url": "https://powerline.net.in/2026/03/26/report-on-ash-generation-and-utilization-for-grid-connected-thermal-power-stations-for-the-year-2024-25/",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C016: MoEFCC (Fly Ash Utilisation Notification, 31 Dec 2021)"
   },
   {
    "id": "commitments-src18",
-   "title": "C017: BEE / Ministry of Power (ECSBC 2024, Eco Niwas Samhita 2024)",
+   "title": "Roadmap to Fast Track Adoption and Implementation of Energy Conservation Building Code at the Urban and Local Levels",
    "publisher": "niti.gov.in",
    "date": "2024",
    "url": "https://www.niti.gov.in/sites/default/files/2025-07/Roadmap-to-Fast-Track-Adoption-and-Implementation-of-Energy-Conservation-Building-Code-ECBC-at-the-Urban-and-Local-levels.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C017: BEE / Ministry of Power (ECSBC 2024, Eco Niwas Samhita 2024)"
   },
   {
    "id": "commitments-src19",
-   "title": "C018: NITI Aayog / MoEFCC (Mission LiFE)",
+   "title": "Mission LiFE brochure (NITI Aayog, Oct 2022)",
    "publisher": "niti.gov.in",
    "date": "2022-10-20",
    "url": "https://niti.gov.in/sites/default/files/2023-02/Brochure-10-pages-op-2-print-file-20102022.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C018: NITI Aayog / MoEFCC (Mission LiFE)"
   },
   {
    "id": "commitments-src20",
-   "title": "C019: Government of India",
+   "title": "COP28: UN says 63 countries have backed pledge to curb cooling emission",
    "publisher": "business-standard.com",
    "date": "2023-12-05",
    "url": "https://www.business-standard.com/world-news/cop28-un-says-63-countries-have-backed-pledge-to-curb-cooling-emission-123120501250_1.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C019: Government of India"
   },
   {
    "id": "commitments-src21",
-   "title": "C020: Government of Tamil Nadu (Kalaignar Kanavu Illam)",
+   "title": "One lakh new houses under Kalaignar housing scheme",
    "publisher": "newstodaynet.com",
    "date": "2024-03",
    "url": "https://newstodaynet.com/2025/03/15/one-lakh-new-houses-under-kalaignar-housing-scheme/",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C020: Government of Tamil Nadu (Kalaignar Kanavu Illam)"
   },
   {
    "id": "commitments-src22",
-   "title": "C021: Government of Telangana (Indiramma Indlu)",
+   "title": "Telangana govt to hand over 1 lakh Indiramma houses by March 31, another lakh by June",
    "publisher": "newsmeter.in",
    "date": "2024-03",
    "url": "https://newsmeter.in/top-stories/telangana-govt-to-hand-over-1-lakh-indiramma-houses-by-march-31-another-lakh-by-june-765218",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C021: Government of Telangana (Indiramma Indlu)"
   },
   {
    "id": "commitments-src23",
-   "title": "C022: Government of Maharashtra (Housing Policy 2025, 'Majhe Ghar, Majha Adhikar')",
+   "title": "'My Home-My Right': Maharashtra unveils Rs 70,000 crore Housing Policy 2025 to build 35 lakh affordable homes by 2030",
    "publisher": "freepressjournal.in",
    "date": "2025-05-20",
    "url": "https://www.freepressjournal.in/mumbai/my-home-my-right-maharashtra-unveils-70000-crore-housing-policy-2025-to-build-35-lakh-affordable-homes-by-2030",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C022: Government of Maharashtra (Housing Policy 2025, 'Majhe Ghar, Majha Adhikar')"
   },
   {
    "id": "commitments-src24",
-   "title": "C023: Government of Odisha (Antyodaya Gruha Yojana)",
+   "title": "Odisha extends housing scheme by two years, adds 292,000 houses",
    "publisher": "constructionworld.in",
    "date": "2025-03",
    "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/odisha-extends-housing-scheme-by-two-years-adds-292000-houses/99117",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C023: Government of Odisha (Antyodaya Gruha Yojana)"
   },
   {
    "id": "commitments-src25",
-   "title": "C025: Government of Telangana (Cool Roof Policy 2023-28)",
+   "title": "Telangana announces a groundbreaking cool roof policy",
    "publisher": "nrdc.org",
    "date": "2023-04",
    "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C025: Government of Telangana (Cool Roof Policy 2023-28)"
   },
   {
    "id": "commitments-src26",
-   "title": "C026: Thane Municipal Corporation",
+   "title": "The giving gap on extreme heat",
    "publisher": "indiaclimatecollaborative.org",
    "date": "2025",
    "url": "https://indiaclimatecollaborative.org/blog/the-giving-gap-on-extreme-heat",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C026: Thane Municipal Corporation"
   },
   {
    "id": "commitments-src27",
-   "title": "C027: Godrej Properties",
+   "title": "Godrej Properties targets 14% growth in FY27 pre-sales at Rs 39,000 crore",
    "publisher": "angelone.in",
    "date": "2026-05",
    "url": "https://www.angelone.in/news/stocks/godrej-properties-targets-14-percent-growth-in-fy27-pre-sales-at-rs-39000-crore",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C027: Godrej Properties"
   },
   {
    "id": "commitments-src28",
-   "title": "C028: DLF",
+   "title": "Solid launch pipeline cushions DLF's Q1 miss, keeps FY27 outlook intact",
    "publisher": "business-standard.com",
    "date": "2026-05",
    "url": "https://www.business-standard.com/markets/news/solid-launch-pipeline-cushions-dlf-s-q1-miss-keeps-fy27-outlook-intact-126080501688_1.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C028: DLF"
   },
   {
    "id": "commitments-src29",
-   "title": "C029: Mahindra Lifespaces",
+   "title": "Mahindra Lifespaces sustainability page (returned 404 on 24 Dec 2026)",
    "publisher": "mahindralifespaces.com",
    "date": "2019-11",
    "url": "https://www.mahindralifespaces.com/sustainability_core",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C029: Mahindra Lifespaces"
   },
   {
    "id": "commitments-src30",
-   "title": "C030: Lodha (Macrotech Developers)",
+   "title": "Lodha net zero targets validated by Science Based Targets initiative (SBTi)",
    "publisher": "rprealtyplus.com",
    "date": "2024-01",
    "url": "https://www.rprealtyplus.com/allied/lodha-net-zero-targets-validated-by-science-based-targets-initiative-sbti-113648.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C030: Lodha (Macrotech Developers)"
   },
   {
    "id": "commitments-src31",
-   "title": "C032: CREDAI (national)",
+   "title": "CREDAI media release (file 47)",
    "publisher": "credai.org",
    "date": "2022-11",
    "url": "https://credai.org/media/view-details?file_no=47",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C032: CREDAI (national)"
   },
   {
    "id": "commitments-src32",
-   "title": "C033: UltraTech Cement",
+   "title": "Innovation on a Responsible Path: Sustainability Update 2026 (UltraTech)",
    "publisher": "s29.q4cdn.com",
    "date": "2026",
    "url": "https://s29.q4cdn.com/619069826/files/doc_downloads/2026/10/UCT-ESG-Report-2026_FINAL.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C033: UltraTech Cement"
   },
   {
    "id": "commitments-src33",
-   "title": "C034: Ambuja Cements and ACC (Adani)",
+   "title": "Ambuja Cements and ACC become India's leading cement companies with net-zero targets validated by the SBTi",
    "publisher": "adani.com",
    "date": "2024",
    "url": "https://www.adani.com/newsroom/media-releases/ambuja-cements-and-acc-become-indias-leading-cement-companies",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C034: Ambuja Cements and ACC (Adani)"
   },
   {
    "id": "commitments-src34",
-   "title": "C035: Dalmia Bharat",
+   "title": "Dalmia Cement sets carbon neutrality target for 2040",
    "publisher": "cemnet.com",
    "date": "2018-08",
    "url": "https://cemnet.com/News/story/167365/dalmia-cement-sets-carbon-neutrality-target-for-2040.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C035: Dalmia Bharat"
   },
   {
    "id": "commitments-src35",
-   "title": "C037: GCCA India and TERI (industry roadmap)",
+   "title": "Indian roadmap aims for net zero by 2070",
    "publisher": "cemnet.com",
    "date": "2025-04",
    "url": "https://www.cemnet.com/News/story/178891/indian-roadmap-aims-for-net-zero-by-2070.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C037: GCCA India and TERI (industry roadmap)"
   },
   {
    "id": "commitments-src36",
-   "title": "C038: Tata Steel",
+   "title": "Integrated Report and Annual Accounts 2024-25: ESG goals (Tata Steel)",
    "publisher": "tatasteel.com",
    "date": "2025",
    "url": "https://www.tatasteel.com/investors/integrated-report-2024-25/esg-goals.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C038: Tata Steel"
   },
   {
    "id": "commitments-src37",
-   "title": "C039: JSW Steel",
+   "title": "Indian steelmakers must match ambition with action on decarbonisation",
    "publisher": "ieefa.org",
    "date": "2022-01",
    "url": "https://ieefa.org/articles/indian-steelmakers-must-match-ambition-action-decarbonisation",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C039: JSW Steel"
   },
   {
    "id": "commitments-src38",
-   "title": "C040: IFC with HDFC Capital (H-DREAM Fund)",
+   "title": "IFC and HDFC Capital partner to boost green affordable housing finance in India with $1 billion H-DREAM Fund",
    "publisher": "ifc.org",
    "date": "2025-08",
    "url": "https://www.ifc.org/en/pressroom/2025/ifc-and-hdfc-capital-partner-to-boost-green-affordable-housing-finance-in-india-wi",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C040: IFC with HDFC Capital (H-DREAM Fund)"
   },
   {
    "id": "commitments-src39",
-   "title": "C041: HDFC Bank (Parivartan)",
+   "title": "Parivartan CSR Report (link now opens the 2025-26 report)",
    "publisher": "v.hdfc.bank.in",
    "date": "2025",
    "url": "https://v.hdfc.bank.in/csr/parivartan-csr-report-2024-25.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C041: HDFC Bank (Parivartan)"
   },
   {
    "id": "commitments-src40",
-   "title": "C042: CBRE India (Ek Pehal)",
+   "title": "CBRE India unveils 2025 CSR plans",
    "publisher": "thecsruniverse.com",
    "date": "2025",
    "url": "https://thecsruniverse.com/articles/cbre-india-unveils-2025-csr-plans",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C042: CBRE India (Ek Pehal)"
   },
   {
    "id": "commitments-src41",
-   "title": "C043: Aadhar Housing Finance",
+   "title": "Aadhar Housing Finance CSR spending report of Rs 10 crore for FY25",
    "publisher": "indiacsr.in",
    "date": "2025",
    "url": "https://indiacsr.in/aadhar-housing-finance-csr-spending-report-of-rs-10-crore-for-fy25/",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C043: Aadhar Housing Finance"
   },
   {
    "id": "commitments-src42",
-   "title": "C044: HCL Group with India Climate Collaborative (HCL ClimaForce Fund)",
+   "title": "HCL Group launches Rs 25 crore fund to support India's market ready climate innovations",
    "publisher": "outlookbusiness.com",
    "date": "30 Apr (year not confirmed)",
    "url": "https://www.outlookbusiness.com/industry/hcl-group-launches-rs-25-crore-fund-to-support-indias-market-ready-climate-innovations",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C044: HCL Group with India Climate Collaborative (HCL ClimaForce Fund)"
   },
   {
    "id": "commitments-src43",
-   "title": "C046: Rainmatter Foundation (Zerodha founders)",
+   "title": "Zerodha's Nithin Kamath launches Rainmatter Foundation climate change fund",
    "publisher": "yourstory.com",
    "date": "2021-01",
    "url": "https://yourstory.com/2021/01/zerodha-nithin-kamath-rainmatter-foundation-climate-change-fund",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C046: Rainmatter Foundation (Zerodha founders)"
   },
   {
    "id": "commitments-src44",
-   "title": "C047: Rockefeller Foundation and Wellcome, with WHO-WMO",
+   "title": "Indian, regional and global partners launch initiatives to address extreme heat in South Asia",
    "publisher": "rockefellerfoundation.org",
    "date": "2026-02",
    "url": "https://www.rockefellerfoundation.org/news/indian-regional-and-global-partners-launch-initiatives-to-address-extreme-heat-in-south-asia/",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C047: Rockefeller Foundation and Wellcome, with WHO-WMO"
   },
   {
    "id": "commitments-src45",
-   "title": "C048: Adaptation and Resilience Fund (Rockefeller and others)",
+   "title": "Foundations launch $50 million Adaptation and Resilience Fund for communities facing climate risks",
    "publisher": "rockefellerfoundation.org",
    "date": "2025-08",
    "url": "https://www.rockefellerfoundation.org/news/foundations-launch-50-million-adaptation-and-resilience-fund-for-communities-facing-climate-risks/",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C048: Adaptation and Resilience Fund (Rockefeller and others)"
   },
   {
    "id": "commitments-src46",
-   "title": "C049: IKEA Foundation and partners (Energy for Health)",
+   "title": "IKEA Foundation and partners: Energy for Health (Business Wire, 7 Apr 2023)",
    "publisher": "businesswire.com",
    "date": "2023-04-07",
    "url": "https://www.businesswire.com/news/home/20230407005011/en",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C049: IKEA Foundation and partners (Energy for Health)"
   },
   {
    "id": "commitments-src47",
-   "title": "C050: Habitat for Humanity India",
+   "title": "Habitat for Humanity India FY23 report",
    "publisher": "habitat.org",
    "date": "n/a",
    "url": "https://www.habitat.org/sites/default/files/documents/India_FY23_final.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C050: Habitat for Humanity India"
   },
   {
    "id": "commitments-src48",
-   "title": "C051: TERI SHEETAL alliance (CEEW, AEEE, CIFF named partners)",
+   "title": "SHEETAL: Alliance for Sustainable Habitat, Energy Efficiency and Thermal Comfort for All",
    "publisher": "teriin.org",
    "date": "NF",
    "url": "https://teriin.org/project/sheetal-alliance-sustainable-habitat-energy-efficiency-and-thermal-comfort-all-cooling",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C051: TERI SHEETAL alliance (CEEW, AEEE, CIFF named partners)"
   },
   {
    "id": "commitments-src49",
-   "title": "C053: World Bank Group (Country Partnership Framework FY26-31)",
+   "title": "New India-World Bank Group partnership puts jobs and private investment at the center of growth",
    "publisher": "worldbank.org",
    "date": "2026-01-30",
    "url": "https://www.worldbank.org/en/news/press-release/2026/01/30/india-country-partnership-framework-cpf-fy26-31",
-   "verify": "fetched"
+   "verify": "fetched",
+   "commitment": "C053: World Bank Group (Country Partnership Framework FY26-31)"
   },
   {
    "id": "commitments-src50",
-   "title": "C054: Asian Development Bank (CPS 2023-27)",
+   "title": "India Country Partnership Strategy 2023-2027 (ADB)",
    "publisher": "adb.org",
    "date": "2023-05-30",
    "url": "https://www.adb.org/documents/india-country-partnership-strategy-2023-2027",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C054: Asian Development Bank (CPS 2023-27)"
   },
   {
    "id": "commitments-src51",
-   "title": "C055: Asian Development Bank (urban initiative)",
+   "title": "ADB President announces $10 billion plan for India urban transformation",
    "publisher": "adb.org",
    "date": "2025-06",
    "url": "https://www.adb.org/news/adb-president-announces-10-billion-plan-india-urban-transformation",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C055: Asian Development Bank (urban initiative)"
   },
   {
    "id": "commitments-src52",
-   "title": "C056: Germany (BMZ/KfW/GIZ): Indo-German Green and Sustainable Development Partnership",
+   "title": "Indo-German Green and Sustainable Development Partnership: joint declaration (GIZ)",
    "publisher": "giz.de",
    "date": "2022-05-02",
    "url": "https://www.giz.de/de/downloads/giz-2022-en-igc-joint-declaration.pdf",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C056: Germany (BMZ/KfW/GIZ): Indo-German Green and Sustainable Development Partnership"
   },
   {
    "id": "commitments-src53",
-   "title": "C057: JICA (Japan)",
+   "title": "JICA signs ODA loan agreements worth INR 11,181 crores with the Government of India",
    "publisher": "jica.go.jp",
    "date": "2025-03",
    "url": "https://www.jica.go.jp/english/overseas/india/information/press/2024/1565705_53431.html",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C057: JICA (Japan)"
   },
   {
    "id": "commitments-src54",
-   "title": "C058: AFD, KfW, EU (CITIIS 2.0)",
+   "title": "France announces 100 million euro loan for India's CITIIS 2.0 program",
    "publisher": "afd.fr",
    "date": "2023-11-17",
    "url": "https://afd.fr/en/actualites/communique-de-presse/france-announces-100-m-euros-loan-indias-citiis-20-program",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C058: AFD, KfW, EU (CITIIS 2.0)"
   },
   {
    "id": "commitments-src55",
-   "title": "C059: Green Climate Fund",
+   "title": "India Green Finance Facility (IGFF)",
    "publisher": "greenclimate.fund",
    "date": "2025-07-24",
    "url": "https://www.greenclimate.fund/document/india-green-finance-facility-igff",
-   "verify": "snippet"
+   "verify": "snippet",
+   "commitment": "C059: Green Climate Fund"
   },
   {
    "id": "commitments-src56",

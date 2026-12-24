@@ -45,7 +45,7 @@ TABS = [
 ]
 SPECIAL = {"@start": "start", "@states": "states", "@actors": "actors", "@sources": "sources"}
 # Old hash routes that now point somewhere else.
-REDIRECTS = {"overview": "start", "states": "map", "actors": "who"}
+REDIRECTS = {"overview": "start", "states": "map", "actors": "who", "people": "building", "gov": "rules", "world": "start"}
 
 # One line per tab for the "What each tab answers" list on Start here.
 TAB_BLURBS = {
@@ -295,6 +295,18 @@ GLOSSARY = [
     ("PM-JANMAN", "A national mission for particularly vulnerable tribal groups (PVTGs). It includes houses under the PMAY rural scheme."),
     ("Parastatal", "A government agency that works outside the city government, such as a development authority or a water board."),
     ("Lintel stage", "The building stage when walls reach the top of doors and windows. PMAY pays an instalment at this stage."),
+    ("PMAY-U and PMAY-G", "The urban (PMAY-U) and rural (PMAY-G, Gramin) parts of the national housing scheme."),
+    ("GST", "Goods and Services Tax, the national tax on the sale of goods and services."),
+    ("NHB", "National Housing Bank. It refinances home lenders and publishes housing price data."),
+    ("GDP", "Gross domestic product, the value of everything an economy produces in a year."),
+    ("MCA and CDM", "MCA is the Ministry of Corporate Affairs. It runs the national CSR portal. Its Corporate Data Management (CDM) cell publishes the CSR data. In carbon markets, CDM also means the Clean Development Mechanism of the Kyoto Protocol."),
+    ("NBC and NBCS", "National Building Code of India (2016), replaced in 2026 by the National Building Construction Standards (NBCS 2026)."),
+    ("EAC-PM", "Economic Advisory Council to the Prime Minister."),
+    ("PMKVY", "Pradhan Mantri Kaushal Vikas Yojana, the national skills training scheme."),
+    ("MHA", "Ministry of Home Affairs. It also oversees disaster management."),
+    ("NGT", "National Green Tribunal, the court for environment cases."),
+    ("EWS", "Economically weaker section, a low-income group that housing schemes target."),
+    ("IS", "Indian Standard, a standard published by BIS (for example IS 1893 for earthquake design)."),
 ]
 
 REQUIRED_LENS_KEYS = ["lens", "title", "takeaways", "headline_stats", "charts",
@@ -326,6 +338,21 @@ def norm_url(u):
     return u.rstrip("/").lower()
 
 
+# Different URLs for the same document: alternate (normalised) -> canonical (normalised).
+SAME_DOC = {
+    "iea.org/reports/india-energy-outlook-2021":
+        "iea.blob.core.windows.net/assets/1de6d91e-e23f-4e02-b1fb-51fdd6283b22/india_energy_outlook_2021.pdf",
+    "aeee.in": "aeee.in/wp-content/uploads/2024/08/life-cycle-assessment-of-carbon-emissions.pdf",
+    "ceda.ashoka.edu.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities":
+        "ceda.ifre.org.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities",
+    "mohua.gov.in/upload/uploadfiles/files/housing_in_india_compendium_english_version2.pdf":
+        "pmay-urban.gov.in/material/component4/housing_in_india_compendium_english_version2.pdf",
+    "vikalpsangam.org/article/hunnarshala-builds-homes-and-entrepreneurs":
+        "knowledge.wharton.upenn.edu/article/in-a-quakes-wake-hunnarshala-builds-homes-and-entrepreneurs",
+    "wider.unu.edu/node/20553": "www3.wider.unu.edu/sites/default/files/wp2016-55.pdf",
+}
+
+
 # ---------------------------------------------------------------- sources
 class SourceBook:
     """Deduplicates sources by URL across lenses and datasets."""
@@ -336,6 +363,7 @@ class SourceBook:
 
     def add(self, group, title, publisher, date, url, verify):
         key = norm_url(url) or ("nourl:" + group + ":" + title)
+        key = SAME_DOC.get(key, key)
         if key in self.by_url:
             e = self.by_url[key]
             if group not in e["groups"]:
@@ -355,7 +383,9 @@ class SourceBook:
         for e in self.entries:
             v = e.pop("verify_all")
             # A source counts as checked if any lens opened it.
-            if any(x in ("fetched", "official", "notes") for x in v):
+            if "compiled" in v:
+                e["verify"] = "compiled"
+            elif any(x in ("fetched", "official", "notes") for x in v):
                 e["verify"] = "fetched"
             elif v:
                 e["verify"] = "snippet"
@@ -391,6 +421,57 @@ def sync_network_facts(lenses, inst):
         elif ch.get("id") == "institutions-c2":
             ch["series"][0]["points"] = [{"x": k, "y": v} for k, v in top]
             ch["note"] = "Top 8 of %d edges. Counted at build time." % len(edges)
+
+
+ACTOR_CSV_COLS = ["id", "name", "acronym", "type_group", "type", "sub_sectors", "roles", "hq_city",
+                  "hq_state", "states_of_operation", "founding_year", "what_they_do", "scale_metric",
+                  "rainmatter_partner", "website", "source_url", "source_url_2", "verification",
+                  "group", "status", "aliases"]
+
+
+def write_actors_csv(actors):
+    """Rewrite data/actors.csv from actors.json so the published CSV never goes stale."""
+    def cell(v):
+        if isinstance(v, list):
+            return "; ".join(str(x) for x in v)
+        return "" if v is None else str(v)
+    with open(os.path.join(DATA, "actors.csv"), "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(ACTOR_CSV_COLS)
+        for x in actors:
+            w.writerow([cell(x.get(k)) for k in ACTOR_CSV_COLS])
+
+
+URL_CELL = re.compile(r"^\s*https?://\S+(\s*;\s*https?://\S+)*\s*$")
+
+
+def link_source_cells(t, key, book):
+    """Turn bare URLs in a table's Source column into source chips (marker '@src:S1 S2')."""
+    cols = [str(c).strip().lower() for c in t.get("columns") or []]
+    idx = [i for i, c in enumerate(cols) if c in ("source", "sources")]
+    if not idx:
+        return
+    used = []
+    for r in t.get("rows") or []:
+        for i in idx:
+            if i >= len(r) or not isinstance(r[i], str) or not URL_CELL.match(r[i]):
+                continue
+            urls = [u.strip() for u in r[i].split(";") if u.strip()]
+            ids = []
+            for u in urls:
+                e = book.by_url.get(norm_url(u))
+                if not e:
+                    host = re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
+                    body = r[cols.index("body")] if "body" in cols and len(urls) == 1 else ""
+                    title = (str(body) + " (official site)") if body else "Page on " + host
+                    ids.append(book.add(key, title, host, "NF", u, "snippet"))
+                else:
+                    if key not in e["groups"]:
+                        e["groups"].append(key)
+                    ids.append(e["id"])
+            r[i] = "@src:" + " ".join(ids)
+            used.extend(x for x in ids if x not in used)
+    t["cell_src"] = used
 
 # ---------------------------------------------------------------- facts
 def validate_lens(d, path):
@@ -512,6 +593,7 @@ def build_facts(book):
         d["charts"] = charts
         for t in d["tables"]:
             remap(t, t.get("id"))
+            link_source_cells(t, key, book)
             ncol = len(t.get("columns") or [])
             for r in t.get("rows") or []:
                 if len(r) != ncol:
@@ -597,10 +679,14 @@ def build_datasets(book):
     ind = {}
     for c in numeric + categorical:
         m = meta["indicators"].get(c, {})
-        sid = book.add("datasets", m.get("source", c), "State indicators", m.get("year"),
-                       m.get("url"), "fetched" if "fetched" in (m.get("tag") or "") else "snippet")
+        vtag = "fetched" if "fetched" in (m.get("tag") or "") else "snippet"
+        urls = [u.strip() for u in (m.get("url") or "").split(" ; ")] or [""]
+        sids = []
+        for n, u in enumerate(urls):
+            title = m.get("source", c) + (" (part %d of %d)" % (n + 1, len(urls)) if len(urls) > 1 else "")
+            sids.append(book.add("datasets", title, "State indicators", m.get("year"), u, vtag))
         ind[c] = {"label": short_plain(plain(m.get("label", c))), "unit": m.get("unit", ""), "year": m.get("year") or "NF",
-                  "note": m.get("notes", ""), "src": [sid], "kind": "num" if c in numeric else "cat"}
+                  "note": m.get("notes", ""), "src": sids, "kind": "num" if c in numeric else "cat"}
     srows = []
     for r in rows:
         o = {"state": r["state"]}
@@ -641,10 +727,11 @@ def build_datasets(book):
     a = load(os.path.join(DATA, "actors.json"))
     am = a["meta"]
     ds_actor_sid = book.add("datasets", am.get("title", "Actor directory"), "Compiled register",
-                            am.get("as_of"), "", "notes")
+                            am.get("as_of"), "data/actors.json", "compiled")
     keep = ["id", "name", "acronym", "type_group", "type", "sub_sectors", "roles", "hq_city",
             "hq_state", "states_of_operation", "what_they_do", "scale_metric",
-            "rainmatter_partner", "website", "source_url", "verification"]
+            "rainmatter_partner", "website", "source_url", "verification", "status"]
+    write_actors_csv(a["actors"])
     ds["actors"] = {"rows": [{k: x.get(k) for k in keep} for x in a["actors"]],
                     "src": [ds_actor_sid], "method": am.get("method", ""),
                     "rule": am.get("states_of_operation_rule", "")}
@@ -682,17 +769,17 @@ def build_datasets(book):
             print("institutions additions: %d unlinked state bodies kept out of the network" % (before - len(inst["nodes"])))
     ds["institutions"] = {"nodes": inst["nodes"], "edges": inst["edges"],
                           "src": [book.add("datasets", inst["meta"]["title"], "Compiled register",
-                                           inst["meta"].get("as_of"), "", "notes")]}
+                                           inst["meta"].get("as_of"), "data/institutions.json", "compiled")]}
     df = load(os.path.join(DATA, "definitions.json"))
     ds["definitions"] = {"rows": df["definitions"],
                          "src": [book.add("datasets", df["meta"]["title"], "Compiled register",
-                                          df["meta"].get("as_of"), "", "notes")]}
+                                          df["meta"].get("as_of"), "data/definitions.json", "compiled")]}
 
     # codes register
     cs = load(os.path.join(DATA, "codes_standards.json"))
     ds["codes"] = {"rows": cs["items"], "not_found": cs.get("not_found", []),
                    "src": [book.add("datasets", cs["meta"]["title"], "Compiled register",
-                                    cs["meta"].get("compiled"), "", "notes")]}
+                                    cs["meta"].get("compiled"), "data/codes_standards.json", "compiled")]}
 
     # commitments register
     cr = load(os.path.join(DATA, "commitments.json"))
@@ -711,7 +798,7 @@ def build_datasets(book):
             r["status_group"] = "Other"
     ds["commitments"] = {"rows": cr["rows"],
                          "src": [book.add("datasets", cr["title"], "Compiled register",
-                                          cr.get("as_of"), "", "notes")]}
+                                          cr.get("as_of"), "data/commitments.json", "compiled")]}
 
     # schemes register (trimmed fields)
     sc = load(os.path.join(DATA, "schemes_built_env.json"))
@@ -770,22 +857,60 @@ def tag_women(lenses):
     return total, tabs
 
 
+def _actor_key(name):
+    """Lower case, no brackets, no company suffixes, single spaces."""
+    k = re.sub(r"\s*\(.*?\)\s*", " ", str(name)).lower().replace("&", " and ")
+    k = re.sub(r"[.,]", " ", k)
+    k = re.sub(r"\b(limited|ltd|private|pvt|the)\b", " ", k)
+    return re.sub(r"\s+", " ", k).strip()
+
+
 def match_actors(lenses, actors):
-    names = {}
+    names, clash = {}, set()
+
+    def put(key, name):
+        if not key:
+            return
+        if key in names and names[key] != name:
+            clash.add(key)
+        else:
+            names[key] = name
+
     for x in actors:
-        names[x["name"].lower()] = x["name"]
+        put(x["name"].lower(), x["name"])
+        put(_actor_key(x["name"]), x["name"])
         ac = (x.get("acronym") or "").strip()
         if ac and ac != "NF":
-            names.setdefault(ac.lower(), x["name"])
+            put(ac.lower(), x["name"])
+        for al in x.get("aliases") or []:
+            put(al.lower(), x["name"])
+            put(_actor_key(al), x["name"])
+    for k in clash:
+        warn("actor name or acronym '%s' fits more than one organisation, not linked" % k)
+        names.pop(k, None)
+    keys = sorted(names)
+
+    def find(m):
+        hit = names.get(str(m).lower().strip()) or names.get(_actor_key(m))
+        if hit:
+            return hit
+        # A mention that starts one organisation's name, and only one, links to it.
+        k = _actor_key(m)
+        if len(k) < 4:
+            return None
+        cands = {names[n] for n in keys if n.startswith(k + " ")}
+        return cands.pop() if len(cands) == 1 else None
+
+    linked = total = 0
     for d in lenses.values():
         out = []
         for m in d.get("actors_mentioned") or []:
-            hit = names.get(str(m).lower().strip())
-            if not hit:
-                base = re.sub(r"\s*\(.*?\)\s*", " ", str(m)).strip().lower()
-                hit = names.get(base)
+            hit = find(m)
+            total += 1
+            linked += bool(hit)
             out.append({"name": str(m), "actor": hit})
         d["actors_mentioned"] = out
+    print("actor mentions linked: %d of %d" % (linked, total))
 
 
 # ---------------------------------------------------------------- nav
@@ -819,7 +944,7 @@ def collect_ids(obj, acc):
     """Collect every source id referenced anywhere in the model."""
     if isinstance(obj, dict):
         for k, v in obj.items():
-            if k in ("source_ids", "src", "interest_disclosure_source_ids") and isinstance(v, list):
+            if k in ("source_ids", "src", "interest_disclosure_source_ids", "cell_src") and isinstance(v, list):
                 acc.update(v)
             else:
                 collect_ids(v, acc)
@@ -896,6 +1021,10 @@ def main():
     # chip check: every referenced id must exist in the Sources tab
     ids = set()
     collect_ids(model, ids)
+    unused = [s["id"] for s in sources if s["id"] not in ids]
+    if unused:
+        warn("%d sources cited nowhere on the page were left out of the Sources tab" % len(unused))
+        sources[:] = [s for s in sources if s["id"] in ids]
     known = {s["id"] for s in sources}
     missing = sorted(ids - known)
     assert not missing, "source chips without a Sources entry: %s" % missing
