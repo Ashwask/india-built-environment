@@ -1,0 +1,1710 @@
+{
+ "lens": "matfinance",
+ "title": "Paying for better materials",
+ "takeaways": [
+  "States reward green ratings with extra floor area. They do not reward low-carbon materials. No state publishes how many builders use these bonuses.",
+  "The 2025 GST cut helped cement most, from 28% to 18%. Some alternatives fell to 5%. The fly ash brick rate is disputed.",
+  "Two foreign green loan lines reached home buyers too late. The low rate did not change what builders built.",
+  "Money for new materials is small. The largest 2026 startup round found was Rs 12.5 crore.",
+  "Green offices earn 7% to 24% more rent. No cost study shows earth or panel homes are cheaper than RCC."
+ ],
+ "headline_stats": [
+  {
+   "id": "matfinance-s1",
+   "label": "Grant for new building tech, per sq m",
+   "value": "1,000",
+   "unit": "Rs per sq m",
+   "as_of": "2024-11",
+   "source_ids": [
+    "matfinance-src5"
+   ],
+   "verify": "official",
+   "note": "Up to 30 sq m per home. Only for PMAY-U 2.0 partnership projects."
+  },
+  {
+   "id": "matfinance-s2",
+   "label": "Rental housing tech grant, centre plus state",
+   "value": "3,000 + 2,000",
+   "unit": "Rs per sq m",
+   "as_of": "2024-11",
+   "source_ids": [
+    "matfinance-src5"
+   ],
+   "verify": "official",
+   "note": "Applies to the Affordable Rental Housing part of PMAY-U 2.0."
+  },
+  {
+   "id": "matfinance-s3",
+   "label": "GST on cement after September 2025",
+   "value": "18",
+   "unit": "%",
+   "as_of": "2025-09-22",
+   "source_ids": [
+    "matfinance-src1"
+   ],
+   "verify": "official",
+   "note": "Cut from 28%. This is the largest material tax cut."
+  },
+  {
+   "id": "matfinance-s4",
+   "label": "GST on sand-lime bricks and bamboo flooring",
+   "value": "5",
+   "unit": "%",
+   "as_of": "2025-09-22",
+   "source_ids": [
+    "matfinance-src1"
+   ],
+   "verify": "official",
+   "note": "Cut from 12%. Fly ash brick rate is disputed."
+  },
+  {
+   "id": "matfinance-s5",
+   "label": "German loan for efficient homes, home loans",
+   "value": "1,912",
+   "unit": "loans",
+   "as_of": "2021",
+   "source_ids": [
+    "matfinance-src16"
+   ],
+   "verify": "fetched",
+   "note": "EUR 50 million line. Homes used 22% less energy."
+  },
+  {
+   "id": "matfinance-s6",
+   "label": "Buyers who got a real rate cut",
+   "value": "2.4",
+   "unit": "%",
+   "as_of": "2025-04",
+   "source_ids": [
+    "matfinance-src17"
+   ],
+   "verify": "fetched",
+   "note": "French SUNREF line of EUR 100 million, evaluated in 2025."
+  },
+  {
+   "id": "matfinance-s7",
+   "label": "NHB green housing refinance window",
+   "value": "2,000",
+   "unit": "Rs crore",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "matfinance-src18"
+   ],
+   "verify": "fetched",
+   "note": "Lenders get 0.25 percentage point lower rate."
+  },
+  {
+   "id": "matfinance-s8",
+   "label": "IFC equity for green affordable housing fund",
+   "value": "150",
+   "unit": "USD million",
+   "as_of": "2025",
+   "source_ids": [
+    "matfinance-src19"
+   ],
+   "verify": "snippet",
+   "note": "Fund targets about USD 1 billion and 25,000 green homes."
+  },
+  {
+   "id": "matfinance-s9",
+   "label": "Extra cost of net-zero carbon buildings",
+   "value": "11",
+   "unit": "%",
+   "as_of": "2025-02",
+   "source_ids": [
+    "matfinance-src43"
+   ],
+   "verify": "fetched",
+   "note": "Equal to Rs 4,566 per sq m, per RMI modelling."
+  },
+  {
+   "id": "matfinance-s10",
+   "label": "Rent premium for green offices",
+   "value": "12 to 14",
+   "unit": "%",
+   "as_of": "2024",
+   "source_ids": [
+    "matfinance-src38"
+   ],
+   "verify": "snippet",
+   "note": "Other studies give 7% to 24%."
+  },
+  {
+   "id": "matfinance-s11",
+   "label": "Largest 2026 materials startup round found",
+   "value": "12.5",
+   "unit": "Rs crore",
+   "as_of": "2026-08",
+   "source_ids": [
+    "matfinance-src30"
+   ],
+   "verify": "snippet",
+   "note": "CarbonStrong seed. Rainmatter co-invested."
+  },
+  {
+   "id": "matfinance-s12",
+   "label": "Red bricks made per year",
+   "value": "750",
+   "unit": "million tonnes",
+   "as_of": "2020-21",
+   "source_ids": [
+    "matfinance-src11"
+   ],
+   "verify": "fetched",
+   "note": "Fly ash bricks 20 MT. AAC blocks 4.5 MT."
+  }
+ ],
+ "charts": [
+  {
+   "id": "matfinance-c1",
+   "title": "GST rate by material, before and after 22 September 2025",
+   "type": "bar",
+   "unit": "%",
+   "x_label": "Material",
+   "series": [
+    {
+     "name": "Before",
+     "points": [
+      {
+       "x": "Cement",
+       "y": 28
+      },
+      {
+       "x": "Sand-lime bricks",
+       "y": 12
+      },
+      {
+       "x": "Bamboo flooring and joinery",
+       "y": 12
+      }
+     ]
+    },
+    {
+     "name": "After",
+     "points": [
+      {
+       "x": "Cement",
+       "y": 18
+      },
+      {
+       "x": "Sand-lime bricks",
+       "y": 5
+      },
+      {
+       "x": "Bamboo flooring and joinery",
+       "y": 5
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "matfinance-src1"
+   ],
+   "note": "Official PIB list. AAC blocks with over 50% fly ash are 12% since December 2024. Fly ash brick rate is disputed."
+  },
+  {
+   "id": "matfinance-c2",
+   "title": "Walling materials made per year, 2020-21",
+   "type": "hbar",
+   "unit": "million tonnes",
+   "x_label": "Material",
+   "series": [
+    {
+     "name": "Production",
+     "points": [
+      {
+       "x": "Red bricks",
+       "y": 750
+      },
+      {
+       "x": "Fly ash bricks",
+       "y": 20
+      },
+      {
+       "x": "AAC blocks",
+       "y": 4.5
+      },
+      {
+       "x": "Hollow clay bricks",
+       "y": 0.2
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "matfinance-src11"
+   ],
+   "note": "NITI Aayog Figure 3.4. Alternatives are small next to red bricks."
+  },
+  {
+   "id": "matfinance-c3",
+   "title": "Building cost per sq ft by method (sourced ranges)",
+   "type": "bar",
+   "unit": "Rs per sq ft",
+   "x_label": "Method",
+   "series": [
+    {
+     "name": "Low end",
+     "points": [
+      {
+       "x": "RCC, metros (2025)",
+       "y": 1900
+      },
+      {
+       "x": "RCC, standard home (2026)",
+       "y": 1500
+      },
+      {
+       "x": "GFRG panels",
+       "y": 1600
+      },
+      {
+       "x": "GFRG, BMTPC Nellore demo",
+       "y": 1693
+      },
+      {
+       "x": "Rammed earth or CSEB (blog)",
+       "y": 200
+      }
+     ]
+    },
+    {
+     "name": "High end",
+     "points": [
+      {
+       "x": "RCC, metros (2025)",
+       "y": 2400
+      },
+      {
+       "x": "RCC, standard home (2026)",
+       "y": 2200
+      },
+      {
+       "x": "GFRG panels",
+       "y": 1700
+      },
+      {
+       "x": "GFRG, BMTPC Nellore demo",
+       "y": 1693
+      },
+      {
+       "x": "Rammed earth or CSEB (blog)",
+       "y": 400
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "matfinance-src45",
+    "matfinance-src46",
+    "matfinance-src47",
+    "matfinance-src48",
+    "matfinance-src51"
+   ],
+   "note": "Sources use different scopes. The earth figure comes from an unsourced blog. Do not compare directly."
+  },
+  {
+   "id": "matfinance-c4",
+   "title": "Rent premium for green-certified offices, by study",
+   "type": "hbar",
+   "unit": "%",
+   "x_label": "Study",
+   "series": [
+    {
+     "name": "Low end",
+     "points": [
+      {
+       "x": "17,000 contracts, 2010 to 2022",
+       "y": 7
+      },
+      {
+       "x": "Vestian, 2024",
+       "y": 12
+      }
+     ]
+    },
+    {
+     "name": "High end",
+     "points": [
+      {
+       "x": "17,000 contracts, 2010 to 2022",
+       "y": 14
+      },
+      {
+       "x": "Vestian, 2024",
+       "y": 14
+      },
+      {
+       "x": "ANAROCK, H1 2025",
+       "y": 24
+      },
+      {
+       "x": "Colliers, 2025",
+       "y": 24
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "matfinance-src37",
+    "matfinance-src38",
+    "matfinance-src39",
+    "matfinance-src40"
+   ],
+   "note": "ANAROCK and Colliers give only an upper value. Offices only. No home price study found."
+  },
+  {
+   "id": "matfinance-c5",
+   "title": "Extra cost of low-carbon cement and steel for public projects",
+   "type": "bar",
+   "unit": "% price premium (upper value)",
+   "x_label": "Material and target",
+   "series": [
+    {
+     "name": "Upper premium",
+     "points": [
+      {
+       "x": "Cement, 25% cut",
+       "y": 4
+      },
+      {
+       "x": "Cement, 45% cut",
+       "y": 21
+      },
+      {
+       "x": "Steel, 25% cut",
+       "y": 8
+      },
+      {
+       "x": "Steel, 45% cut",
+       "y": 15
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "matfinance-src44"
+   ],
+   "note": "RMI and CAI model, April 2024. Lower values: cement 5% and steel 2% to 3%."
+  }
+ ],
+ "tables": [
+  {
+   "id": "matfinance-t1",
+   "title": "Incentives for builders",
+   "columns": [
+    "Incentive",
+    "Who gives it",
+    "What it offers",
+    "Used?",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Extra FSI 3%, 5% or 7% for rated buildings",
+     "Maharashtra (UDCPR 2020)",
+     "More buildable area after pre-certification",
+     "No count found. Two Pune projects report a 40% premium rebate",
+     "https://www.grihaindia.org/sites/default/files/pdf/Griha-incentives/udcpr-sanctioned.pdf; https://www.mahindralifespaces.com/?p=781"
+    ],
+    [
+     "Extra FAR 3% to 10%",
+     "Chhattisgarh, Punjab, Rajasthan, Madhya Pradesh, Assam, West Bengal, Uttar Pradesh",
+     "More floor area for IGBC Silver, Gold or Platinum",
+     "NF",
+     "https://igbc.in/governmentincentivestoigbc"
+    ],
+    [
+     "Fee cuts",
+     "Andhra Pradesh; Punjab Housing Dept",
+     "AP impact fee 10% to 20% off and 20% permit fee cut. Punjab 100% scrutiny fee waiver",
+     "NF",
+     "https://igbc.in/governmentincentivestoigbc"
+    ],
+    [
+     "Fast-track environmental clearance",
+     "MoEFCC (as listed by IGBC)",
+     "Faster clearance for IGBC pre-certified projects",
+     "NF",
+     "https://igbc.in/governmentincentivestoigbc"
+    ],
+    [
+     "Technology Innovation Grant",
+     "MoHUA, PMAY-U 2.0",
+     "Rs 1,000 per sq m, up to 30 sq m per home (AHP). Rs 3,000 centre plus Rs 2,000 state per sq m (rental)",
+     "NF",
+     "https://pmaymis.gov.in/PMAYMIS2_2024/Pmay_2.0_new.pdf"
+    ],
+    [
+     "GST cut",
+     "GST Council, from 22 Sep 2025",
+     "Cement 28% to 18%. Sand-lime bricks and bamboo flooring 12% to 5%",
+     "Applies to all buyers",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202594628401.pdf"
+    ],
+    [
+     "GST cut on AAC blocks",
+     "GST Council, Dec 2024",
+     "AAC with over 50% fly ash: 18% to 12%",
+     "Applies to all buyers",
+     "https://www.adityabirlacapital.com/abc-of-money/chapter-68-gst-rate-hsn-code-for-bricks-and-red-bricks"
+    ],
+    [
+     "Fly ash use within 300 km of power plants",
+     "MoEFCC notifications (2016, 2021)",
+     "Mandatory fly ash in road works and fly ash products in NH works",
+     "Weak. Manufacturers asked NGT in 2025 to enforce it in tenders",
+     "https://morth.nic.in/sites/default/files/circulars_document/Use%20fly%20ash%20bricks%20blocks%20tilles%20in%20NH%20works%20reg-M.pdf; https://www.greentribunal.gov.in/sites/default/files/news_updates/RESPONSE%20AFFIDAVIT%20BY%20R-22%20ADDL.%20SECRETARY,%20GOVT.%20OF%20UK%20IN%20OA%20NO.%20269%20of%202025%20Association%20of%20Fly%20Ash%20Products%20Manufacturers%20(AFAPM)%20Vs%20MoEF.pdf"
+    ],
+    [
+     "Recycled C&D content mandate",
+     "MoEFCC, C&D Rules 2025",
+     "5% recycled content in 2026-27, rising to 25% by 2030-31, for big projects",
+     "In force from 1 Apr 2026. No compliance data",
+     "https://www.corporateprofessionals.com/regulatoryupdate/environment-construction-and-demolition-waste-management-rules-2025/"
+    ]
+   ],
+   "source_ids": [
+    "matfinance-src8",
+    "matfinance-src9",
+    "matfinance-src7",
+    "matfinance-src5",
+    "matfinance-src1",
+    "matfinance-src4",
+    "matfinance-src13",
+    "matfinance-src14",
+    "matfinance-src15"
+   ]
+  },
+  {
+   "id": "matfinance-t2",
+   "title": "Money for better materials",
+   "columns": [
+    "Type",
+    "Who",
+    "What",
+    "Size",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Concessional credit line",
+     "KfW to NHB",
+     "Refinance for energy-efficient home loans",
+     "EUR 50 million; 1,912 loans",
+     "https://www.kfw-entwicklungsbank.de/PDF/Evaluierung/Ergebnisse-und-Publikationen/PDF-Dokumente-E-K_EN/Indien_NHB_2021_E.pdf"
+    ],
+    [
+     "Concessional line plus grants",
+     "AFD and EU to NHB (SUNREF)",
+     "Green affordable housing loans",
+     "EUR 100 million loan plus about EUR 12 million grants",
+     "https://www.afd.fr/sites/default/files/2025-12/2025_cin1021_evaluationprojet_resume_en.pdf"
+    ],
+    [
+     "Refinance window",
+     "National Housing Bank",
+     "Green housing and aspirational districts, 0.25 point lower rate",
+     "Rs 2,000 crore (FY25)",
+     "https://www.nhb.org.in/wp-content/uploads/2026/01/NHB-Annual-Report-2024-25-English-final.pdf"
+    ],
+    [
+     "Anchor equity",
+     "IFC with HDFC Capital (H-DREAM)",
+     "Green affordable housing to EDGE standard",
+     "Up to USD 150 million in a fund of about USD 1 billion",
+     "https://www.ifc.org/en/pressroom/2025/ifc-and-hdfc-capital-partner-to-boost-green-affordable-housing-finance-in-india-wi"
+    ],
+    [
+     "Senior debt",
+     "ADB to Aavas Financiers",
+     "Affordable homes, including green homes",
+     "Up to USD 108 million",
+     "https://www.tribuneindia.com/news/business/adb-partners-with-aavas-financiers-to-expand-affordable-housing-msme-lending-in-india/"
+    ],
+    [
+     "Green home loan",
+     "SBI and other banks",
+     "Small rate cut for rated homes",
+     "5 to 25 basis points (disputed). No volumes",
+     "https://tradebrains.in/money/top-5-banks-offering-green-home-loans-at-the-lowest-interest-rates-in-2026/; https://www.bankbazaar.com/home-loan/green-home-loan.html"
+    ],
+    [
+     "Listed green NCD",
+     "Standard Chartered to Total Environment Group",
+     "IGBC Platinum pre-certified homes",
+     "Rs 175 crore",
+     "https://www.sc.com/in/news-media/sc-arranges-indias-first-listed-green-ncds-by-a-real-estate-developer-for-total-environment-group"
+    ],
+    [
+     "Green loan",
+     "DBS to Tata Realty",
+     "Green office campus",
+     "Rs 1,280 crore",
+     "https://www.business-standard.com/companies/news/tata-realty-dbs-bank-green-loan-facility-125112700768_1.html"
+    ],
+    [
+     "Sustainability-linked bond",
+     "Nexus Select Trust; Brookfield India REIT",
+     "Targets on energy and water",
+     "Rs 700 crore; Rs 2,000 crore",
+     "https://eco-intelligent.com/2026/04/08/breaking-down-indias-first-retail-reit-sustainability-bond-by-nexus-select-trust/"
+    ],
+    [
+     "CSR grants",
+     "Godrej Properties and Xynteo (Habitat Matters)",
+     "Pilots of low-carbon materials on live sites",
+     "Up to Rs 25 lakh per pilot",
+     "https://indiacsr.in/godrej-properties-xynteo-advance-low-carbon-construction-materials/"
+    ],
+    [
+     "Seed equity",
+     "IAN Angel Fund, Rainmatter, Social Alpha and others to CarbonStrong",
+     "Cement substitute binders",
+     "About Rs 12.5 crore",
+     "https://www.ciol.com/funding-acquistion-merger/carbonstrong-raises-125-crore-to-scale-low-carbon-cement-tech-12431783"
+    ],
+    [
+     "Seed equity",
+     "Social Alpha, Villgro, Brigade REAP to Strawcture",
+     "Agri-waste boards",
+     "USD 375,000 (2022)",
+     "https://www.entrepreneur.com/en-in/news-and-trends/strawcture-eco-raises-375000-in-seed-funding-round-led-by/421284"
+    ],
+    [
+     "Impact equity",
+     "Habitat for Humanity Shelter Venture Fund to Tvasta",
+     "3D-printed homes",
+     "About Rs 3 crore (2021)",
+     "https://yourstory.com/2021/10/construction-startup-tvasta-raises-3-cr-fund-shelter-venture-fund"
+    ],
+    [
+     "Government tech grant",
+     "DST Technology Development Board to Carbon Craft",
+     "Low-carbon geopolymer claddings",
+     "NF",
+     "https://www.tdb.gov.in/node/2249"
+    ],
+    [
+     "Carbon credits",
+     "CCTS (India)",
+     "No offset method for building materials found",
+     "Not usable for compliance as of Apr 2026",
+     "https://www.energypolicy.columbia.edu/publications/india/"
+    ]
+   ],
+   "source_ids": [
+    "matfinance-src16",
+    "matfinance-src17",
+    "matfinance-src18",
+    "matfinance-src19",
+    "matfinance-src20",
+    "matfinance-src21",
+    "matfinance-src22",
+    "matfinance-src23",
+    "matfinance-src24",
+    "matfinance-src25",
+    "matfinance-src29",
+    "matfinance-src30",
+    "matfinance-src34",
+    "matfinance-src35",
+    "matfinance-src33",
+    "matfinance-src27"
+   ]
+  },
+  {
+   "id": "matfinance-t3",
+   "title": "What worked",
+   "columns": [
+    "Project",
+    "Where",
+    "Material or method",
+    "Scale",
+    "Result",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Owner-driven rebuild after 2001 quake",
+     "Kutch, Gujarat",
+     "Earth-based technologies incl. stabilised rammed earth (Hunnarshala)",
+     "About 6,000 houses (other source: 2,000 rammed earth)",
+     "Families led building with technical help",
+     "https://vikalpsangam.org/article/hunnarshala-builds-homes-and-entrepreneurs/; https://kar.kent.ac.uk/115713/1/EAHN%202020_full%20paper_AGillick_4june21.pdf"
+    ],
+    [
+     "Odisha Disaster Recovery Project",
+     "Coastal Odisha",
+     "Owner-driven cyclone-resilient houses",
+     "Over 16,000 built of about 30,000 planned",
+     "Fixed grant per house; USD 153 million loan",
+     "https://www.gfdrr.org/sites/default/files/documents/India%20-%202013%20Cyclone%20Phailin%20Odisha%20Disaster%20Recovery%20Project%20-%20PAD.pdf; https://iihs.co.in/knowledge-gateway/?p=20220"
+    ],
+    [
+     "Light House Projects",
+     "Six cities incl. Indore, Rajkot, Chennai",
+     "Six new technologies (prefab panels, monolithic concrete, precast)",
+     "Over 1,000 homes each",
+     "Indore tender Rs 128 crore for 47,000 sq m",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2149389; https://bmtpc.org/DataFiles/CMS/file/PDF_Files/bmtpcTPQAProposal.pdf"
+    ],
+    [
+     "KfW energy-efficient home loans",
+     "Mainly Delhi area",
+     "Passive design in 12 projects",
+     "1,912 home loans",
+     "22% energy saving; about 37,000 t CO2 per year estimated",
+     "https://www.kfw-entwicklungsbank.de/PDF/Evaluierung/Ergebnisse-und-Publikationen/PDF-Dokumente-E-K_EN/Indien_NHB_2021_E.pdf"
+    ],
+    [
+     "LC3 at Noida International Airport",
+     "Jewar, Uttar Pradesh",
+     "Limestone calcined clay cement",
+     "Runway and one building complex",
+     "First large-scale LC3 use; tonnage not published",
+     "https://globalcement.com/news/19920-airport-becomes-first-large-scale-user-of-lc3-cement-in-india; https://www.international-climate-initiative.com/en/iki-media/news/cementing-the-future-scaling-low-carbon-cement-in-india/"
+    ],
+    [
+     "Lodha low-carbon concrete",
+     "Palava, Maharashtra",
+     "LC3 road; slag and fly ash mixes",
+     "First developer LC3 road (Oct 2025)",
+     "47% less cement, 14% less embodied carbon in mixes",
+     "https://www.lodhagroup.com/blogs/sustainablity/lodha-pioneers-indias-first-lc3-road-at-palava; https://www.lodhagroup.com/lodha-net-zero-urban-accelerator/focus-areas/materials"
+    ],
+    [
+     "Cool roofs for low-income homes",
+     "Ahmedabad and other cities",
+     "Solar-reflective paint; ModRoof panels",
+     "32,000+ households painted; 500+ ModRoof loans",
+     "Led to cooler mosaic roofs on 17,000 public homes",
+     "https://www.checinternational.org/buildingresilienceproject; https://ashden.org/winners/mahila-housing-trust/; https://www.nrdc.org/stories/when-extreme-heat-hits-indias-slums-these-women-cool-things-down-and-save-lives"
+    ],
+    [
+     "3D-printed post office",
+     "Bengaluru",
+     "3D concrete printing (L&T)",
+     "1,021 sq ft",
+     "Built in 43 days for about Rs 23 lakh",
+     "https://3dprintingindustry.com/news/lt-and-iit-madras-develop-indias-first-3d-printed-post-office-in-just-43-days-224284/"
+    ],
+    [
+     "GFRG demonstration housing",
+     "Nellore, Andhra Pradesh",
+     "Glass fibre reinforced gypsum panels (BMTPC)",
+     "Demo project",
+     "Rs 1,693 per sq ft",
+     "https://www.pmay-urban.gov.in/uploads/presentations/1BMTPC-Demo-Housing.pdf"
+    ],
+    [
+     "Laurie Baker and COSTFORD buildings",
+     "Kerala",
+     "Low-energy brick and filler-slab methods",
+     "Many thousands of buildings",
+     "15 sub-centres; long-running practice",
+     "https://en.wikipedia.org/wiki/Centre_of_Science_and_Technology_for_Rural_Development"
+    ],
+    [
+     "Kerala LIFE Mission towers",
+     "Kattakada, Kerala",
+     "Multi-storey public housing",
+     "304 units",
+     "Rs 27,747 per sq m plinth cost",
+     "https://www.constructionworld.in/latest-construction-news/real-estate-news/kerala-govt-nods-construction-of-life-towers-at-kattakada/27867"
+    ]
+   ],
+   "source_ids": [
+    "matfinance-src61",
+    "matfinance-src62",
+    "matfinance-src63",
+    "matfinance-src64",
+    "matfinance-src65",
+    "matfinance-src49",
+    "matfinance-src16",
+    "matfinance-src53",
+    "matfinance-src54",
+    "matfinance-src55",
+    "matfinance-src56",
+    "matfinance-src58",
+    "matfinance-src59",
+    "matfinance-src60",
+    "matfinance-src50",
+    "matfinance-src48",
+    "matfinance-src66",
+    "matfinance-src52"
+   ]
+  },
+  {
+   "id": "matfinance-t4",
+   "title": "Champions",
+   "columns": [
+    "Name",
+    "Type",
+    "What they lead on",
+    "Evidence",
+    "Rainmatter partner?",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Lodha Group",
+     "Developer",
+     "Embodied carbon cuts; LC3 road; net-zero plan with RMI",
+     "Scope 3 cut of 51.6% per sq m by FY2030",
+     "No",
+     "https://www.lodhagroup.com/lodha-roadmap-to-net-zero; https://www.lodhagroup.com/blogs/sustainablity/lodha-pioneers-indias-first-lc3-road-at-palava"
+    ],
+    [
+     "Godrej Properties",
+     "Developer",
+     "Low-carbon material pilots; 3D-printed villa",
+     "Habitat Matters CSR, Aug 2026",
+     "No (Godrej appears only as an office address in RF data)",
+     "https://indiacsr.in/godrej-properties-xynteo-advance-low-carbon-construction-materials/; https://yourstory.com/2025/02/india-first-3d-printed-villa"
+    ],
+    [
+     "Total Environment Group",
+     "Developer",
+     "First listed developer green NCD",
+     "Rs 175 crore, Nov 2025",
+     "No",
+     "https://www.sc.com/in/news-media/sc-arranges-indias-first-listed-green-ncds-by-a-real-estate-developer-for-total-environment-group"
+    ],
+    [
+     "JK Lakshmi Cement",
+     "Cement maker",
+     "LC3 supply",
+     "Main LC3 supplier to Noida airport",
+     "No",
+     "https://globalcement.com/news/19920-airport-becomes-first-large-scale-user-of-lc3-cement-in-india"
+    ],
+    [
+     "UltraTech Cement",
+     "Cement maker",
+     "Blended cement share",
+     "Says it is raising blended cement in its mix",
+     "No",
+     "https://www.business-standard.com/amp/markets/news/ultratech-cement-q2fy26-earnings-expansion-market-share-growth-125102100760_1.html"
+    ],
+    [
+     "HDFC Capital",
+     "Fund manager",
+     "Green affordable housing equity",
+     "H-DREAM with IFC",
+     "No",
+     "https://www.ifc.org/en/pressroom/2025/ifc-and-hdfc-capital-partner-to-boost-green-affordable-housing-finance-in-india-wi"
+    ],
+    [
+     "National Housing Bank",
+     "Refinancer",
+     "Green housing refinance",
+     "Rs 2,000 crore window; KfW and AFD lines",
+     "No",
+     "https://www.nhb.org.in/wp-content/uploads/2026/01/NHB-Annual-Report-2024-25-English-final.pdf"
+    ],
+    [
+     "Hunnarshala Foundation",
+     "Practitioner",
+     "Earth building; owner-driven rebuild",
+     "About 6,000 earth houses in Kutch",
+     "No",
+     "https://vikalpsangam.org/article/hunnarshala-builds-homes-and-entrepreneurs/"
+    ],
+    [
+     "Mahila Housing Trust",
+     "Practitioner and lender",
+     "Cool roofs and housing finance for poor women",
+     "32,000+ households",
+     "No",
+     "https://www.checinternational.org/buildingresilienceproject"
+    ],
+    [
+     "Gram Vikas",
+     "Practitioner",
+     "Owner-driven rural housing",
+     "Odisha recovery project partner",
+     "No",
+     "https://iihs.co.in/knowledge-gateway/?p=20220"
+    ],
+    [
+     "L&T Construction",
+     "Contractor",
+     "3D concrete printing",
+     "Bengaluru post office",
+     "No",
+     "https://3dprintingindustry.com/news/lt-and-iit-madras-develop-indias-first-3d-printed-post-office-in-just-43-days-224284/"
+    ],
+    [
+     "CarbonStrong",
+     "Startup",
+     "Cement substitute binders",
+     "Rs 12.5 crore seed, Aug 2026",
+     "Investee (Rainmatter co-invested)",
+     "https://www.ciol.com/funding-acquistion-merger/carbonstrong-raises-125-crore-to-scale-low-carbon-cement-tech-12431783"
+    ],
+    [
+     "Tvasta",
+     "Startup",
+     "3D-printed homes",
+     "Habitat fund investment; Godrej villa",
+     "No",
+     "https://yourstory.com/2021/10/construction-startup-tvasta-raises-3-cr-fund-shelter-venture-fund; https://yourstory.com/2025/02/india-first-3d-printed-villa"
+    ],
+    [
+     "RMI",
+     "Think tank",
+     "Net-zero buildings; green public procurement",
+     "2024 and 2025 India reports",
+     "No",
+     "https://rmi.org/wp-content/uploads/dlm_uploads/2025/02/Build_Right_the_First_Time_Report.pdf; https://rmi.org/wp-content/uploads/dlm_uploads/2024/04/sub-Final_RMI-CAI-India-GPP-Cement-Report-041224.pdf"
+    ]
+   ],
+   "source_ids": [
+    "matfinance-src57",
+    "matfinance-src55",
+    "matfinance-src29",
+    "matfinance-src71",
+    "matfinance-src23",
+    "matfinance-src53",
+    "matfinance-src67",
+    "matfinance-src19",
+    "matfinance-src18",
+    "matfinance-src61",
+    "matfinance-src58",
+    "matfinance-src64",
+    "matfinance-src50",
+    "matfinance-src30",
+    "matfinance-src35",
+    "matfinance-src43",
+    "matfinance-src44"
+   ]
+  },
+  {
+   "id": "matfinance-t5",
+   "title": "What experts recommend",
+   "columns": [
+    "Recommendation",
+    "Who recommends it",
+    "Date",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Link state incentives to percentage improvement over mandatory codes, for developers and buyers",
+     "NITI Aayog",
+     "Feb 2026",
+     "https://niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf"
+    ],
+    [
+     "Phase in Environmental Product Declarations for building materials, with a public register",
+     "NITI Aayog",
+     "Feb 2026",
+     "https://niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf"
+    ],
+    [
+     "Give time-bound fiscal support for green products, paired with public procurement pull",
+     "NITI Aayog",
+     "Feb 2026",
+     "https://niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf"
+    ],
+    [
+     "Use CCTS and EPR to cut embodied carbon in cement, steel, bricks and aluminium",
+     "NITI Aayog",
+     "Feb 2026",
+     "https://niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf"
+    ],
+    [
+     "Explore non-money incentives such as faster permits and technical help",
+     "NITI Aayog",
+     "Feb 2026",
+     "https://niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf"
+    ],
+    [
+     "Move BIS cement standards from input-based to performance-based",
+     "NITI Aayog cement working group",
+     "Jan 2026",
+     "https://niti.gov.in/sites/default/files/2026-01/Roadmap_for_Cement_Sector_Decarbonaisation.pdf"
+    ],
+    [
+     "Give fly ash to cement makers at zero ex-plant cost (listed among deprioritised options)",
+     "NITI Aayog cement working group",
+     "Jan 2026",
+     "https://niti.gov.in/sites/default/files/2026-01/Roadmap_for_Cement_Sector_Decarbonaisation.pdf"
+    ],
+    [
+     "Give developers low-interest loans and grants to cover the green premium of low-carbon steel",
+     "RMI and NIUA",
+     "Feb 2025",
+     "https://rmi.org/wp-content/uploads/dlm_uploads/2025/02/Build_Right_the_First_Time_Report.pdf"
+    ],
+    [
+     "Use product-level green public procurement checked through EPDs; cover premium with VGF or carbon price",
+     "RMI and CAI",
+     "Apr 2024",
+     "https://rmi.org/wp-content/uploads/dlm_uploads/2024/04/sub-Final_RMI-CAI-India-GPP-Cement-Report-041224.pdf"
+    ],
+    [
+     "Aim green finance at developers and builders, not only home buyers",
+     "KfW evaluators",
+     "2021",
+     "https://www.kfw-entwicklungsbank.de/PDF/Evaluierung/Ergebnisse-und-Publikationen/PDF-Dokumente-E-K_EN/Indien_NHB_2021_E.pdf"
+    ],
+    [
+     "Analyse the market before setting rates; measure real environmental results",
+     "AFD (ECORYS evaluation)",
+     "Apr 2025",
+     "https://www.afd.fr/sites/default/files/2025-12/2025_cin1021_evaluationprojet_resume_en.pdf"
+    ],
+    [
+     "Create a pan-India green and affordable housing fund for developers; green PMAY-G homes",
+     "World Bank (staff deck)",
+     "Oct 2025",
+     "https://www.wbgkggtf.org/sites/default/files/2025-10/2-10%20Yan%20Zhang.pdf"
+    ]
+   ],
+   "source_ids": [
+    "matfinance-src11",
+    "matfinance-src12",
+    "matfinance-src43",
+    "matfinance-src44",
+    "matfinance-src16",
+    "matfinance-src17",
+    "matfinance-src68"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "GST on fly ash bricks after 22 Sep 2025",
+   "values": [
+    "5% (Tally)",
+    "12% under Notification 14/2025 (Axis Bank blog)"
+   ],
+   "source_ids": [
+    "matfinance-src2",
+    "matfinance-src3"
+   ]
+  },
+  {
+   "topic": "PMAY-U 2.0 technology grant rate",
+   "values": [
+    "Rs 1,000 per sq m, up to 30 sq m (AHP)",
+    "Rs 3,000 centre plus Rs 2,000 state per sq m (rental housing)"
+   ],
+   "source_ids": [
+    "matfinance-src5",
+    "matfinance-src6"
+   ]
+  },
+  {
+   "topic": "SBI green home loan rate cut",
+   "values": [
+    "5 basis points",
+    "10 to 25 basis points"
+   ],
+   "source_ids": [
+    "matfinance-src21",
+    "matfinance-src22"
+   ]
+  },
+  {
+   "topic": "Hunnarshala houses in Kutch",
+   "values": [
+    "About 6,000 earth-based houses",
+    "About 2,000 stabilised rammed earth houses"
+   ],
+   "source_ids": [
+    "matfinance-src61",
+    "matfinance-src62"
+   ]
+  },
+  {
+   "topic": "Odisha recovery houses",
+   "values": [
+    "About 30,000 planned",
+    "Over 16,000 built"
+   ],
+   "source_ids": [
+    "matfinance-src63",
+    "matfinance-src64"
+   ]
+  },
+  {
+   "topic": "Ecopath seed size",
+   "values": [
+    "Rs 2.25 crore",
+    "USD 237,000"
+   ],
+   "source_ids": [
+    "matfinance-src31",
+    "matfinance-src32"
+   ]
+  },
+  {
+   "topic": "Green office rent premium",
+   "values": [
+    "7% to 14%",
+    "12% to 14%",
+    "Up to 24%"
+   ],
+   "source_ids": [
+    "matfinance-src37",
+    "matfinance-src38",
+    "matfinance-src39",
+    "matfinance-src40"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: Official count of projects that used green FAR or FSI bonuses in any state.",
+  "NF: Number of projects cleared on the MoEFCC fast-track route.",
+  "NF: Technology Innovation Grant releases or homes funded under PMAY-U 2.0.",
+  "NF: CBIC notification text for fly ash bricks. GST on CSEB and LC3.",
+  "NF: Published green home loan volumes at any Indian bank or HFC.",
+  "NF: H-DREAM homes built so far and NHB green window use in FY26.",
+  "NF: Green Climate Fund or Climate Investment Funds projects for Indian green housing or materials.",
+  "NF: First-loss or guarantee products for alternative-material makers.",
+  "NF: Carbon credit method under CCTS or Verra for Indian walling materials.",
+  "NF: Like-for-like cost per sq ft for CSEB, rammed earth, bamboo, AAC or LC3 versus RCC from a named study.",
+  "NF: Audited Light House Project costs versus normal construction.",
+  "NF: Sale price premium for green-rated homes in India.",
+  "NF: Tonnes of LC3 used at Noida airport and carbon saved.",
+  "NF: 2025-26 materials-finance advice from WRI India, TERI, AEEE, Shakti, IFC, GCCA India, BMTPC or Parliament committees.",
+  "NF: Shakti and Climate Collective grants for building materials in 2025-26."
+ ],
+ "actors_mentioned": [
+  "NITI Aayog",
+  "MoHUA",
+  "MoEFCC",
+  "MoRTH",
+  "GST Council",
+  "IGBC",
+  "GRIHA Council",
+  "BMTPC",
+  "National Housing Bank",
+  "KfW",
+  "AFD",
+  "European Union",
+  "IFC",
+  "HDFC Capital",
+  "ADB",
+  "Aavas Financiers",
+  "SBI",
+  "Indian Overseas Bank",
+  "Standard Chartered",
+  "Total Environment Group",
+  "DBS Bank",
+  "Tata Realty",
+  "Nexus Select Trust",
+  "Brookfield India REIT",
+  "ICRA",
+  "Godrej Properties",
+  "Xynteo",
+  "CarbonStrong",
+  "IAN Angel Fund",
+  "Rainmatter",
+  "Social Alpha",
+  "Villgro",
+  "Brigade REAP",
+  "Strawcture",
+  "Tvasta",
+  "Habitat for Humanity",
+  "Ecopath",
+  "Zerund",
+  "Carbon Craft",
+  "DST Technology Development Board",
+  "RMI",
+  "NIUA",
+  "CAI",
+  "World Bank",
+  "CSE",
+  "Lodha Group",
+  "Mahindra Lifespaces",
+  "JK Lakshmi Cement",
+  "UltraTech Cement",
+  "L&T",
+  "Hunnarshala Foundation",
+  "Gram Vikas",
+  "Mahila Housing Trust",
+  "COSTFORD",
+  "Kerala LIFE Mission",
+  "Noida International Airport",
+  "Vestian",
+  "ANAROCK",
+  "Colliers",
+  "Prayas Energy Group",
+  "Association of Fly Ash Products Manufacturers",
+  "National Green Tribunal",
+  "Biome Environmental Trust"
+ ],
+ "sources": [
+  {
+   "id": "matfinance-src1",
+   "title": "PIB: GST Reforms 2025, Relief for Common Man",
+   "publisher": "Press Information Bureau",
+   "date": "2025-09-04",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202594628401.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src2",
+   "title": "Bricks HSN code: GST rate guide",
+   "publisher": "Tally Solutions",
+   "date": "NF (after Sep 2025)",
+   "url": "https://tallysolutions.com/gst/bricks-hsn-code-gst-rate-classification-invoicing-guide-for-businesses/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src3",
+   "title": "GST for bricks in India",
+   "publisher": "Axis Bank blog",
+   "date": "NF (after Sep 2025)",
+   "url": "https://www.axis.bank.in/blogs/taxation/gst-for-bricks-in-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src4",
+   "title": "Chapter 68 GST rate for bricks",
+   "publisher": "Aditya Birla Capital",
+   "date": "NF",
+   "url": "https://www.adityabirlacapital.com/abc-of-money/chapter-68-gst-rate-hsn-code-for-bricks-and-red-bricks",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src5",
+   "title": "PMAY-U 2.0: Milestones and implementation (Mission Director deck)",
+   "publisher": "Ministry of Housing and Urban Affairs",
+   "date": "2024-11-18",
+   "url": "https://pmaymis.gov.in/PMAYMIS2_2024/Pmay_2.0_new.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src6",
+   "title": "PMAY-U 2.0 FAQ",
+   "publisher": "PMAY-MIS, MoHUA",
+   "date": "NF",
+   "url": "https://pmaymis.gov.in/PMAYMIS2_2024/faq.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src7",
+   "title": "Government incentives to IGBC-rated projects",
+   "publisher": "Indian Green Building Council (CII)",
+   "date": "accessed 2026-12-24",
+   "url": "https://igbc.in/governmentincentivestoigbc",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src8",
+   "title": "UDCPR sanctioned extract: green building incentive FSI",
+   "publisher": "GRIHA Council",
+   "date": "2020",
+   "url": "https://www.grihaindia.org/sites/default/files/pdf/Griha-incentives/udcpr-sanctioned.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src9",
+   "title": "GRIHA projects premium rebate (Pune)",
+   "publisher": "Mahindra Lifespaces",
+   "date": "NF",
+   "url": "https://www.mahindralifespaces.com/?p=781",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src10",
+   "title": "Power Perspectives: Is realty green?",
+   "publisher": "Prayas Energy Group",
+   "date": "NF",
+   "url": "https://energy.prayaspune.org/images/pdf/Power_Perspectives_Is_Realty_Green.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src11",
+   "title": "Scenarios Towards Viksit Bharat and Net Zero: Buildings (Vol. 5)",
+   "publisher": "NITI Aayog",
+   "date": "2026-02",
+   "url": "https://niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src12",
+   "title": "Roadmap for Cement Sector Decarbonisation",
+   "publisher": "NITI Aayog",
+   "date": "2026-01",
+   "url": "https://niti.gov.in/sites/default/files/2026-01/Roadmap_for_Cement_Sector_Decarbonaisation.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src13",
+   "title": "Use of fly ash bricks, blocks, tiles in NH works",
+   "publisher": "Ministry of Road Transport and Highways",
+   "date": "NF",
+   "url": "https://morth.nic.in/sites/default/files/circulars_document/Use%20fly%20ash%20bricks%20blocks%20tilles%20in%20NH%20works%20reg-M.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src14",
+   "title": "OA 269 of 2025, AFAPM vs MoEF: response affidavit",
+   "publisher": "National Green Tribunal",
+   "date": "2025",
+   "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/RESPONSE%20AFFIDAVIT%20BY%20R-22%20ADDL.%20SECRETARY,%20GOVT.%20OF%20UK%20IN%20OA%20NO.%20269%20of%202025%20Association%20of%20Fly%20Ash%20Products%20Manufacturers%20(AFAPM)%20Vs%20MoEF.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src15",
+   "title": "Environment (C&D) Waste Management Rules 2025",
+   "publisher": "Corporate Professionals",
+   "date": "2025-04-14",
+   "url": "https://www.corporateprofessionals.com/regulatoryupdate/environment-construction-and-demolition-waste-management-rules-2025/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src16",
+   "title": "Ex post evaluation: Energy Efficient New Residential Housing (NHB)",
+   "publisher": "KfW Development Bank",
+   "date": "2021",
+   "url": "https://www.kfw-entwicklungsbank.de/PDF/Evaluierung/Ergebnisse-und-Publikationen/PDF-Dokumente-E-K_EN/Indien_NHB_2021_E.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src17",
+   "title": "Evaluation summary: SUNREF green and affordable housing finance (CIN1021)",
+   "publisher": "AFD (evaluator ECORYS)",
+   "date": "2025-04 (published 2025-12)",
+   "url": "https://www.afd.fr/sites/default/files/2025-12/2025_cin1021_evaluationprojet_resume_en.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src18",
+   "title": "NHB Annual Report 2024-25",
+   "publisher": "National Housing Bank",
+   "date": "2026-01",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2026/01/NHB-Annual-Report-2024-25-English-final.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src19",
+   "title": "IFC and HDFC Capital partner to boost green affordable housing finance",
+   "publisher": "IFC",
+   "date": "2025",
+   "url": "https://www.ifc.org/en/pressroom/2025/ifc-and-hdfc-capital-partner-to-boost-green-affordable-housing-finance-in-india-wi",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src20",
+   "title": "ADB partners with Aavas Financiers",
+   "publisher": "Tribune / ANI",
+   "date": "2026-02",
+   "url": "https://www.tribuneindia.com/news/business/adb-partners-with-aavas-financiers-to-expand-affordable-housing-msme-lending-in-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src21",
+   "title": "Top 5 banks offering green home loans in 2026",
+   "publisher": "Trade Brains",
+   "date": "2026",
+   "url": "https://tradebrains.in/money/top-5-banks-offering-green-home-loans-at-the-lowest-interest-rates-in-2026/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src22",
+   "title": "Green home loan 2026",
+   "publisher": "BankBazaar",
+   "date": "2026",
+   "url": "https://www.bankbazaar.com/home-loan/green-home-loan.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src23",
+   "title": "Standard Chartered arranges India's first listed green NCDs by a real estate developer",
+   "publisher": "Standard Chartered India",
+   "date": "2025-11",
+   "url": "https://www.sc.com/in/news-media/sc-arranges-indias-first-listed-green-ncds-by-a-real-estate-developer-for-total-environment-group",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src24",
+   "title": "Tata Realty, DBS Bank green loan facility",
+   "publisher": "Business Standard",
+   "date": "2025-11-27",
+   "url": "https://www.business-standard.com/companies/news/tata-realty-dbs-bank-green-loan-facility-125112700768_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src25",
+   "title": "Breaking down India's first retail REIT sustainability bond",
+   "publisher": "Eco-Intelligent",
+   "date": "2026-04-08",
+   "url": "https://eco-intelligent.com/2026/04/08/breaking-down-indias-first-retail-reit-sustainability-bond-by-nexus-select-trust/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src26",
+   "title": "Green financing share in REIT debt reaches 12%",
+   "publisher": "ICRA",
+   "date": "2026-08",
+   "url": "https://www.icra.in/Research/ViewResearchReport/green-financing-share-in-reit-debt-reaches-12-momentum-remains-strong/7056",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src27",
+   "title": "India publications (CCTS offsets)",
+   "publisher": "Columbia Center on Global Energy Policy",
+   "date": "2026",
+   "url": "https://www.energypolicy.columbia.edu/publications/india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src28",
+   "title": "World Bank to buy carbon credits to aid building material industry",
+   "publisher": "Down To Earth",
+   "date": "NF (CDM era)",
+   "url": "https://www.downtoearth.org.in/news/world-bank-to-buy-carbon-credits-to-aid-building-material-industry-8427",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src29",
+   "title": "Godrej Properties and Xynteo advance low-carbon construction materials",
+   "publisher": "India CSR",
+   "date": "2026-08",
+   "url": "https://indiacsr.in/godrej-properties-xynteo-advance-low-carbon-construction-materials/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src30",
+   "title": "CarbonStrong raises Rs 12.5 crore",
+   "publisher": "CIOL",
+   "date": "2026-08",
+   "url": "https://www.ciol.com/funding-acquistion-merger/carbonstrong-raises-125-crore-to-scale-low-carbon-cement-tech-12431783",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src31",
+   "title": "Ecopath raises Rs 2.25 Cr seed",
+   "publisher": "StartupTalky",
+   "date": "2026",
+   "url": "https://startuptalky.com/news/ecopath-raises-2-25-cr-seed-zero-cement-concrete/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src32",
+   "title": "Ecopath raises USD 237k seed",
+   "publisher": "Dealroom",
+   "date": "2026",
+   "url": "https://dealroom.co/news/169274-ecopath-raises-237k-seed-to-scale-zero-cement-concrete-against-rs-40-cro/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src33",
+   "title": "Carbon Craft support for geopolymer claddings",
+   "publisher": "Technology Development Board, DST",
+   "date": "2026-02",
+   "url": "https://www.tdb.gov.in/node/2249",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src34",
+   "title": "Strawcture raises USD 375,000 seed",
+   "publisher": "Entrepreneur India",
+   "date": "2022",
+   "url": "https://www.entrepreneur.com/en-in/news-and-trends/strawcture-eco-raises-375000-in-seed-funding-round-led-by/421284",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src35",
+   "title": "Habitat for Humanity invests Rs 3 Cr in Tvasta",
+   "publisher": "YourStory",
+   "date": "2021-10",
+   "url": "https://yourstory.com/2021/10/construction-startup-tvasta-raises-3-cr-fund-shelter-venture-fund",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src36",
+   "title": "Villgro and Habitat for Humanity report maps USD 70 bn green materials market",
+   "publisher": "Tribune",
+   "date": "2025-08",
+   "url": "https://www.tribuneindia.com/news/business/india-must-decarbonise-construction-villgro-and-habitat-for-humanitys-groundbreaking-report-maps-usd-70-billion-market-for-green-building-materials",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src37",
+   "title": "Green rent premiums in Indian offices (17,000 contracts)",
+   "publisher": "CUHK Business School",
+   "date": "NF",
+   "url": "https://www.bschool.cuhk.edu.hk/?p=40086",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src38",
+   "title": "Green-certified offices command 12-14% premium: Vestian",
+   "publisher": "Daily Pioneer",
+   "date": "2024",
+   "url": "https://dailypioneer.com/2024/business/green-certified-office-buildings-command-12-14--premium-in-rental-values--vestian.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src39",
+   "title": "74% of office leasing goes to green-certified spaces",
+   "publisher": "Allwork.space (ANAROCK data)",
+   "date": "2025-08",
+   "url": "https://allwork.space/2025/08/74-of-office-leasing-in-india-now-goes-to-green-certified-spaces/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src40",
+   "title": "Colliers: 80-85% of office leasing in green-certified buildings",
+   "publisher": "Tribune",
+   "date": "2025",
+   "url": "https://www.tribuneindia.com/news/business/colliers-about-80-85-of-office-leasing-is-expected-in-green-certified-buildings-green-office-inventory-to-reach-700-million-sq-ft-in-next-2-3-years/amp",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src41",
+   "title": "Thesis: cost and payback of GRIHA-rated buildings",
+   "publisher": "IIT Delhi",
+   "date": "NF",
+   "url": "https://ir.iitd.ac.in/bitstreams/7b000975-07c1-4edd-96d4-8e86cd9da701/download",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src42",
+   "title": "Build Smart from the Start: Noida office case study",
+   "publisher": "NRDC",
+   "date": "NF (data 2007-08 to 2012-13)",
+   "url": "https://www.nrdc.org/experts/anjali-jaiswal/new-case-study-build-smart-start-making-business-case-energy-saving",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src43",
+   "title": "Build Right the First Time: Net-zero carbon buildings in India",
+   "publisher": "RMI and NIUA",
+   "date": "2025-02",
+   "url": "https://rmi.org/wp-content/uploads/dlm_uploads/2025/02/Build_Right_the_First_Time_Report.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src44",
+   "title": "Unlocking the potential of green public procurement in India",
+   "publisher": "RMI and CAI",
+   "date": "2024-04",
+   "url": "https://rmi.org/wp-content/uploads/dlm_uploads/2024/04/sub-Final_RMI-CAI-India-GPP-Cement-Report-041224.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "matfinance-src45",
+   "title": "RCC vs load-bearing structures",
+   "publisher": "JSW One Homes",
+   "date": "2025",
+   "url": "https://www.jswonehomes.com/blogs/construction/rcc-vs-load-bearing-structures-which-is-better-for-your-home",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src46",
+   "title": "House construction cost in India 2026",
+   "publisher": "JK Cement",
+   "date": "2026",
+   "url": "https://www.jkcement.com/house-construction-cost-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src47",
+   "title": "GFRG demonstrated at IIT Madras campus",
+   "publisher": "Construction World",
+   "date": "NF",
+   "url": "https://www.constructionworld.in/specials/gfrg-demonstrated-at-iit-madras-campus/21299",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src48",
+   "title": "BMTPC Demonstration Housing presentation",
+   "publisher": "BMTPC / PMAY-U",
+   "date": "NF",
+   "url": "https://www.pmay-urban.gov.in/uploads/presentations/1BMTPC-Demo-Housing.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src49",
+   "title": "Notice inviting bids: TPQA for Light House Projects",
+   "publisher": "BMTPC",
+   "date": "NF",
+   "url": "https://bmtpc.org/DataFiles/CMS/file/PDF_Files/bmtpcTPQAProposal.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src50",
+   "title": "L&T and IIT Madras 3D-printed post office in 43 days",
+   "publisher": "3D Printing Industry",
+   "date": "2023",
+   "url": "https://3dprintingindustry.com/news/lt-and-iit-madras-develop-indias-first-3d-printed-post-office-in-just-43-days-224284/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src51",
+   "title": "Low-cost sustainable homes in India",
+   "publisher": "AECORD blog",
+   "date": "NF",
+   "url": "https://aecord.com/blog/low-cost-sustainable-homes-in-india-materials-and-design-strategies",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src52",
+   "title": "Kerala govt nods LIFE towers at Kattakada",
+   "publisher": "Construction World",
+   "date": "NF",
+   "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/kerala-govt-nods-construction-of-life-towers-at-kattakada/27867",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src53",
+   "title": "Airport becomes first large-scale user of LC3 cement in India",
+   "publisher": "Global Cement",
+   "date": "2025-09",
+   "url": "https://globalcement.com/news/19920-airport-becomes-first-large-scale-user-of-lc3-cement-in-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src54",
+   "title": "Cementing the future: scaling low-carbon cement in India",
+   "publisher": "International Climate Initiative (IKI)",
+   "date": "NF",
+   "url": "https://www.international-climate-initiative.com/en/iki-media/news/cementing-the-future-scaling-low-carbon-cement-in-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src55",
+   "title": "Lodha pioneers India's first LC3 road at Palava",
+   "publisher": "Lodha Group",
+   "date": "2025-10",
+   "url": "https://www.lodhagroup.com/blogs/sustainablity/lodha-pioneers-indias-first-lc3-road-at-palava",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src56",
+   "title": "Net Zero Urban Accelerator: materials",
+   "publisher": "Lodha Group",
+   "date": "NF",
+   "url": "https://www.lodhagroup.com/lodha-net-zero-urban-accelerator/focus-areas/materials",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src57",
+   "title": "Lodha roadmap to net zero",
+   "publisher": "Lodha Group",
+   "date": "NF",
+   "url": "https://www.lodhagroup.com/lodha-roadmap-to-net-zero",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src58",
+   "title": "Building resilience project (MHT)",
+   "publisher": "CHEC International",
+   "date": "NF",
+   "url": "https://www.checinternational.org/buildingresilienceproject",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src59",
+   "title": "Ashden winner: Mahila Housing Trust",
+   "publisher": "Ashden",
+   "date": "NF",
+   "url": "https://ashden.org/winners/mahila-housing-trust/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src60",
+   "title": "When extreme heat hits India's slums",
+   "publisher": "NRDC",
+   "date": "NF",
+   "url": "https://www.nrdc.org/stories/when-extreme-heat-hits-indias-slums-these-women-cool-things-down-and-save-lives",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src61",
+   "title": "In a quake's wake, Hunnarshala builds homes and entrepreneurs",
+   "publisher": "Vikalp Sangam (Wharton)",
+   "date": "NF",
+   "url": "https://vikalpsangam.org/article/hunnarshala-builds-homes-and-entrepreneurs/",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src62",
+   "title": "EAHN 2020 paper (Kutch rammed earth reconstruction)",
+   "publisher": "A. Gillick, University of Kent",
+   "date": "2021-06",
+   "url": "https://kar.kent.ac.uk/115713/1/EAHN%202020_full%20paper_AGillick_4june21.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src63",
+   "title": "Odisha Disaster Recovery Project: Project Appraisal Document",
+   "publisher": "World Bank / GFDRR",
+   "date": "2014",
+   "url": "https://www.gfdrr.org/sites/default/files/documents/India%20-%202013%20Cyclone%20Phailin%20Odisha%20Disaster%20Recovery%20Project%20-%20PAD.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src64",
+   "title": "Rehabilitation as a means for long-term resilience: ODRP case",
+   "publisher": "IIHS",
+   "date": "NF",
+   "url": "https://iihs.co.in/knowledge-gateway/?p=20220",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src65",
+   "title": "Light House Projects status",
+   "publisher": "PIB, MoHUA",
+   "date": "2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2149389",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src66",
+   "title": "Centre of Science and Technology for Rural Development (COSTFORD)",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Centre_of_Science_and_Technology_for_Rural_Development",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src67",
+   "title": "UltraTech Q2FY26: expansion and market share",
+   "publisher": "Business Standard",
+   "date": "2025-10-21",
+   "url": "https://www.business-standard.com/amp/markets/news/ultratech-cement-q2fy26-earnings-expansion-market-share-growth-125102100760_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src68",
+   "title": "Green and affordable housing in India (slide deck)",
+   "publisher": "World Bank (Yan Zhang)",
+   "date": "2025-10",
+   "url": "https://www.wbgkggtf.org/sites/default/files/2025-10/2-10%20Yan%20Zhang.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src69",
+   "title": "The Missing Ingredient (fly ash bricks)",
+   "publisher": "Centre for Science and Environment",
+   "date": "2019",
+   "url": "https://www.cseindia.org/the-missing-ingredient-9520",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src70",
+   "title": "Prefabricated buildings GST rate HSN 9406",
+   "publisher": "ClearTax",
+   "date": "NF",
+   "url": "https://cleartax.in/s/prefabricated-buildings-gst-rates-hsn-code-9406",
+   "verify": "snippet"
+  },
+  {
+   "id": "matfinance-src71",
+   "title": "India's first 3D-printed villa (Tvasta, Godrej)",
+   "publisher": "YourStory",
+   "date": "2025-02",
+   "url": "https://yourstory.com/2025/02/india-first-3d-printed-villa",
+   "verify": "snippet"
+  }
+ ]
+}
