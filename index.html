@@ -98,6 +98,8 @@ main{padding-block:22px 48px;display:flex;flex-direction:column;gap:22px}
 .jump a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:13.5px;box-shadow:var(--shadow)}
 .jump a:hover{color:var(--accent-ink)}
 .layout{display:grid;gap:22px}
+.jump-wrap{display:flex;flex-direction:column;gap:6px}
+.jg{margin:6px 0 0;font:700 11.5px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .rail{display:none}
 @media (min-width:1120px){
   .layout.has-rail{grid-template-columns:230px minmax(0,1fr)}
@@ -354,7 +356,7 @@ footer .wrap{padding-block:16px 20px;font-size:12.5px;color:var(--muted);display
 <header class="bar"><div class="wrap">
   <a class="brand" href="#start" aria-label="India Built Environment, start here">
     <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="10" width="6" height="14" fill="var(--solid)"/><rect x="10" y="4" width="6" height="20" fill="none" stroke="var(--ghost)" stroke-width="1.4" stroke-dasharray="2.5 2"/><rect x="18" y="13" width="6" height="11" fill="none" stroke="var(--ghost)" stroke-width="1.4" stroke-dasharray="2.5 2"/></svg>
-    <span><b>India Built Environment</b><small>Homes, buildings, money and rules in India. Data to Dec 2026.</small></span>
+    <span><b>India Built Environment</b><small>Data to Dec 2026</small></span>
   </a>
   <nav class="tabs" id="tabs" aria-label="Tabs"></nav>
   <div class="tools">
@@ -1028,10 +1030,11 @@ function section(k) {
 
 /* ---------- tab scaffolding ---------- */
 function tabHead(t, extra) {
-  return '<header class="tabhead"><p class="kicker">What this tab answers</p><h1>' + esc(t.label) + '</h1><p class="lede">' + esc(t.blurb) + "</p>" + (extra || "") + "</header>";
+  return '<header class="tabhead"><h1>' + esc(t.label) + '</h1><p class="lede">' + esc(t.blurb) + "</p>" + (extra || "") + "</header>";
 }
 function jumpList(t) {
-  return '<div class="jump-wrap"><ul class="jump">' + t.chapters.flatMap(c => c.sections).map(k => '<li><a href="#q-' + k + '">' + esc(M.sections[k].q) + "</a></li>").join("") + "</ul></div>";
+  const multi = t.chapters.length > 1;
+  return '<div class="jump-wrap">' + t.chapters.map(c => (multi ? '<p class="jg">' + esc(c.title) + "</p>" : "") + '<ul class="jump">' + c.sections.map(k => '<li><a href="#q-' + k + '">' + esc(M.sections[k].q) + "</a></li>").join("") + "</ul>").join("") + "</div>";
 }
 function rail(t) {
   return '<aside class="rail"><nav aria-label="Questions in this tab">' + t.chapters.map(c => "<div><h4>" + esc(c.title) + "</h4>" + c.sections.map(k => '<a href="#q-' + k + '" data-rail="' + k + '">' + esc(M.sections[k].q) + "</a>").join("") + "</div>").join("") + "</nav></aside>";
@@ -1041,8 +1044,7 @@ function chaptersHTML(t, showHead) {
 }
 function lensTab(t) {
   const multi = t.chapters.length > 1;
-  const chapterLine = multi ? '<ul class="jump">' + t.chapters.map(c => '<li><a href="#q-' + c.sections[0] + '">' + esc(c.title) + ": " + c.sections.length + " questions</a></li>").join("") + "</ul>" : "";
-  return tabHead(t, chapterLine) + '<div class="layout has-rail">' + rail(t) + '<div class="content">' + jumpList(t) + chaptersHTML(t, multi) + "</div></div>";
+  return tabHead(t) + '<div class="layout has-rail">' + rail(t) + '<div class="content">' + jumpList(t) + chaptersHTML(t, multi) + "</div></div>";
 }
 
 /* ---------- start here ---------- */
@@ -1078,9 +1080,9 @@ function heroBlock() {
   const s = getStat(HERO.sky.lens, HERO.sky.id);
   const pct = s ? parseFloat(s.value) : NaN;
   const sky = isFinite(pct) ? skyline(pct) : "";
-  return '<section class="hero" aria-label="Headline"><div class="copy"><p class="kicker">India built environment, Dec 2026</p><h1>' + esc(HERO.l1) + '<span class="l2">' + esc(HERO.l2) + '</span></h1><p class="sub">Every number links to its source.</p></div>' +
+  return '<section class="hero" aria-label="Headline"><div class="copy"><h1>' + esc(HERO.l1) + '<span class="l2">' + esc(HERO.l2) + '</span></h1><p class="sub">Every number links to its source.</p></div>' +
     '<div class="sky" aria-hidden="false">' + sky + "</div>" +
-    (s ? '<div class="skylegend"><span><i class="s"></i>Built</span><span><i class="d"></i>Not built yet</span><span>' + esc(fmtNum(s.value) + (s.unit || "")) + " of the buildings India will have in 2070 do not exist yet.</span><span>" + metaH(s) + "</span></div>" : "") + "</section>";
+    (s ? '<div class="skylegend"><span><i class="s"></i>Built</span><span><i class="d"></i>Not built yet</span><span>Drawn to the share of 2070 buildings not built yet (first tile below).</span></div>' : "") + "</section>";
 }
 function proofRow() {
   return '<div class="proofs">' + HERO.proof.map(p => {
@@ -1091,9 +1093,11 @@ function proofRow() {
 }
 function floorsHTML() {
   return '<ol class="floors">' + M.start.map((f, i) => {
-    const sts = f.stats.map(t => getStat(t.lens, t.id)).filter(Boolean);
+    const inHero = new Set(HERO.proof.map(p => p.id));
+    const all = f.stats.map(t => getStat(t.lens, t.id)).filter(Boolean);
+    const sts = all.filter(x => !inHero.has(x.id));
     return '<li class="floor"><div class="fn" aria-hidden="true">' + String(i + 1).padStart(2, "0") + '</div><div><h3><a href="#q-' + f.lens + '">' + esc(f.head) + "</a></h3><p>" + esc(f.line) + '</p><a class="go" href="#q-' + f.lens + '">Go to: ' + esc(M.sections[f.lens] ? M.sections[f.lens].q : LABEL(f.lens)) + '</a></div><div class="fstats">' +
-      sts.map(s => { const u = unitTxt(s); return '<div class="fs"><div class="v' + (isDate(s) ? " date" : "") + '">' + esc(dval(s)) + (u ? "<small>" + esc(u) + "</small>" : "") + '</div><div class="l">' + esc(dlab(s)) + '</div><div class="m">' + metaH(s) + "</div></div>"; }).join("") + "</div></li>";
+      sts.map(s => { const u = unitTxt(s); return '<div class="fs"><div class="v' + (isDate(s) ? " date" : "") + '">' + esc(dval(s)) + (u ? "<small>" + esc(u) + "</small>" : "") + '</div><div class="l">' + esc(dlab(s)) + '</div><div class="m">' + metaH(s) + "</div></div>"; }).join("") + (sts.length < all.length ? '<p class="note-s">' + (sts.length ? "Also see" : "See") + " the figures above.</p>" : "") + "</div></li>";
   }).join("") + "</ol>";
 }
 function startTab(t) {
@@ -1101,7 +1105,6 @@ function startTab(t) {
   h += '<div class="sectitle"><h2>Eight things to know</h2><span>Each finding links to its question and sources.</span></div>' + floorsHTML();
   h += '<p class="note-s">Some figures are <span class="unv">unverified</span>: they come from search summaries. Check them before you quote them.</p>';
   h += t.chapters.map(c => '<div class="sectitle"><h2>' + esc(c.title) + "</h2><span>The next decades, and how India compares.</span></div>" + c.sections.map(section).join("")).join("");
-  h += '<div class="sectitle"><h2>Where to go next</h2></div><div class="tabgrid">' + NAV.filter(x => x.key !== "start").map(x => '<a href="#' + x.key + '">' + icon(x.key, 24) + "<div><b>" + esc(x.label) + "</b><span>" + esc(x.blurb) + "</span></div></a>").join("") + "</div>";
   return h;
 }
 
