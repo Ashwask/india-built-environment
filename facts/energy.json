@@ -1,0 +1,830 @@
+{
+ "lens": "energy",
+ "title": "Energy in buildings",
+ "takeaways": [
+  "Homes used about 24% and shops and offices about 8% of India's electricity in 2023-24.",
+  "Peak demand rose from 250 GW in May 2024 to 270.82 GW in May 2026.",
+  "Room ACs add 60 to 70 GW at peak, nearly a quarter of the load.",
+  "AC sales hit a record in FY25 and fell 10 to 12% in FY26.",
+  "PM Surya Ghar put rooftop solar on 72 lakh homes by 9 December 2026."
+ ],
+ "headline_stats": [
+  {
+   "id": "energy-s1",
+   "label": "All-time peak electricity demand",
+   "value": "270.82",
+   "unit": "GW",
+   "as_of": "2026-05-21",
+   "source_ids": [
+    "energy-src5"
+   ],
+   "verify": "snippet",
+   "note": "15:45, solar hours; fourth record in four days."
+  },
+  {
+   "id": "energy-s2",
+   "label": "Peak demand record, April 2026",
+   "value": "256.1",
+   "unit": "GW",
+   "as_of": "2026-04-25",
+   "source_ids": [
+    "energy-src3"
+   ],
+   "verify": "fetched",
+   "note": "Solar met 21.5% (56,204 MW) at peak; thermal 66.9%."
+  },
+  {
+   "id": "energy-s3",
+   "label": "Domestic share of electricity use",
+   "value": "24",
+   "unit": "%",
+   "as_of": "2023-24",
+   "source_ids": [
+    "energy-src1"
+   ],
+   "verify": "snippet",
+   "note": "CEA General Review 2025 gives 23.96%."
+  },
+  {
+   "id": "energy-s4",
+   "label": "Commercial share of electricity use",
+   "value": "8",
+   "unit": "%",
+   "as_of": "2023-24",
+   "source_ids": [
+    "energy-src1"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "energy-s5",
+   "label": "Room AC load at peak",
+   "value": "60 to 70",
+   "unit": "GW",
+   "as_of": "2025 or 2026",
+   "source_ids": [
+    "energy-src8",
+    "energy-src9"
+   ],
+   "verify": "snippet",
+   "note": "Nearly a quarter of peak; could reach 120 GW by 2030 and 180 GW by 2035 without stricter standards."
+  },
+  {
+   "id": "energy-s6",
+   "label": "Cooling share of annual electricity",
+   "value": "slightly over 10",
+   "unit": "%",
+   "as_of": "2026",
+   "source_ids": [
+    "energy-src10"
+   ],
+   "verify": "snippet",
+   "note": "Up to one third on hot nights."
+  },
+  {
+   "id": "energy-s7",
+   "label": "Room AC sales, FY25 (record)",
+   "value": "12.5 to 13.0",
+   "unit": "million units",
+   "as_of": "FY 2024-25",
+   "source_ids": [
+    "energy-src12"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "energy-s8",
+   "label": "Room AC sales, FY26",
+   "value": "11.1 to 11.5",
+   "unit": "million units",
+   "as_of": "FY 2025-26",
+   "source_ids": [
+    "energy-src13"
+   ],
+   "verify": "snippet",
+   "note": "10 to 12% fall on a weak summer. KPMG says about 15 million."
+  },
+  {
+   "id": "energy-s9",
+   "label": "Average rural power supply",
+   "value": "22.6",
+   "unit": "hours/day",
+   "as_of": "2025",
+   "source_ids": [
+    "energy-src17"
+   ],
+   "verify": "fetched",
+   "note": "12.5 h in 2014; urban 23.4 h in 2025."
+  },
+  {
+   "id": "energy-s10",
+   "label": "Homes with rooftop solar (PM Surya Ghar)",
+   "value": "72 lakh",
+   "unit": "households",
+   "as_of": "2026-12-09",
+   "source_ids": [
+    "energy-src18"
+   ],
+   "verify": "fetched",
+   "note": "About 21 lakh with zero bills; target 1 crore by Mar 2027."
+  },
+  {
+   "id": "energy-s11",
+   "label": "Building stock share of energy use",
+   "value": "over 40",
+   "unit": "% of total energy",
+   "as_of": "2022",
+   "source_ids": [
+    "energy-src24"
+   ],
+   "verify": "fetched",
+   "note": "Rising 8% a year per LT-LEDS."
+  },
+  {
+   "id": "energy-s12",
+   "label": "State energy subsidies",
+   "value": "1.89",
+   "unit": "Rs lakh crore",
+   "as_of": "2024-25",
+   "source_ids": [
+    "energy-src23"
+   ],
+   "verify": "snippet",
+   "note": "43.4% of Rs 4.37 lakh crore state subsidies (CAG)."
+  }
+ ],
+ "charts": [
+  {
+   "id": "energy-c1",
+   "title": "Electricity consumption by sector, 2023-24",
+   "type": "bar",
+   "unit": "% of total",
+   "x_label": "Sector",
+   "series": [
+    {
+     "name": "MoSPI Energy Statistics 2025",
+     "points": [
+      {
+       "x": "Industry",
+       "y": 42
+      },
+      {
+       "x": "Domestic",
+       "y": 24
+      },
+      {
+       "x": "Agriculture",
+       "y": 17
+      },
+      {
+       "x": "Commercial",
+       "y": 8
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "energy-src1"
+   ],
+   "note": "Provisional. Remaining sectors not itemised in the source summary. Total 15,43,000 GWh."
+  },
+  {
+   "id": "energy-c2",
+   "title": "All-India peak demand met",
+   "type": "line",
+   "unit": "GW",
+   "x_label": "Date",
+   "series": [
+    {
+     "name": "Peak demand",
+     "points": [
+      {
+       "x": "2024-05-30",
+       "y": 250.0
+      },
+      {
+       "x": "2025-06",
+       "y": 242.77
+      },
+      {
+       "x": "2026-01-09",
+       "y": 245.4
+      },
+      {
+       "x": "2026-04-25",
+       "y": 256.117
+      },
+      {
+       "x": "2026-05-18",
+       "y": 257.37
+      },
+      {
+       "x": "2026-05-19",
+       "y": 260.45
+      },
+      {
+       "x": "2026-05-20",
+       "y": 265.44
+      },
+      {
+       "x": "2026-05-21",
+       "y": 270.82
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "energy-src4",
+    "energy-src7",
+    "energy-src3",
+    "energy-src6",
+    "energy-src5"
+   ],
+   "note": "9 Jan 2026 (245.4 GW) was a winter peak and the FY 2025-26 peak. June 2025 is the calendar 2025 summer peak."
+  },
+  {
+   "id": "energy-c3",
+   "title": "Room AC sales by fiscal year (ICRA estimate range)",
+   "type": "bar",
+   "unit": "million units",
+   "x_label": "Fiscal year",
+   "series": [
+    {
+     "name": "Low estimate",
+     "points": [
+      {
+       "x": "FY24",
+       "y": 9.5
+      },
+      {
+       "x": "FY25",
+       "y": 12.5
+      },
+      {
+       "x": "FY26",
+       "y": 11.1
+      },
+      {
+       "x": "FY27 (forecast)",
+       "y": 12.6
+      }
+     ]
+    },
+    {
+     "name": "High estimate",
+     "points": [
+      {
+       "x": "FY24",
+       "y": 10.0
+      },
+      {
+       "x": "FY25",
+       "y": 13.0
+      },
+      {
+       "x": "FY26",
+       "y": 11.5
+      },
+      {
+       "x": "FY27 (forecast)",
+       "y": 12.9
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "energy-src11",
+    "energy-src12",
+    "energy-src13"
+   ],
+   "note": "FY27 is a forecast. Other sources differ for FY26 (see conflicts)."
+  },
+  {
+   "id": "energy-c4",
+   "title": "Average hours of power supply per day",
+   "type": "bar",
+   "unit": "hours/day",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Rural",
+     "points": [
+      {
+       "x": "2014",
+       "y": 12.5
+      },
+      {
+       "x": "2025",
+       "y": 22.6
+      }
+     ]
+    },
+    {
+     "name": "Urban",
+     "points": [
+      {
+       "x": "2014",
+       "y": 22.1
+      },
+      {
+       "x": "2025",
+       "y": 23.4
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "energy-src17"
+   ],
+   "note": "Urban 2014 value (22.1) came from a search summary of the same reply."
+  },
+  {
+   "id": "energy-c5",
+   "title": "Households with rooftop solar under PM Surya Ghar",
+   "type": "line",
+   "unit": "lakh households",
+   "x_label": "Date",
+   "series": [
+    {
+     "name": "Households",
+     "points": [
+      {
+       "x": "2025-12",
+       "y": 24
+      },
+      {
+       "x": "2026-08-04",
+       "y": 50
+      },
+      {
+       "x": "2026-12-09",
+       "y": 72
+      },
+      {
+       "x": "2026-12-22",
+       "y": 75.13
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "energy-src19",
+    "energy-src20",
+    "energy-src18",
+    "energy-src21"
+   ],
+   "note": "Aug 2026 point is 'more than 50 lakh'. Sources mix households and installations. Target 100 lakh by Mar 2027."
+  },
+  {
+   "id": "energy-c6",
+   "title": "Domestic electricity consumption",
+   "type": "bar",
+   "unit": "million units (MU)",
+   "x_label": "Fiscal year",
+   "series": [
+    {
+     "name": "Domestic",
+     "points": [
+      {
+       "x": "FY24",
+       "y": 369853
+      },
+      {
+       "x": "FY25",
+       "y": 406136
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "energy-src22"
+   ],
+   "note": "Brokerage note citing CEA; growth 9.8% in FY25 vs 4.8% in FY24. Official CEA FY25 sector shares: NF."
+  },
+  {
+   "id": "energy-c7",
+   "title": "Generation mix at record peaks",
+   "type": "stacked",
+   "unit": "% of generation at peak",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Thermal",
+     "points": [
+      {
+       "x": "2026-04-25 (256.1 GW)",
+       "y": 66.9
+      },
+      {
+       "x": "2026-05-21 (270.82 GW)",
+       "y": 62.8
+      }
+     ]
+    },
+    {
+     "name": "Solar",
+     "points": [
+      {
+       "x": "2026-04-25 (256.1 GW)",
+       "y": 21.5
+      },
+      {
+       "x": "2026-05-21 (270.82 GW)",
+       "y": 22.0
+      }
+     ]
+    },
+    {
+     "name": "Hydro",
+     "points": [
+      {
+       "x": "2026-05-21 (270.82 GW)",
+       "y": 5.8
+      }
+     ]
+    },
+    {
+     "name": "Wind",
+     "points": [
+      {
+       "x": "2026-05-21 (270.82 GW)",
+       "y": 5.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "energy-src3",
+    "energy-src5"
+   ],
+   "note": "Hydro and wind are NF for 25 Apr 2026, so that bar is not complete.",
+   "auto": "viz1",
+   "derived_from": [
+    "energy-t1"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "energy-t1",
+   "title": "Generation mix at record peaks",
+   "columns": [
+    "Date",
+    "Peak (GW)",
+    "Thermal",
+    "Solar",
+    "Hydro",
+    "Wind"
+   ],
+   "rows": [
+    [
+     "2026-04-25",
+     "256.1",
+     "66.9%",
+     "21.5%",
+     "NF",
+     "NF"
+    ],
+    [
+     "2026-05-21",
+     "270.82",
+     "62.8%",
+     "22.0%",
+     "5.8%",
+     "5.0%"
+    ]
+   ],
+   "source_ids": [
+    "energy-src3",
+    "energy-src5"
+   ]
+  },
+  {
+   "id": "energy-t2",
+   "title": "Power subsidies: examples",
+   "columns": [
+    "Item",
+    "Value",
+    "Period"
+   ],
+   "rows": [
+    [
+     "State energy subsidies (CAG)",
+     "Rs 1.89 lakh crore (43.4% of state subsidies)",
+     "2024-25"
+    ],
+    [
+     "Karnataka power subsidy (Gruha Jyoti)",
+     "Rs 13,906 crore to Rs 27,725 crore",
+     "FY23 to FY25"
+    ],
+    [
+     "Punjab power subsidy",
+     "20% of revenue; free up to 300 units for homes",
+     "date NF"
+    ]
+   ],
+   "source_ids": [
+    "energy-src23",
+    "energy-src26"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Room AC sales FY26",
+   "values": [
+    "11.1 to 11.5 million (ICRA)",
+    "11.0 to 11.5 million forecast (ICRA via Tribune, Sep 2025)",
+    "about 15 million (KPMG Q4FY26)",
+    "fell about 5% (Blue Star)"
+   ],
+   "source_ids": [
+    "energy-src13",
+    "energy-src16",
+    "energy-src14",
+    "energy-src15"
+   ]
+  },
+  {
+   "topic": "AC sales by calendar year vs fiscal year",
+   "values": [
+    "10.2 million (2023) and 13.3 million (2024), calendar years (Statista)",
+    "9.5 to 10.0 million FY24 and 12.5 to 13.0 million FY25 (ICRA)"
+   ],
+   "source_ids": [
+    "energy-src25",
+    "energy-src11",
+    "energy-src12"
+   ]
+  },
+  {
+   "topic": "Domestic share of electricity 2023-24",
+   "values": [
+    "23.96% (CEA General Review 2025 via Policy Edge)",
+    "24% (MoSPI Energy Statistics 2025)"
+   ],
+   "source_ids": [
+    "energy-src2",
+    "energy-src1"
+   ]
+  },
+  {
+   "topic": "Release date of IECC AC efficiency report",
+   "values": [
+    "March 2025 (PDF path)",
+    "May 2026 release (Carbon Brief)"
+   ],
+   "source_ids": [
+    "energy-src8",
+    "energy-src9"
+   ]
+  },
+  {
+   "topic": "PM Surya Ghar progress, Dec 2026",
+   "values": [
+    "72 lakh households, 9 Dec 2026 (News On AIR)",
+    "75.13 lakh households, about 22 Dec 2026 (PSU Watch)"
+   ],
+   "source_ids": [
+    "energy-src18",
+    "energy-src21"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: CEA FY 2024-25 official sector-wise consumption and commercial share.",
+  "NF: independent official estimate of cooling share of the 2025 or 2026 peak (only IECC and IEA).",
+  "NF: building energy code savings achieved (only projections).",
+  "NF: domestic tariffs by state and energy burden of low-income households.",
+  "NF: national figures for district cooling, BIPV and demand flexibility.",
+  "NF: PM Surya Ghar subsidy disbursed to date."
+ ],
+ "actors_mentioned": [
+  "Ministry of Power",
+  "CEA",
+  "MoSPI",
+  "BEE",
+  "MNRE",
+  "CAG",
+  "ICRA",
+  "KPMG",
+  "Blue Star",
+  "Voltas",
+  "UC Berkeley IECC",
+  "IEA",
+  "MoEFCC"
+ ],
+ "sources": [
+  {
+   "id": "energy-src1",
+   "title": "Energy Statistics India 2025, Chapter 6",
+   "publisher": "MoSPI",
+   "date": "2025-03-27",
+   "url": "https://mospi.gov.in/sites/default/files/publication_reports/Energy_Statistics_2025/Chapter6_27032025.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src2",
+   "title": "Powering Viksit Bharat: All India electricity statistics (CEA General Review 2025 summary)",
+   "publisher": "Policy Edge",
+   "date": "2026",
+   "url": "https://www.policyedge.in/p/powering-viksit-bharat-all-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src3",
+   "title": "All-time high peak demand of 256.1 GW met on 25 April 2026",
+   "publisher": "PIB, Ministry of Power",
+   "date": "2026-04-28",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2256313",
+   "verify": "fetched"
+  },
+  {
+   "id": "energy-src4",
+   "title": "Monthly summary, May 2024",
+   "publisher": "Ministry of Power",
+   "date": "2024-05",
+   "url": "https://powermin.gov.in/sites/default/files/uploads/Monthly_summary_May_2024.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src5",
+   "title": "India's electricity demand hits record 270.82 GW amid soaring temperatures",
+   "publisher": "News On AIR",
+   "date": "2026-05-22",
+   "url": "https://newsonair.gov.in/government-says-indias-electricity-demand-hits-record-270-82-gigawatts-amid-soaring-temperatures/",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src6",
+   "title": "India's peak power demand hits record for fourth straight day",
+   "publisher": "Devdiscourse",
+   "date": "2026-05",
+   "url": "https://www.devdiscourse.com/article/headlines/3916989-indias-peak-power-demand-hits-record-for-fourth-straight-day-reaches-27082-gw-on-thursday",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src7",
+   "title": "India meets record 256.1 GW peak power demand without shortage",
+   "publisher": "The News Minute",
+   "date": "2026-04",
+   "url": "https://www.thenewsminute.com/news/india-meets-record-2561-gw-peak-power-demand-without-shortage-sets-new-benchmark",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src8",
+   "title": "Stronger AC efficiency standards report",
+   "publisher": "UC Berkeley IECC",
+   "date": "2025-03 (date unclear)",
+   "url": "https://iecc.gspp.berkeley.edu/wp-content/uploads/2025/03/IECC-Stronger-AC-efficiency-Standards-Report-2025-Web.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src9",
+   "title": "Analysis: energy-efficient air conditioning could save Indian homes",
+   "publisher": "Carbon Brief",
+   "date": "2026-05",
+   "url": "https://www.carbonbrief.org/analysis-energy-efficient-air-conditioning-could-save-indian-homes-69bn-rupees-a-year-",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src10",
+   "title": "India's electricity demand grows at night: managing rising cooling demand",
+   "publisher": "IEA",
+   "date": "2026",
+   "url": "https://www.iea.org/commentaries/india-s-electricity-demand-grows-at-night-managing-rising-cooling-demand",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src11",
+   "title": "ICRA research summary: room AC volumes FY24",
+   "publisher": "ICRA",
+   "date": "2024-09",
+   "url": "https://icra.in/Rating/DownloadResearchSummaryReport?id=5960",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src12",
+   "title": "ICRA research summary: room AC volumes FY25 and FY26",
+   "publisher": "ICRA",
+   "date": "2025-09",
+   "url": "https://www.icra.in/Rating/DownloadResearchSummaryReport?id=6539",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src13",
+   "title": "A cooler growth story in a heated cost environment",
+   "publisher": "ICRA",
+   "date": "2026",
+   "url": "https://www.icra.in/Research/ViewResearchReport/a-cooler-growth-story-in-a-heated-cost-environment/7144",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src14",
+   "title": "The Indian consumer durables sector Q4FY26",
+   "publisher": "KPMG India",
+   "date": "2026-06",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/06/the-indian-consumer-durables-sector-q4fy26.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src15",
+   "title": "AC sales to grow 15% in FY27: Blue Star MD",
+   "publisher": "Business Today",
+   "date": "2026-04-08",
+   "url": "https://www.businesstoday.in/latest/corporate/story/ac-sales-to-grow-15-in-fy27-blue-star-md-524632-2026-04-08",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src16",
+   "title": "AC sales take hit as extended rains dampen demand; volumes may dip 10-15% in FY26: ICRA",
+   "publisher": "Tribune India",
+   "date": "2025-09",
+   "url": "https://www.tribuneindia.com/news/business/ac-sales-take-hit-as-extended-rains-dampen-demand-volumes-may-dip-10-15-in-fy26-icra",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src17",
+   "title": "Rural power supply rises to 22.6 hours a day",
+   "publisher": "PIB, Ministry of Power",
+   "date": "2025-02-21",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2105394",
+   "verify": "fetched"
+  },
+  {
+   "id": "energy-src18",
+   "title": "Rooftop solar systems installed at 72 lakh households under PM Surya Ghar",
+   "publisher": "News On AIR",
+   "date": "2026-12-09",
+   "url": "https://newsonair.gov.in/rooftop-solar-systems-installed-at-72-lakh-households-under-pm-surya-ghar-muft-bijli-yojana-union-minister-pralhad-joshi/",
+   "verify": "fetched"
+  },
+  {
+   "id": "energy-src19",
+   "title": "Over 24 lakh households installed rooftop solar under PM Surya Ghar",
+   "publisher": "News On AIR",
+   "date": "2025-12-08",
+   "url": "https://www.newsonair.gov.in/over-24-lakh-households-installed-rooftop-solar-systems-under-pm-surya-ghar-scheme",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src20",
+   "title": "PM Surya Ghar crosses 50 lakh rooftop solar installations",
+   "publisher": "SolarQuarter",
+   "date": "2026-08-07",
+   "url": "https://solarquarter.com/2026/08/07/pm-surya-ghar-scheme-crosses-50-lakh-rooftop-solar-installations-adds-record-5-06-lakh-homes-in-july-2026/",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src21",
+   "title": "PM Surya Ghar crosses 75 lakh beneficiary households, 22 GW",
+   "publisher": "PSU Watch",
+   "date": "2026-12",
+   "url": "https://psuwatch.com/newsupdates/pm-surya-ghar-scheme-crosses-75-lakh-beneficiary-households-installs-22-gw-rooftop-solar-capacity",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src22",
+   "title": "Domestic electricity consumption FY25 (brokerage note citing CEA)",
+   "publisher": "JM Financial",
+   "date": "2025",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1663373",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src23",
+   "title": "Indian states spent Rs 1.9 lakh crore on power subsidies in a year: CAG",
+   "publisher": "Down To Earth",
+   "date": "2025",
+   "url": "https://www.downtoearth.org.in/energy/indian-states-spent-rs-19-lakh-crore-on-power-subsidies-in-a-year-cag-report-says",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src24",
+   "title": "India's Long-Term Low-Carbon Development Strategy",
+   "publisher": "MoEFCC",
+   "date": "2022",
+   "url": "https://moef.gov.in/uploads/2024/01/India_LTLEDS.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "energy-src25",
+   "title": "Estimated air conditioner sales in India",
+   "publisher": "Statista",
+   "date": "",
+   "url": "https://www.statista.com/chart/amp/34818/estimated-air-conditioners-sales-in-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "energy-src26",
+   "title": "Fossil fuel subsidies outpace clean energy as power support hits Rs 2.4 lakh crore",
+   "publisher": "Saur Energy (citing IISD/PFC)",
+   "date": "",
+   "url": "https://www.saurenergy.com/solar-energy-news/3x-gap-fossil-fuel-subsidies-outpace-clean-energy-as-power-support-hits-24-lakh-cr-11778122",
+   "verify": "snippet"
+  }
+ ]
+}

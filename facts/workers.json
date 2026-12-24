@@ -1,0 +1,1324 @@
+{
+ "lens": "workers",
+ "title": "Workers",
+ "takeaways": [
+  "Construction employs about 12% of India's workers, roughly 70 million people.",
+  "Welfare boards collected Rs 1,18,060 crore in cess but spent only Rs 68,166 crore.",
+  "Boards hold a balance of Rs 71,111 crore as of 30 June 2025.",
+  "States may collect less than one third of the cess that builders owe.",
+  "Labour Codes replaced the BOCW Acts on 21 November 2025; 2026 rules removed unions' cess complaint right."
+ ],
+ "headline_stats": [
+  {
+   "id": "workers-s1",
+   "label": "Construction share of employment",
+   "value": "12.0",
+   "unit": "%",
+   "as_of": "calendar 2025",
+   "source_ids": [
+    "workers-src2",
+    "workers-src3",
+    "workers-src40"
+   ],
+   "verify": "snippet",
+   "note": "12.3% in 2024. PLFS house-based sampling misses many site-based migrants."
+  },
+  {
+   "id": "workers-s2",
+   "label": "Construction workforce size",
+   "value": "about 71",
+   "unit": "million",
+   "as_of": "20 Feb 2026",
+   "source_ids": [
+    "workers-src4"
+   ],
+   "verify": "fetched",
+   "note": "Commentary figure citing ET (Aug 2023). The Wire (2026) says about 70 million. No official count."
+  },
+  {
+   "id": "workers-s3",
+   "label": "BOCW cess collected since boards formed",
+   "value": "1,18,060",
+   "unit": "Rs crore",
+   "as_of": "30 Jun 2025",
+   "source_ids": [
+    "workers-src1"
+   ],
+   "verify": "official",
+   "note": "MoLE Annual Report 2025-26, para 8.11. Latest official national figure."
+  },
+  {
+   "id": "workers-s4",
+   "label": "BOCW cess spent on welfare",
+   "value": "68,166",
+   "unit": "Rs crore",
+   "as_of": "30 Jun 2025",
+   "source_ids": [
+    "workers-src1"
+   ],
+   "verify": "official",
+   "note": "About 58% of collection."
+  },
+  {
+   "id": "workers-s5",
+   "label": "BOCW cess balance with boards",
+   "value": "71,111",
+   "unit": "Rs crore",
+   "as_of": "30 Jun 2025",
+   "source_ids": [
+    "workers-src1"
+   ],
+   "verify": "official",
+   "note": "Larger than collected minus spent (Rs 49,894 crore); gap probably interest, MoLE does not say."
+  },
+  {
+   "id": "workers-s13",
+   "label": "BOCW cess spent, share of collected",
+   "value": "57.7",
+   "unit": "%",
+   "as_of": "30 Jun 2025",
+   "source_ids": [
+    "workers-src1"
+   ],
+   "verify": "official",
+   "note": "Computed from Rs 68,166 crore spent and Rs 1,18,060 crore collected (30 Jun 2025).",
+   "computed": true,
+   "derived_from": [
+    "workers-s4",
+    "workers-s3"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "workers-s6",
+   "label": "Workers registered with welfare boards",
+   "value": "5.77",
+   "unit": "crore (cumulative)",
+   "as_of": "MoLE AR 2025-26",
+   "source_ids": [
+    "workers-src1"
+   ],
+   "verify": "official",
+   "note": "Cumulative; includes lapsed registrations. Live registrations not published nationally."
+  },
+  {
+   "id": "workers-s7",
+   "label": "Cess collected vs cess due, 2022-23",
+   "value": "15,355 of 53,097",
+   "unit": "Rs crore",
+   "as_of": "Jun 2026 paper",
+   "source_ids": [
+    "workers-src18"
+   ],
+   "verify": "fetched",
+   "note": "VVGNLI and Indus Action estimate: less than one third of cess owed is accounted for."
+  },
+  {
+   "id": "workers-s14",
+   "label": "Cess collected, share of cess due, 2022-23",
+   "value": "28.9",
+   "unit": "%",
+   "as_of": "Jun 2026 paper",
+   "source_ids": [
+    "workers-src18"
+   ],
+   "verify": "fetched",
+   "note": "Computed from Rs 15,355 crore collected and Rs 53,097 crore due (VVGNLI and Indus Action estimate).",
+   "computed": true,
+   "derived_from": [
+    "workers-s7"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "workers-s8",
+   "label": "Labour Codes in force",
+   "value": "21 Nov 2025",
+   "unit": "date",
+   "as_of": "21 Nov 2025",
+   "source_ids": [
+    "workers-src1",
+    "workers-src12"
+   ],
+   "verify": "official",
+   "note": "BOCW Act and BOCW Cess Act repealed; cess set at 1% of construction cost. Central rules notified 8 May 2026."
+  },
+  {
+   "id": "workers-s9",
+   "label": "Bonded labourers released since 1978",
+   "value": "3,16,377",
+   "unit": "persons",
+   "as_of": "31 Dec 2025",
+   "source_ids": [
+    "workers-src1",
+    "workers-src9"
+   ],
+   "verify": "official",
+   "note": "A 2025 NCCEBL survey found 94% of rescued bonded workers came from brick kilns."
+  },
+  {
+   "id": "workers-s10",
+   "label": "Structure collapse deaths, 2023",
+   "value": "1,644",
+   "unit": "deaths",
+   "as_of": "2023",
+   "source_ids": [
+    "workers-src45",
+    "workers-src27",
+    "workers-src46"
+   ],
+   "verify": "official",
+   "note": "From 1,587 collapse accidents (cases). 2024: 1,525 deaths from 1,435 accidents. NCRB does not record occupation. See the Safety and collapses lens."
+  },
+  {
+   "id": "workers-s11",
+   "label": "Construction workers with heat symptoms",
+   "value": "about 60",
+   "unit": "%",
+   "as_of": "NF",
+   "source_ids": [
+    "workers-src33"
+   ],
+   "verify": "snippet",
+   "note": "IIPH Gandhinagar survey, mild to severe symptoms in summer."
+  },
+  {
+   "id": "workers-s12",
+   "label": "e-Shram unorganised worker registrations",
+   "value": "31.89",
+   "unit": "crore",
+   "as_of": "18 Aug 2026",
+   "source_ids": [
+    "workers-src25"
+   ],
+   "verify": "snippet",
+   "note": "31.35 crore on 16 Nov 2025 (MoLE AR, fetched). Construction-sector count unverified."
+  }
+ ],
+ "charts": [
+  {
+   "id": "workers-c1",
+   "title": "BOCW cess: cumulative collected vs spent",
+   "type": "line",
+   "unit": "Rs crore",
+   "x_label": "As on",
+   "series": [
+    {
+     "name": "Collected",
+     "points": [
+      {
+       "x": "Mar 2018",
+       "y": 37400
+      },
+      {
+       "x": "Nov 2022",
+       "y": 87478.79
+      },
+      {
+       "x": "Mar 2024",
+       "y": 112331
+      },
+      {
+       "x": "Jun 2025",
+       "y": 118060
+      }
+     ]
+    },
+    {
+     "name": "Spent",
+     "points": [
+      {
+       "x": "Mar 2018",
+       "y": 9500
+      },
+      {
+       "x": "Nov 2022",
+       "y": 49269.2
+      },
+      {
+       "x": "Mar 2024",
+       "y": 64194
+      },
+      {
+       "x": "Jun 2025",
+       "y": 68166
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src20",
+    "workers-src14",
+    "workers-src16",
+    "workers-src1"
+   ],
+   "note": "Mar 2018: SC judgment (about, over 22 years). Nov 2022: secondary (GK365). Mar 2024: Rajya Sabha (about). Jun 2025: MoLE AR 2025-26."
+  },
+  {
+   "id": "workers-c2",
+   "title": "Rural mason daily wage by state, Feb 2025",
+   "type": "hbar",
+   "unit": "Rs per day",
+   "x_label": "State",
+   "series": [
+    {
+     "name": "Male mason wage",
+     "points": [
+      {
+       "x": "Assam",
+       "y": 561.83
+      },
+      {
+       "x": "Gujarat",
+       "y": 564.83
+      },
+      {
+       "x": "Bihar",
+       "y": 580.09
+      },
+      {
+       "x": "Karnataka",
+       "y": 696.34
+      },
+      {
+       "x": "Himachal Pradesh",
+       "y": 735.56
+      },
+      {
+       "x": "Haryana",
+       "y": 774.0
+      },
+      {
+       "x": "Kerala",
+       "y": 1013.49
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src7",
+    "workers-src8"
+   ],
+   "note": "Labour Bureau data via CEIC. Methodology changed from July 2025, so later data are not comparable."
+  },
+  {
+   "id": "workers-c3",
+   "title": "Workers registered with welfare boards",
+   "type": "line",
+   "unit": "crore",
+   "x_label": "As on",
+   "series": [
+    {
+     "name": "Registered (cumulative)",
+     "points": [
+      {
+       "x": "Mar 2018",
+       "y": 2.8
+      },
+      {
+       "x": "Nov 2022",
+       "y": 5.06
+      },
+      {
+       "x": "Jun 2024",
+       "y": 5.7
+      },
+      {
+       "x": "Jun 2025",
+       "y": 5.77
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src20",
+    "workers-src15",
+    "workers-src17",
+    "workers-src1"
+   ],
+   "note": "2018 SC judgment estimated 4.5 crore workers. Last point: MoLE AR 2025-26 (date of count not stated beyond report)."
+  },
+  {
+   "id": "workers-c4",
+   "title": "Cess due vs collected, FY2022-23",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "Measure",
+   "series": [
+    {
+     "name": "FY2022-23",
+     "points": [
+      {
+       "x": "Cess due (1% of inputs plus labour)",
+       "y": 53096.87
+      },
+      {
+       "x": "Cess collected",
+       "y": 15354.86
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src18"
+   ],
+   "note": "VVGNLI and Indus Action, Jun 2026, using NAS 2024."
+  },
+  {
+   "id": "workers-c5",
+   "title": "Structure collapse accidents (cases) by type",
+   "type": "bar",
+   "unit": "cases",
+   "x_label": "Type",
+   "series": [
+    {
+     "name": "2022",
+     "points": [
+      {
+       "x": "All structures",
+       "y": 1604
+      },
+      {
+       "x": "Dwellings",
+       "y": 1176
+      },
+      {
+       "x": "Commercial or official buildings",
+       "y": 60
+      }
+     ]
+    },
+    {
+     "name": "2023",
+     "points": [
+      {
+       "x": "All structures",
+       "y": 1587
+      },
+      {
+       "x": "Dwellings",
+       "y": 1123
+      },
+      {
+       "x": "Commercial or official buildings",
+       "y": 77
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src27",
+    "workers-src45"
+   ],
+   "note": "NCRB ADSI via OpenCity. These are accident counts (cases), not deaths. NCRB ADSI 2023 Table 1.7 gives 1,587 cases and 1,644 deaths."
+  },
+  {
+   "id": "workers-c6",
+   "title": "Central labour inspections, 2025",
+   "type": "bar",
+   "unit": "count",
+   "x_label": "Measure",
+   "series": [
+    {
+     "name": "Jan to Dec 2025",
+     "points": [
+      {
+       "x": "Inspections",
+       "y": 28100
+      },
+      {
+       "x": "Irregularities",
+       "y": 113725
+      },
+      {
+       "x": "Rectified",
+       "y": 46427
+      },
+      {
+       "x": "Prosecutions",
+       "y": 6221
+      },
+      {
+       "x": "Convictions",
+       "y": 1004
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src1"
+   ],
+   "note": "All central labour laws incl. BOCW. Table garbled in extraction; column mapping probable, not certain."
+  },
+  {
+   "id": "workers-c7",
+   "title": "BOCW cess position, 30 Jun 2025",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Rs crore",
+     "points": [
+      {
+       "x": "Collected",
+       "y": 118060
+      },
+      {
+       "x": "Spent",
+       "y": 68166
+      },
+      {
+       "x": "Balance with boards",
+       "y": 71111
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src1"
+   ],
+   "note": "MoLE Annual Report 2025-26. The reported balance is larger than collected minus spent.",
+   "auto": "viz1",
+   "derived_from": [
+    "workers-s3",
+    "workers-s4",
+    "workers-s5"
+   ]
+  },
+  {
+   "id": "workers-c8",
+   "title": "State cess collected vs spent (older, date unverified)",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Collected",
+     "points": [
+      {
+       "x": "Gujarat",
+       "y": 5549.46
+      },
+      {
+       "x": "Karnataka",
+       "y": 10874.0
+      },
+      {
+       "x": "Maharashtra",
+       "y": 18579.82
+      }
+     ]
+    },
+    {
+     "name": "Spent",
+     "points": [
+      {
+       "x": "Gujarat",
+       "y": 1012.22
+      },
+      {
+       "x": "Karnataka",
+       "y": 7028.05
+      },
+      {
+       "x": "Maharashtra",
+       "y": 12909.16
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "workers-src19"
+   ],
+   "note": "Date of these figures is not verified.",
+   "auto": "viz1",
+   "derived_from": [
+    "workers-t3"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "workers-t1",
+   "title": "CAG Delhi BOCW audit findings (Report 2 of 2025)",
+   "columns": [
+    "Finding",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Registered workers with complete records",
+     "1.98 lakh of 6.96 lakh"
+    ],
+    [
+     "Welfare spending share of receipts",
+     "9.53% to 11.33% (except 2021-22)"
+    ],
+    [
+     "Schemes with benefits paid",
+     "12 of 17"
+    ],
+    [
+     "Cess mismatch, district vs Board records",
+     "Rs 204.95 crore over four years"
+    ],
+    [
+     "Children's education aid 2018-20 released late",
+     "Rs 46.08 crore, released March 2022"
+    ],
+    [
+     "Maximum application delay",
+     "1,423 days"
+    ],
+    [
+     "Unregistered cess-paying establishments",
+     "97"
+    ],
+    [
+     "Social audit",
+     "None 5.5 years after SC directive"
+    ],
+    [
+     "Board fund balance (secondary)",
+     "Rs 3,579 crore"
+    ]
+   ],
+   "source_ids": [
+    "workers-src21",
+    "workers-src38"
+   ]
+  },
+  {
+   "id": "workers-t2",
+   "title": "Labour law transition timeline",
+   "columns": [
+    "Date",
+    "Event",
+    "Source"
+   ],
+   "rows": [
+    [
+     "19 Mar 2018",
+     "SC judgment in WP(C) 318/2006 leads to Model Welfare Scheme",
+     "workers-src20"
+    ],
+    [
+     "28 Feb 2025",
+     "SC: NCR states must pay workers from cess during GRAP halts",
+     "workers-src23"
+    ],
+    [
+     "21 Nov 2025",
+     "Four Labour Codes take effect; BOCW Acts repealed",
+     "workers-src1"
+    ],
+    [
+     "30 Dec 2025",
+     "Draft rules under all four Codes pre-published",
+     "workers-src1"
+    ],
+    [
+     "20 Jan 2026",
+     "SC: no cess where welfare boards not constituted",
+     "workers-src13"
+    ],
+    [
+     "8 May 2026",
+     "Social Security and OSH Central Rules 2026 notified; unions lose cess complaint right",
+     "workers-src11"
+    ]
+   ],
+   "source_ids": [
+    "workers-src20",
+    "workers-src23",
+    "workers-src1",
+    "workers-src13",
+    "workers-src11"
+   ]
+  },
+  {
+   "id": "workers-t3",
+   "title": "State cess collected vs spent (older, date unverified)",
+   "columns": [
+    "State",
+    "Collected (Rs crore)",
+    "Spent (Rs crore)"
+   ],
+   "rows": [
+    [
+     "Gujarat",
+     "5,549.46",
+     "1,012.22"
+    ],
+    [
+     "Karnataka",
+     "10,874",
+     "7,028.05"
+    ],
+    [
+     "Maharashtra",
+     "18,579.82",
+     "12,909.16"
+    ]
+   ],
+   "source_ids": [
+    "workers-src19"
+   ]
+  },
+  {
+   "id": "workers-t4",
+   "title": "Heat, safety and health signals",
+   "columns": [
+    "Item",
+    "Detail",
+    "Source"
+   ],
+   "rows": [
+    [
+     "MoLE heat advisory",
+     "Apr 2025: rest periods, flexible hours, slower pace",
+     "workers-src31"
+    ],
+    [
+     "Delhi heat break",
+     "1 May 2025: noon to 3 pm break, 3,000 water coolers",
+     "workers-src32"
+    ],
+    [
+     "Ennore collapse",
+     "30 Sep 2025: 9 Assamese migrant workers killed",
+     "workers-src29"
+    ],
+    [
+     "GRAP compensation compliance",
+     "Delhi paid 93,272 workers; only Rajasthan, Delhi, Haryana complied",
+     "workers-src24"
+    ],
+    [
+     "Rajasthan silicosis",
+     "48,448 registered, 31,869 certified (one count)",
+     "workers-src34"
+    ]
+   ],
+   "source_ids": [
+    "workers-src31",
+    "workers-src32",
+    "workers-src29",
+    "workers-src24",
+    "workers-src34"
+   ]
+  },
+  {
+   "id": "workers-t5",
+   "title": "Skilling of construction workers",
+   "columns": [
+    "Programme",
+    "Figure",
+    "As of",
+    "Source"
+   ],
+   "rows": [
+    [
+     "PMKVY 4.0 construction RPL",
+     "8,200 workers (30 hours)",
+     "2025",
+     "workers-src36"
+    ],
+    [
+     "Construction workers deployed to Israel",
+     "6,730",
+     "2025",
+     "workers-src36"
+    ],
+    [
+     "Mahila Housing Trust Karmika School",
+     "21,124 trained, 4,893 certified",
+     "undated",
+     "workers-src37"
+    ]
+   ],
+   "source_ids": [
+    "workers-src36",
+    "workers-src37"
+   ]
+  },
+  {
+   "id": "workers-t6",
+   "title": "Other cited context figures",
+   "columns": [
+    "Finding",
+    "Value",
+    "As of",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Informality vs agriculture",
+     "Construction workers about 4.5% more likely to be informal",
+     "8 May 2026",
+     "workers-src6"
+    ],
+    [
+     "UP BOCW audit",
+     "Cess assessed for 0 to 24% of registered establishments in sampled districts",
+     "tabled 12 Aug 2025",
+     "workers-src22"
+    ],
+    [
+     "Collapse deaths by state, 2024",
+     "UP 223, Maharashtra 220",
+     "2024",
+     "workers-src39"
+    ],
+    [
+     "Maharashtra board fraud",
+     "42 criminal cases filed",
+     "Dec 2025",
+     "workers-src42"
+    ],
+    [
+     "PMKVY overall",
+     "Over 1.64 crore trained and certified (all sectors)",
+     "31 Dec or 31 Oct 2025 (see conflicts)",
+     "workers-src43"
+    ]
+   ],
+   "source_ids": [
+    "workers-src6",
+    "workers-src22",
+    "workers-src39",
+    "workers-src42",
+    "workers-src43"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "National BOCW cess position",
+   "values": [
+    "Rs 1,18,060 cr collected, 68,166 spent, 71,111 balance, 30 Jun 2025 (MoLE AR 2025-26)",
+    "Rs 1,17,507.22 cr collected, 67,669.92 used, 70,744.16 unutilised, date not stated (GK365, secondary)",
+    "Rs 1.13 lakh cr collected, about 68,000 disbursed, nearly 63,000 unutilised (VVGNLI and Indus Action, older)",
+    "Rs 70,744 cr unutilised via RTI (Drishti IAS)"
+   ],
+   "source_ids": [
+    "workers-src1",
+    "workers-src14",
+    "workers-src18",
+    "workers-src44"
+   ]
+  },
+  {
+   "topic": "Construction workforce size",
+   "values": [
+    "about 71 million / 7.1 crore (The India Forum, 2026)",
+    "about 70 million (The Wire, 2026)",
+    "4.5 crore estimated workers (SC judgment, 2018)"
+   ],
+   "source_ids": [
+    "workers-src4",
+    "workers-src5",
+    "workers-src20"
+   ]
+  },
+  {
+   "topic": "Bonded labourers released",
+   "values": [
+    "3,16,377 by 31 Dec 2025 (MoLE)",
+    "2,97,038 since 1978, cited Feb 2025 (Newslaundry)"
+   ],
+   "source_ids": [
+    "workers-src1",
+    "workers-src10"
+   ]
+  },
+  {
+   "topic": "e-Shram registrations",
+   "values": [
+    "31.35 crore, 16 Nov 2025 (MoLE AR)",
+    "31.89 crore, 18 Aug 2026 (PIB)",
+    "30.68 crore, 3 Mar 2025 (PIB)"
+   ],
+   "source_ids": [
+    "workers-src1",
+    "workers-src25",
+    "workers-src26"
+   ]
+  },
+  {
+   "topic": "Ennore collapse injuries",
+   "values": [
+    "1 injured (Scroll)",
+    "15 injured (The Federal)"
+   ],
+   "source_ids": [
+    "workers-src29",
+    "workers-src30"
+   ]
+  },
+  {
+   "topic": "Rajasthan silicosis counts",
+   "values": [
+    "48,448 registered, 31,869 certified (Scroll)",
+    "23,436 certified incl. 6,876 deaths (Outlook)"
+   ],
+   "source_ids": [
+    "workers-src34",
+    "workers-src35"
+   ]
+  },
+  {
+   "topic": "PMKVY cumulative cut-off date",
+   "values": [
+    "over 1.64 crore up to 31 Dec 2025 (PIB, as cited in skills notes)",
+    "over 1.64 crore up to 31 Oct 2025 (PIB, as cited in workers notes)"
+   ],
+   "source_ids": [
+    "workers-src43"
+   ]
+  },
+  {
+   "topic": "Women's share of construction workforce",
+   "values": [
+    "about 12% (The India Forum, unsourced)",
+    "about 12% (Feminism in India, unsourced)"
+   ],
+   "source_ids": [
+    "workers-src4",
+    "workers-src41"
+   ]
+  },
+  {
+   "topic": "2023 structure collapse deaths",
+   "values": [
+    "1,587 (earlier versions of this lens, labelled as deaths)",
+    "1,587 accidents (cases) and 1,644 deaths (NCRB ADSI 2023 Table 1.7)"
+   ],
+   "note": "Earlier versions reported 1,587 as deaths; it is the case count.",
+   "source_ids": [
+    "workers-src27",
+    "workers-src45"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: PLFS 2025 construction-specific shares (no written contract, no social security, women, casual wage).",
+  "NF: Official migrant share of the construction workforce (PLFS sampling misses many migrants).",
+  "NF: State-wise cess collected, spent and balance for 2025-26 from Parliament answers.",
+  "NF: Live (valid) vs cumulative registrations, nationally and by state.",
+  "NF: Annual DBT amounts paid by boards in 2024-25 and 2025-26.",
+  "NF: State-by-state status of SS Code and OSH Code rules and board reconstitution, Dec 2026.",
+  "NF: Gazette number of the 1% cess notification (S.O. 2322(E) vs G.S.R. 344(E) conflict).",
+  "NF: Verified e-Shram construction-sector count for 2025 or 2026.",
+  "NF: ESIC and EPFO coverage of construction workers.",
+  "NF: National construction fatality or injury series (DGFASLI does not cover construction).",
+  "NF: Heat deaths among construction workers.",
+  "NF: Child labour in construction or brick kilns, national count 2025-26.",
+  "NF: CSDCI cumulative certifications to 2026; board-funded skilling totals.",
+  "NF: CAG Rajasthan and Karnataka BOCW audit figures (reports exist, not extracted)."
+ ],
+ "actors_mentioned": [
+  "Ministry of Labour and Employment",
+  "MoSPI (PLFS)",
+  "Labour Bureau",
+  "State BOCW Welfare Boards",
+  "CAG",
+  "Supreme Court of India",
+  "VVGNLI",
+  "Indus Action",
+  "NCC-CL",
+  "CITU",
+  "CWFI",
+  "Aajeevika Bureau",
+  "Jan Sahas",
+  "Mahila Housing Trust",
+  "NCCEBL",
+  "IIPH Gandhinagar",
+  "ORF",
+  "SBI Research",
+  "ICRIER",
+  "IIED",
+  "IMPRI",
+  "CEPT CUE",
+  "Rohini Nilekani Philanthropies",
+  "Audacious Project",
+  "Ethos Foundation",
+  "MSDE",
+  "NSDC",
+  "CSDCI",
+  "NCRB",
+  "CAQM",
+  "e-Shram"
+ ],
+ "sources": [
+  {
+   "id": "workers-src1",
+   "title": "Annual Report 2025-26",
+   "publisher": "Ministry of Labour and Employment",
+   "date": "Jun 2026",
+   "url": "https://www.labour.gov.in/static/uploads/2026/06/4b7ec0e8206aa4860576d6f75b432e97.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "workers-src2",
+   "title": "PLFS Annual Report 2025 press note",
+   "publisher": "MoSPI",
+   "date": "Mar 2026",
+   "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src3",
+   "title": "PLFS Annual Report 2025",
+   "publisher": "PIB",
+   "date": "2026",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src4",
+   "title": "Law only on paper: welfare of construction workers",
+   "publisher": "The India Forum",
+   "date": "20 Feb 2026",
+   "url": "https://www.theindiaforum.in/forum/law-only-paper-welfare-construction-workers",
+   "verify": "fetched"
+  },
+  {
+   "id": "workers-src5",
+   "title": "Street vendors, small-site construction workers fall through labour code protections",
+   "publisher": "The Wire",
+   "date": "2026",
+   "url": "https://thewire.in/labour/street-vendors-small-site-construction-workers-fall-through-indias-labour-code-protections",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src6",
+   "title": "PLFS 2025 unit data analysis",
+   "publisher": "SBI Research",
+   "date": "8 May 2026",
+   "url": "https://sbi.bank.in/documents/13958/14472/08052026_PLFS_SBI+RESEARCH.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src7",
+   "title": "Average daily wage rate, rural non-agricultural, mason, by state",
+   "publisher": "CEIC (Labour Bureau data)",
+   "date": "Feb 2025",
+   "url": "https://www.ceicdata.com/en/india/average-daily-wage-rate-rural-non-agricultural-by-state-mason",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src8",
+   "title": "Handbook of Statistics on Indian States, Table 115",
+   "publisher": "RBI",
+   "date": "30 Nov 2026",
+   "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/115T_HSI301120261438162BB1BA4A40B66E32AC1411442D.PDF",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src9",
+   "title": "Migrant Bonded Labour in India (NCCEBL) coverage",
+   "publisher": "Outlook",
+   "date": "Nov 2025",
+   "url": "https://www.outlookindia.com/national/bonded-labourers-are-still-waiting-even-as-indias-2030-deadline-nears",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src10",
+   "title": "India's fight against bonded labour",
+   "publisher": "Newslaundry",
+   "date": "9 Jun 2025",
+   "url": "https://www.newslaundry.com/2025/06/09/indias-fight-against-bonded-labour-a-tale-of-delayed-rehabilitation",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src11",
+   "title": "The Social Security (Central) Rules 2026",
+   "publisher": "PRS Legislative Research",
+   "date": "8 May 2026",
+   "url": "https://prsindia.org/billtrack/the-social-security-central-rules-2026",
+   "verify": "fetched"
+  },
+  {
+   "id": "workers-src12",
+   "title": "Four Labour Codes take effect",
+   "publisher": "PIB",
+   "date": "21 Nov 2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src13",
+   "title": "Cess can't be collected if welfare boards not established",
+   "publisher": "LiveLaw",
+   "date": "20 Jan 2026",
+   "url": "https://www.livelaw.in/supreme-court/building-construction-workers-cesss-cant-be-collected-from-developers-if-welfare-boards-not-established-supreme-court-519767",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src14",
+   "title": "Construction welfare cess 2026: key provisions",
+   "publisher": "GK365",
+   "date": "2026",
+   "url": "https://gk365.in/current-affairs-articles/national/construction-welfare-cess-2026-key-provisions-bocw-facts/",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src15",
+   "title": "BOCW boards have Rs 38,209 crore unused",
+   "publisher": "ETV Bharat",
+   "date": "15 Dec 2022",
+   "url": "https://www.etvbharat.com/english/bharat/building-other-construction-workers-boards-have-rs-38209-cr-unused-rameswar-teli/na20221215165109809809514",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src16",
+   "title": "Cess collected and spent, PQ 265",
+   "publisher": "Rajya Sabha",
+   "date": "25 Jul 2024",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/749657/1/PQ_265_25072024_U411_p363_p364.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src17",
+   "title": "BOCW registrations",
+   "publisher": "MoLE (PIB PDF)",
+   "date": "2024",
+   "url": "https://labour.gov.in/sites/default/files/pib2047450.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src18",
+   "title": "Cess utilisation paper (VVGNLI and Indus Action)",
+   "publisher": "Indus Action",
+   "date": "Jun 2026",
+   "url": "https://indusaction.org/wp-content/uploads/2026/06/Final-Paper-VVGNLI-and-IA.docx.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "workers-src19",
+   "title": "Labour cess utilisation remains low",
+   "publisher": "Sabrang India",
+   "date": "NF",
+   "url": "https://sabrangindia.in/labour-cess-utilisation-remains-low-kerala-only-state-to-fully-use-its-labour-cess-funds/",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src20",
+   "title": "Judgment, WP(C) 318/2006",
+   "publisher": "Supreme Court of India",
+   "date": "19 Mar 2018",
+   "url": "https://api.sci.gov.in/supremecourt/2006/17160/17160_2006_Judgement_19-Mar-2018.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src21",
+   "title": "CAG Report No. 2 of 2025, Welfare of BOCW, NCT of Delhi: press brief",
+   "publisher": "CAG",
+   "date": "4 Aug 2025",
+   "url": "https://cag.gov.in/uploads/PressRelease/PR-Press-brief-Report-2-of-2025-English-068918b81434e28-30498826.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "workers-src22",
+   "title": "CAG Report No. 4 of 2025, Welfare of BOCW, Uttar Pradesh",
+   "publisher": "CAG",
+   "date": "7 May 2025",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2025/Final-rReport-No.04-WOBCW-English-UP---signed-07-05-2025-0689b2ec7244ad9.46184642.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src23",
+   "title": "SC directs NCR states to compensate workers for GRAP shutdowns",
+   "publisher": "Scroll",
+   "date": "28 Feb 2025",
+   "url": "https://scroll.in/latest/1079780/supreme-court-directs-ncr-states-to-compensate-construction-workers-for-grap-related-shutdowns",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src24",
+   "title": "States must pay compensation for GRAP even without court orders",
+   "publisher": "ThePrint",
+   "date": "2025",
+   "url": "https://theprint.in/india/states-must-pay-compensation-to-construction-workers-affected-by-grap-even-without-court-orders-sc/2519683/",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src25",
+   "title": "e-Shram registrations",
+   "publisher": "PIB",
+   "date": "25 Aug 2026",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9692_20260825_14270901.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src26",
+   "title": "e-Shram 30.68 crore registered",
+   "publisher": "PIB",
+   "date": "3 Mar 2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2109828",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src27",
+   "title": "NCRB ADSI 2023 Table 17 (via OpenCity)",
+   "publisher": "NCRB / OpenCity",
+   "date": "2023 data",
+   "url": "https://data.opencity.in/dataset/8b927e9c-a5b1-4f7b-abc5-4f34dd46b955/resource/2b93d32a-11f8-4b59-ade4-948733988835/download/table17allindia.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "workers-src28",
+   "title": "Nearly 8,000 died in structure collapses in 5 years",
+   "publisher": "SuperKalam",
+   "date": "8 Sep 2026",
+   "url": "https://superkalam.com/current-affairs/08-09-2026/nearly-8-000-people-died-due-to-collapse-of-structures-in-5-years-pg9-c79eb6d6-d398-44bb-a9e3-3a5e98d72314",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src29",
+   "title": "Ennore power plant steel arch collapse",
+   "publisher": "Scroll",
+   "date": "30 Sep 2025",
+   "url": "https://scroll.in/latest/1087187/chennai-nine-assamese-workers-killed-after-scaffolding-collapses-at-power-plant-site",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src30",
+   "title": "Ennore steel arch collapse",
+   "publisher": "The Federal",
+   "date": "Sep 2025",
+   "url": "https://thefederal.com/category/states/south/tamil-nadu/ennore-power-plant-accident-chennai-steel-arch-collapse-209626",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src31",
+   "title": "Labour ministry writes to states on heatwave",
+   "publisher": "Business Today",
+   "date": "22 Apr 2025",
+   "url": "https://businesstoday.in/amp/latest/economy/story/allow-slower-work-pace-flexible-schedules-labour-ministry-writes-to-states-to-safeguard-workers-against-heatwave-473118-2025-04-22",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src32",
+   "title": "Delhi CM orders 3-hour heat break for construction workers",
+   "publisher": "Free Press Journal",
+   "date": "1 May 2025",
+   "url": "https://www.freepressjournal.in/amp/india/delhi-cm-rekha-gupta-orders-3-hour-heat-break-for-construction-workers-amid-summer-surge-on-labour-day",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src33",
+   "title": "Construction workers at risk in extreme heat",
+   "publisher": "Scroll",
+   "date": "2024",
+   "url": "https://scroll.in/article/1066623/as-summer-heat-gets-extreme-indias-construction-workers-are-at-risk-of-serious-health-problems",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src34",
+   "title": "Rajasthan silicosis certified cases",
+   "publisher": "Scroll",
+   "date": "NF",
+   "url": "https://scroll.in/article/1042250/scroll_in",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src35",
+   "title": "Human cost of mining: silicosis in Rajasthan",
+   "publisher": "Outlook",
+   "date": "NF",
+   "url": "https://www.outlookindia.com/national/human-cost-mining-silicosis-dust-lives-rajasthan-aravallis",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src36",
+   "title": "MSDE Year End Review 2025",
+   "publisher": "PIB",
+   "date": "Dec 2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2200373",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src37",
+   "title": "Livelihoods in construction (Karmika School)",
+   "publisher": "Mahila Housing Trust",
+   "date": "NF",
+   "url": "https://www.mahilahousingtrust.org/practice-areas/livelihoods-in-construction/",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src38",
+   "title": "CAG Report No. 2 of 2025, Delhi BOCW: tabling coverage",
+   "publisher": "Outlook Business",
+   "date": "Aug 2025",
+   "url": "https://www.outlookbusiness.com/amp/story/news/delhi-cm-tables-cag-audit-report-on-welfare-of-construction-workers-in-assembly",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src39",
+   "title": "Factly: structure collapse incidents",
+   "publisher": "Factly",
+   "date": "NF",
+   "url": "https://factly.in/data-while-number-of-accidents-due-to-structure-collapse-has-reduced-incidents-involving-residential-structures-increased",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src40",
+   "title": "Migrant workers' rights in PLFS 2025",
+   "publisher": "ORF",
+   "date": "2026",
+   "url": "https://www.orfonline.org/expert-speak/informality-precarity-and-migrants-the-gaps-in-plfs-2025",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src41",
+   "title": "Women in construction: invisible by design",
+   "publisher": "Feminism in India",
+   "date": "13 Jan 2026",
+   "url": "https://feminisminindia.com/2026/01/13/invisible-by-design-how-indias-construction-sector-systematically-marginalises-women-workers/",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src42",
+   "title": "Wadettiwar claims Rs 15,000 crore loot in welfare board",
+   "publisher": "MENAFN / Free Press Journal",
+   "date": "Dec 2025",
+   "url": "https://menafn.com/1112131054/Wadettiwar-Claims-Rs-15000-Cr-Loot-In-Construction-Workers-Welfare-Board-Maha-Labour-Minister-Says-42-Cases-Filed-So-Far",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src43",
+   "title": "PMKVY trained and certified",
+   "publisher": "PIB",
+   "date": "2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2286581",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src44",
+   "title": "Underutilisation of funds under the BOCW Act",
+   "publisher": "Drishti IAS",
+   "date": "NF",
+   "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/underutilization-of-funds-under-the-bocw-act-1996",
+   "verify": "snippet"
+  },
+  {
+   "id": "workers-src45",
+   "title": "NCRB ADSI 2023 Table 1.7",
+   "publisher": "NCRB, MHA",
+   "date": "2024",
+   "url": "https://www.ncrb.mha.gov.in/uploads/files/Table17allindia.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "workers-src46",
+   "title": "NCRB ADSI 2024 Table 1.7: injured and died, other causes",
+   "publisher": "NCRB, MHA",
+   "date": "2025",
+   "url": "https://www.ncrb.mha.gov.in/uploads/files/Table17allindia1.pdf",
+   "verify": "fetched"
+  }
+ ]
+}

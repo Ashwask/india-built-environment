@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "India built environment: climate, resilience and energy series",
+    "compiled": "2026-12-24",
+    "notes_file": "/Users/ashwinkulkarni/research_notes/India built environment state/climate_resilience_energy.md",
+    "rules": "Sourced figures only; ranges kept as published; null = not found (NF). verify: fetched = primary read; snippet = search summary only."
+  },
+  "houses_damaged_by_disasters": {
+    "unit": "houses/huts damaged (number), state-reported to MHA, financial year",
+    "source": "Lok Sabha USQ 2757, 4 Aug 2026, Annexure I",
+    "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2757_TVcMZD.pdf?source=lsapps",
+    "verify": "fetched",
+    "series": [
+      {"fy": "2023-24", "houses_damaged": 124293, "lives_lost": 2849, "cattle_lost": 103824, "crop_area_lakh_ha": 9.39},
+      {"fy": "2024-25", "houses_damaged": 369992, "lives_lost": 2979, "cattle_lost": 125139, "crop_area_lakh_ha": 13.11},
+      {"fy": "2025-26", "provisional": true, "houses_damaged": 202364, "houses_damaged_state_rows_sum": 156364, "lives_lost": 6631, "lives_lost_state_rows_sum": 6683, "cattle_lost": 39545, "crop_area_lakh_ha": 103.284, "caveat": "Printed totals do not match state rows; crop area as printed"}
+    ]
+  },
+  "relief_norm_fully_damaged_house": {
+    "unit": "Rs per house",
+    "source": "MHA norms letter, 26 Oct 2026 (via Ashwask/india-loss-damage data/facts.md)",
+    "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142",
+    "series": [
+      {"period": "2022-23 to 2025-26", "plains": 120000, "hills": 130000},
+      {"period": "2026-27 to 2030-31", "plains": 160000, "hills": 170000}
+    ]
+  },
+  "disaster_funds": {
+    "unit": "Rs crore",
+    "source": "16th Finance Commission report vol 1; PIB 1 Oct 2025",
+    "series": [
+      {"item": "NDRF+NDMF allocation 2021-22 to 2025-26", "value": 68463, "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"},
+      {"item": "NDRF+NDMF allocation 2026-27 to 2030-31", "value": 79406, "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"},
+      {"item": "SDRF+SDMF allocation 2026-27 to 2030-31", "value": 204401, "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"},
+      {"item": "NDRF recovery window released of allocation (to 31 Jul 2025)", "value": 818.74, "of": 20539, "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf"},
+      {"item": "NDMF HLC approvals 1 Oct 2025 (9 states)", "value": 4645.60, "of_which_urban_flood_11_cities": 2444.42, "of_which_assam_wetlands": 692.05, "housing_retrofit": null, "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2173811", "verify": "fetched"}
+    ]
+  },
+  "plan_counts": {
+    "series": [
+      {"item": "States/UTs with SAPCC 1.0", "value": 34, "as_of": "2026", "url": "https://napccindia.moef.gov.in/sapcc", "verify": "fetched"},
+      {"item": "States/UTs with revised SAPCC 2.0", "value": 23, "as_of": "2026", "url": "https://napccindia.moef.gov.in/sapcc", "verify": "fetched"},
+      {"item": "Heat action plans (cities, NDMA count)", "value": 250, "as_of": "2025-05", "url": "https://www.business-standard.com/india-news/govt-financial-mechanism-heat-action-plans-ndma-125052701378_1.html", "verify": "snippet", "caveat": "Other NDMA slides say 200+ or 250+ cities and districts; NRDC says 100+"},
+      {"item": "States with heat action plans", "value": 23, "url": "https://www.moes.gov.in/sites/default/files/4374English.pdf", "verify": "snippet"},
+      {"item": "CSCAF 2.0 cities rated (4-star count 9, 5-star 0)", "value": 126, "as_of": "2021-06", "url": "https://www.deccanchronicle.com/nation/current-affairs/260621/vijayawada-gets-4-stars-at-national-level.html", "verify": "snippet"},
+      {"item": "BMTPC Vulnerability Atlas latest edition", "value": "3rd (2 Mar 2019)", "url": "https://dst.gov.in/document/reports/vulnerability-atlas-india-third-edition-2019", "verify": "snippet"}
+    ]
+  },
+  "heat_risk": {
+    "source": "CEEW, How Extreme Heat is Impacting India, 20 May 2025",
+    "url": "https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-press-release.pdf",
+    "verify": "snippet",
+    "districts_assessed": 734, "high_or_very_high": 417, "moderate": 201, "low": 116,
+    "share_districts_high_very_high_pct": 57, "share_population_pct": 76
+  },
+  "peak_demand_gw": {
+    "unit": "GW, all-India peak demand met",
+    "series": [
+      {"date": "2024-05-30", "gw": 250.0, "note": "record at the time", "url": "https://powermin.gov.in/sites/default/files/uploads/Monthly_summary_May_2024.pdf", "verify": "snippet"},
+      {"date": "2025-06", "gw": 242.77, "note": "calendar 2025 summer peak", "url": "https://www.thenewsminute.com/news/india-meets-record-2561-gw-peak-power-demand-without-shortage-sets-new-benchmark", "verify": "snippet"},
+      {"date": "2026-01-09", "gw": 245.4, "note": "FY2025-26 peak", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2256313", "verify": "fetched"},
+      {"date": "2026-04-25", "gw": 256.117, "note": "record; solar 21.5% at peak", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2256313", "verify": "fetched"},
+      {"date": "2026-05-18", "gw": 257.37, "url": "https://www.devdiscourse.com/article/headlines/3916989-indias-peak-power-demand-hits-record-for-fourth-straight-day-reaches-27082-gw-on-thursday", "verify": "snippet"},
+      {"date": "2026-05-19", "gw": 260.45, "url": "https://www.devdiscourse.com/article/headlines/3916989-indias-peak-power-demand-hits-record-for-fourth-straight-day-reaches-27082-gw-on-thursday", "verify": "snippet"},
+      {"date": "2026-05-20", "gw": 265.44, "url": "https://www.devdiscourse.com/article/headlines/3916989-indias-peak-power-demand-hits-record-for-fourth-straight-day-reaches-27082-gw-on-thursday", "verify": "snippet"},
+      {"date": "2026-05-21", "gw": 270.82, "note": "all-time high", "url": "https://newsonair.gov.in/government-says-indias-electricity-demand-hits-record-270-82-gigawatts-amid-soaring-temperatures/", "verify": "snippet"}
+    ],
+    "cooling_at_peak": {"room_ac_gw_low": 60, "room_ac_gw_high": 70, "share_note": "nearly a quarter of peak", "projection_2030_gw": 120, "projection_2035_gw": 180, "source": "UC Berkeley IECC", "url": "https://iecc.gspp.berkeley.edu/wp-content/uploads/2025/03/IECC-Stronger-AC-efficiency-Standards-Report-2025-Web.pdf", "verify": "snippet", "caveat": "release date Mar 2025 or May 2026 unclear"}
+  },
+  "room_ac_sales_million_units": {
+    "unit": "million units, fiscal year, ICRA estimates",
+    "series": [
+      {"fy": "FY24", "low": 9.5, "high": 10.0, "url": "https://icra.in/Rating/DownloadResearchSummaryReport?id=5960", "verify": "snippet"},
+      {"fy": "FY25", "low": 12.5, "high": 13.0, "note": "record", "url": "https://www.icra.in/Rating/DownloadResearchSummaryReport?id=6539", "verify": "snippet"},
+      {"fy": "FY26", "low": 11.1, "high": 11.5, "note": "10-12% decline; KPMG says ~15 mn", "url": "https://www.icra.in/Research/ViewResearchReport/a-cooler-growth-story-in-a-heated-cost-environment/7144", "verify": "snippet"},
+      {"fy": "FY27", "low": 12.6, "high": 12.9, "forecast": true, "url": "https://www.icra.in/Research/ViewResearchReport/a-cooler-growth-story-in-a-heated-cost-environment/7144", "verify": "snippet"}
+    ]
+  },
+  "electricity_consumption_shares_pct": {
+    "series": [
+      {"year": "2023-24", "industry": 41.58, "domestic": 23.96, "commercial": null, "source": "CEA General Review 2025 (via Policy Edge)", "url": "https://www.policyedge.in/p/powering-viksit-bharat-all-india", "verify": "fetched secondary"},
+      {"year": "2023-24", "industry": 42, "domestic": 24, "agriculture": 17, "commercial": 8, "total_gwh": 1543000, "source": "MoSPI Energy Statistics 2025", "url": "https://mospi.gov.in/sites/default/files/publication_reports/Energy_Statistics_2025/Chapter6_27032025.pdf", "verify": "snippet"}
+    ],
+    "domestic_mu": [
+      {"fy": "FY24", "mu": 369853}, {"fy": "FY25", "mu": 406136, "url": "https://www.jmfinancialservices.in/market-news-and-insights/1663373", "verify": "snippet"}
+    ],
+    "per_capita_kwh_2023_24": 1400
+  },
+  "supply_hours_per_day": {
+    "source": "PIB, Ministry of Power, 21 Feb 2025",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2105394",
+    "verify": "fetched",
+    "series": [
+      {"year": 2014, "rural": 12.5, "urban": 22.1},
+      {"year": 2025, "rural": 22.6, "urban": 23.4}
+    ],
+    "note": "urban 2014 value 22.1 from search summary of the same reply (snippet)"
+  },
+  "pm_surya_ghar_households": {
+    "series": [
+      {"date": "2025-12", "households": 2400000, "approx": true, "ref": "schemes_policy.md"},
+      {"date": "2026-11-30", "households": 7023560, "ref": "schemes_policy.md (MNRE portal as reported)"},
+      {"date": "2026-12-09", "households": 7200000, "url": "https://newsonair.gov.in/rooftop-solar-systems-installed-at-72-lakh-households-under-pm-surya-ghar-muft-bijli-yojana-union-minister-pralhad-joshi/", "verify": "fetched (sibling note)"}
+    ],
+    "target": {"households": 10000000, "by": "2027-03"}
+  },
+  "insurance_gap": [
+    {"item": "Share of losses uninsured, five large events 2018-2023", "value": ">90%", "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf"},
+    {"item": "Home insurance penetration (insurer executive, Aug 2025)", "value": "~1%", "url": "https://www.businesstoday.in/personal-finance/insurance/story/rs-500-a-year-could-save-your-home-uttarkashi-disaster-shows-under-1-are-insured-488503-2025-08-08", "verify": "snippet"},
+    {"item": "HP monsoon 2023 damage and loss vs insured", "value_rs_crore": 8304.21, "insured_rs_crore": 415, "ref": "india-loss-damage facts.md"}
+  ]
+}

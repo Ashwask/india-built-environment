@@ -1,0 +1,1067 @@
+{
+  "lens": "education",
+  "title": "Education and training",
+  "takeaways": [
+    "India has 91,519 architects on the official register, and 46% are women.",
+    "Only about 2% of registered architects work for government.",
+    "Schools filled just 59% of B.Arch seats in 2022-23.",
+    "Climate-themed courses hold 450 of 2,490 approved M.Arch seats.",
+    "Structural engineers and planners have no national licence; Karnataka and Gujarat have state civil engineer laws."
+  ],
+  "headline_stats": [
+    {
+      "id": "education-s1",
+      "label": "Architects on the COA register",
+      "value": "91,519",
+      "unit": "architects",
+      "as_of": "24 Dec 2026",
+      "source_ids": [
+        "education-src2",
+        "education-src3"
+      ],
+      "verify": "fetched",
+      "note": "Sum of gender chart. Other COA charts give 113,684 or 171,119."
+    },
+    {
+      "id": "education-s2",
+      "label": "Women among registered architects",
+      "value": "45.8",
+      "unit": "%",
+      "as_of": "24 Dec 2026",
+      "source_ids": [
+        "education-src2"
+      ],
+      "verify": "fetched",
+      "note": "41,931 women. Student gender split not found."
+    },
+    {
+      "id": "education-s3",
+      "label": "Approved B.Arch institutions, 2026-27",
+      "value": "340",
+      "unit": "institutions",
+      "as_of": "2026-27",
+      "source_ids": [
+        "education-src7"
+      ],
+      "verify": "fetched",
+      "note": "Count of eCOA undergraduate list rows."
+    },
+    {
+      "id": "education-s4",
+      "label": "Approved B.Arch seats, 2026-27",
+      "value": "17,772",
+      "unit": "seats",
+      "as_of": "2026-27",
+      "source_ids": [
+        "education-src7"
+      ],
+      "verify": "fetched",
+      "note": "Sum of listed intake. Was 18,032 in 2025-26."
+    },
+    {
+      "id": "education-s5",
+      "label": "B.Arch seats filled, 2022-23",
+      "value": "59.1",
+      "unit": "%",
+      "as_of": "2022-23",
+      "source_ids": [
+        "education-src11"
+      ],
+      "verify": "fetched",
+      "note": "11,811 enrolled of 19,982 seats. 160 schools under half full."
+    },
+    {
+      "id": "education-s6",
+      "label": "Approved M.Arch seats, 2026-27",
+      "value": "2,490",
+      "unit": "seats",
+      "as_of": "2026-27",
+      "source_ids": [
+        "education-src9"
+      ],
+      "verify": "fetched",
+      "note": "130 programmes at 99 institutions."
+    },
+    {
+      "id": "education-s7",
+      "label": "Climate-themed M.Arch seats",
+      "value": "450",
+      "unit": "seats",
+      "as_of": "2026-27",
+      "source_ids": [
+        "education-src9"
+      ],
+      "verify": "fetched",
+      "note": "23 sustainable, environmental, energy or habitat programmes; 18% of PG seats."
+    },
+    {
+      "id": "education-s8",
+      "label": "Registered architects in government jobs",
+      "value": "1.8",
+      "unit": "%",
+      "as_of": "24 Dec 2026",
+      "source_ids": [
+        "education-src5"
+      ],
+      "verify": "fetched",
+      "note": "1,623 of 91,525. 22.8% practise independently."
+    },
+    {
+      "id": "education-s9",
+      "label": "Registered architects aged 35 or under",
+      "value": "35.9",
+      "unit": "%",
+      "as_of": "24 Dec 2026",
+      "source_ids": [
+        "education-src4"
+      ],
+      "verify": "fetched",
+      "note": "32,888 of 91,519."
+    },
+    {
+      "id": "education-s10",
+      "label": "JEE Paper 2A takers, Session 1 2025",
+      "value": "44,144",
+      "unit": "candidates",
+      "as_of": "30 Jan 2025",
+      "source_ids": [
+        "education-src15"
+      ],
+      "verify": "snippet",
+      "note": "63,481 registered. B.Planning: 18,596 appeared."
+    },
+    {
+      "id": "education-s11",
+      "label": "IGBC Accredited Professionals",
+      "value": "8,140+",
+      "unit": "professionals",
+      "as_of": "Apr 2025",
+      "source_ids": [
+        "education-src25",
+        "education-src26"
+      ],
+      "verify": "snippet",
+      "note": "Plus 710+ AP Associates. GRIHA: 972 certified professionals."
+    },
+    {
+      "id": "education-s12",
+      "label": "ULB staff trained under AMRUT",
+      "value": "57,134",
+      "unit": "functionaries",
+      "as_of": "3 Feb 2025",
+      "source_ids": [
+        "education-src29"
+      ],
+      "verify": "snippet",
+      "note": "Against a target of 45,000."
+    }
+  ],
+  "charts": [
+    {
+      "id": "education-c1",
+      "title": "New architect registrations per year (COA chart)",
+      "type": "bar",
+      "unit": "architects",
+      "x_label": "Year of registration",
+      "series": [
+        {
+          "name": "Registrations",
+          "points": [
+            {
+              "x": "2008",
+              "y": 2316
+            },
+            {
+              "x": "2009",
+              "y": 3042
+            },
+            {
+              "x": "2010",
+              "y": 4034
+            },
+            {
+              "x": "2011",
+              "y": 3412
+            },
+            {
+              "x": "2012",
+              "y": 3898
+            },
+            {
+              "x": "2013",
+              "y": 4001
+            },
+            {
+              "x": "2014",
+              "y": 4251
+            },
+            {
+              "x": "2015",
+              "y": 7001
+            },
+            {
+              "x": "2016",
+              "y": 7305
+            },
+            {
+              "x": "2017",
+              "y": 9631
+            },
+            {
+              "x": "2018",
+              "y": 13912
+            },
+            {
+              "x": "2019",
+              "y": 14050
+            },
+            {
+              "x": "2020",
+              "y": 8565
+            },
+            {
+              "x": "2021",
+              "y": 14072
+            },
+            {
+              "x": "2022",
+              "y": 13409
+            },
+            {
+              "x": "2023",
+              "y": 13901
+            },
+            {
+              "x": "2024",
+              "y": 2760
+            },
+            {
+              "x": "2025",
+              "y": 1
+            },
+            {
+              "x": "2026",
+              "y": 308
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "education-src1"
+      ],
+      "note": "As published 24 Dec 2026. Values for 2024 to 2026 look incomplete."
+    },
+    {
+      "id": "education-c2",
+      "title": "Registered architects by age group",
+      "type": "bar",
+      "unit": "architects",
+      "x_label": "Age group",
+      "series": [
+        {
+          "name": "Architects",
+          "points": [
+            {
+              "x": "20 to 25",
+              "y": 4
+            },
+            {
+              "x": "26 to 35",
+              "y": 32884
+            },
+            {
+              "x": "36 to 45",
+              "y": 27801
+            },
+            {
+              "x": "46 to 55",
+              "y": 17233
+            },
+            {
+              "x": "56 to 65",
+              "y": 7089
+            },
+            {
+              "x": "66 to 75",
+              "y": 3155
+            },
+            {
+              "x": "76 to 85",
+              "y": 2245
+            },
+            {
+              "x": "Over 85",
+              "y": 1108
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "education-src4"
+      ],
+      "note": "Total 91,519."
+    },
+    {
+      "id": "education-c3",
+      "title": "Where registered architects work",
+      "type": "donut",
+      "unit": "architects",
+      "x_label": "Placement",
+      "series": [
+        {
+          "name": "Architects",
+          "points": [
+            {
+              "x": "Private sector employee",
+              "y": 36411
+            },
+            {
+              "x": "Independent practice",
+              "y": 20855
+            },
+            {
+              "x": "Government employee",
+              "y": 1623
+            },
+            {
+              "x": "Others",
+              "y": 32636
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "education-src5"
+      ],
+      "note": "COA category 'Others' is not defined."
+    },
+    {
+      "id": "education-c4",
+      "title": "Approved B.Arch seats by state, 2026-27 (top 10)",
+      "type": "hbar",
+      "unit": "seats",
+      "x_label": "State",
+      "series": [
+        {
+          "name": "Seats",
+          "points": [
+            {
+              "x": "Maharashtra",
+              "y": 4449
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 2410
+            },
+            {
+              "x": "Karnataka",
+              "y": 2090
+            },
+            {
+              "x": "Kerala",
+              "y": 1470
+            },
+            {
+              "x": "Gujarat",
+              "y": 1190
+            },
+            {
+              "x": "Telangana",
+              "y": 905
+            },
+            {
+              "x": "Uttar Pradesh",
+              "y": 754
+            },
+            {
+              "x": "Punjab",
+              "y": 682
+            },
+            {
+              "x": "Delhi",
+              "y": 582
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 580
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "education-src7"
+      ],
+      "note": "Summed from eCOA list by institution state code. National total 17,772."
+    },
+    {
+      "id": "education-c5",
+      "title": "M.Arch seats by specialisation, 2026-27",
+      "type": "hbar",
+      "unit": "seats",
+      "x_label": "Specialisation",
+      "series": [
+        {
+          "name": "Seats",
+          "points": [
+            {
+              "x": "General M.Arch",
+              "y": 430
+            },
+            {
+              "x": "Urban Design",
+              "y": 370
+            },
+            {
+              "x": "Landscape Architecture",
+              "y": 220
+            },
+            {
+              "x": "Environmental Architecture",
+              "y": 160
+            },
+            {
+              "x": "Interior Design",
+              "y": 140
+            },
+            {
+              "x": "Sustainable Architecture",
+              "y": 90
+            },
+            {
+              "x": "Habitat Design",
+              "y": 80
+            },
+            {
+              "x": "Construction Management",
+              "y": 80
+            },
+            {
+              "x": "Project Management",
+              "y": 80
+            },
+            {
+              "x": "Digital Architecture",
+              "y": 70
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "education-src9"
+      ],
+      "note": "Top 10 of 2,490 seats. Climate-themed titles total 450 seats."
+    },
+    {
+      "id": "education-c6",
+      "title": "B.Arch seats and enrolment",
+      "type": "bar",
+      "unit": "seats",
+      "x_label": "Academic year",
+      "series": [
+        {
+          "name": "Approved intake",
+          "points": [
+            {
+              "x": "2022-23",
+              "y": 19982
+            },
+            {
+              "x": "2025-26",
+              "y": 18032
+            },
+            {
+              "x": "2026-27",
+              "y": 17772
+            }
+          ]
+        },
+        {
+          "name": "Students enrolled",
+          "points": [
+            {
+              "x": "2022-23",
+              "y": 11811
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "education-src11",
+        "education-src8",
+        "education-src7"
+      ],
+      "note": "2022-23 from COA enrolment report (346 rows); later years from eCOA lists. Methods differ."
+    },
+    {
+      "id": "education-c7",
+      "title": "Registered architects by state (top 12 and selected)",
+      "type": "hbar",
+      "unit": "architects",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Registered architects",
+          "points": [
+            {
+              "x": "Maharashtra",
+              "y": 26883.0
+            },
+            {
+              "x": "Delhi",
+              "y": 8714.0
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 7438.0
+            },
+            {
+              "x": "Karnataka",
+              "y": 7083.0
+            },
+            {
+              "x": "Uttar Pradesh",
+              "y": 6635.0
+            },
+            {
+              "x": "Gujarat",
+              "y": 5849.0
+            },
+            {
+              "x": "Kerala",
+              "y": 4824.0
+            },
+            {
+              "x": "Haryana",
+              "y": 3952.0
+            },
+            {
+              "x": "Telangana",
+              "y": 3304.0
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 2286.0
+            },
+            {
+              "x": "West Bengal",
+              "y": 2189.0
+            },
+            {
+              "x": "Rajasthan",
+              "y": 1946.0
+            },
+            {
+              "x": "Bihar",
+              "y": 692.0
+            },
+            {
+              "x": "Jharkhand",
+              "y": 455.0
+            },
+            {
+              "x": "Meghalaya",
+              "y": 115.0
+            },
+            {
+              "x": "Nagaland",
+              "y": 52.0
+            },
+            {
+              "x": "Tripura",
+              "y": 34.0
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "education-src3"
+      ],
+      "note": "Top 12 states plus five selected states. Not all states are listed.",
+      "auto": "viz1",
+      "derived_from": [
+        "education-t1"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "education-t1",
+      "title": "Registered architects by state (top 12 and selected)",
+      "columns": [
+        "State/UT",
+        "Registered architects"
+      ],
+      "rows": [
+        [
+          "Maharashtra",
+          "26,883"
+        ],
+        [
+          "Delhi",
+          "8,714"
+        ],
+        [
+          "Tamil Nadu",
+          "7,438"
+        ],
+        [
+          "Karnataka",
+          "7,083"
+        ],
+        [
+          "Uttar Pradesh",
+          "6,635"
+        ],
+        [
+          "Gujarat",
+          "5,849"
+        ],
+        [
+          "Kerala",
+          "4,824"
+        ],
+        [
+          "Haryana",
+          "3,952"
+        ],
+        [
+          "Telangana",
+          "3,304"
+        ],
+        [
+          "Madhya Pradesh",
+          "2,286"
+        ],
+        [
+          "West Bengal",
+          "2,189"
+        ],
+        [
+          "Rajasthan",
+          "1,946"
+        ],
+        [
+          "Bihar",
+          "692"
+        ],
+        [
+          "Jharkhand",
+          "455"
+        ],
+        [
+          "Meghalaya",
+          "115"
+        ],
+        [
+          "Nagaland",
+          "52"
+        ],
+        [
+          "Tripura",
+          "34"
+        ]
+      ],
+      "source_ids": [
+        "education-src3"
+      ]
+    },
+    {
+      "id": "education-t2",
+      "title": "Regulators and status",
+      "columns": [
+        "Profession",
+        "Regulator",
+        "Statutory licence",
+        "Latest status"
+      ],
+      "rows": [
+        [
+          "Architects",
+          "Council of Architecture",
+          "Yes, Architects Act 1972",
+          "Draft MSAER 2025 sent to Centre 19 Nov 2025; not notified (NF)"
+        ],
+        [
+          "Architecture schools",
+          "Council of Architecture",
+          "Yes",
+          "SC 8 Nov 2019: Architects Act prevails over AICTE"
+        ],
+        [
+          "Civil and structural engineers",
+          "Karnataka council (state only)",
+          "Karnataka Act 31 of 2024; no national licence",
+          "COA writ WP 31166/2024 pending in Karnataka HC"
+        ],
+        [
+          "Town planners",
+          "ITPI (professional body)",
+          "No statutory council found",
+          "ITPI approves courses; lists dated 1 Jun 2026"
+        ]
+      ],
+      "source_ids": [
+        "education-src12",
+        "education-src14",
+        "education-src18",
+        "education-src19"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Number of registered architects",
+      "values": [
+        "91,519 (COA gender, state and age charts, 24 Dec 2026)",
+        "113,684 (COA qualification chart sum)",
+        "171,119 (sum of COA year-wise registrations)",
+        "1,05,000 registered, 85,000 valid (Construction World, undated)"
+      ],
+      "source_ids": [
+        "education-src2",
+        "education-src6",
+        "education-src1",
+        "education-src31"
+      ]
+    },
+    {
+      "topic": "B.Arch seats",
+      "values": [
+        "17,772 in 340 institutions (eCOA 2026-27)",
+        "18,032 in 369 rows (eCOA 2025-26)",
+        "17,352 approved for 2026-27 in 325 rows (COA institution status page)",
+        "19,788 in 365 NATA colleges (Physics Wallah, 2025)"
+      ],
+      "source_ids": [
+        "education-src7",
+        "education-src8",
+        "education-src10",
+        "education-src17"
+      ]
+    },
+    {
+      "topic": "JEE Main 2025 Paper 2 totals across sessions",
+      "values": [
+        "63,481 registered, 44,144 appeared for B.Arch in Session 1 (NTA)",
+        "99,086 registered for Paper 2, both sessions (media)",
+        "91,378 registered, 63,378 appeared for B.Arch, both sessions (media)"
+      ],
+      "source_ids": [
+        "education-src15",
+        "education-src16"
+      ]
+    },
+    {
+      "topic": "Auroville Earth Institute trainees",
+      "values": [
+        "about 13,930 from 93 countries (main site)",
+        "14,429 from 94 countries (dev site, undated)"
+      ],
+      "source_ids": [
+        "education-src27",
+        "education-src32"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: women's share among architecture students.",
+    "NF: official NATA 2025 and 2026 candidate counts.",
+    "NF: national B.Plan and M.Plan seats; ITPI school count (site unreachable).",
+    "NF: AICTE dashboard civil engineering intake and vacancy, 2025-26.",
+    "NF: text of draft MSAER 2025 and its climate, energy code and accessibility content.",
+    "NF: COA mandatory CPD rules.",
+    "NF: national structural engineer licensing bill.",
+    "NF: faculty vacancy or student-teacher ratio in architecture schools.",
+    "NF: survey of young architects' pay or jobs, 2024 to 2026.",
+    "NF: share of buildings designed by architects or engineers.",
+    "NF: cumulative ECBC or ECSBC master trainers certified.",
+    "NF: trainee counts for CEPT, SPA, IIT, IIHS, NIUA CBUT, BMTPC, Thannal, Hunnarshala, COSTFORD."
+  ],
+  "actors_mentioned": [
+    "Council of Architecture",
+    "AICTE",
+    "Institute of Town Planners, India",
+    "Indian Institute of Architects",
+    "NASA India",
+    "National Testing Agency",
+    "Supreme Court of India",
+    "Karnataka Professional Civil Engineers Council",
+    "Bureau of Energy Efficiency",
+    "TERI",
+    "IGBC (CII)",
+    "GRIHA Council",
+    "GGGI",
+    "FICCI",
+    "Ethos Foundation",
+    "Auroville Earth Institute",
+    "MoHUA",
+    "NIUA",
+    "Ministry of Education"
+  ],
+  "sources": [
+    {
+      "id": "education-src1",
+      "title": "COA graph: Yearwise Registration of Architects",
+      "publisher": "Council of Architecture",
+      "date": "24 Dec 2026",
+      "url": "https://www.coa.gov.in/staging/graph_yearwiser_register_architects.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src2",
+      "title": "COA graph: Male/Female ratio of architects",
+      "publisher": "Council of Architecture",
+      "date": "24 Dec 2026",
+      "url": "https://www.coa.gov.in/staging/graph_male_female_ratiowise_architects.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src3",
+      "title": "COA graph: State/UT-wise architects",
+      "publisher": "Council of Architecture",
+      "date": "24 Dec 2026",
+      "url": "https://www.coa.gov.in/staging/graph_stateutwise_architects.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src4",
+      "title": "COA graph: Age group of architects",
+      "publisher": "Council of Architecture",
+      "date": "24 Dec 2026",
+      "url": "https://www.coa.gov.in/staging/graph_age_group_architects.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src5",
+      "title": "COA graph: Placement of architects",
+      "publisher": "Council of Architecture",
+      "date": "24 Dec 2026",
+      "url": "https://www.coa.gov.in/staging/graph_placement_of_architects.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src6",
+      "title": "COA graph: Qualification-wise registration",
+      "publisher": "Council of Architecture",
+      "date": "24 Dec 2026",
+      "url": "https://www.coa.gov.in/staging/graph_qualification_wise_architects.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src7",
+      "title": "List of COA approved Institutions (UG) 2026-27",
+      "publisher": "Council of Architecture (eCOA)",
+      "date": "2026",
+      "url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src8",
+      "title": "List of COA approved Institutions (UG) 2025-26",
+      "publisher": "Council of Architecture (eCOA)",
+      "date": "2025",
+      "url": "https://ecoa.in/academic/public/Apporved-Institution-UG-2025",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src9",
+      "title": "List of COA approved Institutions (PG) 2026-27",
+      "publisher": "Council of Architecture (eCOA)",
+      "date": "2026",
+      "url": "https://ecoa.in/academic/public/Approved-Institution-PG-2026",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src10",
+      "title": "Institution status (B.Arch)",
+      "publisher": "Council of Architecture",
+      "date": "24 Dec 2026",
+      "url": "https://www.coa.gov.in/institutionStatus.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src11",
+      "title": "Intake and Enrolment Report of Schools for B.Arch 2022-23",
+      "publisher": "Council of Architecture",
+      "date": "2023",
+      "url": "https://coa.gov.in/images/enrolment_report_2022-2023.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src12",
+      "title": "Minutes of the 85th Meeting of the Council of Architecture",
+      "publisher": "Council of Architecture",
+      "date": "29 Nov 2025",
+      "url": "https://coa.gov.in/showfile.php?lang=1&level=1&sublinkid=1617&lid=1496",
+      "verify": "fetched"
+    },
+    {
+      "id": "education-src13",
+      "title": "COA (Minimum Standards of Architectural Education) (Amendment) Regulations, 2025",
+      "publisher": "TeamLease RegTech",
+      "date": "Jun 2025",
+      "url": "https://www.teamleaseregtech.com/updates/article/43349/council-of-architecture-minimum-standards-of-architectural-education-a/",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src14",
+      "title": "AICTE v. Shri Prince Shivaji Maratha Boarding House's College of Architecture, judgment",
+      "publisher": "Supreme Court of India",
+      "date": "8 Nov 2019",
+      "url": "https://api.sci.gov.in/supremecourt/2004/27284/27284_2004_16_1501_18087_Judgement_08-Nov-2019.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src15",
+      "title": "JEE Main 2025 Session 1 Paper 2 attendance notice",
+      "publisher": "National Testing Agency",
+      "date": "Feb 2025",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/02/20250223100.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src16",
+      "title": "JEE Main 2025 paper 2 BArch, BPlanning result declared",
+      "publisher": "Careers360",
+      "date": "Apr 2025",
+      "url": "https://news.careers360.com/jee-main-2025-session-2-paper-2-barch-bplanning-result-declared-on-jeemain-nta-nic-in-3-male-1-female-score-100-percentile",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src17",
+      "title": "NATA Participating Colleges 2025",
+      "publisher": "Physics Wallah",
+      "date": "2025",
+      "url": "https://www.pw.live/design-architecture/exams/nata-participating-colleges",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src18",
+      "title": "Karnataka Professional Civil Engineers Act, 2024 (Act 31 of 2024)",
+      "publisher": "PRS Legislative Research",
+      "date": "Jun 2024",
+      "url": "https://prsindia.org/files/bills_acts/acts_states/karnataka/2024/Act31of2024KA.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src19",
+      "title": "List of schools recognised by ITPI, 1 June 2026",
+      "publisher": "Institute of Town Planners, India",
+      "date": "1 Jun 2026",
+      "url": "https://itpi.org.in/uploads/pdfs/list-of-school-institution-and-universities-recognized-by-itpi-1st-june-2026.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src20",
+      "title": "Meghalaya gets first urban planning institute",
+      "publisher": "Careers360",
+      "date": "May 2026",
+      "url": "https://news.careers360.com/aicte-approves-meghalaya-first-urban-planning-college-tura-cwssu-bplan-course-2026-admissions-campus-courses",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src21",
+      "title": "BTech courses: AI, computer science fuel enrolment boom",
+      "publisher": "Careers360",
+      "date": "2025",
+      "url": "https://news.careers360.com/btech-courses-aicte-engineering-enrolment-rise-ai-computer-science-cs-job-decline-civil-mechanical-data-5-yr-high-placement-salary",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src22",
+      "title": "Vacant Engineering Seats in India (2025)",
+      "publisher": "Education for All in India",
+      "date": "2025",
+      "url": "https://educationforallinindia.com/?p=18331",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src23",
+      "title": "BEE and TERI inaugurate ECSBC Master Trainer Programme",
+      "publisher": "TERI",
+      "date": "2026",
+      "url": "https://teriin.org/event/bee-and-teri-inaugurate-ecsbc-master-trainer-programme-advance-energy-efficient-and",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src24",
+      "title": "Sustainable Buildings newsletter Jul to Sep 2025",
+      "publisher": "TERI",
+      "date": "Oct 2025",
+      "url": "https://newsletters.teriin.org/Images/teri_web_updates/oct25/SB-newsletter-july-sep2025_V3.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src25",
+      "title": "IGBC Green Habitat (Apr 2025)",
+      "publisher": "IGBC (CII)",
+      "date": "Apr 2025",
+      "url": "https://fliphtml5.com/gwiup/arzf/",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src26",
+      "title": "Green building certification India",
+      "publisher": "ConstructionPlacements",
+      "date": "Mar 2026",
+      "url": "https://www.constructionplacements.com/green-building-certification-india",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src27",
+      "title": "Training Overview",
+      "publisher": "Auroville Earth Institute",
+      "date": "undated",
+      "url": "https://earth-auroville.com/training_overview_en.php",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src28",
+      "title": "Call for Application: The Arcause Social Internships Program",
+      "publisher": "ArchDaily",
+      "date": "19 Nov 2025",
+      "url": "https://www.archdaily.com/1036209/call-for-application-the-arcause-social-internships-program",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src29",
+      "title": "Rajya Sabha Unstarred Question 267 (AMRUT capacity building)",
+      "publisher": "Rajya Sabha",
+      "date": "3 Feb 2025",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/757907/1/PQ_267_03022025_U50_p230_p231.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src30",
+      "title": "MoSPI study reveals scale of unincorporated construction sector",
+      "publisher": "DD News",
+      "date": "Apr 2026",
+      "url": "https://ddnews.gov.in/en/mospi-study-reveals-scale-of-unincorporated-construction-sector-nearly-1-crore-households-build-homes/",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src31",
+      "title": "Architecture is the fastest growing profession (interview)",
+      "publisher": "Construction World",
+      "date": "undated",
+      "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/architecture-is-the-fastest-growing-profession/20844",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src32",
+      "title": "Auroville Earth Institute Training Overview (dev site)",
+      "publisher": "Auroville Earth Institute",
+      "date": "undated",
+      "url": "https://dev.earth-auroville.com/?p=1221",
+      "verify": "snippet"
+    },
+    {
+      "id": "education-src33",
+      "title": "AICTE: 58 engineering, technical colleges closed in 2025-26",
+      "publisher": "Careers360",
+      "date": "Jul 2026",
+      "url": "https://news.careers360.com/aicte-58-engineering-technical-colleges-closed-academic-year-2025-26-btech-admission/amp",
+      "verify": "snippet"
+    }
+  ]
+}

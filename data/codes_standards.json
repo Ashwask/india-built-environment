@@ -1,0 +1,1399 @@
+{
+ "meta": {
+  "title": "India built environment: codes, standards, ratings, scores and templates register",
+  "compiled": "2026-12-24",
+  "notes": "Every item cites sources with tag fetched (read in full) or snippet (search summary/secondary). null = NF. 'sibling file' notes mean the fact was sourced in another file in the same research folder.",
+  "companion_notes": "/Users/ashwinkulkarni/research_notes/India built environment state/codes_standards_ratings.md"
+ },
+ "items": [
+  {
+   "id": "CS01",
+   "category": "building_code",
+   "name": "National Building Construction Standards 2026 (SP 7:2026), replacing NBC 2016",
+   "owner": "BIS (CED 46)",
+   "latest_version": "SP 7:2026, established 30 Apr 2026; SP 7:2016 withdrawn 30 Apr 2026",
+   "legal_status": "voluntary/advisory model (reported)",
+   "scope": "National model code for planning, structure, fire, services, sustainability",
+   "enforcement_status": "Gazette HQ-PUB013/1/2020-PUB-BIS (1529). Reported changes: residential fire threshold 15 m to 24 m; 'shall' to 'should' in fire and life safety; transition led by Deregulation Cell, Cabinet Secretariat. West Bengal UD&MA order to refer NBCS 2026 with immediate effect.",
+   "counts": {
+    "states_formally_adopted": null
+   },
+   "gaps_critiques": [
+    "Full text not reviewed (NF)",
+    "Deregulatory direction may weaken fire and life safety",
+    "State adoption count NF"
+   ],
+   "who_working": [
+    "BIS",
+    "MoHUA",
+    "State UD departments"
+   ],
+   "templates_tools": [
+    "BIS sale/download portal standardsbis.bsbedge.com"
+   ],
+   "sources": [
+    {
+     "url": "https://egazette.gov.in/WriteReadData/2026/272177.pdf",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-building-construction-standards-2026",
+     "tag": "fetched",
+     "note": "secondary"
+    },
+    {
+     "url": "https://udma.wb.gov.in/public/uploads/circular_pdf/1781511330_1221orderudma.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.bis.gov.in/wp-content/uploads/2026/05/May-Newsletter.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-05-01"
+  },
+  {
+   "id": "CS02",
+   "category": "building_code",
+   "name": "Model Building Bye-Laws 2016",
+   "owner": "TCPO, MoHUA",
+   "latest_version": "2016 (draft 2015; earlier 2004)",
+   "legal_status": "voluntary model",
+   "scope": "Template bye-laws for states, ULBs, development authorities; recommends ECBC incorporation",
+   "enforcement_status": "22 states revised bye-laws on MBBL 2004 basis (one source); 30/36 States/UTs mandate rainwater harvesting (one deck); states not named",
+   "counts": {
+    "states_adopted_mbbl_2016": null
+   },
+   "gaps_critiques": [
+    "No adoption tracker",
+    "Not revised for NBCS 2026 (NF)"
+   ],
+   "who_working": [
+    "TCPO"
+   ],
+   "templates_tools": [
+    "MBBL 2016 document"
+   ],
+   "sources": [
+    {
+     "url": "https://www.mohua.gov.in/upload/uploadfiles/files/Draft%20MBBL-2015.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://admin.indiawaterportal.org/articles/model-building-bye-laws-developed-town-country-planning-organisation-ministry-urban",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2016"
+  },
+  {
+   "id": "CS03",
+   "category": "planning_guideline",
+   "name": "URDPFI Guidelines",
+   "owner": "TCPO, MoHUA",
+   "latest_version": "2014/2015 (sources differ)",
+   "legal_status": "voluntary",
+   "scope": "Master plan and regional plan formulation norms",
+   "enforcement_status": null,
+   "counts": {},
+   "gaps_critiques": [
+    "Revision status NF"
+   ],
+   "who_working": [
+    "TCPO"
+   ],
+   "templates_tools": [
+    "URDPFI volumes"
+   ],
+   "sources": [
+    {
+     "url": "https://dda.gov.in/sites/default/files/public-notice/COMPENDIUM_OF_UBBL_201605082020.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2014"
+  },
+  {
+   "id": "CS04",
+   "category": "state_dcr",
+   "name": "Maharashtra UDCPR 2020",
+   "owner": "Urban Development Dept, Govt of Maharashtra",
+   "latest_version": "Dec 2020",
+   "legal_status": "mandatory (state regulation)",
+   "scope": "Statewide DCPR outside Mumbai",
+   "enforcement_status": "Incentive FSI 3/5/7% on basic FSI for GRIHA 3/4/5-star, IGBC/LEED Silver/Gold/Platinum after pre-certification",
+   "counts": {},
+   "gaps_critiques": [
+    "Premium status of green FSI NF",
+    "ECBC linkage NF"
+   ],
+   "who_working": [
+    "MahaUD",
+    "IGBC",
+    "GRIHA"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.grihaindia.org/sites/default/files/pdf/Griha-incentives/udcpr-sanctioned.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.igbc.in/frontend-assets/html_pdfs/Maharashtra%20Incentive_December%202020%20notification.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2020-12"
+  },
+  {
+   "id": "CS05",
+   "category": "state_dcr",
+   "name": "Mumbai DCPR 2034",
+   "owner": "MCGM / Govt of Maharashtra",
+   "latest_version": "DCPR 2034",
+   "legal_status": "mandatory",
+   "scope": "Greater Mumbai",
+   "enforcement_status": null,
+   "counts": {},
+   "gaps_critiques": [
+    "Green/energy provisions NF in this pass"
+   ],
+   "who_working": [],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://pmaymis.gov.in/pmaymis2_2024/Best_Practices_on_Affordable.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": null
+  },
+  {
+   "id": "CS06",
+   "category": "state_dcr",
+   "name": "Bangalore Building Bye-laws 2003 (and Apr 2026 draft amendment)",
+   "owner": "BBMP / Greater Bengaluru Authority corporations",
+   "latest_version": "2003 (in force 5 Jun 2004); draft amendment 1 Apr 2026",
+   "legal_status": "mandatory",
+   "scope": "Bengaluru",
+   "enforcement_status": "Draft would raise permissible deviation from 5% to 15% with penalty regularisation; objections to 30 Apr 2026; final status NF",
+   "counts": {},
+   "gaps_critiques": [
+    "Regularisation of violations",
+    "Final notification NF"
+   ],
+   "who_working": [
+    "Karnataka UDD",
+    "GBA"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://site.bbmp.gov.in/PDF/Bangalore-Building-Byelaws-%202003.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.thenewsminute.com/karnataka/bengaluru-gba-proposes-raising-building-deviation-limit-to-15-up-from-5",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://teamleaseregtech.com/updates/article/54379/becc-draft-building-bye-laws-amendment-2026/",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-04-01"
+  },
+  {
+   "id": "CS07",
+   "category": "state_dcr",
+   "name": "Delhi Unified Building Bye-Laws (UBBL) 2016",
+   "owner": "DDA / MoHUA",
+   "latest_version": "2016 (compendium updated 8 May 2020)",
+   "legal_status": "mandatory",
+   "scope": "Delhi",
+   "enforcement_status": null,
+   "counts": {},
+   "gaps_critiques": [
+    "Compliance data NF"
+   ],
+   "who_working": [
+    "DDA"
+   ],
+   "templates_tools": [
+    "UBBL compendium"
+   ],
+   "sources": [
+    {
+     "url": "https://dda.gov.in/sites/default/files/public-notice/COMPENDIUM_OF_UBBL_201605082020.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2020-05-08"
+  },
+  {
+   "id": "CS08",
+   "category": "fire_code",
+   "name": "Fire and Life Safety (NBC/NBCS Part 4) and state Fire Acts",
+   "owner": "BIS (Part 4); state fire services",
+   "latest_version": "NBCS 2026 Part 4",
+   "legal_status": "advisory code; mandatory via state Fire Acts/NOC",
+   "scope": "Fire safety design and NOC",
+   "enforcement_status": "CAG Maharashtra: premises in 8 municipal corporations operating without final fire NOC; CAG Kerala 2017: 105 buildings jointly verified; NBCS 2026 reportedly raises residential threshold to 24 m",
+   "counts": {
+    "buildings_with_valid_noc_national": null
+   },
+   "gaps_critiques": [
+    "Weak enforcement without Fire Acts (Tamil Nadu per CAG)",
+    "Threshold relaxation"
+   ],
+   "who_working": [
+    "State fire services",
+    "CAG"
+   ],
+   "templates_tools": [
+    "DGCD hospital fire audit checklist"
+   ],
+   "sources": [
+    {
+     "url": "https://cag.gov.in/uploads/download_audit_report/2022/Chapter-IV-Fire-0642d57b34c5d38.23855546.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://cag.gov.in/uploads/download_audit_report/2017/Kerala_Chapter_5_Compliance_Audit_Report_No._5_Of_2017_On_GSS.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026"
+  },
+  {
+   "id": "CS09",
+   "category": "structural_code",
+   "name": "IS 1893 (Part 1) seismic code and zonation map",
+   "owner": "BIS",
+   "latest_version": "IS 1893 (Part 1):2016 in force; 2025 edition (with Zone VI) withdrawn Mar 2026",
+   "legal_status": "mandatory where referenced in bye-laws",
+   "scope": "Seismic design and zonation",
+   "enforcement_status": "2025 edition published Nov 2025 (PSHA, Zone VI Himalayan arc, ~61% area moderate-to-high); withdrawn after MoHUA concerns (cost +10-15% buildings in Zones V/VI, up to +50% infrastructure; inadequate consultation). Gazette 3 Mar 2026 withdraws BIS notification (1361) of 6 Nov 2025; link to IS 1893 inferred by secondary sources.",
+   "counts": {
+    "zones_in_force": "II to V",
+    "share_land_earthquake_prone_pct": 59
+   },
+   "gaps_critiques": [
+    "Updated hazard science not in force",
+    "Gazette text does not name IS 1893"
+   ],
+   "who_working": [
+    "BIS CED 39",
+    "MoHUA",
+    "NDMA"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025",
+     "tag": "fetched",
+     "note": "secondary"
+    },
+    {
+     "url": "https://egazette.gov.in/WriteReadData/2026/270643.pdf",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://www.businesstoday.in/amp/india/story/with-61-of-india-now-high-risk-new-quake-map-pushes-himalayan-belt-into-highest-danger-category-504182-2025-11-28",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-03-13"
+  },
+  {
+   "id": "CS10",
+   "category": "structural_code",
+   "name": "IS 13920, IS 4326, IS 13827, IS 13828",
+   "owner": "BIS",
+   "latest_version": null,
+   "legal_status": "mandatory where referenced",
+   "scope": "Ductile detailing; earthquake-resistant masonry; earthen and low-strength masonry",
+   "enforcement_status": null,
+   "counts": {},
+   "gaps_critiques": [
+    "Latest editions NF in this pass"
+   ],
+   "who_working": [
+    "BIS"
+   ],
+   "templates_tools": [],
+   "sources": [],
+   "as_of": null
+  },
+  {
+   "id": "CS11",
+   "category": "material_standard",
+   "name": "Earth and bamboo standards: IS 1725:2023, IS 17165:2020, IS 15912:2018, NBC Part 6 Sec 3B",
+   "owner": "BIS (CED 30 etc.)",
+   "latest_version": "IS 1725:2023; IS 15912:2018",
+   "legal_status": "voluntary product/design standards",
+   "scope": "Stabilised soil blocks; bamboo structural design",
+   "enforcement_status": null,
+   "counts": {},
+   "gaps_critiques": [
+    "Translation into municipal approvals, lending, insurance undocumented"
+   ],
+   "who_working": [
+    "BIS",
+    "AVEI",
+    "CBRI"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/knowyourstandards/Indian_standards/isdetails/NDQ4",
+     "tag": "fetched",
+     "note": "sibling file"
+    },
+    {
+     "url": "https://services.bis.gov.in/tmp/PCED21426947_20112024_1.pdf",
+     "tag": "fetched",
+     "note": "sibling file"
+    }
+   ],
+   "as_of": "2023"
+  },
+  {
+   "id": "CS12",
+   "category": "accessibility",
+   "name": "Harmonised Guidelines and Standards for Universal Accessibility in India 2021",
+   "owner": "MoHUA (with IIT Roorkee, NIUA; released by CPWD)",
+   "latest_version": "2021 (supersedes 2016)",
+   "legal_status": "notified under RPwD Rule 15 (2023); Rule 15(1) struck down Nov 2024",
+   "scope": "Universal design of buildings and spaces",
+   "enforcement_status": "Rajive Raturi v UoI (8 Nov 2024): Rule 15(1) ultra vires; mandatory rules ordered. Draft non-negotiable standards rules: comments to 20 Jun 2025; gazette draft dates 12 Dec 2025 / 22 Dec 2025 / 5 Jan 2026 conflict; final NF",
+   "counts": {},
+   "gaps_critiques": [
+    "Mandatory standards not final",
+    "Clause references may change with NBCS 2026"
+   ],
+   "who_working": [
+    "DEPwD",
+    "NALSAR-CDS",
+    "Vidhi",
+    "IIT Roorkee",
+    "NIUA"
+   ],
+   "templates_tools": [
+    "Harmonised Guidelines 2021",
+    "Vidhi implementation roadmap"
+   ],
+   "sources": [
+    {
+     "url": "https://mowr.nic.in/core/Circulars/2022/Coord._27-12-2021.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1932296",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://depwd.gov.in/gazette-notification-on-draft-rules-for-non-negotiable-accessibility-standards-for-buildings-and-built-environment/",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://vidhilegalpolicy.in/wp-content/uploads/2025/12/Implementation_Roadmap.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-01"
+  },
+  {
+   "id": "CS13",
+   "category": "energy_code",
+   "name": "Energy Conservation Building Code (ECBC) 2017",
+   "owner": "BEE, Ministry of Power",
+   "latest_version": "ECBC 2017",
+   "legal_status": "mandatory after state notification",
+   "scope": "Commercial buildings >=100 kW connected load / 120 kVA",
+   "enforcement_status": "24 states notified ECBC 2017 (SEEI 2024, 29 Aug 2025); 23 (Apr 2023); 11 by Aug 2017. Hyderabad online DPMS compliance with TPAs since Dec 2017",
+   "counts": {
+    "states_notified": 24,
+    "states_notified_as_of": "2025-08-29"
+   },
+   "gaps_critiques": [
+    "Notification is not enforcement",
+    "Compliance counts NF"
+   ],
+   "who_working": [
+    "BEE",
+    "AEEE",
+    "NRDC India",
+    "ASCI",
+    "State designated agencies"
+   ],
+   "templates_tools": [
+    "GHMC online compliance",
+    "NRDC how-to guide 2018"
+   ],
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161803",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://www.nrdc.org/bio/prima-madan/more-states-adopt-building-energy-codes-india",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://www.niti.gov.in/sites/default/files/2025-07/Roadmap-to-Fast-Track-Adoption-and-Implementation-of-Energy-Conservation-Building-Code-ECBC-at-the-Urban-and-Local-levels.pdf",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://www.ghmc.gov.in/Townplanning_Reports/TSECBCFAQs.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2025-08-29"
+  },
+  {
+   "id": "CS14",
+   "category": "energy_code",
+   "name": "Energy Conservation and Sustainable Building Code (ECSBC) 2024",
+   "owner": "BEE, Ministry of Power",
+   "latest_version": "ECSBC 2024",
+   "legal_status": "mandatory after state notification",
+   "scope": "Commercial buildings >=100 kW / 120 kVA; voluntary embodied carbon disclosure",
+   "enforcement_status": "Yet to be adopted by states (NITI Feb 2026); unverified Kerala claim; BEE-Odisha talks Dec 2026",
+   "counts": {
+    "states_notified": 0,
+    "note": "per NITI Feb 2026; conflicting Kerala claim"
+   },
+   "gaps_critiques": [
+    "No state adoption confirmed"
+   ],
+   "who_working": [
+    "BEE"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://eparlib.sansad.in/bitstream/123456789/2988768/1/AU1522_Kvvrlt.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf",
+     "tag": "snippet",
+     "note": "sibling file"
+    },
+    {
+     "url": "https://odisha.plus/2026/12/odisha-govt-bee-talks-energy-efficient-buildings/",
+     "tag": "snippet",
+     "note": "sibling file"
+    }
+   ],
+   "as_of": "2026-12"
+  },
+  {
+   "id": "CS15",
+   "category": "energy_code",
+   "name": "Eco Niwas Samhita (ENS) 2018/2021/2024 (ECSBC-Residential)",
+   "owner": "BEE, Ministry of Power",
+   "latest_version": "ENS 2024",
+   "legal_status": "mandatory after state notification (EC Amendment Act 2022 covers residential)",
+   "scope": "Residential buildings (2024: >=100 kW / 120 kVA)",
+   "enforcement_status": "ENS 2024 not adopted by states (NITI Feb 2026); state drafts: Haryana, Uttarakhand UKENS 2021; Punjab PEDA programme",
+   "counts": {
+    "states_notified": null
+   },
+   "gaps_critiques": [
+    "ENS 2018/2021 adoption list NF"
+   ],
+   "who_working": [
+    "BEE",
+    "HAREDA",
+    "PEDA"
+   ],
+   "templates_tools": [
+    "econiwas.com resources (not verified)"
+   ],
+   "sources": [
+    {
+     "url": "https://beeindia.gov.in/sites/default/files/2024-01/Invitation%20for%20Feedback%20on%20Draft%20ENS%202024%20%28ECSBC-Residential%29.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://hareda.gov.in/ecbc-and-ens-buildings/",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.peda.gov.in/ec/residential.php",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-02"
+  },
+  {
+   "id": "CS16",
+   "category": "permitting",
+   "name": "Online Building Permission System (OBPS)",
+   "owner": "MoHUA; states (DIGIT OBPAS etc.)",
+   "latest_version": null,
+   "legal_status": "state systems",
+   "scope": "Online building plan approval",
+   "enforcement_status": "~2,500 cities; fully implemented in 19 States/UTs (Oct 2021); Arunachal (Jul 2025), Meghalaya (11 Aug 2025) launched",
+   "counts": {
+    "cities": 2500,
+    "states_full": 19,
+    "as_of": "2021-10"
+   },
+   "gaps_critiques": [
+    "Current coverage NF"
+   ],
+   "who_working": [
+    "MoHUA",
+    "eGov Foundation"
+   ],
+   "templates_tools": [
+    "DIGIT OBPAS implementation guide"
+   ],
+   "sources": [
+    {
+     "url": "https://business-standard.com/article/economy-policy/online-building-permission-system-in-all-cities-by-march-next-year-121102101357_1.html",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://meghalaya.gov.in/meghalaya/index.php/node/49222",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://docs.digit.org/local-governance/v2.8/products/modules/online-building-plan-approval-system-obpas/obpas-implementation-guide",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2025-08-11"
+  },
+  {
+   "id": "CS17",
+   "category": "schedule_of_rates",
+   "name": "CPWD Delhi Schedule of Rates (DSR) 2023",
+   "owner": "CPWD (CSQ)",
+   "latest_version": "DSR 2023 (Vol 2 PDF created 18 Aug 2023)",
+   "legal_status": "mandatory for CPWD works; reference elsewhere",
+   "scope": "Item rates for civil works",
+   "enforcement_status": "Sub-head 26 New Technologies and Materials (26.1 to 26.96): bamboo-wood and bamboo mat products, LGSF, EPS core panels, GFRG, C&D-waste precast blocks (M10) and pavers (M30), precast hollow core, WPC, hollow clay facades. RCA mixes up to 25%. Fly ash stabilised soil and lime-fly ash blocks in road work.",
+   "counts": {
+    "new_tech_items_subhead26": "26.1 to 26.96"
+   },
+   "gaps_critiques": [
+    "CSEB, LC3, earth, lime not found in Vol 2",
+    "Vol 1 (masonry) unsearchable image PDF",
+    "Official CPWD URL NF"
+   ],
+   "who_working": [
+    "CPWD"
+   ],
+   "templates_tools": [
+    "DSR and Analysis of Rates"
+   ],
+   "sources": [
+    {
+     "url": "https://d2facr2wyrkyod.cloudfront.net/Data+Bank/CPWD+DSR/2023+DSR+2.pdf",
+     "tag": "fetched",
+     "note": "third-party host"
+    }
+   ],
+   "as_of": "2023-08"
+  },
+  {
+   "id": "CS18",
+   "category": "technology_certification",
+   "name": "BMTPC Performance Appraisal Certification Scheme (PACS)",
+   "owner": "BMTPC, MoHUA",
+   "latest_version": "Ongoing; latest PAC 1073-P/2025",
+   "legal_status": "voluntary",
+   "scope": "Third-party appraisal of new materials and systems",
+   "enforcement_status": "88 PACs listed (01/2003 to 1073-P/2025); 69 by Sep 2020; 77 per PIB 2022; no earth-block PAC; bamboo-wood products certified",
+   "counts": {
+    "pacs_listed": 88,
+    "as_of": "2026-12-24"
+   },
+   "gaps_critiques": [
+    "Valid vs expired NF",
+    "Dominated by prefab/panel systems"
+   ],
+   "who_working": [
+    "BMTPC",
+    "CSIR-CBRI",
+    "IIT Madras"
+   ],
+   "templates_tools": [
+    "PACS handbook 2020",
+    "Emerging technologies compendium (4th ed., 44 technologies)"
+   ],
+   "sources": [
+    {
+     "url": "https://ibmct.bmtpc.org/ctp.html",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://ibmct.bmtpc.org/ctp2.html",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://ibmct.bmtpc.org/ctp3.html",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://www.bmtpc.org/DataFiles/CMS/file/PDF_Files/03_PACS_Handbook_BMTPC_2020.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202231424601.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "CS19",
+   "category": "material_standard",
+   "name": "Cement standards incl. LC3 IS 18189:2023, PSC IS 455, composite IS 16415, PPC",
+   "owner": "BIS",
+   "latest_version": "IS 18189:2023",
+   "legal_status": "voluntary product standards (QCO status NF)",
+   "scope": "Cement types",
+   "enforcement_status": "Blended cement ~73% of production 2020-21 (PPC 64%, PSC 7%, composite 2%); LC3 commercial at JK Cement (2025), JK Lakshmi (2026)",
+   "counts": {},
+   "gaps_critiques": [
+    "LC3 production volume NF"
+   ],
+   "who_working": [
+    "BIS",
+    "RMI",
+    "TARA",
+    "GCCA India",
+    "TERI"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.bis.gov.in/wp-content/uploads/2025/05/COMPENDIUM-OF-CEMENT-STANDARDS.pdf",
+     "tag": "fetched",
+     "note": "sibling file"
+    },
+    {
+     "url": "https://rmi.org/resources/unleashing-the-potential-of-limestone-calcined-clay-cement/",
+     "tag": "fetched",
+     "note": "sibling file"
+    }
+   ],
+   "as_of": "2025-05"
+  },
+  {
+   "id": "CS20",
+   "category": "material_standard",
+   "name": "IS 383:2016 aggregates (recycled concrete aggregate) and IS 16389:2015",
+   "owner": "BIS",
+   "latest_version": "IS 383:2016; draft 4th revision comments due 23 Sep 2025",
+   "legal_status": "voluntary standard; referenced in IS 456",
+   "scope": "Aggregates incl. RCA",
+   "enforcement_status": "RCA max 25% plain concrete, 20% RCC (up to M25; one copy M20), 100% lean concrete",
+   "counts": {},
+   "gaps_critiques": [
+    "RCC cap limits C&D reuse",
+    "Draft revision limits NF"
+   ],
+   "who_working": [
+    "BIS CED 2"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.scribd.com/document/420208700/is-383-2016-pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.services.bis.gov.in/tmp/WCCED19027866_25072025_1.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://infralens.in/code/IS-16389-2015",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2025-09-23"
+  },
+  {
+   "id": "CS21",
+   "category": "ecolabel",
+   "name": "CII GreenPro ecolabel",
+   "owner": "CII-Godrej GBC",
+   "latest_version": null,
+   "legal_status": "voluntary (Type 1 ecolabel)",
+   "scope": "Building and manufacturing products",
+   "enforcement_status": "16,000+ certified products, 800+ companies, 54 categories, 18 PWDs/PSUs green procurement (page undated); 11,500+ products, 450+ companies, 39 categories at GreenPro Summit 2025",
+   "counts": {
+    "products": 16000,
+    "companies": 800,
+    "categories": 54,
+    "as_of": "accessed 2026-12-24"
+   },
+   "gaps_critiques": [
+    "Industry-run; no public LCA data"
+   ],
+   "who_working": [
+    "CII"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://greenbusinesscentre.com/greenpro.php",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://mgsarchitecture.in/updates/news/greenpro-summit-2025-opens-with-global-commitments-towards-low-carbon-innovation.html",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "CS22",
+   "category": "epd_lca",
+   "name": "EPDs and India Construction Materials Database (ICMD)",
+   "owner": "International EPD System (operator); IFC/thinkstep (ICMD)",
+   "latest_version": "ICMD 2017",
+   "legal_status": "voluntary",
+   "scope": "Product LCA disclosure; embodied carbon data",
+   "enforcement_status": "Indian EPDs via EPD International (e.g., JSW RMC S-P-06471); EPD cost Rs 9.83 to 15.19 lakh (RMI); CEPT 2025 flags absence of unified Indian embodied carbon database",
+   "counts": {
+    "indian_epd_operator": null,
+    "indian_construction_epds": null
+   },
+   "gaps_critiques": [
+    "No domestic operator found",
+    "ICMD dated and access unclear"
+   ],
+   "who_working": [
+    "RMI",
+    "IFC",
+    "CEPT",
+    "AEEE"
+   ],
+   "templates_tools": [
+    "RMI EPD guide",
+    "ICMD methodology report"
+   ],
+   "sources": [
+    {
+     "url": "https://rmi.org/resources/how-manufacturers-in-india-can-leverage-environmental-product-declarations/",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://edgebuildings.com/ifc-india-construction-materials-database-methodology-report/",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://portfolio.cept.ac.in/2025/S/ft/drp-detail/BE4050/278",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2025"
+  },
+  {
+   "id": "CS23",
+   "category": "rating",
+   "name": "IGBC rating systems",
+   "owner": "CII-IGBC",
+   "latest_version": "Multiple (Green Homes, Affordable Housing, NEST, Net Zero series, etc.)",
+   "legal_status": "voluntary; state FAR incentives",
+   "scope": "Buildings, townships, cities, villages",
+   "enforcement_status": "20,795+ registered projects; 16.60 bn sq ft; 8,650+ certified and operational (1 Dec 2026)",
+   "counts": {
+    "registered": 20795,
+    "certified_operational": 8650,
+    "footprint_bn_sqft": 16.6,
+    "as_of": "2026-12-01"
+   },
+   "gaps_critiques": [
+    "Registered vs certified gap",
+    "No post-occupancy disclosure"
+   ],
+   "who_working": [
+    "CII-IGBC"
+   ],
+   "templates_tools": [
+    "IGBC rating manuals"
+   ],
+   "sources": [
+    {
+     "url": "https://igbc.in/",
+     "tag": "fetched"
+    }
+   ],
+   "as_of": "2026-12-01"
+  },
+  {
+   "id": "CS24",
+   "category": "rating_incentive",
+   "name": "State incentives for green ratings",
+   "owner": "State UD/Housing depts; MoEFCC",
+   "latest_version": null,
+   "legal_status": "state regulations",
+   "scope": "Extra FAR/BAR/FSI, fee rebates, subsidies for IGBC/GRIHA/LEED rated projects",
+   "enforcement_status": "MoEFCC fast-track EC; Chhattisgarh +5/7/10% FAR; Punjab +5/7.5/10% FAR and scrutiny fee waiver; Rajasthan +5/7.5/10% BAR; MP +3/5% FAR; Assam +3/6/9% FAR; West Bengal +10% FAR (KMC, NKDA); UP +3/5/7% FAR, GNIDA +5%; AP impact-fee 10/15/20% discount, 20% permit fee cut; Maharashtra +3/5/7% FSI",
+   "counts": {
+    "states_with_far_incentive_listed": 9
+   },
+   "gaps_critiques": [
+    "No evaluation of uptake effect",
+    "Not tied to performance"
+   ],
+   "who_working": [
+    "IGBC",
+    "GRIHA Council"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://igbc.in/governmentincentivestoigbc",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://www.grihaindia.org/sites/default/files/pdf/Griha-incentives/udcpr-sanctioned.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-12-24"
+  },
+  {
+   "id": "CS25",
+   "category": "rating",
+   "name": "GRIHA (incl. SVAGRIHA, GRIHA for Affordable Housing)",
+   "owner": "GRIHA Council (TERI, MNRE)",
+   "latest_version": null,
+   "legal_status": "voluntary; some govt mandates",
+   "scope": "Buildings",
+   "enforcement_status": "350+ Navodaya Vidyalaya schools rated (2024); variants accepted by GRESB (2025); homepage counters not readable",
+   "counts": {
+    "registered": null,
+    "rated": null
+   },
+   "gaps_critiques": [
+    "Current totals NF"
+   ],
+   "who_working": [
+    "GRIHA Council",
+    "TERI"
+   ],
+   "templates_tools": [
+    "GRIHA Product Catalogue",
+    "Registered projects template"
+   ],
+   "sources": [
+    {
+     "url": "https://www.grihaindia.org/files/shashwat/2025/Shaswat_2025.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.grihaindia.org/",
+     "tag": "fetched",
+     "note": "counters not rendered"
+    }
+   ],
+   "as_of": "2025"
+  },
+  {
+   "id": "CS26",
+   "category": "rating",
+   "name": "LEED (India)",
+   "owner": "USGBC/GBCI",
+   "latest_version": "LEED v4.1/v5",
+   "legal_status": "voluntary",
+   "scope": "Buildings",
+   "enforcement_status": "India #2 outside US in 2025: 611 projects, 16,111,512 GSM certified",
+   "counts": {
+    "projects_certified_2025": 611,
+    "gsm_2025": 16111512
+   },
+   "gaps_critiques": [],
+   "who_working": [
+    "USGBC"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://esgbroadcast.com/broadcast/usgbc-global-leed-green-building-rankings-2025/",
+     "tag": "snippet",
+     "note": "sibling file"
+    }
+   ],
+   "as_of": "2026-02-03"
+  },
+  {
+   "id": "CS27",
+   "category": "rating",
+   "name": "IFC EDGE (India)",
+   "owner": "IFC (World Bank Group)",
+   "latest_version": null,
+   "legal_status": "voluntary",
+   "scope": "Resource-efficiency certification incl. self-built homes",
+   "enforcement_status": "Global 13,355 projects / 109 M m2 (Apr 2025); India footprint 11.59 M m2 (undated); Aavas 500 self-built EDGE homes (Feb 2026)",
+   "counts": {
+    "india_m2": 11590000,
+    "india_m2_note": "undated, metric unclear"
+   },
+   "gaps_critiques": [
+    "Official India count NF"
+   ],
+   "who_working": [
+    "IFC",
+    "Aavas",
+    "HFCs"
+   ],
+   "templates_tools": [
+    "EDGE app"
+   ],
+   "sources": [
+    {
+     "url": "https://c2e2.unepccc.org/wp-content/uploads/sites/3/2025/07/access-sustainable-finance-with-green-resilient-buildings.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.magzter.com/de/stories/business/Construction-Week/ON-THE-MARK",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://theprint.in/ani-press-releases/aavas-financiers-limited-achieves-milestone-of-500-edge-certified-self-built-green-homes-in-india/2846804",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-02-05"
+  },
+  {
+   "id": "CS28",
+   "category": "rating",
+   "name": "BEE Star Rating for Buildings and Shunya label",
+   "owner": "BEE",
+   "latest_version": "Shunya schedule Apr 2024; star rating since 2009",
+   "legal_status": "voluntary",
+   "scope": "Commercial buildings >=100 kW (star); NZEB/NPEB (Shunya)",
+   "enforcement_status": ">250 star labels incl. renewals (undated); Shunya: EPI 0 to 10 kWh/m2/yr, Shunya+ negative EPI; NITI 2026: ~500 buildings rated across BEE schemes",
+   "counts": {
+    "star_labels": 250,
+    "shunya": null
+   },
+   "gaps_critiques": [
+    "Counts small and undated"
+   ],
+   "who_working": [
+    "BEE"
+   ],
+   "templates_tools": [
+    "BEE schedules (office, BPO, hospital, residential)"
+   ],
+   "sources": [
+    {
+     "url": "https://beeindia.gov.in/en/node/39597",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://beeindia.gov.in/en/node/39598",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://powermin.gov.in/static/uploads/2026/07/f981ac1fc7a15c1136606ec2cd1979ca.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2026-07"
+  },
+  {
+   "id": "CS29",
+   "category": "rating",
+   "name": "WELL Building Standard (India)",
+   "owner": "IWBI",
+   "latest_version": null,
+   "legal_status": "voluntary",
+   "scope": "Health and wellbeing",
+   "enforcement_status": null,
+   "counts": {
+    "india_projects": null
+   },
+   "gaps_critiques": [
+    "NF in this pass"
+   ],
+   "who_working": [],
+   "templates_tools": [],
+   "sources": [],
+   "as_of": null
+  },
+  {
+   "id": "CS30",
+   "category": "housing_score",
+   "name": "SDG India Index Goal 11",
+   "owner": "NITI Aayog",
+   "latest_version": "2023-24 (4th edition, Jul 2024)",
+   "legal_status": "official index (non-binding)",
+   "scope": "113 indicators, 16 goals",
+   "enforcement_status": "National score 71; Goal 11 score 83 (39 in 2018)",
+   "counts": {
+    "goal11_score": 83,
+    "national_score": 71
+   },
+   "gaps_critiques": [
+    "Goal 11 indicator list NF",
+    "Delivery-based, not adequacy-based"
+   ],
+   "who_working": [
+    "NITI Aayog"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2032857",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://drishtiias.com/daily-updates/daily-news-analysis/niti-aayog-sdg-india-index-2023-24",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2024-07"
+  },
+  {
+   "id": "CS31",
+   "category": "housing_score",
+   "name": "Ease of Living Index (Housing and Shelter category)",
+   "owner": "MoHUA",
+   "latest_version": "2020 (no later standalone edition found)",
+   "legal_status": "official index",
+   "scope": "4 pillars, 14 categories, 49 indicators + Citizen Perception Survey",
+   "enforcement_status": null,
+   "counts": {},
+   "gaps_critiques": [
+    "Discontinued or folded into Urban Outcomes Framework 2022 (unconfirmed)"
+   ],
+   "who_working": [
+    "MoHUA"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://hudco.org.in/writereaddata/EB/HUDCO-SHELTER-APR21/files/basic-html/page65.html",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.impriindia.com/insights/policy-update/ease-of-living-index/",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2021-03"
+  },
+  {
+   "id": "CS32",
+   "category": "quality_monitoring",
+   "name": "PMAY-U quality monitoring (TPQMA, geo-tagging)",
+   "owner": "MoHUA; State SLNAs",
+   "latest_version": null,
+   "legal_status": "scheme requirement",
+   "scope": "PMAY-U verticals except CLSS",
+   "enforcement_status": "TPQMAs selected by SLNA bidding; geo-tagged photos linked to fund release, shown on Bhuvan; Standing Committee 2023 report has TPQM section (findings NF)",
+   "counts": {},
+   "gaps_critiques": [
+    "TPQM findings not public (NF)"
+   ],
+   "who_working": [
+    "MoHUA",
+    "State SLNAs"
+   ],
+   "templates_tools": [
+    "TPQM Reference Guide"
+   ],
+   "sources": [
+    {
+     "url": "https://www.pmay-urban.gov.in/material/component3/Reference%20Guide%20for%20TPQMA.pdf",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jun/doc2024624343701.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2024-06"
+  },
+  {
+   "id": "CS33",
+   "category": "quality_monitoring",
+   "name": "PMAY-G house quality evaluations",
+   "owner": "MoRD; NIPFP; CAG",
+   "latest_version": null,
+   "legal_status": "scheme monitoring",
+   "scope": "Rural houses",
+   "enforcement_status": "NIPFP 2019: improved roofs/materials but some 'completed' houses lacked floors/doors and had cracks; CAG Report 8 of 2025: JPV of 2,178 houses found 'completed' houses incomplete",
+   "counts": {
+    "cag_jpv_houses": 2178
+   },
+   "gaps_critiques": [
+    "No habitability/thermal metrics"
+   ],
+   "who_working": [
+    "MoRD",
+    "NIPFP",
+    "CAG",
+    "NIRDPR"
+   ],
+   "templates_tools": [
+    "AwaasSoft geotagging"
+   ],
+   "sources": [
+    {
+     "url": "https://indiaenvironmentportal.org.in/reports-and-documents/evaluation-of-governance-parameters-of-pradhan-mantri-awaas-yojana-gramin-pmay-g",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/Full_PA_PMAY-ReportNo-8_English_05-15-2025-signed-0694bb6ecc93c28.69875526.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2025-05"
+  },
+  {
+   "id": "CS34",
+   "category": "template",
+   "name": "Pahal compendium of rural housing typologies",
+   "owner": "MoRD, UNDP, IIT Delhi",
+   "latest_version": "2016",
+   "legal_status": "voluntary design guidance",
+   "scope": "PMAY-G typologies",
+   "enforcement_status": "108 designs for 62 housing zones in 15 states (PIB Nov 2021); digitisation under way (Dec 2025)",
+   "counts": {
+    "designs": 108
+   },
+   "gaps_critiques": [
+    "Whether earth/bamboo typologies count as pucca undocumented"
+   ],
+   "who_working": [
+    "MoRD",
+    "UNDP",
+    "IIT Delhi",
+    "CBRI"
+   ],
+   "templates_tools": [
+    "Pahal PDF"
+   ],
+   "sources": [
+    {
+     "url": "https://www.undp.org/india/publications/pahal-prakriti-hunar-lokvidya-compendium-rural-housing-typologies",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://cbri.res.in/wp-content/uploads/2020/11/pahal.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2025-12"
+  },
+  {
+   "id": "CS35",
+   "category": "template",
+   "name": "Light House Projects and GHTC-India manuals",
+   "owner": "MoHUA, BMTPC",
+   "latest_version": "Operational guidelines Jul 2019",
+   "legal_status": "programme guidance",
+   "scope": "Demonstration housing with alternate technologies",
+   "enforcement_status": "54 technologies identified; six LHPs of 1,000+ houses each",
+   "counts": {
+    "technologies_identified": 54,
+    "lhps": 6
+   },
+   "gaps_critiques": [
+    "High per-unit cost (sibling file)"
+   ],
+   "who_working": [
+    "MoHUA",
+    "BMTPC"
+   ],
+   "templates_tools": [
+    "LHP operational guidelines",
+    "LHP Indore booklet"
+   ],
+   "sources": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2149389",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.bmtpc.org/DataFiles/CMS/file/PDF_Files/LHP_operational_Guidelines_2019.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2025-07"
+  },
+  {
+   "id": "CS36",
+   "category": "template",
+   "name": "Model Guidelines for Development and Regulation of Retirement Homes",
+   "owner": "MoHUA (2019); reaffirmed by MoSJE reply 2026",
+   "latest_version": "6 Mar 2019",
+   "legal_status": "voluntary model",
+   "scope": "Retirement home design, services, RERA registration, tripartite agreement",
+   "enforcement_status": "Circulated to all States/UTs (Rajya Sabha reply 24 Jul 2026)",
+   "counts": {},
+   "gaps_critiques": [
+    "State adoption NF"
+   ],
+   "who_working": [
+    "MoHUA",
+    "MoSJE"
+   ],
+   "templates_tools": [
+    "Model tripartite agreement"
+   ],
+   "sources": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1567646",
+     "tag": "fetched"
+    },
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2288911",
+     "tag": "fetched"
+    }
+   ],
+   "as_of": "2026-07-24"
+  },
+  {
+   "id": "CS37",
+   "category": "template",
+   "name": "BOCW Model Welfare Scheme and Action Plan",
+   "owner": "Ministry of Labour and Employment",
+   "latest_version": "2018 (modified after SC order 4 Oct 2018)",
+   "legal_status": "directed by Supreme Court (WP(C) 318/2006)",
+   "scope": "Construction worker welfare boards",
+   "enforcement_status": "States/UTs requested to comply",
+   "counts": {},
+   "gaps_critiques": [
+    "Compliance data NF"
+   ],
+   "who_working": [
+    "MoLE",
+    "State BOCW boards"
+   ],
+   "templates_tools": [
+    "Model scheme text"
+   ],
+   "sources": [
+    {
+     "url": "https://labour.gov.in/sites/default/files/modified_model_welfare_scheme.pdf",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2018-10"
+  },
+  {
+   "id": "CS38",
+   "category": "template",
+   "name": "Model Tenancy Act 2021",
+   "owner": "MoHUA",
+   "latest_version": "Cabinet approval Jun 2021",
+   "legal_status": "model law",
+   "scope": "Rental housing",
+   "enforcement_status": "Adopted by AP, TN, UP, Assam; reportedly six incl. Uttarakhand, Arunachal (PRS, Dec 2025)",
+   "counts": {
+    "states_adopted": 6
+   },
+   "gaps_critiques": [
+    "Slow adoption"
+   ],
+   "who_working": [
+    "MoHUA",
+    "PRS"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/model-tenancy-act-2",
+     "tag": "snippet",
+     "note": "sibling file"
+    }
+   ],
+   "as_of": "2025-12"
+  },
+  {
+   "id": "CS39",
+   "category": "regulation",
+   "name": "Construction and Demolition Waste Management Rules 2025",
+   "owner": "MoEFCC",
+   "latest_version": "Notified 2 Apr 2025; in force 1 Apr 2026",
+   "legal_status": "mandatory",
+   "scope": "C&D waste; recycled content; EPR",
+   "enforcement_status": "Recycled C&D content in buildings 5% (2026-27) to 25% (2030-31)",
+   "counts": {},
+   "gaps_critiques": [
+    "Gazette text not opened (sibling file)"
+   ],
+   "who_working": [
+    "MoEFCC",
+    "CPCB",
+    "ULBs"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.cseindia.org/india-manages-to-recover-and-recycle-only-about-1-per-cent-of-its-construction-and-demolition-10326",
+     "tag": "snippet",
+     "note": "context; see schemes_policy.md"
+    }
+   ],
+   "as_of": "2026-04-01"
+  },
+  {
+   "id": "CS40",
+   "category": "template",
+   "name": "Telangana Cool Roof Policy 2023-28",
+   "owner": "Govt of Telangana (MA&UD)",
+   "latest_version": "2023",
+   "legal_status": "mandatory for specified building classes (reports conflict)",
+   "scope": "Cool roofs on govt, non-residential, larger residential",
+   "enforcement_status": "Target 300 sq km (200 sq km Hyderabad) by 2028-29; year-1 7.5 sq km; linked to permits; uptake reported dismal",
+   "counts": {
+    "target_sqkm": 300
+   },
+   "gaps_critiques": [
+    "Low uptake",
+    "Mandate scope unclear"
+   ],
+   "who_working": [
+    "Govt of Telangana",
+    "NRDC India",
+    "ASCI"
+   ],
+   "templates_tools": [],
+   "sources": [
+    {
+     "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy",
+     "tag": "snippet"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/nation/current-affairs/adoption-of-ambitiously-carved-cool-roof-policy-remains-dismal-894896",
+     "tag": "snippet"
+    }
+   ],
+   "as_of": "2023"
+  }
+ ],
+ "not_found": [
+  "NBCS 2026 full text and state adoption count",
+  "Final RPwD non-negotiable accessibility rules",
+  "Latest editions of IS 13920, IS 4326, IS 13827, IS 13828; CLT IS number; fly ash brick and AAC standard editions",
+  "ECBC/ENS compliance counts and audits (AEEE, Shakti, NRDC)",
+  "ENS 2018/2021 state notification list",
+  "Current OBPS coverage",
+  "GRIHA, EDGE India, Shunya, WELL India totals",
+  "Indian EPD programme operator; number of Indian construction EPDs",
+  "DSR 2023 Vol 1 masonry items; state SORs with CSEB/bamboo/LC3",
+  "NITI SDG Urban Index; UN-Habitat adequacy applied to India; academic housing quality indices",
+  "PMAY-U design typologies; Eco Niwas design guidelines; NDMA cool roof guidance; NRDC/IIPH heat guides; CPWD green building guidelines; Model Rent Control; C&D plan templates",
+  "2025-26 code work of Shakti, GBPN, WRI India, Greentech, Saint-Gobain Research India, CEPT CARBSE"
+ ]
+}

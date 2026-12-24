@@ -1,0 +1,997 @@
+{
+ "lens": "safety",
+ "title": "Safety and collapses",
+ "takeaways": [
+  "Structure collapses killed 1,525 people in India in 2024, down from 1,644 in 2023.",
+  "Homes cause most collapse deaths: 988 of 1,525 in 2024.",
+  "India publishes no national count of construction worker deaths or injuries.",
+  "L&T alone reported 29 worker deaths in FY26; DLF reports no contractor safety data.",
+  "Inquiries blame officials, but hospital fire cases show zero convictions in a decade."
+ ],
+ "headline_stats": [
+  {
+   "id": "safety-s1",
+   "label": "Structure collapse deaths, 2024",
+   "value": "1,525",
+   "unit": "deaths",
+   "as_of": "2024",
+   "source_ids": [
+    "safety-src1"
+   ],
+   "verify": "official",
+   "note": "1,435 accidents, 151 injured. NCRB ADSI 2024, Table 1.7."
+  },
+  {
+   "id": "safety-s2",
+   "label": "Residential collapse deaths, 2024",
+   "value": "988",
+   "unit": "deaths",
+   "as_of": "2024",
+   "source_ids": [
+    "safety-src1"
+   ],
+   "verify": "official",
+   "note": "About 65% of collapse deaths; 922 accidents."
+  },
+  {
+   "id": "safety-s12",
+   "label": "Residential share of structure collapse deaths, 2024",
+   "value": "64.8",
+   "unit": "%",
+   "as_of": "2024",
+   "source_ids": [
+    "safety-src1"
+   ],
+   "verify": "official",
+   "note": "Computed from 988 residential collapse deaths and 1,525 collapse deaths (NCRB ADSI 2024).",
+   "computed": true,
+   "derived_from": [
+    "safety-s2",
+    "safety-s1"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "safety-s3",
+   "label": "Bridge collapse accidents, 2024",
+   "value": "30",
+   "unit": "accidents",
+   "as_of": "2024",
+   "source_ids": [
+    "safety-src1",
+    "safety-src2"
+   ],
+   "verify": "official",
+   "note": "Up from 5 in 2023; 33 deaths in 2024."
+  },
+  {
+   "id": "safety-s4",
+   "label": "Delhi house collapse calls, 2025",
+   "value": "544",
+   "unit": "calls",
+   "as_of": "2025",
+   "source_ids": [
+    "safety-src6"
+   ],
+   "verify": "fetched",
+   "note": "464 in 2024. Delhi Fire Services data via Hindustan Times."
+  },
+  {
+   "id": "safety-s5",
+   "label": "Mumbai C1 very dangerous buildings",
+   "value": "174",
+   "unit": "buildings",
+   "as_of": "28 Apr 2026",
+   "source_ids": [
+    "safety-src9"
+   ],
+   "verify": "snippet",
+   "note": "141 private; 79 private ones still occupied on 30 Apr."
+  },
+  {
+   "id": "safety-s6",
+   "label": "Delhi PGs with fire NOC",
+   "value": "1.2",
+   "unit": "%",
+   "as_of": "Sep 2026",
+   "source_ids": [
+    "safety-src8"
+   ],
+   "verify": "fetched",
+   "note": "31 of 2,453 PGs; only 8 had structural stability certificates."
+  },
+  {
+   "id": "safety-s7",
+   "label": "Estimated construction deaths per year",
+   "value": "11,614+",
+   "unit": "deaths/yr",
+   "as_of": "2008 to 2012",
+   "source_ids": [
+    "safety-src16"
+   ],
+   "verify": "snippet",
+   "note": "Academic minimum estimate, not an official count."
+  },
+  {
+   "id": "safety-s8",
+   "label": "L&T worker fatalities, FY26",
+   "value": "29",
+   "unit": "deaths",
+   "as_of": "FY2025-26",
+   "source_ids": [
+    "safety-src11"
+   ],
+   "verify": "fetched",
+   "note": "33 in FY25; about 3.8 lakh workers, mostly contract."
+  },
+  {
+   "id": "safety-s9",
+   "label": "Gujarat construction deaths, 2025",
+   "value": "130",
+   "unit": "deaths",
+   "as_of": "2025",
+   "source_ids": [
+    "safety-src18"
+   ],
+   "verify": "fetched",
+   "note": "RTI data via workers' union; falls from height 60%."
+  },
+  {
+   "id": "safety-s10",
+   "label": "Hospital fire convictions, 10 major fires",
+   "value": "0",
+   "unit": "convictions",
+   "as_of": "Aug 2026",
+   "source_ids": [
+    "safety-src22"
+   ],
+   "verify": "fetched",
+   "note": "104 deaths, 29 accused, all on bail."
+  },
+  {
+   "id": "safety-s11",
+   "label": "OSH Code safety officer threshold, construction",
+   "value": "250",
+   "unit": "workers",
+   "as_of": "8 May 2026",
+   "source_ids": [
+    "safety-src19"
+   ],
+   "verify": "fetched",
+   "note": "Safety committee needed at 500 or more workers."
+  }
+ ],
+ "charts": [
+  {
+   "id": "safety-c1",
+   "title": "Structure collapse deaths by type, 2023 vs 2024",
+   "type": "bar",
+   "unit": "deaths",
+   "x_label": "Structure type",
+   "series": [
+    {
+     "name": "2023",
+     "points": [
+      {
+       "x": "Residential",
+       "y": 1125
+      },
+      {
+       "x": "Official/commercial",
+       "y": 91
+      },
+      {
+       "x": "Dam",
+       "y": 7
+      },
+      {
+       "x": "Bridge",
+       "y": 5
+      },
+      {
+       "x": "Others",
+       "y": 416
+      }
+     ]
+    },
+    {
+     "name": "2024",
+     "points": [
+      {
+       "x": "Residential",
+       "y": 988
+      },
+      {
+       "x": "Official/commercial",
+       "y": 59
+      },
+      {
+       "x": "Dam",
+       "y": 13
+      },
+      {
+       "x": "Bridge",
+       "y": 33
+      },
+      {
+       "x": "Others",
+       "y": 432
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "safety-src1",
+    "safety-src3"
+   ],
+   "note": "NCRB ADSI primary tables. Under-construction sites are not a separate category."
+  },
+  {
+   "id": "safety-c2",
+   "title": "Structure collapse accidents (cases), 2022 to 2024",
+   "type": "line",
+   "unit": "cases",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "All structures",
+     "points": [
+      {
+       "x": "2022",
+       "y": 1604
+      },
+      {
+       "x": "2023",
+       "y": 1587
+      },
+      {
+       "x": "2024",
+       "y": 1435
+      }
+     ]
+    },
+    {
+     "name": "Residential",
+     "points": [
+      {
+       "x": "2022",
+       "y": 1176
+      },
+      {
+       "x": "2023",
+       "y": 1123
+      },
+      {
+       "x": "2024",
+       "y": 922
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "safety-src2",
+    "safety-src4"
+   ],
+   "note": "Cases, not deaths. Deaths: 1,644 (2023), 1,525 (2024)."
+  },
+  {
+   "id": "safety-c3",
+   "title": "Delhi Fire Services house collapse calls",
+   "type": "bar",
+   "unit": "calls",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Calls",
+     "points": [
+      {
+       "x": "2024",
+       "y": 464
+      },
+      {
+       "x": "2025",
+       "y": 544
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "safety-src6"
+   ],
+   "note": "Hindustan Times data cited by Outlook. 76 calls Jan to May 2026."
+  },
+  {
+   "id": "safety-c4",
+   "title": "Mumbai C1 very dangerous buildings, pre-monsoon",
+   "type": "bar",
+   "unit": "buildings",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "C1 buildings",
+     "points": [
+      {
+       "x": "2023",
+       "y": 387
+      },
+      {
+       "x": "2024",
+       "y": 188
+      },
+      {
+       "x": "2025",
+       "y": 134
+      },
+      {
+       "x": "2026",
+       "y": 174
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "safety-src10",
+    "safety-src9"
+   ],
+   "note": "Media reports of BMC lists; a conflicting 322 figure exists for 2025."
+  },
+  {
+   "id": "safety-c5",
+   "title": "Worker fatalities in FY26 company filings",
+   "type": "hbar",
+   "unit": "deaths",
+   "x_label": "Company",
+   "series": [
+    {
+     "name": "FY26",
+     "points": [
+      {
+       "x": "L&T",
+       "y": 29
+      },
+      {
+       "x": "Dalmia Bharat",
+       "y": 5
+      },
+      {
+       "x": "Ambuja Cements",
+       "y": 3
+      },
+      {
+       "x": "Lodha",
+       "y": 2
+      }
+     ]
+    },
+    {
+     "name": "FY25",
+     "points": [
+      {
+       "x": "L&T",
+       "y": 33
+      },
+      {
+       "x": "Dalmia Bharat",
+       "y": 3
+      },
+      {
+       "x": "Ambuja Cements",
+       "y": 2
+      },
+      {
+       "x": "Lodha",
+       "y": 0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "safety-src11",
+    "safety-src15",
+    "safety-src14",
+    "safety-src12"
+   ],
+   "note": "Workers incl. contract workers, per BRSR. DLF reports no workers."
+  },
+  {
+   "id": "safety-c6",
+   "title": "Deaths in major collapses and fires, 2024 to 2026",
+   "type": "hbar",
+   "unit": "deaths",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Deaths",
+     "points": [
+      {
+       "x": "Ghatkopar hoarding, Mumbai (13 May 2024)",
+       "y": 17.0
+      },
+      {
+       "x": "Rajkot TRP game zone fire (25 May 2024)",
+       "y": 27.0
+      },
+      {
+       "x": "Surat Sachin building (6 Jul 2024)",
+       "y": 7.0
+      },
+      {
+       "x": "Mustafabad, Delhi (19 Apr 2025)",
+       "y": 11.0
+      },
+      {
+       "x": "Jhalawar school, Rajasthan (25 Jul 2025)",
+       "y": 7.0
+      },
+      {
+       "x": "Ennore arch, Tamil Nadu (30 Sep 2025)",
+       "y": 9.0
+      },
+      {
+       "x": "Saidulajab, Delhi (30 May 2026)",
+       "y": 6.0
+      },
+      {
+       "x": "Satya Niketan PG, Delhi (6 Sep 2026)",
+       "y": 7.0
+      },
+      {
+       "x": "Chawri Bazaar, Delhi (Nov 2026)",
+       "y": 6.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "safety-src23",
+    "safety-src24",
+    "safety-src28",
+    "safety-src29",
+    "safety-src27",
+    "safety-src25",
+    "safety-src26",
+    "safety-src6",
+    "safety-src37",
+    "safety-src7"
+   ],
+   "note": "Events with a range or an initial count (Gambhira bridge, Jhansi NICU) are not plotted.",
+   "auto": "viz1",
+   "derived_from": [
+    "safety-t1"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "safety-t1",
+   "title": "Major collapses and fires, 2024 to 2026",
+   "columns": [
+    "Event",
+    "Date",
+    "Deaths",
+    "Finding or action"
+   ],
+   "rows": [
+    [
+     "Ghatkopar hoarding, Mumbai",
+     "13 May 2024",
+     "17",
+     "Bhosale panel: criminal conspiracy, regulatory failure; FIRs urged"
+    ],
+    [
+     "Rajkot TRP game zone fire",
+     "25 May 2024",
+     "27",
+     "SIT: negligence by operators, RMC, police; no fire NOC"
+    ],
+    [
+     "Surat Sachin building",
+     "6 Jul 2024",
+     "7",
+     "Evacuation notice ignored; FIR on owners (BNS 105)"
+    ],
+    [
+     "Jhansi NICU fire",
+     "15 Nov 2024",
+     "10 (initial)",
+     "Short circuit; no FIR by Aug 2026"
+    ],
+    [
+     "Mustafabad, Delhi",
+     "19 Apr 2025",
+     "11",
+     "Magisterial probe; engineer show-caused; findings NF"
+    ],
+    [
+     "Gambhira bridge, Vadodara",
+     "9 Jul 2025",
+     "20 to 21",
+     "Pedestal and joints crushed; 4 engineers suspended"
+    ],
+    [
+     "Jhalawar school, Rajasthan",
+     "25 Jul 2025",
+     "7",
+     "Not on dilapidated list; 5 staff suspended"
+    ],
+    [
+     "Ennore arch, Tamil Nadu",
+     "30 Sep 2025",
+     "9",
+     "3 contractors arrested; findings NF"
+    ],
+    [
+     "Saidulajab, Delhi",
+     "30 May 2026",
+     "6",
+     "Inquiry: MCD lapses, records made after collapse"
+    ],
+    [
+     "Satya Niketan PG, Delhi",
+     "6 Sep 2026",
+     "7",
+     "No sanctioned plan, illegal basement, no fire NOC"
+    ],
+    [
+     "Chawri Bazaar, Delhi",
+     "Nov 2026",
+     "6",
+     "3 contractors arrested (BNS 105)"
+    ]
+   ],
+   "source_ids": [
+    "safety-src23",
+    "safety-src24",
+    "safety-src28",
+    "safety-src29",
+    "safety-src27",
+    "safety-src25",
+    "safety-src26",
+    "safety-src6",
+    "safety-src37",
+    "safety-src7"
+   ]
+  },
+  {
+   "id": "safety-t2",
+   "title": "Safety rules and their status",
+   "columns": [
+    "Rule",
+    "What it requires",
+    "Status"
+   ],
+   "rows": [
+    [
+     "OSH Code 2020 + Central Rules 2026",
+     "Safety officer at 250+ workers; committee at 500+; e-registration",
+     "In force 21 Nov 2025; rules 8 May 2026"
+    ],
+    [
+     "MMC Act s.353B (Mumbai)",
+     "Structural audit of buildings over 30 years",
+     "Mandatory; compliance weak"
+    ],
+    [
+     "Karnataka Prof. Civil Engineers Act 2024",
+     "Registered engineers certify designs",
+     "Notified 10 Jun 2024; rules NF"
+    ],
+    [
+     "IS 1893:2025 seismic map",
+     "Added Zone VI",
+     "Withdrawn 3 Mar 2026; 2016 code applies"
+    ],
+    [
+     "SC directions, Dec 2024",
+     "No utilities or loans without OC; officials liable",
+     "Binding"
+    ],
+    [
+     "RERA s.14(3)",
+     "Builder fixes structural defects for 5 years",
+     "In force"
+    ]
+   ],
+   "source_ids": [
+    "safety-src19",
+    "safety-src34",
+    "safety-src32",
+    "safety-src30",
+    "safety-src31",
+    "safety-src33"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "2023 collapse deaths",
+   "values": [
+    "1,587 deaths (earlier notes, via OpenCity)",
+    "1,587 cases and 1,644 deaths (NCRB Table 1.7)"
+   ],
+   "source_ids": [
+    "safety-src3",
+    "safety-src4"
+   ]
+  },
+  {
+   "topic": "2024 state collapse deaths",
+   "values": [
+    "UP 223, Maharashtra 220 (SuperKalam)",
+    "UP 224, Maharashtra 223 (Factly)"
+   ],
+   "source_ids": [
+    "safety-src35",
+    "safety-src5"
+   ]
+  },
+  {
+   "topic": "2021 collapse deaths",
+   "values": [
+    "1,536 (Factly)",
+    "1,630 (same Factly article)"
+   ],
+   "source_ids": [
+    "safety-src36"
+   ]
+  },
+  {
+   "topic": "Chawri Bazaar deaths, Nov 2026",
+   "values": [
+    "at least 7 (Daily Jagran)",
+    "6 (The News Mill)"
+   ],
+   "source_ids": [
+    "safety-src7",
+    "safety-src37"
+   ]
+  },
+  {
+   "topic": "Mumbai C1 count 2025",
+   "values": [
+    "134 (Free Press Journal)",
+    "322 extremely dangerous (PropNewsTime)"
+   ],
+   "source_ids": [
+    "safety-src10"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: National construction worker death or injury series; DGFASLI does not cover construction.",
+  "NF: NCRB primary state-wise collapse table for 2024 and national deaths for 2015 to 2022.",
+  "NF: Final inquiry findings for Mustafabad, Surat Sachin, Ennore and Gambhira bridge.",
+  "NF: State OSH rules status and number of construction safety officers appointed.",
+  "NF: Conviction counts in building collapse cases; trial status of Rajkot fire case.",
+  "NF: Bengaluru and Hyderabad structural audit mandates; third-party proof-checking rules.",
+  "NF: UltraTech FY26 contract-worker fatalities; CREDAI safety programme data."
+ ],
+ "actors_mentioned": [
+  "NCRB",
+  "BIS",
+  "NDMA",
+  "Ministry of Labour and Employment",
+  "DGFASLI",
+  "CAG",
+  "Delhi Fire Services",
+  "MCD",
+  "BMC",
+  "MHADA",
+  "NMMC",
+  "Supreme Court of India",
+  "Delhi High Court",
+  "MahaRERA",
+  "Larsen & Toubro",
+  "Lodha (Macrotech)",
+  "DLF",
+  "Ambuja Cements",
+  "Dalmia Bharat",
+  "BHEL",
+  "Construction Workers' Organization (Gujarat)",
+  "CWFI (CITU)",
+  "Aajeevika Bureau",
+  "VJTI",
+  "IIT Bombay",
+  "IIT Delhi",
+  "NIT Surat",
+  "Karnataka Council of Professional Civil Engineers"
+ ],
+ "sources": [
+  {
+   "id": "safety-src1",
+   "title": "NCRB ADSI 2024 Table 1.7: injured and died, other causes",
+   "publisher": "NCRB, MHA",
+   "date": "2025",
+   "url": "https://www.ncrb.mha.gov.in/uploads/files/Table17allindia1.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src2",
+   "title": "NCRB ADSI 2024 Table 1.6: accidents, other causes 2023-2024",
+   "publisher": "NCRB, MHA",
+   "date": "2025",
+   "url": "https://www.ncrb.mha.gov.in/uploads/files/Table16allindia1.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src3",
+   "title": "NCRB ADSI 2023 Table 1.7",
+   "publisher": "NCRB, MHA",
+   "date": "2024",
+   "url": "https://www.ncrb.mha.gov.in/uploads/files/Table17allindia.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src4",
+   "title": "NCRB ADSI 2023 Table 1.6",
+   "publisher": "NCRB, MHA",
+   "date": "2024",
+   "url": "https://www.ncrb.mha.gov.in/uploads/files/Table16allindia.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src5",
+   "title": "Four states account for half of India's building collapse deaths",
+   "publisher": "Factly",
+   "date": "2026",
+   "url": "https://factly.in/four-states-account-for-half-of-indias-building-collapse-deaths/",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src6",
+   "title": "From Satya Niketan to Saidulajab: why does MCD keep looking away",
+   "publisher": "Outlook",
+   "date": "2026-09-07",
+   "url": "https://www.outlookindia.com/national/from-satya-niketan-to-saidulajab-why-does-mcd-keep-looking-away",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src7",
+   "title": "Seven Delhi building collapses claim 32 lives in 6 months",
+   "publisher": "Daily Jagran",
+   "date": "2026-11-18",
+   "url": "https://www.thedailyjagran.com/india/news/seven-delhi-building-collapses-claim-32-lives-in-6-months-mcd-says-4-million-manhours-needed-to-survey-all-structures-10336713",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src8",
+   "title": "1.2% buildings with fire NOC, less than 30% have sanctioned plans: MCD survey",
+   "publisher": "Business Today",
+   "date": "2026-09-15",
+   "url": "https://www.businesstoday.in/india/story/1-2-buildings-with-fire-noc-less-than-30-have-sanctioned-plans-mcd-surveys-shocking-findings-after-satya-niketan-pg-collapse-555562-2026-09-15",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src9",
+   "title": "BMC chief flags 174 dangerous buildings",
+   "publisher": "Free Press Journal",
+   "date": "2026-04-28",
+   "url": "https://www.freepressjournal.in/mumbai/mumbai-monsoon-preparedness-bmc-chief-ashwini-bhide-flags-174-dangerous-buildings-in-city-announces-10-per-cent-water-cut-from-may-15",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src10",
+   "title": "BMC identifies 134 dilapidated buildings in pre-monsoon survey",
+   "publisher": "Free Press Journal",
+   "date": "2025",
+   "url": "https://www.freepressjournal.in/mumbai/mumbai-news-bmc-identifies-134-dilapidated-buildings-in-pre-monsoon-survey-57-vacated-77-still-occupied",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src11",
+   "title": "L&T Business Responsibility and Sustainability Report 2025-26",
+   "publisher": "Larsen & Toubro",
+   "date": "2026",
+   "url": "https://investors.larsentoubro.com/pdf/2026/Business%20Responsibility%20and%20Sustainability%20Reporting%202025-26.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src12",
+   "title": "Lodha (Macrotech) BRSR FY26",
+   "publisher": "NSE filing",
+   "date": "2026-07-10",
+   "url": "https://nsearchives.nseindia.com/corporate/BRSR_543287_10072026181134.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src13",
+   "title": "DLF BRSR FY26",
+   "publisher": "NSE filing",
+   "date": "2026-07-11",
+   "url": "https://nsearchives.nseindia.com/corporate/DLF_11072026155356_Letter.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src14",
+   "title": "Ambuja Cements BRSR FY26",
+   "publisher": "NSE filing",
+   "date": "2026-05-30",
+   "url": "https://nsearchives.nseindia.com/corporate/AMBUJACEM_30052026183805_ACL_BRSR_30052026.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src15",
+   "title": "Dalmia Bharat BRSR FY26",
+   "publisher": "NSE filing",
+   "date": "2026-06-04",
+   "url": "https://nsearchives.nseindia.com/corporate/BRSR_542216_04062026222401.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src16",
+   "title": "An estimate of fatal accidents in Indian construction (Patel and Jha, ARCOM 2016)",
+   "publisher": "ARCOM proceedings",
+   "date": "2016",
+   "url": "https://gosmartbricks.com/-docs/proceedings/d6a912ba593337be26ef9ff564540444.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src17",
+   "title": "They built this city: construction workers injured in Delhi, FIRs 2016-2018",
+   "publisher": "Injury Epidemiology (PMC)",
+   "date": "2022",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9306058",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src18",
+   "title": "Gujarat records 1,746 construction worker deaths",
+   "publisher": "Counterview",
+   "date": "2026-04-27",
+   "url": "https://www.counterview.in/2026/04/gujarat-records-1746-construction.html",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src19",
+   "title": "OSH (Central) Rules 2026: key features",
+   "publisher": "PRS Legislative Research",
+   "date": "2026-05",
+   "url": "https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src20",
+   "title": "Performance audit on welfare of BOC workers, Uttar Pradesh (Report 4 of 2025)",
+   "publisher": "CAG",
+   "date": "2025",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2025/Final-rReport-No.04-WOBCW-English-UP---signed-07-05-2025-0689b2ec7244ad9.46184642.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src21",
+   "title": "Performance audit on welfare of BOC workers, Rajasthan",
+   "publisher": "CAG",
+   "date": "2025",
+   "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/AR-BOCW-GoR-English-0699591721b9cc5.05195640.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src22",
+   "title": "104 died in 10 major hospital fires in last decade, 0 convictions",
+   "publisher": "ThePrint",
+   "date": "2026-08-27",
+   "url": "https://theprint.in/india/104-died-in-10-major-hospital-fires-in-last-decade-none-got-justice-0-convictions-all-accused-on-bail/3025288/",
+   "verify": "fetched"
+  },
+  {
+   "id": "safety-src23",
+   "title": "Ghatkopar hoarding collapse was criminal conspiracy: inquiry committee",
+   "publisher": "Free Press Journal",
+   "date": "2026",
+   "url": "https://www.freepressjournal.in/mumbai/ghatkopar-hoarding-collapse-was-criminal-conspiracy-regulatory-failure-inquiry-committee-recommends-firs-against-police-bmc-officials",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src24",
+   "title": "Gujarat fire tragedy: SIT cites serious negligence",
+   "publisher": "The Tribune",
+   "date": "2024-06-03",
+   "url": "https://www.tribuneindia.com/news/india/gujarat-fire-tragedy-sit-cites-serious-negligence-on-part-of-officials-gaming-zone-owners-627516",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src25",
+   "title": "Vadodara bridge collapsed due to crushing of pedestal, articulation joints",
+   "publisher": "Scroll",
+   "date": "2025-07",
+   "url": "https://scroll.in/latest/1084426/scroll_in",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src26",
+   "title": "Ennore SEZ arch collapse kills 9 migrant workers",
+   "publisher": "The Federal",
+   "date": "2025-09-30",
+   "url": "https://thefederal.com/category/states/south/tamil-nadu/ennore-power-plant-accident-chennai-steel-arch-collapse-209626",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src27",
+   "title": "L-G orders magisterial probe into Mustafabad building collapse",
+   "publisher": "The Tribune",
+   "date": "2025-04",
+   "url": "https://www.tribuneindia.com/news/delhi/l-g-saxena-orders-magisterial-probe-into-mustafabad-building-collapse",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src28",
+   "title": "Surat building collapse death toll rises to 7; FIR against owners",
+   "publisher": "DT Next (PTI)",
+   "date": "2024-07",
+   "url": "https://www.dtnext.in/news/national/surat-building-collapse-death-toll-rises-to-7-fir-against-owners-1-person-held-793713",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src29",
+   "title": "Primary reason of fire was short circuit: inquiry team on Jhansi",
+   "publisher": "The Tribune",
+   "date": "2024-11",
+   "url": "https://www.tribuneindia.com/news/uttar-pradesh/primary-reason-of-fire-was-short-circuit-inquiry-team-on-jhansi-medical-college-fire-incident",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src30",
+   "title": "BIS revokes new seismic map with high-risk Zone VI",
+   "publisher": "Vision IAS (citing Economic Times)",
+   "date": "2026-03-07",
+   "url": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-03-07/the-economic-times/environment/bis-revokes-new-seismic-map-with-high-risk-zone-vi",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src31",
+   "title": "No trade licence or loans for illegal buildings: SC directions",
+   "publisher": "LiveLaw",
+   "date": "2024-12-17",
+   "url": "https://livelaw.in/supreme-court/no-trade-license-or-loans-for-illegal-buildings-officers-liable-for-wrong-completion-certificates-supreme-court-issues-directions-278738",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src32",
+   "title": "Karnataka Professional Civil Engineers Act 2024 (Act 31 of 2024)",
+   "publisher": "PRS / Govt of Karnataka",
+   "date": "2024-06-10",
+   "url": "https://prsindia.org/files/bills_acts/acts_states/karnataka/2024/Act31of2024KA.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src33",
+   "title": "MahaRERA directs Borivali developer to fix structural defects within 30 days",
+   "publisher": "Free Press Journal",
+   "date": "2025",
+   "url": "https://www.freepressjournal.in/mumbai/maharera-directs-borivali-developer-to-fix-structural-defects-in-flats-within-30-days",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src34",
+   "title": "Structural audit of old buildings (MMC Act s.353B)",
+   "publisher": "Taxguru",
+   "date": "undated",
+   "url": "https://taxguru.in/?p=62325",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src35",
+   "title": "Nearly 8,000 people died due to collapse of structures in 5 years",
+   "publisher": "SuperKalam",
+   "date": "2026-09-08",
+   "url": "https://superkalam.com/current-affairs/08-09-2026/nearly-8-000-people-died-due-to-collapse-of-structures-in-5-years-pg9-c79eb6d6-d398-44bb-a9e3-3a5e98d72314",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src36",
+   "title": "More than 13,000 lost lives in structure collapses in the last 5 years",
+   "publisher": "Factly",
+   "date": "undated",
+   "url": "https://factly.in/more-than-13000-lost-lives-in-structure-collapses-in-the-last-5-years",
+   "verify": "snippet"
+  },
+  {
+   "id": "safety-src37",
+   "title": "Delhi building collapse kills six; three contractors arrested",
+   "publisher": "The News Mill",
+   "date": "2026-11",
+   "url": "https://thenewsmill.com/2026/11/delhi-building-collapse-kills-six-three-contractors-arrested/",
+   "verify": "snippet"
+  }
+ ]
+}

@@ -1,0 +1,905 @@
+{
+ "lens": "skills",
+ "title": "Skills and data",
+ "takeaways": [
+  "State town planning departments had up to 42% of 3,945 posts vacant in 2021.",
+  "PMAY-G certified 3,08,330 rural masons by December 2025.",
+  "No national building stock database exists; Census 2027 houselisting is the nearest count.",
+  "PM Surya Ghar put rooftop solar on 72 lakh homes by December 2026.",
+  "We found no readable current count of architects, planners or civil engineers."
+ ],
+ "headline_stats": [
+  {
+   "id": "skills-s1",
+   "label": "Vacancy in state town planning posts",
+   "value": "up to 42",
+   "unit": "%",
+   "as_of": "Sep 2021",
+   "source_ids": [
+    "skills-src1",
+    "skills-src2"
+   ],
+   "verify": "official",
+   "note": "Against 3,945 sanctioned posts. No post-2021 update found."
+  },
+  {
+   "id": "skills-s2",
+   "label": "Extra town planner posts recommended",
+   "value": "8,268",
+   "unit": "posts",
+   "as_of": "Sep 2021",
+   "source_ids": [
+    "skills-src1"
+   ],
+   "verify": "official",
+   "note": "Lateral entry for 3 to 5 years."
+  },
+  {
+   "id": "skills-s3",
+   "label": "Estimated town planners needed",
+   "value": "about 12,000",
+   "unit": "planners",
+   "as_of": "Sep 2021",
+   "source_ids": [
+    "skills-src3"
+   ],
+   "verify": "snippet",
+   "note": "Benchmark of one planner per 30,000 urban residents (secondary reports of NITI)."
+  },
+  {
+   "id": "skills-s4",
+   "label": "PMAY-G rural masons certified",
+   "value": "3,08,330",
+   "unit": "masons",
+   "as_of": "9 Dec 2025",
+   "source_ids": [
+    "skills-src7"
+   ],
+   "verify": "official",
+   "note": "Of 3,81,986 enrolled. Up about 1.62 lakh since Mar 2022 (arithmetic in notes)."
+  },
+  {
+   "id": "skills-s5",
+   "label": "Architects on the COA register",
+   "value": "91,519",
+   "unit": "architects",
+   "as_of": "24 Dec 2026",
+   "source_ids": [
+    "skills-edu-src2",
+    "skills-edu-src3"
+   ],
+   "verify": "fetched",
+   "note": "Sum of COA gender chart. Older undated figure: 1,05,000."
+  },
+  {
+   "id": "skills-s6",
+   "label": "Homes with rooftop solar, PM Surya Ghar",
+   "value": "72",
+   "unit": "lakh households",
+   "as_of": "9 Dec 2026",
+   "source_ids": [
+    "skills-src15"
+   ],
+   "verify": "official",
+   "note": "About 21 lakh with zero bills. Target 75 lakh by Dec 2026 and 1 crore by Mar 2027."
+  },
+  {
+   "id": "skills-s7",
+   "label": "LEDs distributed under UJALA",
+   "value": "36.87",
+   "unit": "crore",
+   "as_of": "Jan 2025",
+   "source_ids": [
+    "skills-src19"
+   ],
+   "verify": "official",
+   "note": "9,586 MW peak demand avoided; about 47,883 million kWh saved per year."
+  },
+  {
+   "id": "skills-s8",
+   "label": "Bengaluru homes without rainwater harvesting",
+   "value": "39,213",
+   "unit": "residential buildings",
+   "as_of": "Mar 2024",
+   "source_ids": [
+    "skills-src21"
+   ],
+   "verify": "fetched",
+   "note": "1,96,591 complied, about 83% of tracked buildings (arithmetic in notes)."
+  },
+  {
+   "id": "skills-s9",
+   "label": "Indian ConTech funding, 2025",
+   "value": "about 358",
+   "unit": "USD million",
+   "as_of": "2025",
+   "source_ids": [
+    "skills-src23"
+   ],
+   "verify": "snippet",
+   "note": "25 rounds, up from about USD 98M in 7 rounds in 2024. Secondary aggregator."
+  },
+  {
+   "id": "skills-s10",
+   "label": "Census 2027 houselisting questions",
+   "value": "33",
+   "unit": "questions",
+   "as_of": "22 Jan 2026",
+   "source_ids": [
+    "skills-src14"
+   ],
+   "verify": "official",
+   "note": "Fieldwork 1 Apr to 30 Sep 2026. Covers house condition and amenities, not building physics."
+  },
+  {
+   "id": "skills-s11",
+   "label": "Construction workers given RPL, PMKVY 4.0",
+   "value": "8,200",
+   "unit": "workers",
+   "as_of": "2025",
+   "source_ids": [
+    "skills-src26"
+   ],
+   "verify": "snippet",
+   "note": "30-hour Recognition of Prior Learning."
+  },
+  {
+   "id": "skills-s12",
+   "label": "Women construction workers trained by MHT",
+   "value": "21,124",
+   "unit": "workers",
+   "as_of": "undated",
+   "source_ids": [
+    "skills-src27"
+   ],
+   "verify": "snippet",
+   "note": "4,893 certified via CIDC and FICCI."
+  }
+ ],
+ "charts": [
+  {
+   "id": "skills-c1",
+   "title": "PM Surya Ghar rooftop solar households",
+   "type": "line",
+   "unit": "lakh households",
+   "x_label": "Date",
+   "series": [
+    {
+     "name": "Installed",
+     "points": [
+      {
+       "x": "Dec 2025",
+       "y": 24
+      },
+      {
+       "x": "Aug 2026",
+       "y": 50.06
+      },
+      {
+       "x": "Dec 2026",
+       "y": 72
+      }
+     ]
+    },
+    {
+     "name": "Target",
+     "points": [
+      {
+       "x": "Dec 2026",
+       "y": 75
+      },
+      {
+       "x": "Mar 2027",
+       "y": 100
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "skills-src16",
+    "skills-src17",
+    "skills-src15",
+    "skills-src18"
+   ],
+   "note": "July 2026 was a record month at 5.06 lakh installations."
+  },
+  {
+   "id": "skills-c2",
+   "title": "PMAY-G Rural Mason Training",
+   "type": "bar",
+   "unit": "candidates",
+   "x_label": "As on",
+   "series": [
+    {
+     "name": "Enrolled",
+     "points": [
+      {
+       "x": "16 Mar 2022",
+       "y": 224780
+      },
+      {
+       "x": "9 Dec 2025",
+       "y": 381986
+      }
+     ]
+    },
+    {
+     "name": "Certified",
+     "points": [
+      {
+       "x": "16 Mar 2022",
+       "y": 146245
+      },
+      {
+       "x": "9 Dec 2025",
+       "y": 308330
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "skills-src8",
+    "skills-src7"
+   ],
+   "note": "Separate RSETI/DDU-GKY mason track certified 8,048 (not additive)."
+  },
+  {
+   "id": "skills-c3",
+   "title": "Indian ConTech venture funding",
+   "type": "bar",
+   "unit": "USD million",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Funding",
+     "points": [
+      {
+       "x": "2024",
+       "y": 98
+      },
+      {
+       "x": "2025",
+       "y": 358
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "skills-src23",
+    "skills-src24"
+   ],
+   "note": "7 rounds (2024) and 25 rounds (2025). Secondary aggregator; primary report not read."
+  },
+  {
+   "id": "skills-c4",
+   "title": "Bengaluru residential RWH compliance, Mar 2024",
+   "type": "donut",
+   "unit": "buildings",
+   "x_label": "Status",
+   "series": [
+    {
+     "name": "Buildings",
+     "points": [
+      {
+       "x": "Implemented RWH",
+       "y": 196591
+      },
+      {
+       "x": "Not implemented",
+       "y": 39213
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "skills-src21"
+   ],
+   "note": "BWSSB-tracked buildings only."
+  },
+  {
+   "id": "skills-c5",
+   "title": "Town planner capacity gap",
+   "type": "bar",
+   "unit": "posts",
+   "x_label": "Measure",
+   "series": [
+    {
+     "name": "Posts",
+     "points": [
+      {
+       "x": "Sanctioned posts",
+       "y": 3945
+      },
+      {
+       "x": "Extra posts recommended",
+       "y": 8268
+      },
+      {
+       "x": "Planners needed (estimate)",
+       "y": 12000
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "skills-src1",
+    "skills-src3"
+   ],
+   "note": "NITI Aayog 2021. The 12,000 need figure is from secondary reports."
+  }
+ ],
+ "tables": [
+  {
+   "id": "skills-t1",
+   "title": "Skilling programmes for building trades",
+   "columns": [
+    "Programme",
+    "Figure",
+    "As of",
+    "Source"
+   ],
+   "rows": [
+    [
+     "PMAY-G Rural Mason Training",
+     "3,08,330 certified of 3,81,986 enrolled",
+     "9 Dec 2025",
+     "skills-src7"
+    ],
+    [
+     "PMAY-G masons, J&K",
+     "2,494 certified of 2,933 enrolled",
+     "9 Dec 2025",
+     "skills-src31"
+    ],
+    [
+     "PMAY-G masons trained",
+     "2.97 lakh",
+     "Aug 2025",
+     "skills-src9"
+    ],
+    [
+     "Rani Mistri, Jharkhand",
+     "50,000 women trained",
+     "5 Mar 2020",
+     "skills-src10"
+    ],
+    [
+     "NIPUN (MoHUA and NSDC)",
+     "Target: over 1.06 lakh workers (target, not achieved)",
+     "NF",
+     "skills-src12"
+    ],
+    [
+     "Mahila Housing Trust Rani Mistris",
+     "1,200 trained",
+     "NF",
+     "skills-src37"
+    ],
+    [
+     "PMKVY (all sectors)",
+     "Over 1.64 crore trained and certified",
+     "31 Dec 2025 (workers notes say 31 Oct 2025)",
+     "skills-src28"
+    ]
+   ],
+   "source_ids": [
+    "skills-src7",
+    "skills-src31",
+    "skills-src9",
+    "skills-src10",
+    "skills-src12",
+    "skills-src37",
+    "skills-src28"
+   ]
+  },
+  {
+   "id": "skills-t2",
+   "title": "Building data sources",
+   "columns": [
+    "Dataset",
+    "What it holds",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Google Open Buildings v3",
+     "About 1.8 billion detections over 58 million km2 of the Global South; no India count found",
+     "skills-src13"
+    ],
+    [
+     "WorldPop India building counts",
+     "100 m rasters from Google Open Buildings temporal v2.5",
+     "skills-src32"
+    ],
+    [
+     "Census 2027 houselisting",
+     "33 questions; fieldwork Apr to Sep 2026; Phase 2 due Feb 2027",
+     "skills-src14"
+    ],
+    [
+     "Kerala self-enumeration",
+     "Opened 16 Jun 2026; field visits from 1 Jul 2026",
+     "skills-src33"
+    ],
+    [
+     "COA statistics",
+     "Architect registrations and schools of architecture, in charts only",
+     "skills-src4"
+    ],
+    [
+     "AICTE enrolment (as reported)",
+     "Civil and mechanical enrolment falling from 2022-23; overall BTech enrolment rate about 75% in 2024-25",
+     "skills-src6"
+    ]
+   ],
+   "source_ids": [
+    "skills-src13",
+    "skills-src32",
+    "skills-src14",
+    "skills-src33",
+    "skills-src4",
+    "skills-src6"
+   ]
+  },
+  {
+   "id": "skills-t3",
+   "title": "Retrofit and services programmes",
+   "columns": [
+    "Programme",
+    "Metric",
+    "Value",
+    "Source"
+   ],
+   "rows": [
+    [
+     "UJALA",
+     "Annual savings",
+     "Rs 19,153 crore",
+     "skills-src19"
+    ],
+    [
+     "UJALA",
+     "Peak demand avoided",
+     "9,586 MW",
+     "skills-src19"
+    ],
+    [
+     "PM Surya Ghar",
+     "Registrations",
+     "Over 1 crore",
+     "skills-src36"
+    ],
+    [
+     "BWSSB RWH penalty",
+     "Domestic surcharge",
+     "50% for 3 months, then 100%",
+     "skills-src30"
+    ],
+    [
+     "Bengaluru RWH",
+     "Properties penalised",
+     "About 42,000 (Mar 2025)",
+     "skills-src22"
+    ],
+    [
+     "ConTech",
+     "Infra.Market round",
+     "Rs 732 crore (about USD 83M)",
+     "skills-src25"
+    ]
+   ],
+   "source_ids": [
+    "skills-src19",
+    "skills-src36",
+    "skills-src30",
+    "skills-src22",
+    "skills-src25"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Rani Mistri cohort size, Jharkhand",
+   "values": [
+    "50,000 (World Bank, 2020)",
+    "50,000-plus (World Bank, 2026)",
+    "about 55,000 (UNICEF USA)"
+   ],
+   "source_ids": [
+    "skills-src10",
+    "skills-src29",
+    "skills-src11"
+   ]
+  },
+  {
+   "topic": "UJALA LED count",
+   "values": [
+    "36.87 crore distributed (PIB, Jan 2025)",
+    "over 36.9 crore by Jun 2024 (Lok Sabha)",
+    "407.92 crore LED bulbs sold (market sales, Elets)"
+   ],
+   "source_ids": [
+    "skills-src19",
+    "skills-src34",
+    "skills-src20"
+   ]
+  },
+  {
+   "topic": "Bengaluru RWH mandate threshold",
+   "values": [
+    "1,200 sq ft plots vs 2,400 sq ft plots (outlets differ, 2009 rules)"
+   ],
+   "source_ids": [
+    "skills-src30"
+   ]
+  },
+  {
+   "topic": "Census houselisting question count",
+   "values": [
+    "33 questions for Census 2027 (AIR)",
+    "31 questions notified for shelved Census 2021 (Outlook)"
+   ],
+   "source_ids": [
+    "skills-src14",
+    "skills-src35"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: Registered architects in 2026 from COA (chart data not machine-readable).",
+  "NF: Number of architecture colleges and sanctioned intake.",
+  "NF: Civil engineering graduates or intake per year (AICTE).",
+  "NF: Current town planners per capita (post-2021).",
+  "NF: Climate and vernacular content in COA Minimum Standards 2020 or later.",
+  "NF: National statutory licensing body for structural engineers.",
+  "NF: Cumulative CSDCI certifications to 2026; official construction skill shortage estimate.",
+  "NF: Women among PMAY-G certified masons.",
+  "NF: India-specific building count in Google Open Buildings or Microsoft footprints.",
+  "NF: BEE building energy benchmarking database; OBPAS cities live and permits issued.",
+  "NF: Bhuvan, NUIS and National Geospatial Policy 2022 building layers.",
+  "NF: Chennai RWH compliance; greywater mandates; cool roof retrofit counts.",
+  "NF: EESL BEEP and commercial retrofit market size; lift safety data.",
+  "NF: CBRI, SERC and BMTPC budgets and technology transfers; building-material patents.",
+  "NF: Primary Tracxn or Inc42 ConTech funding report."
+ ],
+ "actors_mentioned": [
+  "NITI Aayog",
+  "Council of Architecture (COA)",
+  "AICTE",
+  "MoRD (PMAY-G)",
+  "MoHUA",
+  "NSDC",
+  "CSDCI",
+  "MSDE",
+  "World Bank",
+  "UNICEF",
+  "Mahila Housing Trust",
+  "CREDAI",
+  "Google Research",
+  "WorldPop",
+  "Registrar General of India",
+  "MNRE (PM Surya Ghar)",
+  "EESL (UJALA)",
+  "BWSSB",
+  "Infra.Market",
+  "Tracxn",
+  "ConTech Roundup",
+  "CSIR-CBRI",
+  "CSIR-SERC",
+  "BMTPC"
+ ],
+ "sources": [
+  {
+   "id": "skills-src1",
+   "title": "Reforms in Urban Planning Capacity in India",
+   "publisher": "NITI Aayog",
+   "date": "16 Sep 2021",
+   "url": "https://niti.gov.in/sites/default/files/2023-02/UrbanPlanningCapacity-in-India-16092021.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src2",
+   "title": "NITI urban planning capacity report release",
+   "publisher": "PIB",
+   "date": "Sep 2021",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1755457",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src3",
+   "title": "Reforms in urban planning capacity (planner need)",
+   "publisher": "Free Press Journal",
+   "date": "Sep 2021",
+   "url": "https://www.freepressjournal.in/business/reforms-in-urban-planning-capacity-in-india-to-sustainably-transform-countrys-urban-landscape-niti-aayog-special-secretary",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src4",
+   "title": "COA statistics index",
+   "publisher": "Council of Architecture",
+   "date": "24 Dec 2026",
+   "url": "https://www.coa.gov.in/staging/list_of_council_graph.php",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src5",
+   "title": "Architecture is the fastest growing profession",
+   "publisher": "Construction World",
+   "date": "undated",
+   "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/architecture-is-the-fastest-growing-profession/20844",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src6",
+   "title": "Civil and mechanical engineering enrolment trends (AICTE data)",
+   "publisher": "Careers360",
+   "date": "2025",
+   "url": "https://news.careers360.com/btech-courses-aicte-engineering-enrolment-rise-ai-computer-science-cs-job-decline-civil-mechanical-data-5-yr-high-placement-salary",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src7",
+   "title": "Lok Sabha answer AS240 (PMAY-G Rural Mason Training)",
+   "publisher": "Lok Sabha",
+   "date": "9 Dec 2025",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/3018157/1/AS240_Cwnu4O.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src8",
+   "title": "PMAY-G rural mason training, PQ 256",
+   "publisher": "Rajya Sabha",
+   "date": "16 Mar 2022",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/729740/1/PQ_256_16032022_U1695_p301_p304.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src9",
+   "title": "PMAY-G masons trained",
+   "publisher": "PIB",
+   "date": "Aug 2025",
+   "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2158060",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src10",
+   "title": "Breaking gender stereotypes: Rani Mistri, Jharkhand",
+   "publisher": "World Bank",
+   "date": "5 Mar 2020",
+   "url": "https://www.worldbank.org/en/news/feature/2020/03/05/breaking-gender-stereotypes-rani-mistri-jharkhand",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src11",
+   "title": "Building toilets and educating girls (Rani Mistri)",
+   "publisher": "UNICEF USA",
+   "date": "NF",
+   "url": "https://unicefusa.org/stories/building-toilets-and-educating-girls-about-menstruation-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src12",
+   "title": "NIPUN skill training for construction workers",
+   "publisher": "Swarajya",
+   "date": "NF",
+   "url": "https://swarajyamag.com/news-brief/nipun-project-government-to-provide-skill-training-to-over-1-lakh-construction-workers",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src13",
+   "title": "Google Open Buildings",
+   "publisher": "Google Research",
+   "date": "v3",
+   "url": "https://sites.research.google/open-buildings/",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src14",
+   "title": "Government notifies questions for first phase of Census",
+   "publisher": "AIR News",
+   "date": "23 Jan 2026",
+   "url": "https://www.newsonair.gov.in/government-notifies-questions-to-be-posed-to-citizens-for-first-phase-of-census-starting-april-1",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src15",
+   "title": "Rooftop solar at 72 lakh households under PM Surya Ghar",
+   "publisher": "AIR News",
+   "date": "9 Dec 2026",
+   "url": "https://newsonair.gov.in/rooftop-solar-systems-installed-at-72-lakh-households-under-pm-surya-ghar-muft-bijli-yojana-union-minister-pralhad-joshi/",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src16",
+   "title": "Over 24 lakh households installed rooftop solar",
+   "publisher": "AIR News",
+   "date": "8 Dec 2025",
+   "url": "https://www.newsonair.gov.in/over-24-lakh-households-installed-rooftop-solar-systems-under-pm-surya-ghar-scheme",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src17",
+   "title": "PM Surya Ghar crosses 50 lakh households",
+   "publisher": "YourStory",
+   "date": "Aug 2026",
+   "url": "https://yourstory.com/2026/08/pm-surya-ghar-50-lakh-rooftop-solar-homes",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src18",
+   "title": "75 lakh households to get rooftop solar by end of 2026",
+   "publisher": "DD News",
+   "date": "2026",
+   "url": "https://ddnews.gov.in/en/75-lakh-households-to-get-rooftop-solar-by-end-of-2026pralhad-joshi/",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src19",
+   "title": "UJALA 10th anniversary backgrounder",
+   "publisher": "PIB",
+   "date": "Jan 2025",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src20",
+   "title": "UJALA scheme turns 10: over 400 crore LED bulbs sold",
+   "publisher": "Elets eGov",
+   "date": "Jan 2025",
+   "url": "https://egov.eletsonline.com/2025/01/ujala-scheme-turns-10-over-400-crore-led-bulbs-sold-19153-crore-saved-annually/",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src21",
+   "title": "Bengaluru RWH compliance (BWSSB data)",
+   "publisher": "The Hindu via PressReader",
+   "date": "21 Mar 2024",
+   "url": "https://www.pressreader.com/india/the-hindu-bangalore-9WW1/20240321/281556590815663",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src22",
+   "title": "42,000 Bengaluru properties face RWH penalties",
+   "publisher": "News Karnataka",
+   "date": "5 Mar 2025",
+   "url": "https://newskarnataka.com/bengaluru/42000-bengaluru-properties-face-penalties-for-rainwater-harvesting-non-compliance/05032025/",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src23",
+   "title": "Top ConTech companies in India (ConTech funding, Tracxn)",
+   "publisher": "ConstructionPlacements",
+   "date": "24 Jun 2026",
+   "url": "https://www.constructionplacements.com/top-contech-companies-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src24",
+   "title": "ConTech Funding Report 2025",
+   "publisher": "ConTech Roundup",
+   "date": "2025",
+   "url": "https://contechroundup.substack.com/p/contech-funding-report-2025",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src25",
+   "title": "Infra.Market raises Rs 732 crore",
+   "publisher": "Entrepreneur India",
+   "date": "NF",
+   "url": "https://india.entrepreneur.com/news-and-trends/construction-tech-firm-inframarket-raises-inr-732-cr/497314",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src26",
+   "title": "MSDE Year End Review 2025",
+   "publisher": "PIB",
+   "date": "Dec 2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2200373",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src27",
+   "title": "Livelihoods in construction (Karmika School)",
+   "publisher": "Mahila Housing Trust",
+   "date": "NF",
+   "url": "https://www.mahilahousingtrust.org/practice-areas/livelihoods-in-construction/",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src28",
+   "title": "PMKVY trained and certified",
+   "publisher": "PIB",
+   "date": "2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2286581",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src29",
+   "title": "Rani Mistri workforce helped Jharkhand reach ODF",
+   "publisher": "World Bank",
+   "date": "5 Mar 2026",
+   "url": "https://www.worldbank.org/en/brief/2026/03/05/international-women-s-day-advancing-towards-gender-equality-in-india",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src30",
+   "title": "Harvest water or pay hefty fine",
+   "publisher": "Deccan Herald",
+   "date": "NF",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/harvest-water-pay-hefty-fine-2043559",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src31",
+   "title": "Over 2,400 rural masons certified in J&K under PMAY-G",
+   "publisher": "Kashmir Life",
+   "date": "Dec 2025",
+   "url": "https://kashmirlife.net/over-2400-rural-masons-certified-in-jammu-kashmir-under-pmay-g-417281/",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src32",
+   "title": "WorldPop India building counts (Google Open Buildings temporal v2.5)",
+   "publisher": "WorldPop",
+   "date": "NF",
+   "url": "https://data.worldpop.org/repo/prj/Google_OBT_v2_5/v1_2_S/T_0_5/IND/count/",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src33",
+   "title": "Kerala houselisting census digital launch",
+   "publisher": "Onmanorama",
+   "date": "15 Jun 2026",
+   "url": "https://www.onmanorama.com/news/kerala/2026/06/15/kerala-houselisting-census-digital-launch.html",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-src34",
+   "title": "UJALA LED distribution, Lok Sabha answer",
+   "publisher": "Lok Sabha",
+   "date": "Jun 2024",
+   "url": "https://eparlib.nic.in/bitstream/123456789/2978242/1/AS144_G2AFlQ.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src35",
+   "title": "Govt notifies 33 questions for first phase of Census 2027",
+   "publisher": "Outlook",
+   "date": "Jan 2026",
+   "url": "https://www.outlookindia.com/national/govt-notifies-33-questions-for-first-phase-of-census-2027",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src36",
+   "title": "PM Surya Ghar crosses one crore registrations",
+   "publisher": "Free Press Journal",
+   "date": "2026",
+   "url": "https://freepressjournal.in/india/har-ghar-solar-har-ghar-bachat-pm-surya-ghar-yojana-crosses-one-crore-registrations-but-installation-challenges-remain",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-src37",
+   "title": "Mahila Housing Trust trained 1,200 Rani Mistris",
+   "publisher": "MyGov blog",
+   "date": "NF",
+   "url": "https://blog.mygov.in/?p=40473",
+   "verify": "snippet"
+  },
+  {
+   "id": "skills-edu-src2",
+   "title": "COA graph: Male/Female ratio of architects",
+   "publisher": "Council of Architecture",
+   "date": "24 Dec 2026",
+   "url": "https://www.coa.gov.in/staging/graph_male_female_ratiowise_architects.php",
+   "verify": "fetched"
+  },
+  {
+   "id": "skills-edu-src3",
+   "title": "COA graph: State/UT-wise architects",
+   "publisher": "Council of Architecture",
+   "date": "24 Dec 2026",
+   "url": "https://www.coa.gov.in/staging/graph_stateutwise_architects.php",
+   "verify": "fetched"
+  }
+ ]
+}

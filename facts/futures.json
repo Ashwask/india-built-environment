@@ -1,0 +1,808 @@
+{
+  "lens": "futures",
+  "title": "Futures and alternatives",
+  "takeaways": [
+    "Official projections put urban India at 594 million people, about 39%, by 2036.",
+    "Most buildings India will have by 2070 are not yet built.",
+    "India may add about 1 billion square metres of floor space each year.",
+    "The Centre shelved the eight new cities plan in 2025 for existing cities.",
+    "Tenure-first upgrading in Odisha is the most cited alternative; evictions remain large."
+  ],
+  "headline_stats": [
+    {
+      "id": "futures-s1",
+      "label": "Projected urban population, 2036",
+      "value": "594",
+      "unit": "million (about 39%)",
+      "as_of": "2020",
+      "source_ids": [
+        "futures-src1",
+        "futures-src2"
+      ],
+      "verify": "snippet",
+      "note": "NCP Technical Group (MoHFW), not MoHUA. World Bank: about 600 million, 40%."
+    },
+    {
+      "id": "futures-s2",
+      "label": "Urban population, 2025 (MoHFW projection)",
+      "value": "522.4",
+      "unit": "million (37.9%)",
+      "as_of": "2026",
+      "source_ids": [
+        "futures-src2"
+      ],
+      "verify": "snippet",
+      "note": "As cited by PRS."
+    },
+    {
+      "id": "futures-s3",
+      "label": "City population, UN Degree of Urbanisation",
+      "value": "about 589",
+      "unit": "million (2025)",
+      "as_of": "2025-11",
+      "source_ids": [
+        "futures-src5"
+      ],
+      "verify": "snippet",
+      "note": "Press figure; not verified against the UN dataset. Different definition from Census."
+    },
+    {
+      "id": "futures-s4",
+      "label": "Building stock still to be built by 2070",
+      "value": "86",
+      "unit": "%",
+      "as_of": "2026-02",
+      "source_ids": [
+        "futures-src8"
+      ],
+      "verify": "snippet",
+      "note": "ACEEE attributes the estimate to NITI (Feb 2026). IIHS: about three-quarters of 2050 stock still to be built."
+    },
+    {
+      "id": "futures-s5",
+      "label": "New floor space added per year",
+      "value": "about 1",
+      "unit": "billion m2 (next decade)",
+      "as_of": "",
+      "source_ids": [
+        "futures-src7"
+      ],
+      "verify": "snippet",
+      "note": "IEA data as reported. Floor area grew about 2.7% a year 2010 to 2023."
+    },
+    {
+      "id": "futures-s6",
+      "label": "Residential floor space in about two decades",
+      "value": "more than 50",
+      "unit": "billion m2 (from under 20)",
+      "as_of": "2021",
+      "source_ids": [
+        "futures-src6"
+      ],
+      "verify": "snippet",
+      "note": "IEA India Energy Outlook 2021."
+    },
+    {
+      "id": "futures-s7",
+      "label": "Eight new cities scheme status",
+      "value": "Shelved",
+      "unit": "",
+      "as_of": "2025",
+      "source_ids": [
+        "futures-src13",
+        "futures-src11",
+        "futures-src12"
+      ],
+      "verify": "snippet",
+      "note": "Rs 8,000 crore (15th FC) to be subsumed in the Urban Challenge Fund. 26 proposals had been received."
+    },
+    {
+      "id": "futures-s8",
+      "label": "Smart Cities projects completed",
+      "value": "7,790 of 8,064",
+      "unit": "projects",
+      "as_of": "2026-03-31",
+      "source_ids": [
+        "futures-src14",
+        "futures-src15"
+      ],
+      "verify": "snippet",
+      "note": "Only 18 of 100 cities completed all projects."
+    },
+    {
+      "id": "futures-s9",
+      "label": "Odisha JAGA slum dwellers with land rights",
+      "value": "2,54,672",
+      "unit": "people",
+      "as_of": "2024-07",
+      "source_ids": [
+        "futures-src17"
+      ],
+      "verify": "snippet",
+      "note": "Sources mix families and persons, LRC and LEC."
+    },
+    {
+      "id": "futures-s10",
+      "label": "People evicted, 2022 and 2023",
+      "value": "7,38,438",
+      "unit": "people",
+      "as_of": "2024-03",
+      "source_ids": [
+        "futures-src22"
+      ],
+      "verify": "snippet",
+      "note": "1,53,820 homes demolished. 35% due to development projects. HLRN says these are underestimates."
+    },
+    {
+      "id": "futures-s11",
+      "label": "Beds in Tamil Nadu worker housing (Vallam Vadagal)",
+      "value": "18,720",
+      "unit": "beds",
+      "as_of": "2024-08",
+      "source_ids": [
+        "futures-src21"
+      ],
+      "verify": "snippet",
+      "note": "Rs 706 crore, 13 ten-storey blocks, for Foxconn women workers."
+    },
+    {
+      "id": "futures-s12",
+      "label": "Investment needed for future-ready cities by 2050",
+      "value": "2.4",
+      "unit": "USD trillion",
+      "as_of": "2026-07-29",
+      "source_ids": [
+        "futures-src24"
+      ],
+      "verify": "snippet",
+      "note": "Author or body not extracted."
+    }
+  ],
+  "charts": [
+    {
+      "id": "futures-c1",
+      "title": "Urban population projections",
+      "type": "bar",
+      "unit": "million people",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "Census / MoHFW projection",
+          "points": [
+            {
+              "x": "2011",
+              "y": 377
+            },
+            {
+              "x": "2025",
+              "y": 522.4
+            },
+            {
+              "x": "2036",
+              "y": 594
+            }
+          ]
+        },
+        {
+          "name": "World Bank",
+          "points": [
+            {
+              "x": "2036",
+              "y": 600
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "futures-src1",
+        "futures-src2",
+        "futures-src3"
+      ],
+      "note": "World Bank value is 'about 600 million'."
+    },
+    {
+      "id": "futures-c2",
+      "title": "Urban share of India by definition",
+      "type": "bar",
+      "unit": "% of population",
+      "x_label": "Measure",
+      "series": [
+        {
+          "name": "Urban share",
+          "points": [
+            {
+              "x": "Census 2011",
+              "y": 31
+            },
+            {
+              "x": "MoHFW projection 2025",
+              "y": 37.9
+            },
+            {
+              "x": "MoHFW projection 2036",
+              "y": 39
+            },
+            {
+              "x": "Satellite GHSL estimate 2015",
+              "y": 63
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "futures-src1",
+        "futures-src2",
+        "futures-src27"
+      ],
+      "note": "2011 and 2036 shares are 'about'. Definition drives the number."
+    },
+    {
+      "id": "futures-c3",
+      "title": "Share of future building stock not yet built",
+      "type": "bar",
+      "unit": "%",
+      "x_label": "Target year",
+      "series": [
+        {
+          "name": "Not yet built",
+          "points": [
+            {
+              "x": "2030 (NITI 2015)",
+              "y": 70
+            },
+            {
+              "x": "2070 (NITI 2026, via ACEEE)",
+              "y": 86
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "futures-src10",
+        "futures-src8",
+        "futures-src9"
+      ],
+      "note": "IIHS: about three-quarters of the 2050 stock still to be built."
+    },
+    {
+      "id": "futures-c4",
+      "title": "Homes demolished in forced evictions",
+      "type": "bar",
+      "unit": "homes",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "Homes demolished",
+          "points": [
+            {
+              "x": "2022",
+              "y": 46371
+            },
+            {
+              "x": "2023",
+              "y": 107449
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "futures-src22"
+      ],
+      "note": "2023 highest since 2017. HLRN figures are underestimates."
+    }
+  ],
+  "tables": [
+    {
+      "id": "futures-t1",
+      "title": "Alternative housing and tenure models",
+      "columns": [
+        "Model",
+        "Place",
+        "Scale or result",
+        "Assessment",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "Tenure-first in-situ upgrading (JAGA)",
+          "Odisha",
+          "2,54,672 slum dwellers with land rights (Jul 2024); 725 slums transformed (FY2022-23)",
+          "Most cited alternative; no independent evaluation found",
+          "snippet"
+        ],
+        [
+          "Incremental sites-and-services (Aranya)",
+          "Indore",
+          "About 6,500 families; plinth, service core, one room",
+          "Aga Khan Award 1996",
+          "snippet"
+        ],
+        [
+          "State-built worker dormitories",
+          "Sriperumbudur, Tamil Nadu",
+          "18,720 beds, Rs 706 crore",
+          "Fast-growing model; critics cite isolation",
+          "snippet"
+        ],
+        [
+          "Affordable Rental Housing (PMAY-U 2.0)",
+          "National",
+          "12,846 of 16.13 lakh sanctioned units (2026)",
+          "Marginal next to ownership verticals",
+          "snippet"
+        ],
+        [
+          "3D-printed building",
+          "Bengaluru",
+          "Post office, 1,021 sq ft, about Rs 23 lakh, 2023",
+          "Pilot; no scale evidence",
+          "snippet"
+        ],
+        [
+          "Slum Rehabilitation Authority (cautionary)",
+          "Mumbai",
+          "8 to 10% of households in one SRA colony had TB",
+          "Poor light and ventilation linked to DCR relaxations",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "futures-src17",
+        "futures-src16",
+        "futures-src18",
+        "futures-src21",
+        "futures-src20",
+        "futures-src23",
+        "futures-src19"
+      ]
+    },
+    {
+      "id": "futures-t2",
+      "title": "New cities and city programmes status",
+      "columns": [
+        "Programme",
+        "Status",
+        "As of",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "Eight new cities (15th FC, Rs 8,000 crore)",
+          "Shelved; funds to Urban Challenge Fund",
+          "2025",
+          "snippet"
+        ],
+        [
+          "Smart Cities Mission",
+          "Closed 31 Mar 2025; 7,790 of 8,064 projects done by 31 Mar 2026",
+          "2026-10",
+          "snippet"
+        ],
+        [
+          "NITI city government framework",
+          "Directly elected mayors with fixed tenure recommended",
+          "2026-04",
+          "snippet"
+        ],
+        [
+          "EAC-PM hidden urbanisation paper",
+          "Proposes built-up based urban classification",
+          "2026-03",
+          "fetched"
+        ],
+        [
+          "UN WUP 2025 method",
+          "Degree of Urbanisation: globally 45% in cities, 36% in towns vs about 58% under national definitions",
+          "2025-11",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "futures-src13",
+        "futures-src14",
+        "futures-src25",
+        "futures-src26",
+        "futures-src4"
+      ]
+    },
+    {
+      "id": "futures-t3",
+      "title": "Climate risk signals for buildings",
+      "columns": [
+        "Risk",
+        "Finding",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "Heat plans",
+          "CPR reviewed 37 HAPs: 10 set local thresholds, 2 did heat vulnerability assessments",
+          "snippet"
+        ],
+        [
+          "Cool roofs",
+          "Telangana targets 300 sq km by 2028; about Rs 300 per m2",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "futures-src28",
+        "futures-src29"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Urban share of India",
+      "values": [
+        "about 31% (Census 2011)",
+        "63% in 2015 (EAC-PM satellite estimate)",
+        "about 44% in towns, 2025 (UN WUP 2025, press)"
+      ],
+      "source_ids": [
+        "futures-src1",
+        "futures-src27",
+        "futures-src5"
+      ]
+    },
+    {
+      "topic": "Smart Cities projects completed",
+      "values": [
+        "7,504 (93%) on 4 Mar 2025",
+        "7,790 of 8,064 by 31 Mar 2026"
+      ],
+      "source_ids": [
+        "futures-src33",
+        "futures-src14"
+      ]
+    },
+    {
+      "topic": "Affordable Rental Housing units under PMAY-U 2.0",
+      "values": [
+        "12,846 (MoHUA, 2026)",
+        "13,046 (another PIB release)"
+      ],
+      "source_ids": [
+        "futures-src20",
+        "futures-src34"
+      ]
+    },
+    {
+      "topic": "JAGA scale",
+      "values": [
+        "about 173,000 families with certificates (FY2022-23)",
+        "2,54,672 slum dwellers (Jul 2024)"
+      ],
+      "source_ids": [
+        "futures-src16",
+        "futures-src17"
+      ]
+    },
+    {
+      "topic": "Heat action plans that address funding (CPR review)",
+      "values": [
+        "11 discuss funding (Down To Earth)",
+        "3 identified funding (co-author in Carbon Brief)"
+      ],
+      "source_ids": [
+        "futures-src31",
+        "futures-src32"
+      ]
+    },
+    {
+      "topic": "3D-printed post office",
+      "values": [
+        "1,021 sq ft, 43 days",
+        "1,100 sq ft, 45 days (other sources)"
+      ],
+      "source_ids": [
+        "futures-src23",
+        "futures-src30"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: UN WUP 2025 India-specific 2050 urban population in the primary dataset.",
+    "NF: NITI 2026 buildings report floor area for 2030, 2047, 2050 and 2070 (PDF blocked).",
+    "NF: Census 2027 results.",
+    "NF: Current status of GIFT City, Dholera and Amaravati build-out.",
+    "NF: Cooperative housing and community land trust data for India.",
+    "NF: HLRN eviction data for 2024 and 2025.",
+    "NF: Net-zero building counts and circular construction data."
+  ],
+  "actors_mentioned": [
+    "National Commission on Population (MoHFW)",
+    "World Bank",
+    "UN DESA",
+    "IEA",
+    "NITI Aayog",
+    "IIHS",
+    "MoHUA",
+    "15th Finance Commission",
+    "EAC-PM",
+    "Odisha H&UD Department",
+    "IDA Indore",
+    "SIPCOT",
+    "Foxconn",
+    "HLRN",
+    "L&T",
+    "IIT Madras",
+    "CPR",
+    "Mahila Housing Trust",
+    "Mumbai SRA"
+  ],
+  "sources": [
+    {
+      "id": "futures-src1",
+      "title": "India population projections to 2036 (NCP Technical Group)",
+      "publisher": "The Wire",
+      "date": "2020",
+      "url": "https://thewire.in/government/india-population-growth-government-report-2036-projections-urban-migration",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src2",
+      "title": "Demand for Grants 2026-27 analysis: Housing and Urban Affairs",
+      "publisher": "PRS Legislative Research",
+      "date": "2026",
+      "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src3",
+      "title": "Gearing up for India's rapid urban transformation",
+      "publisher": "World Bank",
+      "date": "2024-01-30",
+      "url": "https://www.worldbank.org/en/news/opinion/2024/01/30/gearing-up-for-india-s-rapid-urban-transformation",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src4",
+      "title": "World Urbanization Prospects 2025 press release",
+      "publisher": "United Nations",
+      "date": "2025-11",
+      "url": "https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src5",
+      "title": "India among seven nations driving urban growth to 2050 (UN report)",
+      "publisher": "Business Standard",
+      "date": "2025-11",
+      "url": "https://www.business-standard.com/india-news/india-seven-nations-urban-population-growth-2050-un-report-125111901401_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src6",
+      "title": "India Energy Outlook 2021: urbanisation and industrialisation",
+      "publisher": "IEA",
+      "date": "2021",
+      "url": "https://www.iea.org/reports/india-energy-outlook-2021/urbanisation-and-industrialisation-in-india",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src7",
+      "title": "Grid-interactive buildings key to managing India's energy surge (IEA)",
+      "publisher": "Mercom",
+      "date": "",
+      "url": "https://mercomindia.com/grid-interactive-buildings-key-to-managing-indias-energy-surge-iea",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src8",
+      "title": "ACEEE 2026 paper citing NITI buildings scenarios",
+      "publisher": "ACEEE",
+      "date": "2026",
+      "url": "https://www.aceee.org/sites/default/files/proceedings/ssb26/pdfs/266_0959_1434_000616.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src9",
+      "title": "High Performance Buildings status paper",
+      "publisher": "IIHS",
+      "date": "",
+      "url": "https://iihs.co.in/knowledge-gateway/?p=21920",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src10",
+      "title": "NITI Aayog note on building stock",
+      "publisher": "NITI Aayog",
+      "date": "2015",
+      "url": "https://www.niti.gov.in/index.php/node/2177",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src11",
+      "title": "India could get 8 new cities after Finance Commission grant",
+      "publisher": "ThePrint",
+      "date": "",
+      "url": "https://theprint.in/india/governance/india-could-get-8-new-cities-after-finance-commission-provides-rs-8000-crore-grant/597598",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src12",
+      "title": "Centre to incubate 8 new smart cities under New Cities Scheme",
+      "publisher": "ETV Bharat",
+      "date": "2024-12",
+      "url": "https://etvbharat.com/en/!bharat/centre-to-incubate-8-new-smart-cities-under-new-cities-scheme-enn24121005045",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src13",
+      "title": "Centre drops greenfield cities plan, redirects Rs 80 bn",
+      "publisher": "Construction World",
+      "date": "2025",
+      "url": "https://www.constructionworld.in/policy-updates-and-economic-news/centre-drops-greenfield-cities-plan--redirects-rs-80-bn/75502",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src14",
+      "title": "India's smart cities: how smart are they really",
+      "publisher": "The Week",
+      "date": "2026-10-12",
+      "url": "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.amp.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src15",
+      "title": "Only 18 out of 100 cities have completed Smart Cities Mission projects",
+      "publisher": "Down To Earth",
+      "date": "",
+      "url": "https://www.downtoearth.org.in/governance/after-a-decade-of-its-launch-only-18-out-of-100-cities-have-completed-smart-cities-mission-projects-but-there-are-some-positive-takeaways",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src16",
+      "title": "JAGA Mission",
+      "publisher": "Odisha H&UD Department",
+      "date": "2023-09",
+      "url": "https://urban.odisha.gov.in/sites/default/files/2023-09/JAGA%20MISSION.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src17",
+      "title": "Over 2.54 lakh urban slum dwellers granted land right certificates",
+      "publisher": "OMMCOM News",
+      "date": "2024-07",
+      "url": "https://ommcomnews.com/odisha-news/odisha-over-2-54-lakh-urban-slum-dwellers-granted-land-right-certificates-under-jaga-mission",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src18",
+      "title": "Aranya housing, Indore",
+      "publisher": "Urbz",
+      "date": "",
+      "url": "https://urbz.net/node/130",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src19",
+      "title": "Mumbai's designed-for-death buildings and TB",
+      "publisher": "The Wire",
+      "date": "",
+      "url": "https://thewire.in/health/how-mumbais-designed-for-death-buildings-are-manufacturing-tb-hotspots",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src20",
+      "title": "PMAY-U 2.0 progress document",
+      "publisher": "MoHUA",
+      "date": "2026-06",
+      "url": "https://mohua.gov.in/static/uploads/2026/06/685ed2202befb43ae28a022922889eea.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src21",
+      "title": "Rs 706 crore industrial housing for Foxconn workers",
+      "publisher": "ThePrint",
+      "date": "2024-08",
+      "url": "https://theprint.in/economy/cm-stalin-to-inaugurate-rs-706-50-cr-industrial-housing-facility-for-foxconn-workers-in-tamil-nadus-sipcot-park/2227275",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src22",
+      "title": "Forced Evictions in India: 2022 and 2023",
+      "publisher": "HLRN",
+      "date": "2024-03",
+      "url": "https://hlrn.org.in/documents/Forced_Evictions_2022_2023.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src23",
+      "title": "L&T and IIT Madras develop India's first 3D-printed post office",
+      "publisher": "3D Printing Industry",
+      "date": "2023-08",
+      "url": "https://3dprintingindustry.com/news/lt-and-iit-madras-develop-indias-first-3d-printed-post-office-in-just-43-days-224284/",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src24",
+      "title": "India needs USD 2.4 trillion to build future-ready cities by 2050",
+      "publisher": "Business Standard",
+      "date": "2026-07-29",
+      "url": "https://www.business-standard.com/india-news/india-needs-2-4-trillion-to-build-future-ready-cities-by-2050-report-126072901026_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src25",
+      "title": "Moving Towards Effective City Government",
+      "publisher": "NITI Aayog",
+      "date": "2026-04",
+      "url": "https://www.niti.gov.in/sites/default/files/2026-04/Moving-Towards-Effective-City-Government-a-Framework-for-Million-Plus-Cities.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src26",
+      "title": "EAC-PM hidden urbanisation paper",
+      "publisher": "KNN India",
+      "date": "2026-03-19",
+      "url": "https://knnindia.co.in/news/newsdetails/economy/india-needs-outcome-based-urban-policy-amid-rising-hidden-urbanisation-eac-pm-paper",
+      "verify": "fetched"
+    },
+    {
+      "id": "futures-src27",
+      "title": "Census put India at 31% urban; PM-EAC paper says 63% in 2015",
+      "publisher": "ThePrint",
+      "date": "2026-03",
+      "url": "https://theprint.in/india/how-much-of-india-is-urban-census-put-it-at-31-but-pm-eac-paper-says-it-was-63-in-2015/2943153/",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src28",
+      "title": "How is India adapting to heatwaves?",
+      "publisher": "CPR",
+      "date": "2023-03",
+      "url": "https://cprindia.org/wp-content/uploads/2023/03/Heat-Report_Final_27March-23.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src29",
+      "title": "Telangana cool roof policy",
+      "publisher": "NRDC",
+      "date": "2023",
+      "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src30",
+      "title": "Tribune: India's first 3D-printed government building",
+      "publisher": "Tribune",
+      "date": "2023-08",
+      "url": "https://www.tribuneindia.com/news/nation/indias-first-3d-printed-government-building-is-a-post-office-in-karnataka-535992",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src31",
+      "title": "Most heat action plans not suited to local contexts",
+      "publisher": "Down To Earth",
+      "date": "2023",
+      "url": "https://www.downtoearth.org.in/news/climate-change/most-heat-action-plans-in-india-are-not-suited-to-local-contexts-study-88491",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src32",
+      "title": "Carbon Brief on Indian heat action plans",
+      "publisher": "Carbon Brief",
+      "date": "",
+      "url": "https://www.carbonbrief.org/?p=46033",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src33",
+      "title": "Smart Cities Mission summary",
+      "publisher": "Wikipedia",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Smart_Cities_Mission",
+      "verify": "snippet"
+    },
+    {
+      "id": "futures-src34",
+      "title": "PMAY-U completions release",
+      "publisher": "PIB",
+      "date": "2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2289996",
+      "verify": "snippet"
+    }
+  ]
+}

@@ -1,0 +1,1401 @@
+{
+ "lens": "carbon",
+ "title": "Carbon",
+ "takeaways": [
+  "Buildings cause about 30% of India's greenhouse gas emissions, including cooking, says NITI Aayog.",
+  "In 2025, building operations emitted 482 MtCO2e and building materials emitted 453 MtCO2e.",
+  "India has not yet built about 86% of the building stock that will exist in 2070.",
+  "Cooling electricity can grow from 129 TWh in 2020 to 915 TWh by 2070 under current policy.",
+  "Cement and steel cause most material emissions: 357 of 453 MtCO2e in 2025."
+ ],
+ "headline_stats": [
+  {
+   "id": "carbon-s1",
+   "label": "Building sector GHG emissions, 2025",
+   "value": "935",
+   "unit": "MtCO2e",
+   "as_of": "2025",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "Operational 482 plus embodied 453 (five materials). Excludes refrigerants (about 15 MtCO2e) and captive fossil generation."
+  },
+  {
+   "id": "carbon-s2",
+   "label": "Buildings' share of national GHG emissions",
+   "value": "30",
+   "unit": "%",
+   "as_of": "2025",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "Includes cooking. 25% if cooking is excluded. NITI ch. 1 also says about one third."
+  },
+  {
+   "id": "carbon-s3",
+   "label": "Operational emissions of buildings",
+   "value": "482",
+   "unit": "MtCO2e",
+   "as_of": "2025",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "Residential electricity 297, commercial electricity 102, cooking 83 (NITI Table 3.1)."
+  },
+  {
+   "id": "carbon-s4",
+   "label": "Embodied emissions of five building materials",
+   "value": "453",
+   "unit": "MtCO2e",
+   "as_of": "2025",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "Cement 214, steel 143, bricks 72, aluminium 21, glass 3. Building share of output only."
+  },
+  {
+   "id": "carbon-s13",
+   "label": "Embodied share of building sector emissions, 2025",
+   "value": "48.4",
+   "unit": "%",
+   "as_of": "2025",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "Computed from 453 MtCO2e embodied and 935 MtCO2e total (NITI, 2025).",
+   "computed": true,
+   "derived_from": [
+    "carbon-s4",
+    "carbon-s1"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "carbon-s5",
+   "label": "Share of 2070 building stock not yet built",
+   "value": "86",
+   "unit": "%",
+   "as_of": "Feb 2026",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "73% of the 2050 stock is yet to be built. The common '70% by 2040/2047' line is not in NITI in that form."
+  },
+  {
+   "id": "carbon-s6",
+   "label": "Total building floor area",
+   "value": "20.0",
+   "unit": "billion m2",
+   "as_of": "2025",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "Projected 34.3 (2050) and 42.5 (2070). Per capita 12 m2 (2020) to 23 m2 (2070)."
+  },
+  {
+   "id": "carbon-s7",
+   "label": "Cooling electricity by 2070, current policy",
+   "value": "915",
+   "unit": "TWh",
+   "as_of": "projection, Feb 2026",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "From 129 TWh in 2020. Net zero scenario: 604 TWh."
+  },
+  {
+   "id": "carbon-s8",
+   "label": "Room AC electricity use, 2025",
+   "value": "71",
+   "unit": "TWh",
+   "as_of": "2025",
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "verify": "official",
+   "note": "Up from 29 TWh in 2020 (NITI Table 3.2). Total residential appliance use 305 to 385 TWh."
+  },
+  {
+   "id": "carbon-s9",
+   "label": "Households owning an AC",
+   "value": "13",
+   "unit": "%",
+   "as_of": "2024 survey",
+   "source_ids": [
+    "carbon-src3"
+   ],
+   "verify": "fetched",
+   "note": "17% urban, 4% rural. Survey of 4,321 households in 20 states, not nationally representative."
+  },
+  {
+   "id": "carbon-s10",
+   "label": "Thermal comfort share of household electricity",
+   "value": "40",
+   "unit": "%",
+   "as_of": "2024 survey",
+   "source_ids": [
+    "carbon-src3"
+   ],
+   "verify": "fetched",
+   "note": "Kitchen 28%. Mean 1,805 kWh per household per year."
+  },
+  {
+   "id": "carbon-s11",
+   "label": "Cement emission intensity baseline",
+   "value": "0.63",
+   "unit": "tCO2e/t cement",
+   "as_of": "Jan 2026",
+   "source_ids": [
+    "carbon-src14"
+   ],
+   "verify": "snippet",
+   "note": "NITI industry roadmap. Other figures: 0.68 (GCCA India/TERI, 2020), 0.68 average (ACEEE, Jul 2026). See conflicts."
+  },
+  {
+   "id": "carbon-s12",
+   "label": "Green steel taxonomy threshold",
+   "value": "2.2",
+   "unit": "tCO2e/t finished steel",
+   "as_of": "12 Dec 2024",
+   "source_ids": [
+    "carbon-src16"
+   ],
+   "verify": "snippet",
+   "note": "5-star below 1.6; 4-star 1.6 to 2.0; 3-star 2.0 to 2.2. Steel baseline 2.54 tCO2/t crude steel (2025)."
+  }
+ ],
+ "charts": [
+  {
+   "id": "carbon-c1",
+   "title": "Building sector emissions by source, 2025",
+   "type": "hbar",
+   "unit": "MtCO2e",
+   "x_label": "Source",
+   "series": [
+    {
+     "name": "2025",
+     "points": [
+      {
+       "x": "Residential electricity",
+       "y": 297
+      },
+      {
+       "x": "Commercial electricity",
+       "y": 102
+      },
+      {
+       "x": "Cooking",
+       "y": 83
+      },
+      {
+       "x": "Cement",
+       "y": 214
+      },
+      {
+       "x": "Steel",
+       "y": 143
+      },
+      {
+       "x": "Bricks",
+       "y": 72
+      },
+      {
+       "x": "Aluminium",
+       "y": 21
+      },
+      {
+       "x": "Glass",
+       "y": 3
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "First three rows are operational (482). Last five are embodied (453). NITI Table 3.1."
+  },
+  {
+   "id": "carbon-c2",
+   "title": "Building floor area projections",
+   "type": "stacked",
+   "unit": "billion m2",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Residential",
+     "points": [
+      {
+       "x": "2020",
+       "y": 16.5
+      },
+      {
+       "x": "2025",
+       "y": 18.4
+      },
+      {
+       "x": "2050",
+       "y": 30.2
+      },
+      {
+       "x": "2070",
+       "y": 38.1
+      }
+     ]
+    },
+    {
+     "name": "Commercial",
+     "points": [
+      {
+       "x": "2020",
+       "y": 1.3
+      },
+      {
+       "x": "2025",
+       "y": 1.6
+      },
+      {
+       "x": "2050",
+       "y": 4.1
+      },
+      {
+       "x": "2070",
+       "y": 4.4
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "NITI Table 2.1. Totals 17.8, 20.0, 34.3, 42.5. Other estimates differ (see tables)."
+  },
+  {
+   "id": "carbon-c3",
+   "title": "Residential electricity by appliance",
+   "type": "bar",
+   "unit": "TWh",
+   "x_label": "Appliance",
+   "series": [
+    {
+     "name": "2020",
+     "points": [
+      {
+       "x": "Fan and cooler",
+       "y": 94
+      },
+      {
+       "x": "Room AC",
+       "y": 29
+      },
+      {
+       "x": "Refrigerator",
+       "y": 55
+      },
+      {
+       "x": "Lighting",
+       "y": 40
+      },
+      {
+       "x": "Heating",
+       "y": 27
+      },
+      {
+       "x": "Others",
+       "y": 60
+      }
+     ]
+    },
+    {
+     "name": "2025",
+     "points": [
+      {
+       "x": "Fan and cooler",
+       "y": 106
+      },
+      {
+       "x": "Room AC",
+       "y": 71
+      },
+      {
+       "x": "Refrigerator",
+       "y": 57
+      },
+      {
+       "x": "Lighting",
+       "y": 42
+      },
+      {
+       "x": "Heating",
+       "y": 43
+      },
+      {
+       "x": "Others",
+       "y": 66
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "NITI Table 3.2. Totals 305 TWh (2020) and 385 TWh (2025)."
+  },
+  {
+   "id": "carbon-c4",
+   "title": "Cooling electricity, 2020 and 2070 scenarios",
+   "type": "bar",
+   "unit": "TWh",
+   "x_label": "Scenario",
+   "series": [
+    {
+     "name": "Cooling electricity",
+     "points": [
+      {
+       "x": "2020",
+       "y": 129
+      },
+      {
+       "x": "2070 current policy",
+       "y": 915
+      },
+      {
+       "x": "2070 net zero",
+       "y": 604
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "NITI executive summary. Residential cooling alone: 123 TWh (2020) to 834 (CPS) or 596 (NZS)."
+  },
+  {
+   "id": "carbon-c5",
+   "title": "Upfront embodied carbon of Indian case buildings",
+   "type": "hbar",
+   "unit": "kgCO2/m2 (A1 to A5)",
+   "x_label": "Building",
+   "series": [
+    {
+     "name": "A1 to A5",
+     "points": [
+      {
+       "x": "Residence A, high-rise monolithic, Bengaluru",
+       "y": 338
+      },
+      {
+       "x": "Residence B, low-rise RCC with CSEB, Bengaluru",
+       "y": 419
+      },
+      {
+       "x": "Residence C, 4-storey RCC, Bengaluru",
+       "y": 374
+      },
+      {
+       "x": "NZEB, CEPT University, Ahmedabad",
+       "y": 3292
+      },
+      {
+       "x": "Infosys office, Kolkata",
+       "y": 952
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "NITI Table 3.3. UK comparators 755, 868, 718. Methods are not comparable across studies."
+  },
+  {
+   "id": "carbon-c6",
+   "title": "Cooling appliance ownership, urban vs rural",
+   "type": "bar",
+   "unit": "% of households",
+   "x_label": "Appliance",
+   "series": [
+    {
+     "name": "Urban",
+     "points": [
+      {
+       "x": "Air conditioner",
+       "y": 17
+      },
+      {
+       "x": "Air cooler",
+       "y": 13
+      }
+     ]
+    },
+    {
+     "name": "Rural",
+     "points": [
+      {
+       "x": "Air conditioner",
+       "y": 4
+      },
+      {
+       "x": "Air cooler",
+       "y": 8
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src3"
+   ],
+   "note": "CLASP and BEE 2024 survey. Fans: 97% rural, 100% urban."
+  },
+  {
+   "id": "carbon-c7",
+   "title": "Building emissions: operational vs embodied, 2025",
+   "type": "donut",
+   "unit": "MtCO2e",
+   "x_label": "",
+   "series": [
+    {
+     "name": "2025",
+     "points": [
+      {
+       "x": "Operational (running buildings)",
+       "y": 482
+      },
+      {
+       "x": "Embodied (five materials)",
+       "y": 453
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "Parts add to the 935 MtCO2e total (NITI Table 3.1).",
+   "auto": "viz1",
+   "derived_from": [
+    "carbon-s3",
+    "carbon-s4"
+   ]
+  },
+  {
+   "id": "carbon-c8",
+   "title": "Share of each material's output used in buildings, 2025",
+   "type": "hbar",
+   "unit": "% of production",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Share to buildings",
+     "points": [
+      {
+       "x": "Bricks",
+       "y": 75.0
+      },
+      {
+       "x": "Cement",
+       "y": 73.0
+      },
+      {
+       "x": "Glass",
+       "y": 70.0
+      },
+      {
+       "x": "Steel",
+       "y": 43.0
+      },
+      {
+       "x": "Aluminium",
+       "y": 15.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "",
+   "auto": "viz1",
+   "derived_from": [
+    "carbon-t1"
+   ]
+  },
+  {
+   "id": "carbon-c9",
+   "title": "Material production projections, steel, cement and aluminium",
+   "type": "line",
+   "unit": "Mt",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Steel",
+     "points": [
+      {
+       "x": "2020",
+       "y": 110.0
+      },
+      {
+       "x": "2025",
+       "y": 160.0
+      },
+      {
+       "x": "2050",
+       "y": 624.0
+      },
+      {
+       "x": "2070",
+       "y": 820.0
+      }
+     ]
+    },
+    {
+     "name": "Cement",
+     "points": [
+      {
+       "x": "2020",
+       "y": 335.0
+      },
+      {
+       "x": "2025",
+       "y": 450.0
+      },
+      {
+       "x": "2050",
+       "y": 1600.0
+      },
+      {
+       "x": "2070",
+       "y": 1990.0
+      }
+     ]
+    },
+    {
+     "name": "Aluminium",
+     "points": [
+      {
+       "x": "2020",
+       "y": 5.0
+      },
+      {
+       "x": "2025",
+       "y": 6.0
+      },
+      {
+       "x": "2050",
+       "y": 28.0
+      },
+      {
+       "x": "2070",
+       "y": 38.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ],
+   "note": "Bricks and glass are given as ranges and are not plotted. See the table.",
+   "auto": "viz1",
+   "derived_from": [
+    "carbon-t2"
+   ]
+  },
+  {
+   "id": "carbon-c10",
+   "title": "Cement net zero levers: share of the cut",
+   "type": "hbar",
+   "unit": "% contribution to net zero",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Contribution",
+     "points": [
+      {
+       "x": "Energy efficiency",
+       "y": 30.2
+      },
+      {
+       "x": "CCUS",
+       "y": 25.1
+      },
+      {
+       "x": "SCMs",
+       "y": 16.2
+      },
+      {
+       "x": "Clinker efficiency",
+       "y": 11.6
+      },
+      {
+       "x": "Electricity decarbonisation",
+       "y": 6.2
+      },
+      {
+       "x": "Recarbonation",
+       "y": 5.9
+      },
+      {
+       "x": "Alternative fuels",
+       "y": 4.6
+      },
+      {
+       "x": "New binders",
+       "y": 0.2
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "carbon-src13"
+   ],
+   "note": "",
+   "auto": "viz1",
+   "derived_from": [
+    "carbon-t5"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "carbon-t1",
+   "title": "Embodied emissions of building materials, 2025 (NITI Table 3.1)",
+   "columns": [
+    "Material",
+    "Production (Mt)",
+    "Share to buildings (%)",
+    "MtCO2e"
+   ],
+   "rows": [
+    [
+     "Cement",
+     "451",
+     "73",
+     "214"
+    ],
+    [
+     "Steel",
+     "162",
+     "43",
+     "143"
+    ],
+    [
+     "Bricks",
+     "800",
+     "75",
+     "72"
+    ],
+    [
+     "Aluminium",
+     "6",
+     "15",
+     "21"
+    ],
+    [
+     "Glass",
+     "4",
+     "70",
+     "3"
+    ],
+    [
+     "Total",
+     "",
+     "",
+     "453"
+    ]
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ]
+  },
+  {
+   "id": "carbon-t2",
+   "title": "National material production projections (NITI Table 2.2, Mt)",
+   "columns": [
+    "Material",
+    "2020",
+    "2025",
+    "2050",
+    "2070"
+   ],
+   "rows": [
+    [
+     "Steel",
+     "110",
+     "160",
+     "624",
+     "820"
+    ],
+    [
+     "Cement",
+     "335",
+     "450",
+     "1,600",
+     "1,990"
+    ],
+    [
+     "Bricks",
+     "700 to 750",
+     "750 to 800",
+     "1,500 to 1,600",
+     "1,300 to 1,500"
+    ],
+    [
+     "Aluminium",
+     "5",
+     "6",
+     "28",
+     "38"
+    ],
+    [
+     "Glass",
+     "2 to 4",
+     "3 to 5",
+     "14 to 17",
+     "22 to 28"
+    ]
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ]
+  },
+  {
+   "id": "carbon-t3",
+   "title": "Floor area estimates from different studies",
+   "columns": [
+    "Study",
+    "Estimate"
+   ],
+   "rows": [
+    [
+     "NITI Aayog 2026",
+     "17.8 (2020) to 42.5 billion m2 (2070)"
+    ],
+    [
+     "NIUA/RMI",
+     "about 1.25 billion m2 added per year, rising to 1.91 billion m2/yr by 2050"
+    ],
+    [
+     "AEEE for ICAP",
+     "16.5 (2017) to 31.53 billion m2 (2037)"
+    ],
+    [
+     "GlobalABC",
+     "15.8 (2015) to about 57.6 billion m2 (2050)"
+    ],
+    [
+     "CSTEP",
+     "over 80 billion m2 by 2070 (BAU)"
+    ],
+    [
+     "IEA IEO 2021",
+     "residential under 20 to over 50 billion m2 in two decades"
+    ]
+   ],
+   "source_ids": [
+    "carbon-src1",
+    "carbon-src2"
+   ]
+  },
+  {
+   "id": "carbon-t4",
+   "title": "Embodied carbon per m2, Indian case studies (NITI Table 3.3)",
+   "columns": [
+    "Building",
+    "Area / type",
+    "A1 to A5",
+    "C1 to C4",
+    "Total (kgCO2/m2)"
+   ],
+   "rows": [
+    [
+     "Residence A, Bengaluru",
+     "High-rise monolithic concrete",
+     "338",
+     "NF",
+     "338"
+    ],
+    [
+     "Residence B, Bengaluru",
+     "Low-rise RCC frame, bricks, CSEB, concrete blocks",
+     "419",
+     "NF",
+     "419"
+    ],
+    [
+     "Residence C, Bengaluru",
+     "4-storey RCC frame, solid concrete blocks",
+     "374",
+     "NF",
+     "374"
+    ],
+    [
+     "NZEB, CEPT University, Ahmedabad",
+     "515 m2 brick masonry",
+     "3,292",
+     "350",
+     "3,643"
+    ],
+    [
+     "Infosys office, Kolkata",
+     "26,557 m2",
+     "952",
+     "324",
+     "1,276"
+    ]
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ]
+  },
+  {
+   "id": "carbon-t5",
+   "title": "Cement net zero levers (TERI and GCCA India roadmap)",
+   "columns": [
+    "Lever",
+    "Contribution to net zero (%)"
+   ],
+   "rows": [
+    [
+     "Energy efficiency",
+     "30.2"
+    ],
+    [
+     "CCUS",
+     "25.1"
+    ],
+    [
+     "SCMs",
+     "16.2"
+    ],
+    [
+     "Clinker efficiency",
+     "11.6"
+    ],
+    [
+     "Electricity decarbonisation",
+     "6.2"
+    ],
+    [
+     "Recarbonation",
+     "5.9"
+    ],
+    [
+     "Alternative fuels",
+     "4.6"
+    ],
+    [
+     "New binders",
+     "0.2"
+    ]
+   ],
+   "source_ids": [
+    "carbon-src13"
+   ]
+  },
+  {
+   "id": "carbon-t6",
+   "title": "Policy and green building instruments",
+   "columns": [
+    "Instrument",
+    "Status",
+    "Source"
+   ],
+   "rows": [
+    [
+     "CCTS cement targets",
+     "Notified 8 Oct 2025; FY2025-26 and FY2026-27 vs FY2023-24; about 186 plants; 4.7% to 7.6% cuts (ICAP)",
+     "carbon-src22"
+    ],
+    [
+     "Green steel taxonomy",
+     "Notified 12 Dec 2024; below 2.2 tCO2e/t eligible; review every 3 years",
+     "carbon-src16"
+    ],
+    [
+     "ECBC / ECSBC 2024 / ENS 2024",
+     "ECBC notified in 23 states/UTs; 2024 codes not yet adopted by states; ECSBC adds voluntary embodied carbon disclosure",
+     "carbon-src1"
+    ],
+    [
+     "BEE star rating and Shunya NZEB labels",
+     "About 500 buildings rated",
+     "carbon-src1"
+    ],
+    [
+     "BEE S&L and UJALA",
+     "Avoided 58.2 MtCO2e (S&L) and 1.7 MtCO2e (UJALA) in 2022-23",
+     "carbon-src1"
+    ],
+    [
+     "IGBC registrations",
+     "20,620 projects, 16.55 billion sq ft (2025); registered, not certified",
+     "carbon-src23"
+    ],
+    [
+     "USGBC LEED 2025",
+     "India #2 outside US: 611 projects, 16,111,512 gross m2 certified",
+     "carbon-src24"
+    ]
+   ],
+   "source_ids": [
+    "carbon-src1",
+    "carbon-src16",
+    "carbon-src22",
+    "carbon-src23",
+    "carbon-src24"
+   ]
+  },
+  {
+   "id": "carbon-t7",
+   "title": "Other cited context figures",
+   "columns": [
+    "Finding",
+    "Value",
+    "As of",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Per capita electricity consumption (CEA General Review 2025)",
+     "1,400 kWh",
+     "2023-24",
+     "carbon-src5"
+    ],
+    [
+     "Buildings' role in net electricity demand growth",
+     "Households and services drove half of growth; cooling about one third of buildings gains",
+     "2021 to 2025",
+     "carbon-src7"
+    ],
+    [
+     "Upfront share of a building's embodied carbon",
+     "50% to 70%; 85% to 90% of upfront carbon from manufacturing",
+     "Aug 2024",
+     "carbon-src20"
+    ],
+    [
+     "IGBC benchmark for net zero buildings",
+     "700 kgCO2e/m2",
+     "Aug 2024",
+     "carbon-src20"
+    ],
+    [
+     "Construction sector emissions, 2024 to 2030",
+     "5.80 GtCO2e at 6.5% annual growth",
+     "Nov 2024",
+     "carbon-src25"
+    ],
+    [
+     "Residential cooling electricity by 2050",
+     "Would exceed Africa's total electricity use today",
+     "2018",
+     "carbon-src26"
+    ],
+    [
+     "Households using star-labelled fans",
+     "3%",
+     "2020",
+     "carbon-src27"
+    ],
+    [
+     "IGBC registrations, earlier count",
+     "15,800 projects, 13.56 billion sq ft",
+     "Apr 2025",
+     "carbon-src28"
+    ]
+   ],
+   "source_ids": [
+    "carbon-src5",
+    "carbon-src7",
+    "carbon-src20",
+    "carbon-src25",
+    "carbon-src26",
+    "carbon-src27",
+    "carbon-src28"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Buildings' share of India's electricity",
+   "values": [
+    "41% in 2019, 48% by 2040 (IEA IEO 2021)",
+    "24% for residential plus commercial in 2019 (Climate Analytics citing IEA)",
+    "Domestic about 24% plus commercial about 8% of 1,540.6 TWh in FY2023-24 (secondary table on CEA data)"
+   ],
+   "source_ids": [
+    "carbon-src2",
+    "carbon-src6",
+    "carbon-src4"
+   ]
+  },
+  {
+   "topic": "Cement emission intensity",
+   "values": [
+    "0.68 tCO2/t (2020, GCCA India and TERI)",
+    "0.63 tCO2e/t baseline (NITI, Jan 2026)",
+    "about 0.68 average, 0.627 integrated units (ACEEE, Jul 2026)"
+   ],
+   "source_ids": [
+    "carbon-src12",
+    "carbon-src14",
+    "carbon-src15"
+   ]
+  },
+  {
+   "topic": "Brick kiln CO2 emissions",
+   "values": [
+    "about 66 MtCO2/yr (CPCB, c. 2015)",
+    "66 to 84 Mt (Development Alternatives, 2026)",
+    "about 41 MtCO2 (Nath 2018)",
+    "72 MtCO2e for the 75% building share (NITI 2026)"
+   ],
+   "source_ids": [
+    "carbon-src17",
+    "carbon-src18",
+    "carbon-src19",
+    "carbon-src1"
+   ]
+  },
+  {
+   "topic": "Coal burnt in brick kilns",
+   "values": [
+    "about 30 Mt coal plus 10 Mt biomass (NITI 2026)",
+    "about 50 Mt (Development Alternatives 2026)"
+   ],
+   "source_ids": [
+    "carbon-src1",
+    "carbon-src18"
+   ]
+  },
+  {
+   "topic": "Room AC stock projections",
+   "values": [
+    "about 66 million (2022-23) to 345 million (2036-37) and 956 million (2046-47) (CEEW)",
+    "over 265 million by 2046-47 (TERI)",
+    "30 million (c. 2020) to 670 million by 2040 (IEA IEO 2021)",
+    "about 1.2 billion units by 2050 (NITI 2026)"
+   ],
+   "source_ids": [
+    "carbon-src10",
+    "carbon-src11",
+    "carbon-src2",
+    "carbon-src1"
+   ]
+  },
+  {
+   "topic": "Household AC ownership",
+   "values": [
+    "about 7% national, 13% urban, 4% rural (NITI estimate for 2020)",
+    "13% (CLASP and BEE 2024 survey)",
+    "about one in five households (IEA commentary, undated)",
+    "about 8% (2017-18, ICAP)"
+   ],
+   "source_ids": [
+    "carbon-src1",
+    "carbon-src3",
+    "carbon-src8",
+    "carbon-src9"
+   ]
+  },
+  {
+   "topic": "Floor area in 2070",
+   "values": [
+    "42.5 billion m2 (NITI 2026)",
+    "over 80 billion m2 BAU (CSTEP, quoted in NITI)"
+   ],
+   "source_ids": [
+    "carbon-src1"
+   ]
+  },
+  {
+   "topic": "Operational vs embodied split",
+   "values": [
+    "52% / 48% including cooking, national annual flow (NITI 2026)",
+    "85% / 15% over the lifecycle of one building (IBPSA 2025)"
+   ],
+   "source_ids": [
+    "carbon-src1",
+    "carbon-src21"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: Buildings' share of total final energy (all fuels) in a 2024 or 2025 official energy balance.",
+  "NF: Official CEA category table for FY2024-25.",
+  "NF: Per capita residential energy or emissions vs global average.",
+  "NF: IEA World Energy Outlook 2025 India buildings figures.",
+  "NF: BUR-4 or BTR-1 residential and commercial fuel combustion line items.",
+  "NF: Time series of building operational emissions, 2015 to 2025.",
+  "NF: tCO2/t for bricks, glass and aluminium in Indian primary sources.",
+  "NF: National embodied carbon totals from RMI, WRI India, GBPN, Shakti or CSE.",
+  "NF: LC3 production volume in India.",
+  "NF: Nationally representative kgCO2/m2 for RCC frame with fired brick housing.",
+  "NF: Buildings-specific targets in India's updated NDC and LT-LEDS.",
+  "NF: Net zero building counts beyond about 500 BEE-rated buildings.",
+  "NF: Nationally representative 2024 to 2026 AC ownership (NFHS-6 or HCES).",
+  "NF: CCTS gazette per-plant cement targets (not read)."
+ ],
+ "actors_mentioned": [
+  "NITI Aayog",
+  "Bureau of Energy Efficiency (BEE)",
+  "Central Electricity Authority (CEA)",
+  "IEA",
+  "CLASP",
+  "MoEFCC",
+  "Ministry of Steel",
+  "GCCA India",
+  "TERI",
+  "CEEW",
+  "AEEE",
+  "CSTEP",
+  "NIUA",
+  "RMI",
+  "GlobalABC",
+  "Climate Analytics",
+  "IGBC",
+  "USGBC",
+  "GRIHA",
+  "CPCB",
+  "Development Alternatives",
+  "KPMG",
+  "ACEEE",
+  "CEPT University",
+  "Infosys"
+ ],
+ "sources": [
+  {
+   "id": "carbon-src1",
+   "title": "Scenarios Towards Viksit Bharat and Net Zero, Vol. 5 Sectoral Insights: Buildings",
+   "publisher": "NITI Aayog",
+   "date": "Feb 2026",
+   "url": "https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "carbon-src2",
+   "title": "India Energy Outlook 2021",
+   "publisher": "IEA",
+   "date": "2021",
+   "url": "https://iea.blob.core.windows.net/assets/1de6d91e-e23f-4e02-b1fb-51fdd6283b22/India_Energy_Outlook_2021.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "carbon-src3",
+   "title": "Residential Energy Consumption Patterns and Appliance Ownership in India (2024 survey)",
+   "publisher": "CLASP and BEE",
+   "date": "May 2026",
+   "url": "https://beeindia.gov.in/WriteReadData/L45218/2878513814676762.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "carbon-src4",
+   "title": "Electricity sector in India (table drawing on CEA)",
+   "publisher": "Wikipedia",
+   "date": "accessed Dec 2026",
+   "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_India",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src5",
+   "title": "All India Electricity Statistics: General Review 2025 (CEA) coverage",
+   "publisher": "Powerline",
+   "date": "12 Jan 2026",
+   "url": "https://powerline.net.in/2026/01/12/all-india-electricity-statistics-general-review-2025-cea/",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src6",
+   "title": "1.5C NDC pathways: India buildings",
+   "publisher": "Climate Analytics",
+   "date": "NF",
+   "url": "https://1p5ndc-pathways.climateanalytics.org/countries/india/v6/sectors/buildings",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src7",
+   "title": "Electricity 2026: Demand",
+   "publisher": "IEA",
+   "date": "2026",
+   "url": "https://www.iea.org/reports/electricity-2026/demand",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src8",
+   "title": "India's electricity demand grows at night: managing rising cooling demand",
+   "publisher": "IEA",
+   "date": "NF",
+   "url": "https://www.iea.org/commentaries/india-s-electricity-demand-grows-at-night-managing-rising-cooling-demand",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src9",
+   "title": "India Cooling Action Plan",
+   "publisher": "MoEFCC",
+   "date": "Mar 2019",
+   "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src10",
+   "title": "Building resilience in the room air conditioning sector",
+   "publisher": "CEEW",
+   "date": "NF",
+   "url": "https://www.ceew.in/sites/default/files/ceew-building-resilience-in-room-air-conditioning-sector.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src11",
+   "title": "Room AC efficiency pathways",
+   "publisher": "TERI",
+   "date": "NF",
+   "url": "https://www.teriin.org/sites/default/files/files/Indias-Room-AC-sector.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src12",
+   "title": "Indian roadmap aims for net zero by 2070 (GCCA India and TERI)",
+   "publisher": "Cemnet",
+   "date": "Apr 2025",
+   "url": "https://www.cemnet.com/News/story/178891/indian-roadmap-aims-for-net-zero-by-2070.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src13",
+   "title": "Decarbonization Roadmap for the Indian Cement Sector",
+   "publisher": "TERI",
+   "date": "2025",
+   "url": "https://teriin.org/files/Decarbonisation-Roadmap-for-the-Indian-Cement-Sector.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "carbon-src14",
+   "title": "NITI Aayog sets carbon reduction pathways for cement, aluminium and MSMEs",
+   "publisher": "SolarQuarter",
+   "date": "22 Jan 2026",
+   "url": "https://solarquarter.com/2026/01/22/decarbonising-indias-industrial-engine-niti-aayog-sets-carbon-reduction-pathways-for-cement-aluminium-and-msmes/",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src15",
+   "title": "Decarbonisation in Cement Industry",
+   "publisher": "ACEEE",
+   "date": "Jul 2026",
+   "url": "https://www.aceee.org/wp-content/uploads/2026/07/ACEEE_Decarbonisation_in_Cement_Industry.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src16",
+   "title": "India now has a green steel taxonomy",
+   "publisher": "Down To Earth",
+   "date": "Dec 2024",
+   "url": "https://www.downtoearth.org.in/climate-change/india-now-has-a-green-steel-taxonomy-a-welcome-step-that-has-a-long-way-to-go",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src17",
+   "title": "Brick presentation (CPCB)",
+   "publisher": "CPCB via CSE",
+   "date": "c. 2015",
+   "url": "https://cdn.cseindia.org/docs/aad2015/11.03.2015%20Brick%20Presentation.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src18",
+   "title": "Indian brick sector needs system change",
+   "publisher": "Development Alternatives",
+   "date": "30 Apr 2026",
+   "url": "https://perspectives.devalt.org/2026/04/30/indian-brick-sector-needs-system-change/",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src19",
+   "title": "Brick kiln emissions (Nath 2018)",
+   "publisher": "Global Challenges, Wiley",
+   "date": "2018",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/gch2.201700115",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src20",
+   "title": "Life Cycle Assessment of Carbon Emissions: Progress and Barriers in Indian Building Sector",
+   "publisher": "AEEE",
+   "date": "Aug 2024",
+   "url": "https://aeee.in/wp-content/uploads/2024/08/life-cycle-assessment-of-carbon-emissions.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "carbon-src21",
+   "title": "Building Simulation 2025 case study",
+   "publisher": "IBPSA",
+   "date": "2025",
+   "url": "https://publications.ibpsa.org/conference/paper/?id=bs2025_1564",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src22",
+   "title": "India notifies emission intensity targets under CCTS",
+   "publisher": "ICAP",
+   "date": "Oct 2025",
+   "url": "https://icapcarbonaction.com/en/news/india-notifies-emission-intensity-targets-nine-sectors-under-carbon-credit-trading-scheme",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src23",
+   "title": "From 20,000 sq ft to 16.55 billion: IGBC at 25",
+   "publisher": "Realty Today",
+   "date": "2025",
+   "url": "https://therealtytoday.com/news/trt-data-lab/from-20000-sq-ft-to-1655-billion-igbc-at-25",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src24",
+   "title": "USGBC global LEED green building rankings 2025",
+   "publisher": "ESG Broadcast",
+   "date": "3 Feb 2026",
+   "url": "https://esgbroadcast.com/broadcast/usgbc-global-leed-green-building-rankings-2025/",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src25",
+   "title": "Embodied carbon in India infrastructure",
+   "publisher": "KPMG",
+   "date": "Nov 2024",
+   "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2024/11/embodied-carbon-in-india-infrastructure.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src26",
+   "title": "The Future of Cooling",
+   "publisher": "IEA",
+   "date": "2018",
+   "url": "https://iea.blob.core.windows.net/assets/0bb45525-277f-4c9c-8d0c-9c0cb5e7d525/The_Future_of_Cooling.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src27",
+   "title": "IRES 2020: Awareness and adoption of energy efficiency in Indian homes",
+   "publisher": "CEEW",
+   "date": "7 Oct 2020",
+   "url": "https://www.ceew.in/sites/default/files/CEEW-IRES-Awareness-and-adoption-of-EE-in-Indian-homes-07Oct20.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "carbon-src28",
+   "title": "With 15,800 registrations, green building movement covers 13.56 billion sq ft",
+   "publisher": "KNN India",
+   "date": "Apr 2025",
+   "url": "https://knnindia.co.in/news/newsdetails/sectors/others/with-15800-registrations-green-building-movement-covers-1356-billion-sq-feet-in-india",
+   "verify": "snippet"
+  }
+ ]
+}

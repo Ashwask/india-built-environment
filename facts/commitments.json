@@ -1,0 +1,1880 @@
+{
+ "lens": "commitments",
+ "title": "Commitments",
+ "takeaways": [
+  "The register lists 60 forward commitments; government makes 26 of them.",
+  "55 of 60 commitments have no published on-track or behind status.",
+  "AMRUT 2.0, PM Surya Ghar and fly ash use are the only sourced 'behind' rows.",
+  "The 16th FC urban grants and PMAY-G 2.0 are the largest dated public commitments.",
+  "Few CSR or philanthropy pledges carry a date, a target and a rupee amount."
+ ],
+ "headline_stats": [
+  {
+   "id": "commitments-s1",
+   "label": "Commitments in the register",
+   "value": 60,
+   "unit": "rows",
+   "as_of": "2026-12-24",
+   "source_ids": [
+    "commitments-src1"
+   ],
+   "verify": "fetched",
+   "note": "6 rows are placeholders where nothing was found."
+  },
+  {
+   "id": "commitments-s2",
+   "label": "Government commitments",
+   "value": 26,
+   "unit": "rows",
+   "as_of": "2026-12-24",
+   "source_ids": [
+    "commitments-src1"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "commitments-s3",
+   "label": "Rows with no published status",
+   "value": 55,
+   "unit": "rows",
+   "as_of": "2026-12-24",
+   "source_ids": [
+    "commitments-src1"
+   ],
+   "verify": "fetched",
+   "note": "Status given only where a source states it."
+  },
+  {
+   "id": "commitments-s13",
+   "label": "Commitments with no published status",
+   "value": "91.7",
+   "unit": "%",
+   "as_of": "2026-12-24",
+   "source_ids": [
+    "commitments-src1"
+   ],
+   "verify": "fetched",
+   "note": "Computed from 55 rows with no published status and 60 rows in the register.",
+   "computed": true,
+   "derived_from": [
+    "commitments-s3",
+    "commitments-s1"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "commitments-s4",
+   "label": "Rows with a sourced 'behind' status",
+   "value": 3,
+   "unit": "rows",
+   "as_of": "2026-12-24",
+   "source_ids": [
+    "commitments-src1",
+    "commitments-src6",
+    "commitments-src9",
+    "commitments-src17"
+   ],
+   "verify": "snippet",
+   "note": "AMRUT 2.0, PM Surya Ghar, fly ash utilisation."
+  },
+  {
+   "id": "commitments-s5",
+   "label": "PMAY-G 2.0 outlay",
+   "value": 306137,
+   "unit": "Rs crore",
+   "as_of": "FY2024-25 to FY2028-29",
+   "source_ids": [
+    "commitments-src3"
+   ],
+   "verify": "snippet",
+   "note": "2 crore additional rural houses."
+  },
+  {
+   "id": "commitments-s6",
+   "label": "PMAY-U 2.0 central assistance",
+   "value": 230000,
+   "unit": "Rs crore",
+   "as_of": "FY2024-25 to FY2028-29",
+   "source_ids": [
+    "commitments-src2"
+   ],
+   "verify": "snippet",
+   "note": "One pmaymis page says Rs 2.50 lakh crore (see conflicts). Total investment Rs 10 lakh crore."
+  },
+  {
+   "id": "commitments-s7",
+   "label": "16th FC grants to urban local bodies",
+   "value": 356257,
+   "unit": "Rs crore",
+   "as_of": "2026-27 to 2030-31",
+   "source_ids": [
+    "commitments-src8"
+   ],
+   "verify": "snippet",
+   "note": "First-year releases NF."
+  },
+  {
+   "id": "commitments-s8",
+   "label": "Urban Challenge Fund central assistance",
+   "value": 100000,
+   "unit": "Rs crore",
+   "as_of": "FY2025-26 to FY2030-31",
+   "source_ids": [
+    "commitments-src5"
+   ],
+   "verify": "snippet",
+   "note": "No sanctions or releases found as of Dec 2026."
+  },
+  {
+   "id": "commitments-s9",
+   "label": "PM Surya Ghar households with rooftop solar",
+   "value": 75.13,
+   "unit": "lakh households",
+   "as_of": "2026-12-22",
+   "source_ids": [
+    "commitments-src9"
+   ],
+   "verify": "snippet",
+   "note": "Target 1 crore by 31 Mar 2027. About 22 GW."
+  },
+  {
+   "id": "commitments-s10",
+   "label": "Fly ash utilisation at grid plants",
+   "value": 96.34,
+   "unit": "%",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "commitments-src17"
+   ],
+   "verify": "snippet",
+   "note": "Target 100%. CEA says more effort is needed."
+  },
+  {
+   "id": "commitments-s11",
+   "label": "World Bank India envelope",
+   "value": "8 to 10",
+   "unit": "USD bn per year",
+   "as_of": "FY2026 to FY2031",
+   "source_ids": [
+    "commitments-src49"
+   ],
+   "verify": "fetched",
+   "note": "No numeric urban or housing target."
+  },
+  {
+   "id": "commitments-s12",
+   "label": "Germany green partnership pledge",
+   "value": 10,
+   "unit": "EUR bn by 2030",
+   "as_of": "2022 to 2030",
+   "source_ids": [
+    "commitments-src52"
+   ],
+   "verify": "snippet",
+   "note": "About EUR 2.6 bn committed (undated report)."
+  }
+ ],
+ "charts": [
+  {
+   "id": "commitments-c1",
+   "title": "Commitments by actor type and status",
+   "type": "stacked",
+   "unit": "rows",
+   "x_label": "Actor type",
+   "series": [
+    {
+     "name": "Unknown",
+     "points": [
+      {
+       "x": "Government",
+       "y": 22
+      },
+      {
+       "x": "Private market",
+       "y": 14
+      },
+      {
+       "x": "CSR",
+       "y": 5
+      },
+      {
+       "x": "Philanthropy",
+       "y": 7
+      },
+      {
+       "x": "DFI / bilateral / multilateral",
+       "y": 7
+      }
+     ]
+    },
+    {
+     "name": "Behind",
+     "points": [
+      {
+       "x": "Government",
+       "y": 3
+      },
+      {
+       "x": "Private market",
+       "y": 0
+      },
+      {
+       "x": "CSR",
+       "y": 0
+      },
+      {
+       "x": "Philanthropy",
+       "y": 0
+      },
+      {
+       "x": "DFI / bilateral / multilateral",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "name": "On track",
+     "points": [
+      {
+       "x": "Government",
+       "y": 0
+      },
+      {
+       "x": "Private market",
+       "y": 0
+      },
+      {
+       "x": "CSR",
+       "y": 0
+      },
+      {
+       "x": "Philanthropy",
+       "y": 0
+      },
+      {
+       "x": "DFI / bilateral / multilateral",
+       "y": 1
+      }
+     ]
+    },
+    {
+     "name": "Not applicable",
+     "points": [
+      {
+       "x": "Government",
+       "y": 1
+      },
+      {
+       "x": "Private market",
+       "y": 0
+      },
+      {
+       "x": "CSR",
+       "y": 0
+      },
+      {
+       "x": "Philanthropy",
+       "y": 0
+      },
+      {
+       "x": "DFI / bilateral / multilateral",
+       "y": 0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commitments-src1"
+   ],
+   "note": "Counts include placeholder rows where nothing was found (C024, C031, C036, C045, C052, C060)."
+  },
+  {
+   "id": "commitments-c2",
+   "title": "Status of all commitments",
+   "type": "donut",
+   "unit": "rows",
+   "x_label": "Status",
+   "series": [
+    {
+     "name": "Rows",
+     "points": [
+      {
+       "x": "Unknown",
+       "y": 55
+      },
+      {
+       "x": "Behind",
+       "y": 3
+      },
+      {
+       "x": "On track",
+       "y": 1
+      },
+      {
+       "x": "Not applicable",
+       "y": 1
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commitments-src1"
+   ],
+   "note": "'Not applicable' is the Global Cooling Pledge row (India not a signatory)."
+  },
+  {
+   "id": "commitments-c3",
+   "title": "Largest dated public commitments",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "Commitment",
+   "series": [
+    {
+     "name": "Amount",
+     "points": [
+      {
+       "x": "16th FC ULB grants (2026-31)",
+       "y": 356257
+      },
+      {
+       "x": "PMAY-G 2.0 (to FY29)",
+       "y": 306137
+      },
+      {
+       "x": "PMAY-U 2.0 central (to FY29)",
+       "y": 230000
+      },
+      {
+       "x": "Urban Challenge Fund (to FY31)",
+       "y": 100000
+      },
+      {
+       "x": "AMRUT 2.0 central",
+       "y": 76760
+      },
+      {
+       "x": "PM Surya Ghar outlay",
+       "y": 75021
+      },
+      {
+       "x": "Maharashtra Housing Policy 2025",
+       "y": 70000
+      },
+      {
+       "x": "SBM-U 2.0 central",
+       "y": 36465
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commitments-src8",
+    "commitments-src3",
+    "commitments-src2",
+    "commitments-src5",
+    "commitments-src6",
+    "commitments-src9",
+    "commitments-src23",
+    "commitments-src7"
+   ],
+   "note": "Amounts as stated by sources. PM Surya Ghar outlay not re-verified. Maharashtra 'about' figure. Do not sum: windows differ."
+  },
+  {
+   "id": "commitments-c4",
+   "title": "Target vs achieved, selected housing and rooftop solar commitments",
+   "type": "bar",
+   "unit": "lakh",
+   "x_label": "Commitment",
+   "series": [
+    {
+     "name": "Target",
+     "points": [
+      {
+       "x": "PM Surya Ghar FY26 annual",
+       "y": 35
+      },
+      {
+       "x": "PM Surya Ghar cumulative (Mar 2027)",
+       "y": 100
+      },
+      {
+       "x": "PMAY-G cumulative (2029)",
+       "y": 495
+      },
+      {
+       "x": "PM-JANMAN houses",
+       "y": 4.9
+      }
+     ]
+    },
+    {
+     "name": "Achieved",
+     "points": [
+      {
+       "x": "PM Surya Ghar FY26 annual",
+       "y": 14.62
+      },
+      {
+       "x": "PM Surya Ghar cumulative (Mar 2027)",
+       "y": 75.13
+      },
+      {
+       "x": "PMAY-G cumulative (2029)",
+       "y": 312
+      },
+      {
+       "x": "PM-JANMAN houses",
+       "y": 2.50374
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commitments-src9",
+    "commitments-src57",
+    "commitments-src3",
+    "commitments-src60",
+    "commitments-src4"
+   ],
+   "note": "PM Surya Ghar FY26 to 15 Feb 2026; cumulative to about 22 Dec 2026. PMAY-G completed 3.12 crore of 4.95 crore target (3 Aug 2026). PM-JANMAN 2,50,374 completed (31 Dec 2025)."
+  }
+ ],
+ "tables": [
+  {
+   "id": "commitments-t1",
+   "title": "Commitments with a sourced status",
+   "columns": [
+    "ID",
+    "Committer",
+    "Target",
+    "Latest progress",
+    "Status",
+    "Status source"
+   ],
+   "rows": [
+    [
+     "C005",
+     "MoHUA (AMRUT 2.0)",
+     "Tap water to all statutory towns; sewerage in 500 cities",
+     "3,528 water projects worth about Rs 1,19,600 crore approved (Feb 2026)",
+     "Behind",
+     "Lok Sabha Standing Committee, Aug 2026"
+    ],
+    [
+     "C008",
+     "MNRE (PM Surya Ghar)",
+     "1 crore households by Mar 2027; 35 lakh in FY26",
+     "14.62 lakh installed to 15 Feb 2026; 75.13 lakh cumulative (Dec 2026)",
+     "Behind",
+     "Standing Committee on Energy"
+    ],
+    [
+     "C016",
+     "MoEFCC (fly ash)",
+     "100% utilisation",
+     "96.34% at 189 grid plants (2024-25)",
+     "Behind",
+     "CEA"
+    ],
+    [
+     "C054",
+     "ADB (CPS 2023-27)",
+     "More than USD 5 bn per year",
+     "2025: over USD 5 bn incl. USD 1.06 bn private",
+     "On track",
+     "Tribune report on ADB 2025"
+    ],
+    [
+     "C019",
+     "Government of India",
+     "Global Cooling Pledge",
+     "Not a signatory",
+     "Not applicable",
+     "Business Standard (Reuters)"
+    ]
+   ],
+   "source_ids": [
+    "commitments-src6",
+    "commitments-src59",
+    "commitments-src9",
+    "commitments-src17",
+    "commitments-src50",
+    "commitments-src58",
+    "commitments-src20"
+   ]
+  },
+  {
+   "id": "commitments-t2",
+   "title": "All commitments (register summary)",
+   "columns": [
+    "ID",
+    "Actor type",
+    "Committer",
+    "Target",
+    "Amount",
+    "Window",
+    "Status",
+    "Verify"
+   ],
+   "rows": [
+    [
+     "C001",
+     "Government",
+     "MoHUA (Union Cabinet)",
+     "1 crore houses",
+     "Investment Rs 10,00,000 crore; central assistance Rs 2,30,000 crore (one pmaymis page says Rs 2.50 lakh crore: conflict)",
+     "FY2024-25 to FY2028-29",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C002",
+     "Government",
+     "MoRD (Union Cabinet)",
+     "2 crore houses; cumulative PMAY-G target 4.95 crore by 2029",
+     "Rs 3,06,137 crore",
+     "FY2024-25 to FY2028-29",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C003",
+     "Government",
+     "Ministry of Tribal Affairs / MoRD (PM-JANMAN)",
+     "4.90 lakh houses",
+     "NF in this pass",
+     "2023-24 to 2025-26",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C004",
+     "Government",
+     "MoHUA (Union Cabinet)",
+     "Centre funds 25% of project cost if at least 50% comes from market sources; leverage about Rs 4 lakh crore total investment",
+     "Rs 1,00,000 crore central; plus Rs 5,000 crore Credit Repayment Guarantee Scheme",
+     "FY2025-26 to FY2030-31 (extendable to 2033-34)",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C005",
+     "Government",
+     "MoHUA",
+     "Tap water to all statutory towns; sewerage in 500 AMRUT cities",
+     "Rs 2,99,000 crore indicative, of which central Rs 76,760 crore (another source: about Rs 2.87 lakh crore)",
+     "2021-22 to 2025-26; extended to 31 Mar 2027 within outlay (secondary)",
+     "Behind",
+     "snippet"
+    ],
+    [
+     "C006",
+     "Government",
+     "MoHUA",
+     "Garbage-free cities; states told to reach at least 50% project completion by Dec 2026",
+     "Rs 1,41,600 crore total, central share Rs 36,465 crore",
+     "Oct 2021 to Oct 2026",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C007",
+     "Government",
+     "16th Finance Commission (accepted by Union)",
+     "ULB share about 45% of local body grants (vs 36% under 15th FC)",
+     "Rs 3,56,257 crore to ULBs (of Rs 7,91,493 crore total local body grants)",
+     "2026-27 to 2030-31",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C008",
+     "Government",
+     "MNRE",
+     "1 crore households; FY2026-27 target 39 lakh systems / 11,700 MW",
+     "Rs 75,021 crore (outlay figure as given in brief; not re-verified in this pass); FY27 BE Rs 22,000 crore",
+     "Feb 2024 to 31 Mar 2027",
+     "Behind",
+     "snippet"
+    ],
+    [
+     "C009",
+     "Government",
+     "Government of India (MoEFCC) to UNFCCC",
+     "Emission intensity of GDP at least 47% below 2005 by 2035; about 60% non-fossil installed power capacity by 2035; carbon sink 3.5 to 4.0 bn tCO2e; adaptation...",
+     "Conditional on finance, technology and capacity support (no rupee figure)",
+     "to 2035",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C010",
+     "Government",
+     "Government of India (LT-LEDS, 2022)",
+     "Net zero 2070 (economy-wide); buildings: qualitative only",
+     "NF",
+     "to 2070",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C011",
+     "Government",
+     "MoEFCC Ozone Cell (India Cooling Action Plan, 2019)",
+     "Cooling demand -20 to 25%; refrigerant demand -25 to 30%; cooling energy -25 to 40% (UNEP: up to 40%); all by 2037-38 vs projected growth",
+     "NF",
+     "2019-20 to 2037-38",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C012",
+     "Government",
+     "MoEFCC / BEE (Carbon Credit Trading Scheme)",
+     "Plant-level intensity cuts vs FY2023-24 (draft range 4.7 to 7.6% for cement); about 186 cement plants",
+     "n/a (compliance market)",
+     "FY2025-26 and FY2026-27",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C013",
+     "Government",
+     "Ministry of Steel",
+     "Threshold 2.2 tCO2e/tfs; review every three years",
+     "n/a",
+     "from Dec 2024",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C014",
+     "Government",
+     "Ministry of Steel (National Steel Policy 2017)",
+     "158 kg per capita by 2030-31",
+     "n/a",
+     "2017 to 2030-31",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C015",
+     "Government",
+     "MoEFCC (Environment (C&D) Waste Management Rules 2025)",
+     "Buildings: 5% recycled content 2026-27 rising to 25% by 2030-31; roads 15% from 2030-31; EPR recycling 25% (2025-26) to 100% (from 2028-29)",
+     "n/a",
+     "1 Apr 2026 to 2030-31",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C016",
+     "Government",
+     "MoEFCC (Fly Ash Utilisation Notification, 31 Dec 2021)",
+     "100% utilisation in prescribed compliance cycles",
+     "Penalty Rs 1,000/t unutilised (secondary)",
+     "from 2022 (3 to 5 year cycles)",
+     "Behind",
+     "snippet"
+    ],
+    [
+     "C017",
+     "Government",
+     "BEE / Ministry of Power (ECSBC 2024, Eco Niwas Samhita 2024)",
+     "No national adoption deadline found",
+     "n/a",
+     "from 2024",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C018",
+     "Government",
+     "NITI Aayog / MoEFCC (Mission LiFE)",
+     "1 billion Indians and global citizens 2022-28; at least 80% of villages and ULBs environment-friendly by 2028",
+     "NF",
+     "2022 to 2028",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C019",
+     "Government",
+     "Government of India",
+     "Not signed: India did not join at COP28 (Reuters via Business Standard); about 63 signatories at launch",
+     "n/a",
+     "2023 to 2050",
+     "Not applicable",
+     "snippet"
+    ],
+    [
+     "C020",
+     "Government",
+     "Government of Tamil Nadu (Kalaignar Kanavu Illam)",
+     "About 8 lakh houses by 2030; 1 lakh in 2025-26",
+     "Rs 3,500 crore for 2025-26",
+     "Mar 2024 to 2030",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C021",
+     "Government",
+     "Government of Telangana (Indiramma Indlu)",
+     "Sources conflict: 20 lakh in four years (Construction World); 7 lakh sanctioned in phases I and II (Deccan Chronicle, 30 Jul 2026); phase I to end by Dasara...",
+     "Rs 22,000 crore spend in one year (Deputy CM, secondary)",
+     "2024 to about 2028",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C022",
+     "Government",
+     "Government of Maharashtra (Housing Policy 2025, 'Majhe Ghar, Majha Adhikar')",
+     "35 lakh homes by 2030; 50 lakh in ten years (end year conflicts: 2035 or 2040)",
+     "About Rs 70,000 crore; MahaAwas Fund expanded to Rs 20,000 crore; Rs 2,000 crore for self-redevelopment",
+     "2025 to 2030",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C023",
+     "Government",
+     "Government of Odisha (Antyodaya Gruha Yojana)",
+     "Over 5 lakh houses in three years from launch; scheme extended to 2029 with about 2.92 lakh more houses",
+     "Rs 2,603 crore (2025-26)",
+     "Mar 2025 to 2029",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C024",
+     "Government",
+     "Government of Karnataka",
+     "NF",
+     "NF",
+     "NF",
+     "Unknown",
+     "NF"
+    ],
+    [
+     "C025",
+     "Government",
+     "Government of Telangana (Cool Roof Policy 2023-28)",
+     "300 sq km (200 sq km in Hyderabad); 7.5 sq km in 2023-24",
+     "NF",
+     "2023 to 2028 (sources also give 2028-29 or 2030)",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C026",
+     "Government",
+     "Thane Municipal Corporation",
+     "Cool roofs, shelters and pavements",
+     "Rs 1 crore (FY2025-26 budget)",
+     "FY2025-26",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C027",
+     "Private market",
+     "Godrej Properties",
+     "Bookings Rs 39,000 crore (+14%); launches Rs 48,000 crore; collections Rs 24,000 crore; deliveries 13.5 mn sq ft",
+     "Rs 39,000 crore bookings",
+     "FY2026-27",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C028",
+     "Private market",
+     "DLF",
+     "Presales Rs 20,000 crore, of which Rs 13,000 to 15,000 crore from new launches; launch pipeline about Rs 20,000 crore; medium-term pipeline Rs 60,200 crore",
+     "Rs 20,000 crore",
+     "FY2026-27",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C029",
+     "Private market",
+     "Mahindra Lifespaces",
+     "Carbon neutrality 2040; 100% net zero buildings from 2030",
+     "n/a",
+     "to 2040",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C030",
+     "Private market",
+     "Lodha (Macrotech Developers)",
+     "Scope 1 and 2 -97.9% by FY2028; Scope 3 -51.6% by FY2030; net zero year: 2035 claim not confirmed",
+     "n/a",
+     "to FY2030 (near term)",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C031",
+     "Private market",
+     "DLF, Prestige, Brigade",
+     "NF",
+     "NF",
+     "NF",
+     "Unknown",
+     "NF"
+    ],
+    [
+     "C032",
+     "Private market",
+     "CREDAI (national)",
+     "Carbon neutral 2050; 4,000 green projects by 2030",
+     "n/a",
+     "2022 to 2050",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C033",
+     "Private market",
+     "UltraTech Cement",
+     "Scope 1 and 2 -63% by 2035 vs 2024; net zero 2050; 100% renewable electricity by 2050",
+     "n/a",
+     "to 2050",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C034",
+     "Private market",
+     "Ambuja Cements and ACC (Adani)",
+     "Net zero 2050; near-term targets 2030 (values not in snippet)",
+     "n/a",
+     "to 2050",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C035",
+     "Private market",
+     "Dalmia Bharat",
+     "Carbon negative 2040",
+     "n/a",
+     "to 2040",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C036",
+     "Private market",
+     "Shree Cement, JK Cement",
+     "NF",
+     "NF",
+     "NF",
+     "Unknown",
+     "NF"
+    ],
+    [
+     "C037",
+     "Private market",
+     "GCCA India and TERI (industry roadmap)",
+     "0.68 tCO2/t (2020) to 0.56 (2030) and 0.51 (2047); net zero CO2 by 2070",
+     "n/a",
+     "2020 to 2070",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C038",
+     "Private market",
+     "Tata Steel",
+     "Net zero 2045; TSL -10 to 15% intensity by 2030 vs FY2024-25",
+     "n/a",
+     "to 2045",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C039",
+     "Private market",
+     "JSW Steel",
+     "1.95 tCO2/tcs by 2030; net neutral 2050",
+     "Over USD 1 bn decarbonisation spend (2022 announcement)",
+     "to 2050",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C040",
+     "Private market",
+     "IFC with HDFC Capital (H-DREAM Fund)",
+     "At least 25,000 green housing units; mobilise up to USD 850 mn more",
+     "IFC up to USD 150 mn (fund about USD 1 bn)",
+     "from Aug 2025",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C041",
+     "CSR",
+     "HDFC Bank (Parivartan)",
+     "No multi-year housing target found; older goal of 5 lakh farmers' income by 2025",
+     "FY2024-25 CSR spend Rs 1,068.03 crore",
+     "annual",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C042",
+     "CSR",
+     "CBRE India (Ek Pehal)",
+     "About 40,000 beneficiaries in 2025",
+     "NF",
+     "2025",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C043",
+     "CSR",
+     "Aadhar Housing Finance",
+     "NF",
+     "FY2024-25 obligation Rs 14.81 crore",
+     "multi-year (unspecified)",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C044",
+     "CSR",
+     "HCL Group with India Climate Collaborative (HCL ClimaForce Fund)",
+     "NF",
+     "Rs 25 crore",
+     "NF",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C045",
+     "CSR",
+     "Tata Steel, L&T, Godrej, ITC, Infosys Foundation, Adani Foundation",
+     "NF",
+     "NF",
+     "NF",
+     "Unknown",
+     "NF"
+    ],
+    [
+     "C046",
+     "Philanthropy",
+     "Rainmatter Foundation (Zerodha founders)",
+     "NF (no numeric outcome target)",
+     "USD 100 mn at 2021 launch; later reports USD 200 mn (Rs 1,600 crore) or Rs 1,000 crore: conflict",
+     "from Jan 2021",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C047",
+     "Philanthropy",
+     "Rockefeller Foundation and Wellcome, with WHO-WMO",
+     "NF",
+     "About USD 11.5 mn combined (secondary)",
+     "from Feb 2026",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C048",
+     "Philanthropy",
+     "Adaptation and Resilience Fund (Rockefeller and others)",
+     "NF",
+     "Over USD 50 mn (global, India share NF)",
+     "from Aug 2025",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C049",
+     "Philanthropy",
+     "IKEA Foundation and partners (Energy for Health)",
+     "25,000 health facilities (by 2026 per one report)",
+     "EUR 48 mn first tranche",
+     "2023 to 2026",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C050",
+     "Philanthropy",
+     "Habitat for Humanity India",
+     "No 2030 target found",
+     "NF",
+     "NF",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C051",
+     "Philanthropy",
+     "TERI SHEETAL alliance (CEEW, AEEE, CIFF named partners)",
+     "Supports ICAP 20 to 25% cooling demand cut by 2037-38",
+     "NF",
+     "four years",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C052",
+     "Philanthropy",
+     "Rohini Nilekani Philanthropies, Tata Trusts, Azim Premji Foundation, ClimateWorks, Bloomberg Philanthropies, Gates, Laudes, Ford, India Climate Collaborative",
+     "NF",
+     "NF",
+     "NF",
+     "Unknown",
+     "NF"
+    ],
+    [
+     "C053",
+     "DFI / bilateral / multilateral",
+     "World Bank Group (Country Partnership Framework FY26-31)",
+     "No numeric urban/housing target",
+     "USD 8 to 10 bn per year for five years (aims to mobilise about USD 20 bn more)",
+     "FY2026 to FY2031",
+     "Unknown",
+     "fetched"
+    ],
+    [
+     "C054",
+     "DFI / bilateral / multilateral",
+     "Asian Development Bank (CPS 2023-27)",
+     "More than USD 5 bn per year",
+     "USD 5 bn+/yr",
+     "2023 to 2027",
+     "On track",
+     "snippet"
+    ],
+    [
+     "C055",
+     "DFI / bilateral / multilateral",
+     "Asian Development Bank (urban initiative)",
+     "NF",
+     "Up to USD 10 bn incl. third-party capital",
+     "Jun 2025 to 2030",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C056",
+     "DFI / bilateral / multilateral",
+     "Germany (BMZ/KfW/GIZ): Indo-German Green and Sustainable Development Partnership",
+     "At least EUR 10 bn by 2030",
+     "EUR 10 bn",
+     "May 2022 to 2030",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C057",
+     "DFI / bilateral / multilateral",
+     "JICA (Japan)",
+     "No forward multi-year envelope found",
+     "FY2024/25: JPY 275,997 mn (Rs 15,655 crore), seven projects",
+     "annual",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C058",
+     "DFI / bilateral / multilateral",
+     "AFD, KfW, EU (CITIIS 2.0)",
+     "18 cities",
+     "EUR 212 mn (AFD 100 + KfW 100 + EU 12)",
+     "from Nov 2023",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C059",
+     "DFI / bilateral / multilateral",
+     "Green Climate Fund",
+     "None found; India Green Finance Facility (FP271, ADB) approved 24 Jul 2025, building content NF",
+     "NF",
+     "NF",
+     "Unknown",
+     "snippet"
+    ],
+    [
+     "C060",
+     "DFI / bilateral / multilateral",
+     "AIIB, UK, EU (other), IFC housing finance beyond H-DREAM",
+     "NF",
+     "NF",
+     "NF",
+     "Unknown",
+     "NF"
+    ]
+   ],
+   "source_ids": [
+    "commitments-src1",
+    "commitments-src2",
+    "commitments-src3",
+    "commitments-src4",
+    "commitments-src5",
+    "commitments-src6",
+    "commitments-src7",
+    "commitments-src8",
+    "commitments-src9",
+    "commitments-src10",
+    "commitments-src11",
+    "commitments-src12",
+    "commitments-src13",
+    "commitments-src14",
+    "commitments-src15",
+    "commitments-src16",
+    "commitments-src17",
+    "commitments-src18",
+    "commitments-src19",
+    "commitments-src20",
+    "commitments-src21",
+    "commitments-src22",
+    "commitments-src23",
+    "commitments-src24",
+    "commitments-src25",
+    "commitments-src26",
+    "commitments-src27",
+    "commitments-src28",
+    "commitments-src29",
+    "commitments-src30",
+    "commitments-src31",
+    "commitments-src32",
+    "commitments-src33",
+    "commitments-src34",
+    "commitments-src35",
+    "commitments-src36",
+    "commitments-src37",
+    "commitments-src38",
+    "commitments-src39",
+    "commitments-src40",
+    "commitments-src41",
+    "commitments-src42",
+    "commitments-src43",
+    "commitments-src44",
+    "commitments-src45",
+    "commitments-src46",
+    "commitments-src47",
+    "commitments-src48",
+    "commitments-src49",
+    "commitments-src50",
+    "commitments-src51",
+    "commitments-src52",
+    "commitments-src53",
+    "commitments-src54",
+    "commitments-src55"
+   ]
+  }
+ ],
+ "summary_by_actor_type": [
+  {
+   "actor_type": "Government",
+   "rows": 26,
+   "status_counts": {
+    "Unknown": 22,
+    "Behind": 3,
+    "Not applicable": 1
+   }
+  },
+  {
+   "actor_type": "Private market",
+   "rows": 14,
+   "status_counts": {
+    "Unknown": 14
+   }
+  },
+  {
+   "actor_type": "CSR",
+   "rows": 5,
+   "status_counts": {
+    "Unknown": 5
+   }
+  },
+  {
+   "actor_type": "Philanthropy",
+   "rows": 7,
+   "status_counts": {
+    "Unknown": 7
+   }
+  },
+  {
+   "actor_type": "DFI / bilateral / multilateral",
+   "rows": 8,
+   "status_counts": {
+    "Unknown": 7,
+    "On track": 1
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "PMAY-U 2.0 central assistance",
+   "values": [
+    "Rs 2,30,000 crore (PIB, Cabinet)",
+    "Rs 2,50,000 crore (one pmaymis page)"
+   ],
+   "source_ids": [
+    "commitments-src2"
+   ]
+  },
+  {
+   "topic": "PMAY-G FY27 allocation",
+   "values": [
+    "Rs 54,917 crore (PRS, PIB)",
+    "Rs 32,500 crore (AngelOne)"
+   ],
+   "source_ids": [
+    "commitments-src3"
+   ]
+  },
+  {
+   "topic": "PMAY-U FY27 BE",
+   "values": [
+    "Rs 18,625 crore (secondary, register note)",
+    "Rs 22,025 crore combined PMAY-U line (PRS, see money lens)"
+   ],
+   "source_ids": [
+    "commitments-src2"
+   ]
+  },
+  {
+   "topic": "AMRUT 2.0 outlay",
+   "values": [
+    "Rs 2,99,000 crore indicative",
+    "about Rs 2.87 lakh crore (other source)"
+   ],
+   "source_ids": [
+    "commitments-src6"
+   ]
+  },
+  {
+   "topic": "15th FC ULB grants (baseline for 16th FC)",
+   "values": [
+    "Rs 1.55 lakh crore (Business Standard)",
+    "Rs 1.2 to 1.3 lakh crore (other source)"
+   ],
+   "source_ids": [
+    "commitments-src8"
+   ]
+  },
+  {
+   "topic": "Telangana Indiramma houses target",
+   "values": [
+    "20 lakh in four years (Construction World)",
+    "7 lakh sanctioned in phases I and II (Deccan Chronicle, Jul 2026)"
+   ],
+   "source_ids": [
+    "commitments-src22"
+   ]
+  },
+  {
+   "topic": "Maharashtra 50 lakh homes end year",
+   "values": [
+    "2035",
+    "2040"
+   ],
+   "source_ids": [
+    "commitments-src23"
+   ]
+  },
+  {
+   "topic": "Rainmatter climate fund corpus",
+   "values": [
+    "USD 100 mn at 2021 launch",
+    "USD 200 mn (Rs 1,600 crore)",
+    "Rs 1,000 crore"
+   ],
+   "source_ids": [
+    "commitments-src43"
+   ]
+  },
+  {
+   "topic": "IKEA Foundation Energy for Health window",
+   "values": [
+    "25,000 health facilities by 2026 (one report)"
+   ],
+   "source_ids": [
+    "commitments-src46"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: physical progress of PMAY-G 2.0 alone; UCF sanctions; first-year 16th FC ULB releases; PMAY-U 2.0 central assistance released.",
+  "NF: official ICAP progress report; ECSBC and ENS 2024 state adoption count; numeric LT-LEDS building targets; verified CCTS FY26 results.",
+  "NF: Karnataka housing target; state heat or cool-roof targets beyond Telangana and Thane.",
+  "NF: SBTi or net zero targets for DLF, Prestige, Brigade, Godrej Properties, Shree Cement, JK Cement.",
+  "NF: HFC or bank green housing portfolio targets beyond IFC deals.",
+  "NF: multi-year CSR pledges with amounts for housing, slum, WASH or construction workers (Tata Steel, L&T, Godrej, ITC, Infosys Foundation, Adani Foundation).",
+  "NF: India-specific pledges with amounts from major philanthropies (Rohini Nilekani, Tata Trusts, Azim Premji, ClimateWorks, Bloomberg, Gates, Laudes, Ford, ICC funders).",
+  "NF: Habitat for Humanity India 2030 targets.",
+  "NF: AIIB, UK and EU forward India urban or buildings envelopes; urban share of the World Bank CPF; GCF India buildings or cooling project.",
+  "NF: India's status in the Buildings Breakthrough."
+ ],
+ "actors_mentioned": [
+  "16th Finance Commission (accepted by Union)",
+  "AFD, KfW, EU (CITIIS 2.0)",
+  "AIIB, UK, EU (other), IFC housing finance beyond H-DREAM",
+  "Aadhar Housing Finance",
+  "Adaptation and Resilience Fund (Rockefeller and others)",
+  "Ambuja Cements and ACC (Adani)",
+  "Asian Development Bank (CPS 2023-27)",
+  "Asian Development Bank (urban initiative)",
+  "BEE / Ministry of Power (ECSBC 2024, Eco Niwas Samhita 2024)",
+  "CBRE India (Ek Pehal)",
+  "CREDAI (national)",
+  "DLF",
+  "DLF, Prestige, Brigade",
+  "Dalmia Bharat",
+  "GCCA India and TERI (industry roadmap)",
+  "Germany (BMZ/KfW/GIZ): Indo-German Green and Sustainable Development Partnership",
+  "Godrej Properties",
+  "Government of India",
+  "Government of India (LT-LEDS, 2022)",
+  "Government of India (MoEFCC) to UNFCCC",
+  "Government of Karnataka",
+  "Government of Maharashtra (Housing Policy 2025, 'Majhe Ghar, Majha Adhikar')",
+  "Government of Odisha (Antyodaya Gruha Yojana)",
+  "Government of Tamil Nadu (Kalaignar Kanavu Illam)",
+  "Government of Telangana (Cool Roof Policy 2023-28)",
+  "Government of Telangana (Indiramma Indlu)",
+  "Green Climate Fund",
+  "HCL Group with India Climate Collaborative (HCL ClimaForce Fund)",
+  "HDFC Bank (Parivartan)",
+  "Habitat for Humanity India",
+  "IFC with HDFC Capital (H-DREAM Fund)",
+  "IKEA Foundation and partners (Energy for Health)",
+  "JICA (Japan)",
+  "JSW Steel",
+  "Lodha (Macrotech Developers)",
+  "MNRE",
+  "Mahindra Lifespaces",
+  "Ministry of Steel",
+  "Ministry of Steel (National Steel Policy 2017)",
+  "Ministry of Tribal Affairs / MoRD (PM-JANMAN)",
+  "MoEFCC (Environment (C&D) Waste Management Rules 2025)",
+  "MoEFCC (Fly Ash Utilisation Notification, 31 Dec 2021)",
+  "MoEFCC / BEE (Carbon Credit Trading Scheme)",
+  "MoEFCC Ozone Cell (India Cooling Action Plan, 2019)",
+  "MoHUA",
+  "MoHUA (Union Cabinet)",
+  "MoRD (Union Cabinet)",
+  "NITI Aayog / MoEFCC (Mission LiFE)",
+  "Rainmatter Foundation (Zerodha founders)",
+  "Rockefeller Foundation and Wellcome, with WHO-WMO",
+  "Rohini Nilekani Philanthropies, Tata Trusts, Azim Premji Foundation, ClimateWorks, Bloomberg Philanthropies, Gates, Laudes, Ford, India Climate Collaborative",
+  "Shree Cement, JK Cement",
+  "TERI SHEETAL alliance (CEEW, AEEE, CIFF named partners)",
+  "Tata Steel",
+  "Tata Steel, L&T, Godrej, ITC, Infosys Foundation, Adani Foundation",
+  "Thane Municipal Corporation",
+  "UltraTech Cement",
+  "World Bank Group (Country Partnership Framework FY26-31)"
+ ],
+ "sources": [
+  {
+   "id": "commitments-src1",
+   "title": "India built environment forward commitments register (compiled dataset, 60 rows)",
+   "publisher": "Dashboard compilation",
+   "date": "2026-12-24",
+   "url": "data/commitments.json",
+   "verify": "fetched"
+  },
+  {
+   "id": "commitments-src2",
+   "title": "C001: MoHUA (Union Cabinet)",
+   "publisher": "pib.gov.in",
+   "date": "2024-08-09",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src3",
+   "title": "C002: MoRD (Union Cabinet)",
+   "publisher": "static.pib.gov.in",
+   "date": "2024-08 (Cabinet)",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026331836801.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src4",
+   "title": "C003: Ministry of Tribal Affairs / MoRD (PM-JANMAN)",
+   "publisher": "pib.gov.in",
+   "date": "2023-11",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226306",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src5",
+   "title": "C004: MoHUA (Union Cabinet)",
+   "publisher": "pib.gov.in",
+   "date": "2026-02-14",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227986",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src6",
+   "title": "C005: MoHUA",
+   "publisher": "rsdebate.nic.in",
+   "date": "2021-10-01",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/754126/1/PQ_266_02122024_U691_p144_p145.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src7",
+   "title": "C006: MoHUA",
+   "publisher": "pib.gov.in",
+   "date": "2021-10-01",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2220345",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src8",
+   "title": "C007: 16th Finance Commission (accepted by Union)",
+   "publisher": "prsindia.org",
+   "date": "2026-02-01",
+   "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src9",
+   "title": "C008: MNRE",
+   "publisher": "psuwatch.com",
+   "date": "2024-02-29",
+   "url": "https://psuwatch.com/newsupdates/pm-surya-ghar-scheme-crosses-75-lakh-beneficiary-households-installs-22-gw-rooftop-solar-capacity",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src10",
+   "title": "C009: Government of India (MoEFCC) to UNFCCC",
+   "publisher": "unfccc.int",
+   "date": "2026-04-24 (Cabinet 2026-03-25)",
+   "url": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src11",
+   "title": "C010: Government of India (LT-LEDS, 2022)",
+   "publisher": "pib.gov.in",
+   "date": "2022-11-14",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2086106",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src12",
+   "title": "C011: MoEFCC Ozone Cell (India Cooling Action Plan, 2019)",
+   "publisher": "iea.org",
+   "date": "2019-03-08",
+   "url": "https://www.iea.org/policies/7455",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src13",
+   "title": "C012: MoEFCC / BEE (Carbon Credit Trading Scheme)",
+   "publisher": "downtoearth.org.in",
+   "date": "2025-10-08",
+   "url": "https://www.downtoearth.org.in/climate-change/india-notifies-ghg-emission-intensity-targets-for-four-sectors-delay-derails-ambition-further",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src14",
+   "title": "C013: Ministry of Steel",
+   "publisher": "steel.gov.in",
+   "date": "2024-12-12 (notified 2024-12-23)",
+   "url": "https://steel.gov.in/node/680",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src15",
+   "title": "C014: Ministry of Steel (National Steel Policy 2017)",
+   "publisher": "steel.gov.in",
+   "date": "2017-05",
+   "url": "https://steel.gov.in/sites/default/files/2026-08/Overview%20of%20Steel%20Sector%2C%20July%2C%202026.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src16",
+   "title": "C015: MoEFCC (Environment (C&D) Waste Management Rules 2025)",
+   "publisher": "downtoearth.org.in",
+   "date": "2025-04-02",
+   "url": "https://www.downtoearth.org.in/waste/cd-waste-rules-2025-welcome-move-but-codes-need-an-update-now-more-than-ever",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src17",
+   "title": "C016: MoEFCC (Fly Ash Utilisation Notification, 31 Dec 2021)",
+   "publisher": "powerline.net.in",
+   "date": "2021-12-31",
+   "url": "https://powerline.net.in/2026/03/26/report-on-ash-generation-and-utilization-for-grid-connected-thermal-power-stations-for-the-year-2024-25/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src18",
+   "title": "C017: BEE / Ministry of Power (ECSBC 2024, Eco Niwas Samhita 2024)",
+   "publisher": "niti.gov.in",
+   "date": "2024",
+   "url": "https://www.niti.gov.in/sites/default/files/2025-07/Roadmap-to-Fast-Track-Adoption-and-Implementation-of-Energy-Conservation-Building-Code-ECBC-at-the-Urban-and-Local-levels.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src19",
+   "title": "C018: NITI Aayog / MoEFCC (Mission LiFE)",
+   "publisher": "niti.gov.in",
+   "date": "2022-10-20",
+   "url": "https://niti.gov.in/sites/default/files/2023-02/Brochure-10-pages-op-2-print-file-20102022.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src20",
+   "title": "C019: Government of India",
+   "publisher": "business-standard.com",
+   "date": "2023-12-05",
+   "url": "https://www.business-standard.com/world-news/cop28-un-says-63-countries-have-backed-pledge-to-curb-cooling-emission-123120501250_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src21",
+   "title": "C020: Government of Tamil Nadu (Kalaignar Kanavu Illam)",
+   "publisher": "newstodaynet.com",
+   "date": "2024-03",
+   "url": "https://newstodaynet.com/2025/03/15/one-lakh-new-houses-under-kalaignar-housing-scheme/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src22",
+   "title": "C021: Government of Telangana (Indiramma Indlu)",
+   "publisher": "newsmeter.in",
+   "date": "2024-03",
+   "url": "https://newsmeter.in/top-stories/telangana-govt-to-hand-over-1-lakh-indiramma-houses-by-march-31-another-lakh-by-june-765218",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src23",
+   "title": "C022: Government of Maharashtra (Housing Policy 2025, 'Majhe Ghar, Majha Adhikar')",
+   "publisher": "freepressjournal.in",
+   "date": "2025-05-20",
+   "url": "https://www.freepressjournal.in/mumbai/my-home-my-right-maharashtra-unveils-70000-crore-housing-policy-2025-to-build-35-lakh-affordable-homes-by-2030",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src24",
+   "title": "C023: Government of Odisha (Antyodaya Gruha Yojana)",
+   "publisher": "constructionworld.in",
+   "date": "2025-03",
+   "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/odisha-extends-housing-scheme-by-two-years-adds-292000-houses/99117",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src25",
+   "title": "C025: Government of Telangana (Cool Roof Policy 2023-28)",
+   "publisher": "nrdc.org",
+   "date": "2023-04",
+   "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src26",
+   "title": "C026: Thane Municipal Corporation",
+   "publisher": "indiaclimatecollaborative.org",
+   "date": "2025",
+   "url": "https://indiaclimatecollaborative.org/blog/the-giving-gap-on-extreme-heat",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src27",
+   "title": "C027: Godrej Properties",
+   "publisher": "angelone.in",
+   "date": "2026-05",
+   "url": "https://www.angelone.in/news/stocks/godrej-properties-targets-14-percent-growth-in-fy27-pre-sales-at-rs-39000-crore",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src28",
+   "title": "C028: DLF",
+   "publisher": "business-standard.com",
+   "date": "2026-05",
+   "url": "https://www.business-standard.com/markets/news/solid-launch-pipeline-cushions-dlf-s-q1-miss-keeps-fy27-outlook-intact-126080501688_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src29",
+   "title": "C029: Mahindra Lifespaces",
+   "publisher": "mahindralifespaces.com",
+   "date": "2019-11",
+   "url": "https://www.mahindralifespaces.com/sustainability_core",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src30",
+   "title": "C030: Lodha (Macrotech Developers)",
+   "publisher": "rprealtyplus.com",
+   "date": "2024-01",
+   "url": "https://www.rprealtyplus.com/allied/lodha-net-zero-targets-validated-by-science-based-targets-initiative-sbti-113648.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src31",
+   "title": "C032: CREDAI (national)",
+   "publisher": "credai.org",
+   "date": "2022-11",
+   "url": "https://credai.org/media/view-details?file_no=47",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src32",
+   "title": "C033: UltraTech Cement",
+   "publisher": "s29.q4cdn.com",
+   "date": "2026",
+   "url": "https://s29.q4cdn.com/619069826/files/doc_downloads/2026/10/UCT-ESG-Report-2026_FINAL.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src33",
+   "title": "C034: Ambuja Cements and ACC (Adani)",
+   "publisher": "adani.com",
+   "date": "2024",
+   "url": "https://www.adani.com/newsroom/media-releases/ambuja-cements-and-acc-become-indias-leading-cement-companies",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src34",
+   "title": "C035: Dalmia Bharat",
+   "publisher": "cemnet.com",
+   "date": "2018-08",
+   "url": "https://cemnet.com/News/story/167365/dalmia-cement-sets-carbon-neutrality-target-for-2040.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src35",
+   "title": "C037: GCCA India and TERI (industry roadmap)",
+   "publisher": "cemnet.com",
+   "date": "2025-04",
+   "url": "https://www.cemnet.com/News/story/178891/indian-roadmap-aims-for-net-zero-by-2070.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src36",
+   "title": "C038: Tata Steel",
+   "publisher": "tatasteel.com",
+   "date": "2025",
+   "url": "https://www.tatasteel.com/investors/integrated-report-2024-25/esg-goals.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src37",
+   "title": "C039: JSW Steel",
+   "publisher": "ieefa.org",
+   "date": "2022-01",
+   "url": "https://ieefa.org/articles/indian-steelmakers-must-match-ambition-action-decarbonisation",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src38",
+   "title": "C040: IFC with HDFC Capital (H-DREAM Fund)",
+   "publisher": "ifc.org",
+   "date": "2025-08",
+   "url": "https://www.ifc.org/en/pressroom/2025/ifc-and-hdfc-capital-partner-to-boost-green-affordable-housing-finance-in-india-wi",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src39",
+   "title": "C041: HDFC Bank (Parivartan)",
+   "publisher": "v.hdfc.bank.in",
+   "date": "2025",
+   "url": "https://v.hdfc.bank.in/csr/parivartan-csr-report-2024-25.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src40",
+   "title": "C042: CBRE India (Ek Pehal)",
+   "publisher": "thecsruniverse.com",
+   "date": "2025",
+   "url": "https://thecsruniverse.com/articles/cbre-india-unveils-2025-csr-plans",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src41",
+   "title": "C043: Aadhar Housing Finance",
+   "publisher": "indiacsr.in",
+   "date": "2025",
+   "url": "https://indiacsr.in/aadhar-housing-finance-csr-spending-report-of-rs-10-crore-for-fy25/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src42",
+   "title": "C044: HCL Group with India Climate Collaborative (HCL ClimaForce Fund)",
+   "publisher": "outlookbusiness.com",
+   "date": "30 Apr (year not confirmed)",
+   "url": "https://www.outlookbusiness.com/industry/hcl-group-launches-rs-25-crore-fund-to-support-indias-market-ready-climate-innovations",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src43",
+   "title": "C046: Rainmatter Foundation (Zerodha founders)",
+   "publisher": "yourstory.com",
+   "date": "2021-01",
+   "url": "https://yourstory.com/2021/01/zerodha-nithin-kamath-rainmatter-foundation-climate-change-fund",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src44",
+   "title": "C047: Rockefeller Foundation and Wellcome, with WHO-WMO",
+   "publisher": "rockefellerfoundation.org",
+   "date": "2026-02",
+   "url": "https://www.rockefellerfoundation.org/news/indian-regional-and-global-partners-launch-initiatives-to-address-extreme-heat-in-south-asia/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src45",
+   "title": "C048: Adaptation and Resilience Fund (Rockefeller and others)",
+   "publisher": "rockefellerfoundation.org",
+   "date": "2025-08",
+   "url": "https://www.rockefellerfoundation.org/news/foundations-launch-50-million-adaptation-and-resilience-fund-for-communities-facing-climate-risks/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src46",
+   "title": "C049: IKEA Foundation and partners (Energy for Health)",
+   "publisher": "businesswire.com",
+   "date": "2023-04-07",
+   "url": "https://www.businesswire.com/news/home/20230407005011/en",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src47",
+   "title": "C050: Habitat for Humanity India",
+   "publisher": "habitat.org",
+   "date": "n/a",
+   "url": "https://www.habitat.org/sites/default/files/documents/India_FY23_final.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src48",
+   "title": "C051: TERI SHEETAL alliance (CEEW, AEEE, CIFF named partners)",
+   "publisher": "teriin.org",
+   "date": "NF",
+   "url": "https://teriin.org/project/sheetal-alliance-sustainable-habitat-energy-efficiency-and-thermal-comfort-all-cooling",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src49",
+   "title": "C053: World Bank Group (Country Partnership Framework FY26-31)",
+   "publisher": "worldbank.org",
+   "date": "2026-01-30",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/01/30/india-country-partnership-framework-cpf-fy26-31",
+   "verify": "fetched"
+  },
+  {
+   "id": "commitments-src50",
+   "title": "C054: Asian Development Bank (CPS 2023-27)",
+   "publisher": "adb.org",
+   "date": "2023-05-30",
+   "url": "https://www.adb.org/documents/india-country-partnership-strategy-2023-2027",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src51",
+   "title": "C055: Asian Development Bank (urban initiative)",
+   "publisher": "adb.org",
+   "date": "2025-06",
+   "url": "https://www.adb.org/news/adb-president-announces-10-billion-plan-india-urban-transformation",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src52",
+   "title": "C056: Germany (BMZ/KfW/GIZ): Indo-German Green and Sustainable Development Partnership",
+   "publisher": "giz.de",
+   "date": "2022-05-02",
+   "url": "https://www.giz.de/de/downloads/giz-2022-en-igc-joint-declaration.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src53",
+   "title": "C057: JICA (Japan)",
+   "publisher": "jica.go.jp",
+   "date": "2025-03",
+   "url": "https://www.jica.go.jp/english/overseas/india/information/press/2024/1565705_53431.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src54",
+   "title": "C058: AFD, KfW, EU (CITIIS 2.0)",
+   "publisher": "afd.fr",
+   "date": "2023-11-17",
+   "url": "https://afd.fr/en/actualites/communique-de-presse/france-announces-100-m-euros-loan-indias-citiis-20-program",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src55",
+   "title": "C059: Green Climate Fund",
+   "publisher": "greenclimate.fund",
+   "date": "2025-07-24",
+   "url": "https://www.greenclimate.fund/document/india-green-finance-facility-igff",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src56",
+   "title": "CarbonStrong raises Rs 12.5 crore to scale low-carbon cement tech",
+   "publisher": "Indian Cement Review",
+   "date": "2026-08",
+   "url": "https://indiancementreview.com/2026/08/carbonstrong-raises-rs-125-million-to-scale-low-carbon-cement-tech/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src57",
+   "title": "Govt targets installing 39 lakh rooftop solar systems under PMSGMBY in FY27",
+   "publisher": "Business Standard",
+   "date": "2026-03",
+   "url": "https://www.business-standard.com/industry/news/govt-targets-installing-39-lakh-rooftop-solar-systems-under-pmsgmby-in-fy27-126031301076_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src58",
+   "title": "ADB commits over USD 5 bn to India in 2025",
+   "publisher": "Tribune",
+   "date": "2026",
+   "url": "https://www.tribuneindia.com/news/business/adb-commits-over-usd-5-bn-to-india-in-2025-for-skills-clean-energy-transport-and-urban-projects/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src59",
+   "title": "Lok Sabha Standing Committee on Housing and Urban Affairs, report 10",
+   "publisher": "Sansad",
+   "date": "2026-08",
+   "url": "https://sansad.in/getFile/app/lsscommittee/Housing%20and%20Urban%20Affairs/18_Housing_and_Urban_Affairs_10.pdf?source=app",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src60",
+   "title": "PIB release on PMAY-G progress",
+   "publisher": "PIB",
+   "date": "2026-08",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296027",
+   "verify": "snippet"
+  },
+  {
+   "id": "commitments-src61",
+   "title": "PIB release on PMAY-U 2.0 progress (11th CSMC)",
+   "publisher": "PIB",
+   "date": "2026-11",
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2339014",
+   "verify": "snippet"
+  }
+ ],
+ "interest_disclosure": "Interest disclosure: Rainmatter (the dashboard author's organisation) co-invested in CarbonStrong's Rs 12.5 crore seed round (Aug 2026), a low-carbon cement binder startup. Related row: C046 (Rainmatter Foundation climate fund).",
+ "interest_disclosure_source_ids": [
+  "commitments-src56",
+  "commitments-src43"
+ ]
+}

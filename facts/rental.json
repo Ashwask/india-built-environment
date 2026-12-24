@@ -1,0 +1,1002 @@
+{
+  "lens": "rental",
+  "title": "Rental housing",
+  "takeaways": [
+    "About one in three urban households rented in 2018, and most had no written contract.",
+    "The poorest urban renters are the most informal: 90.4% in the lowest spending decile lacked a contract.",
+    "Big-city rents rose about 14% in a year to early 2026, while official CPI housing rose about 2%.",
+    "Only six states adopted the Model Tenancy Act by December 2025; Delhi still uses its 1958 law.",
+    "Public rental schemes are small: ARHC completed 36,450 units by February 2026."
+  ],
+  "headline_stats": [
+    {
+      "id": "rental-s1",
+      "label": "Urban renter households (Census)",
+      "value": "21.72",
+      "unit": "million (28% of urban households)",
+      "as_of": "2011",
+      "source_ids": [
+        "rental-src30",
+        "rental-src1"
+      ],
+      "verify": "official",
+      "note": "Of 27.37 million renter households in India."
+    },
+    {
+      "id": "rental-s2",
+      "label": "Urban households in hired dwellings",
+      "value": "32.8",
+      "unit": "%",
+      "as_of": "2018",
+      "source_ids": [
+        "rental-src4"
+      ],
+      "verify": "fetched",
+      "note": "NSS 76; 35.4% in 2012."
+    },
+    {
+      "id": "rental-s3",
+      "label": "Urban renters with no written contract",
+      "value": "79.2",
+      "unit": "% of urban renters",
+      "as_of": "2018",
+      "source_ids": [
+        "rental-src3"
+      ],
+      "verify": "fetched",
+      "note": "HUDCO calculation on NSS 76. See conflicts."
+    },
+    {
+      "id": "rental-s4",
+      "label": "Rented homes (commercial estimate)",
+      "value": "about 4.3",
+      "unit": "crore",
+      "as_of": "2025",
+      "source_ids": [
+        "rental-src5"
+      ],
+      "verify": "fetched",
+      "note": "Redseer via Rentomojo RHP; about 29% of urban stock."
+    },
+    {
+      "id": "rental-s5",
+      "label": "Average rent growth, major cities",
+      "value": "14",
+      "unit": "% YoY",
+      "as_of": "Q1 2026",
+      "source_ids": [
+        "rental-src7"
+      ],
+      "verify": "fetched",
+      "note": "Magicbricks; supply up 12% YoY."
+    },
+    {
+      "id": "rental-s6",
+      "label": "CPI housing inflation (base 2024)",
+      "value": "2.22",
+      "unit": "% YoY",
+      "as_of": "Jul 2026",
+      "source_ids": [
+        "rental-src10"
+      ],
+      "verify": "snippet",
+      "note": "Rural 2.80%, urban 2.01%."
+    },
+    {
+      "id": "rental-s7",
+      "label": "Bengaluru residential gross rental yield",
+      "value": "4.6",
+      "unit": "%",
+      "as_of": "Q2 2026",
+      "source_ids": [
+        "rental-src9"
+      ],
+      "verify": "fetched",
+      "note": "ANAROCK; 3.6% in 2019."
+    },
+    {
+      "id": "rental-s8",
+      "label": "States/UTs adopting Model Tenancy Act",
+      "value": "6",
+      "unit": "states",
+      "as_of": "Dec 2025",
+      "source_ids": [
+        "rental-src5"
+      ],
+      "verify": "fetched",
+      "note": "PRS count via BW Businessworld."
+    },
+    {
+      "id": "rental-s9",
+      "label": "ARHC units completed",
+      "value": "36,450",
+      "unit": "units",
+      "as_of": "Feb 2026",
+      "source_ids": [
+        "rental-src5"
+      ],
+      "verify": "fetched",
+      "note": "Of 83,298 sanctioned; 5,783 Model-1 conversions."
+    },
+    {
+      "id": "rental-s13",
+      "label": "ARHC units completed, share of sanctioned",
+      "value": "43.8",
+      "unit": "%",
+      "as_of": "Feb 2026",
+      "source_ids": [
+        "rental-src5"
+      ],
+      "verify": "fetched",
+      "note": "Computed from 36,450 units completed and 83,298 sanctioned (Feb 2026). Completed includes 5,783 Model-1 conversions, as the source reports.",
+      "computed": true,
+      "derived_from": [
+        "rental-s9"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "rental-s10",
+      "label": "PMAY-U 2.0 rental (ARH) units sanctioned",
+      "value": "13,046",
+      "unit": "units",
+      "as_of": "2026 (8th CSMC)",
+      "source_ids": [
+        "rental-src15"
+      ],
+      "verify": "snippet",
+      "note": "Against 18.77 lakh total PMAY-U 2.0 sanctions."
+    },
+    {
+      "id": "rental-s11",
+      "label": "Co-living startup funding",
+      "value": "81.7",
+      "unit": "USD million",
+      "as_of": "2025 YTD",
+      "source_ids": [
+        "rental-src19"
+      ],
+      "verify": "snippet",
+      "note": "Up from USD 8.44 million in 2024."
+    },
+    {
+      "id": "rental-s12",
+      "label": "Average urban monthly rent",
+      "value": "3,306",
+      "unit": "Rs per month",
+      "as_of": "2018",
+      "source_ids": [
+        "rental-src4"
+      ],
+      "verify": "fetched",
+      "note": "NSS 76; rural Rs 1,424."
+    }
+  ],
+  "charts": [
+    {
+      "id": "rental-c1",
+      "title": "Urban rental housing share over time (Census)",
+      "type": "line",
+      "unit": "% of urban housing",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "Rental share",
+          "points": [
+            {
+              "x": "1961",
+              "y": 53
+            },
+            {
+              "x": "1991",
+              "y": 34
+            },
+            {
+              "x": "2011",
+              "y": 28
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "rental-src2"
+      ],
+      "note": "Rental units 7.9 million (1961), 13.6 million (1991), 21 million (2011)."
+    },
+    {
+      "id": "rental-c2",
+      "title": "Urban renters with no written contract, by spending decile",
+      "type": "bar",
+      "unit": "% of urban renters",
+      "x_label": "MPCE group",
+      "series": [
+        {
+          "name": "No written contract",
+          "points": [
+            {
+              "x": "Decile 1 (poorest)",
+              "y": 90.4
+            },
+            {
+              "x": "All urban renters",
+              "y": 79.2
+            },
+            {
+              "x": "Decile 10 (richest)",
+              "y": 64.9
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "rental-src3"
+      ],
+      "note": "NSS 76 (2018), HUDCO calculation."
+    },
+    {
+      "id": "rental-c3",
+      "title": "Share of households renting, by spending decile",
+      "type": "bar",
+      "unit": "% of households",
+      "x_label": "MPCE group",
+      "series": [
+        {
+          "name": "Rented",
+          "points": [
+            {
+              "x": "Decile 1 (poorest)",
+              "y": 12.3
+            },
+            {
+              "x": "All",
+              "y": 29.4
+            },
+            {
+              "x": "Decile 10 (richest)",
+              "y": 43.1
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "rental-src3"
+      ],
+      "note": "Table unclear on urban-only vs all-India basis."
+    },
+    {
+      "id": "rental-c4",
+      "title": "Residential gross rental yields, 2019 vs Q2 2026",
+      "type": "bar",
+      "unit": "%",
+      "x_label": "City",
+      "series": [
+        {
+          "name": "2019",
+          "points": [
+            {
+              "x": "Noida",
+              "y": 3.2
+            },
+            {
+              "x": "Gurugram",
+              "y": 3.5
+            },
+            {
+              "x": "Bengaluru",
+              "y": 3.6
+            },
+            {
+              "x": "Hyderabad",
+              "y": 2.6
+            },
+            {
+              "x": "Mumbai",
+              "y": 3.5
+            },
+            {
+              "x": "Delhi",
+              "y": 2.2
+            }
+          ]
+        },
+        {
+          "name": "Q2 2026",
+          "points": [
+            {
+              "x": "Noida",
+              "y": 3.9
+            },
+            {
+              "x": "Gurugram",
+              "y": 4.3
+            },
+            {
+              "x": "Bengaluru",
+              "y": 4.6
+            },
+            {
+              "x": "Hyderabad",
+              "y": 3.6
+            },
+            {
+              "x": "Mumbai",
+              "y": 4.3
+            },
+            {
+              "x": "Delhi",
+              "y": 3.2
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "rental-src9"
+      ],
+      "note": "ANAROCK, published 4 Aug 2026."
+    },
+    {
+      "id": "rental-c5",
+      "title": "Urban tenure, 2012 vs 2018 (NSS)",
+      "type": "bar",
+      "unit": "% of urban households",
+      "x_label": "Tenure",
+      "series": [
+        {
+          "name": "2012 (NSS 69)",
+          "points": [
+            {
+              "x": "Owned",
+              "y": 61.1
+            },
+            {
+              "x": "Hired",
+              "y": 35.4
+            }
+          ]
+        },
+        {
+          "name": "2018 (NSS 76)",
+          "points": [
+            {
+              "x": "Owned",
+              "y": 63.8
+            },
+            {
+              "x": "Hired",
+              "y": 32.8
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "rental-src4"
+      ],
+      "note": "Census 2011 urban rented share was 28% (different basis)."
+    },
+    {
+      "id": "rental-c6",
+      "title": "Urban hired dwellings by type, 2018",
+      "type": "donut",
+      "unit": "% of all urban households",
+      "x_label": "Type",
+      "series": [
+        {
+          "name": "Urban hired 32.8%",
+          "points": [
+            {
+              "x": "Without written contract",
+              "y": 23.1
+            },
+            {
+              "x": "With written contract",
+              "y": 6.3
+            },
+            {
+              "x": "Employer quarter",
+              "y": 3.4
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "rental-src4"
+      ],
+      "note": "MoSPI Report 584, Statement 20."
+    }
+  ],
+  "tables": [
+    {
+      "id": "rental-t1",
+      "title": "State tenancy law status",
+      "columns": [
+        "State",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Andhra Pradesh",
+          "MTA adopter (PRS, Dec 2025)"
+        ],
+        [
+          "Tamil Nadu",
+          "2017 Act on 2015 draft; registration via tenancy.tn.gov.in"
+        ],
+        [
+          "Uttar Pradesh",
+          "Act 16 of 2021"
+        ],
+        [
+          "Uttarakhand",
+          "Tenancy Act 2021 (Act 02 of 2022)"
+        ],
+        [
+          "Assam",
+          "MTA adopter (PRS, Dec 2025)"
+        ],
+        [
+          "Arunachal Pradesh",
+          "Tenancy Act 2022 (Act 17 of 2022)"
+        ],
+        [
+          "Karnataka",
+          "Rent (Amendment) Act 2025: civil penalties, no deposit cap"
+        ],
+        [
+          "Delhi",
+          "Delhi Rent Control Act 1958 still governs"
+        ],
+        [
+          "Maharashtra (Mumbai)",
+          "Pagdi redevelopment framework announced 11 Dec 2025"
+        ]
+      ],
+      "source_ids": [
+        "rental-src5",
+        "rental-src17",
+        "rental-src29",
+        "rental-src35"
+      ]
+    },
+    {
+      "id": "rental-t2",
+      "title": "ARHC outcomes over time",
+      "columns": [
+        "Date",
+        "Sanctioned/approved",
+        "Completed",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Apr 2022",
+          "NF",
+          "5,478 Model-1 conversions",
+          "Rajya Sabha"
+        ],
+        [
+          "3 Feb 2025",
+          "82,273 Model-2 units",
+          "35,425",
+          "5,648 homes allocated to migrants in 4.5 years"
+        ],
+        [
+          "Apr 2025",
+          "NF",
+          "fewer than 42,000 units, both modes",
+          "CASI"
+        ],
+        [
+          "Feb 2026",
+          "83,298",
+          "36,450",
+          "5,783 Model-1 conversions"
+        ]
+      ],
+      "source_ids": [
+        "rental-src34",
+        "rental-src12",
+        "rental-src13",
+        "rental-src14",
+        "rental-src5"
+      ]
+    },
+    {
+      "id": "rental-t3",
+      "title": "Co-living operators, FY25",
+      "columns": [
+        "Operator",
+        "Metric",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Stanza Living",
+          "FY25 revenue",
+          "about Rs 545.5 crore (profit on Rs 277 crore other income)"
+        ],
+        [
+          "Stanza Living",
+          "Series E",
+          "USD 31.9 million plus USD 7 million debt"
+        ],
+        [
+          "ZoloStays",
+          "FY25 revenue",
+          "Rs 342.3 crore (Rs 204.4 crore prior)"
+        ],
+        [
+          "Sector",
+          "Co-living firms shut by 2023",
+          "41 of 116"
+        ]
+      ],
+      "source_ids": [
+        "rental-src20",
+        "rental-src21",
+        "rental-src19"
+      ]
+    },
+    {
+      "id": "rental-t4",
+      "title": "Rent levels from surveys",
+      "columns": [
+        "Measure",
+        "Value",
+        "Year"
+      ],
+      "rows": [
+        [
+          "Mean rent, million-plus cities",
+          "Rs 4,046",
+          "NSS 2019 (CPR)"
+        ],
+        [
+          "Mean rent, non-million cities",
+          "Rs 2,663",
+          "NSS 2019 (CPR)"
+        ],
+        [
+          "Rent per sq ft, million-plus cities",
+          "Rs 13.8",
+          "NSS 2019 (CPR)"
+        ],
+        [
+          "Rent share of urban MPCE",
+          "6.56%",
+          "HCES 2022-23"
+        ],
+        [
+          "Surat migrant room (70 to 100 sq ft)",
+          "Rs 2,500 to 4,000 shared by 2 to 10 workers",
+          "c. 2020"
+        ]
+      ],
+      "source_ids": [
+        "rental-src2",
+        "rental-src24",
+        "rental-src23"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Urban renters without a written contract",
+      "values": [
+        "about 70% derived from NSS 76: 23.1 of 32.8 points (MoSPI Report 584)",
+        "79.2% of urban renters (HUDCO calculation on NSS 76)",
+        "87% stated in gapfill note (23.1 of 32.8 points excluding employer quarters; arithmetic does not reproduce)",
+        "about 70% informal (CPR 2022)"
+      ],
+      "source_ids": [
+        "rental-src4",
+        "rental-src3",
+        "rental-src6"
+      ]
+    },
+    {
+      "topic": "Urban renting share",
+      "values": [
+        "28%, 2011 (Census)",
+        "31%, 2011 Census (CPR 2022)",
+        "32.8%, 2018 (NSS 76)",
+        "29.4%, 2018, basis unclear (NSS 76 via HUDCO)",
+        "about 29% of urban stock, 2025 (Redseer)"
+      ],
+      "source_ids": [
+        "rental-src30",
+        "rental-src6",
+        "rental-src4",
+        "rental-src3",
+        "rental-src5"
+      ]
+    },
+    {
+      "topic": "Urban rental share in 1961",
+      "values": [
+        "53% (CPR 2020 deck)",
+        "54% (CPR 2022)"
+      ],
+      "source_ids": [
+        "rental-src2",
+        "rental-src6"
+      ]
+    },
+    {
+      "topic": "Bengaluru rent growth, Q1 2026 YoY",
+      "values": [
+        "12.5% (secondary)",
+        "16.4% (Construction World)"
+      ],
+      "source_ids": [
+        "rental-src8"
+      ]
+    },
+    {
+      "topic": "ARHC Model-2 location",
+      "values": [
+        "82,273 units in 7 states (Rajya Sabha annexure)",
+        "all 82,273 in Tamil Nadu (Construction World)"
+      ],
+      "source_ids": [
+        "rental-src12",
+        "rental-src13"
+      ]
+    },
+    {
+      "topic": "PMAY-U 2.0 ARH sanctions",
+      "values": [
+        "12,846 (6th CSMC)",
+        "13,046 (8th CSMC)"
+      ],
+      "source_ids": [
+        "rental-src15"
+      ]
+    },
+    {
+      "topic": "Karnataka deposit cap",
+      "values": [
+        "No cap; Act leaves deposit limits untouched (Khaitan, primary text)",
+        "2-month MTA-aligned cap from Jan 2026 (Aurum PropTech, PropNewz; treat as false)"
+      ],
+      "source_ids": [
+        "rental-src17",
+        "rental-src18"
+      ]
+    },
+    {
+      "topic": "Bengaluru security deposits",
+      "values": [
+        "6 to 10 months (common)",
+        "10 to 12 months (some reports)",
+        "8 months, average Rs 1,34,472 (older NoBroker survey)"
+      ],
+      "source_ids": [
+        "rental-src22"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: Census 2027 tenure results (not yet released).",
+    "NF: City-level renter shares from Census 2011 household tables.",
+    "NF: Migrant, single women and student renter counts from official sources.",
+    "NF: Rent-to-income burden by city, 2025-26.",
+    "NF: NoBroker and 99acres 2025-26 rental indices; Mumbai and Delhi rent levels in Rs.",
+    "NF: Operational Rent Authorities and caseloads in MTA states.",
+    "NF: Private tenant eviction counts (no national data source).",
+    "NF: Co-living bed counts and institutional build-to-rent units.",
+    "NF: PG regulation and PG counts.",
+    "NF: PLFS tenure data (PLFS is a labour survey)."
+  ],
+  "actors_mentioned": [
+    "CPR (Centre for Policy Research)",
+    "CASI, University of Pennsylvania",
+    "HUDCO-HSMI",
+    "Aajeevika Bureau",
+    "ShelterSquare Foundation",
+    "CEPT CUE",
+    "Brookings India",
+    "Great Lakes Institute",
+    "World Bank",
+    "IIHS",
+    "MoHUA",
+    "PRS Legislative Research",
+    "SIPCOT",
+    "TNWWHCL (Thozhi)",
+    "Foxconn",
+    "Magicbricks",
+    "ANAROCK",
+    "Knight Frank",
+    "Redseer",
+    "Rentomojo",
+    "Stanza Living",
+    "ZoloStays",
+    "Colive",
+    "Truliv",
+    "HooLiv",
+    "NoBroker",
+    "Khaitan & Co",
+    "MoSPI"
+  ],
+  "sources": [
+    {
+      "id": "rental-src1",
+      "title": "Institutionalising the Rental Housing Market in India",
+      "publisher": "Knight Frank",
+      "date": "2019",
+      "url": "https://content.knightfrank.com/research/1004/documents/en/india-topical-reports-institutionalising-the-rental-housing-market-in-india-2019-6718.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src2",
+      "title": "Overview of Rental Housing market in India (Shubhagato Dasgupta), Policy Lab 1",
+      "publisher": "CPR",
+      "date": "16 Sep 2020",
+      "url": "https://cprindia.org/wp-content/uploads/2022/03/RentalHousing-overview-India-Shubhagato.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src3",
+      "title": "HUDCO Shelter, rental housing policy review (p.56)",
+      "publisher": "HUDCO-HSMI",
+      "date": "c. 2020",
+      "url": "https://hudco.org.in/writereaddata/EB/HUDCO-SHELTER/files/basic-html/page56.html",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src4",
+      "title": "NSS Report 584 (76th round), Statements 20, 20.2, 24",
+      "publisher": "MoSPI",
+      "date": "23 Nov 2019",
+      "url": "https://mospi.gov.in/sites/default/files/publication_reports/Report_584_final_0.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src5",
+      "title": "Why India's rental housing market is struggling to attract private developers",
+      "publisher": "BW Businessworld",
+      "date": "14 Dec 2026",
+      "url": "https://www.businessworld.in/article/why-india-s-rental-housing-market-is-struggling-to-attract-private-developers-638058",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src6",
+      "title": "The Missing Link: Understanding Rental Housing for Urban Poor",
+      "publisher": "CPR",
+      "date": "2022",
+      "url": "https://cprindia.org/wp-content/uploads/2022/11/The-Missing-Link_Understanding-Rental-Housing-for-Urban-Poor.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src7",
+      "title": "Residential rents climb 14% across major Indian cities in Q1 2026",
+      "publisher": "Outlook Money",
+      "date": "18 May 2026",
+      "url": "https://www.outlookmoney.com/invest/residential-rents-climb-14-across-major-indian-cities-in-q1-2026",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src8",
+      "title": "Rental growth moderates as housing supply rises",
+      "publisher": "Construction World",
+      "date": "2026",
+      "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/rental-growth-moderates-as-housing-supply-rises/91899",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src9",
+      "title": "Top housing markets deliver up to 125% price appreciation, rental yields rise by 100 bps: ANAROCK",
+      "publisher": "Business Today",
+      "date": "4 Aug 2026",
+      "url": "https://www.businesstoday.in/amp/personal-finance/real-estate/story/top-housing-markets-deliver-up-to-125-price-appreciation-rental-yields-rise-by-100-bps-anarock-547053-2026-08-04",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src10",
+      "title": "CPI press release, June/July 2026 (base 2024)",
+      "publisher": "MoSPI",
+      "date": "2026",
+      "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1783937698596_1013f1a1-3400-41aa-b4f4-5bbff10db7b7_Press_Release_of_CPI_for_June_2026.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src11",
+      "title": "CPI press release, November 2025 (base 2012)",
+      "publisher": "MoSPI",
+      "date": "Dec 2025",
+      "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1765535702131-Press%20Release_CPI_November_2025.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src12",
+      "title": "Rajya Sabha starred Q7 on ARHC",
+      "publisher": "Rajya Sabha",
+      "date": "3 Feb 2025",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/757673/1/PQ_267_03022025_S7_p58_p66.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src13",
+      "title": "5,648 homes allocated to migrant workers under ARHC scheme in 4.5 years",
+      "publisher": "Construction World",
+      "date": "2025",
+      "url": "https://constructionworld.in/amp/latest-construction-news/real-estate-news/5648-homes-allocated-to-migrant-workers-under-arhc-scheme-in-4.5-years/66364",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src14",
+      "title": "ARHC Scheme report (Mukta Naik)",
+      "publisher": "CASI, University of Pennsylvania",
+      "date": "2025",
+      "url": "https://casi.sas.upenn.edu/sites/default/files/uploads/ARHC%20Scheme%20report%20-%20final%20-%20Mukta%20Naik.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src15",
+      "title": "PMAY-U 2.0 CSMC sanctions (ARH vertical)",
+      "publisher": "PIB",
+      "date": "2026",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src16",
+      "title": "Government approves 18.77 lakh houses under PMAY-U 2.0",
+      "publisher": "PIB / News on AIR",
+      "date": "Sep 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2309343",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src17",
+      "title": "ERGO: Karnataka Rent (Amendment) Act",
+      "publisher": "Khaitan & Co",
+      "date": "17 Apr 2026",
+      "url": "https://www.khaitanco.com/sites/default/files/2026-04/17042026%20-%20ERGO%20-%20Karnataka%20Rent%20(Amendment)%20Act.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src18",
+      "title": "Rental laws in India: MTA adoption (claim treated as false)",
+      "publisher": "Aurum PropTech",
+      "date": "10 Oct 2026",
+      "url": "https://www.aurumproptech.in/pulse/blog/rental-laws-india-mta-adoption-rights",
+      "verify": "fetched"
+    },
+    {
+      "id": "rental-src19",
+      "title": "Co-living startup funding revives after 3-year slump",
+      "publisher": "Financial Express via Magzter",
+      "date": "2025",
+      "url": "https://www.magzter.com/en/stories/newspaper/Financial-Express-Bengaluru/COLIVING-STARTUP-FUNDING-REVIVES-AFTER-3YEAR-SLUMP",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src20",
+      "title": "Stanza Living turns profitable in FY25 on Rs 277 cr other income",
+      "publisher": "Entrackr",
+      "date": "2025",
+      "url": "https://entrackr.com/fintrackr/stanza-living-turns-profitable-in-fy25-on-the-back-of-rs-277-cr-other-income-11182713",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src21",
+      "title": "ZoloStays reports Rs 342 cr revenue in FY25",
+      "publisher": "Entrackr",
+      "date": "2025",
+      "url": "https://entrackr.com/fintrackr/zolostays-reports-rs-342-cr-revenue-in-fy25-margins-improve-11736861",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src22",
+      "title": "Will zero rental deposit catch on in Bengaluru?",
+      "publisher": "Deccan Herald",
+      "date": "NF",
+      "url": "https://deccanherald.com/india/karnataka/bengaluru/will-zero-rental-deposit-catch-on-in-bengaluru-3042433",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src23",
+      "title": "Unlocking the Urban (summary)",
+      "publisher": "Aajeevika Bureau",
+      "date": "c. 2020",
+      "url": "https://aajeevika.org/wp-content/uploads/2023/10/Unlocking-the-Urban-English-Summary.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src24",
+      "title": "City rents bite more than before, shows consumer survey (HCES 2022-23)",
+      "publisher": "Business Standard",
+      "date": "Feb 2024",
+      "url": "https://business-standard.com/economy/news/city-rents-bites-more-than-before-in-india-shows-consumer-survey-124022500359_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src25",
+      "title": "Model Tenancy Act: security deposits and rules",
+      "publisher": "Business Today",
+      "date": "3 Dec 2025",
+      "url": "https://www.businesstoday.in/personal-finance/real-estate/story/model-tenancy-act-how-new-security-deposits-rent-agreement-entry-exit-rules-will-benefit-tenants-landlords-504839-2025-12-03",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src26",
+      "title": "Tamil Nadu inaugurates Rs 706 cr housing for Foxconn women employees",
+      "publisher": "The Week",
+      "date": "18 Aug 2024",
+      "url": "https://www.theweek.in/news/india/2024/08/18/tamil-nadu-inaugurates-rs-706-cr-state-of-the-art-housing-facility-for-foxconn-women-employees.amp.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src27",
+      "title": "UNU-WIDER WP 2016/55 (Datta and Pathania)",
+      "publisher": "UNU-WIDER",
+      "date": "2016",
+      "url": "https://wider.unu.edu/node/20553",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src28",
+      "title": "The unwritten rules of renting in India for queer people and Muslims",
+      "publisher": "The Revealer",
+      "date": "2025",
+      "url": "https://therevealer.org/the-unwritten-rules-of-renting-in-india-for-queer-people-and-muslims/",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src29",
+      "title": "Maharashtra pagdi redevelopment framework",
+      "publisher": "Business Standard",
+      "date": "11 Dec 2025",
+      "url": "https://www.business-standard.com/industry/news/maha-pagdi-redevelopment-framework-mumbai-reshaping-projects-125121101324_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src30",
+      "title": "State of Housing in India: A Statistical Compendium (Census 2011 tenure)",
+      "publisher": "MoHUPA / NBO",
+      "date": "2013",
+      "url": "https://pmay-urban.gov.in/material/component4/Housing_in_India_Compendium_English_Version2.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src31",
+      "title": "Home rentals across 13 big Indian cities rose by 7.4% in Q2",
+      "publisher": "ThePrint",
+      "date": "2026",
+      "url": "https://theprint.in/india/home-rentals-across-13-big-indian-cities-rose-by-7-4-in-q2-chennai-saw-highest-increase-report/2390151",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src32",
+      "title": "CPI press release, November 2026",
+      "publisher": "MoSPI",
+      "date": "Dec 2026",
+      "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src33",
+      "title": "Kota coaching hub fails to attract aspirants",
+      "publisher": "ETV Bharat",
+      "date": "Dec 2025",
+      "url": "https://www.etvbharat.com/en/state/kota-countrys-largest-coaching-hub-fails-to-attract-aspirants-enn25120701623",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src34",
+      "title": "Rajya Sabha U3580 (ARHC Model 1)",
+      "publisher": "Rajya Sabha",
+      "date": "4 Apr 2022",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/727000/1/PQ_256_04042022_U3580_p172_p173.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "rental-src35",
+      "title": "Delhi Rent Control Act 1958",
+      "publisher": "MoHUA",
+      "date": "1958",
+      "url": "https://mohua.gov.in/upload/uploadfiles/files/drc_1958.pdf",
+      "verify": "snippet"
+    }
+  ]
+}

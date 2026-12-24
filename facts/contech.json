@@ -1,0 +1,820 @@
+{
+ "lens": "contech",
+ "title": "Construction tech",
+ "takeaways": [
+  "Precast is only about 1 to 2% of Indian construction, by a plant supplier's own estimate.",
+  "Light House Projects promised homes in 12 months; Agartala handed over its first 278 flats in October 2026.",
+  "Equipment sales fell 2% in FY26 as infrastructure work slowed.",
+  "Infra.Market took about a third of 2025 proptech funding.",
+  "We found no national BIM rule and no final code for 3D printed buildings."
+ ],
+ "headline_stats": [
+  {
+   "id": "contech-s1",
+   "label": "Precast share of construction",
+   "value": "1 to 2",
+   "unit": "%",
+   "as_of": "2026-11-17",
+   "source_ids": [
+    "contech-src1"
+   ],
+   "verify": "fetched",
+   "note": "Elematic company estimate; no official figure exists."
+  },
+  {
+   "id": "contech-s2",
+   "label": "Precast plants supplied by Elematic",
+   "value": "70",
+   "unit": "plants",
+   "as_of": "2026-11-17",
+   "source_ids": [
+    "contech-src1"
+   ],
+   "verify": "fetched",
+   "note": "About 70 large plants; national plant count is NF."
+  },
+  {
+   "id": "contech-s3",
+   "label": "Light House Project homes planned",
+   "value": "6368",
+   "unit": "units",
+   "as_of": "2019-08",
+   "source_ids": [
+    "contech-src2"
+   ],
+   "verify": "official",
+   "note": "Sum of six cities; derived from MoHUA booklet."
+  },
+  {
+   "id": "contech-s4",
+   "label": "Agartala LHP cost per flat",
+   "value": "20",
+   "unit": "Rs lakh",
+   "as_of": "2026-10-29",
+   "source_ids": [
+    "contech-src3"
+   ],
+   "verify": "fetched",
+   "note": "30 sq m flat; beneficiary pays Rs 5.40 lakh."
+  },
+  {
+   "id": "contech-s5",
+   "label": "Construction equipment sold, FY26",
+   "value": "136995",
+   "unit": "units",
+   "as_of": "FY2025-26",
+   "source_ids": [
+    "contech-src4"
+   ],
+   "verify": "fetched",
+   "note": "Down 2%; domestic down about 7%, exports up 32%."
+  },
+  {
+   "id": "contech-s6",
+   "label": "Proptech funding, 2025",
+   "value": "552",
+   "unit": "USD mn",
+   "as_of": "2026-02-03",
+   "source_ids": [
+    "contech-src5"
+   ],
+   "verify": "fetched",
+   "note": "32 deals; Infra.Market about USD 175 mn."
+  },
+  {
+   "id": "contech-s7",
+   "label": "Infra.Market gross revenue, FY25",
+   "value": "18472",
+   "unit": "Rs crore",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "contech-src6"
+   ],
+   "verify": "fetched",
+   "note": "Up 27%; profit fell 42% to Rs 220 crore."
+  },
+  {
+   "id": "contech-s8",
+   "label": "Tech grant for innovative housing",
+   "value": "1000",
+   "unit": "Rs per sq m",
+   "as_of": "2024-08",
+   "source_ids": [
+    "contech-src7"
+   ],
+   "verify": "snippet",
+   "note": "PMAY-U 2.0 AHP; capped at 30 sq m per unit."
+  },
+  {
+   "id": "contech-s9",
+   "label": "BMTPC performance appraisal certificates",
+   "value": "88",
+   "unit": "PACs",
+   "as_of": "2025",
+   "source_ids": [
+    "contech-src8"
+   ],
+   "verify": "fetched",
+   "note": "2003 to 2025; includes concrete 3D printing."
+  },
+  {
+   "id": "contech-s10",
+   "label": "Firms struggling to find skilled labour",
+   "value": "86",
+   "unit": "% of respondents",
+   "as_of": "FY2025",
+   "source_ids": [
+    "contech-src9"
+   ],
+   "verify": "snippet",
+   "note": "Gleeds market survey; not a national statistic."
+  }
+ ],
+ "charts": [
+  {
+   "id": "contech-c1",
+   "title": "Light House Project cost per home (derived)",
+   "type": "hbar",
+   "unit": "Rs lakh per unit",
+   "x_label": "City",
+   "series": [
+    {
+     "name": "Project cost / units",
+     "points": [
+      {
+       "x": "Chennai (precast)",
+       "y": 10.1
+      },
+      {
+       "x": "Rajkot (tunnel formwork)",
+       "y": 10.4
+      },
+      {
+       "x": "Indore (sandwich panel)",
+       "y": 12.5
+      },
+      {
+       "x": "Lucknow (PVC formwork)",
+       "y": 12.6
+      },
+      {
+       "x": "Ranchi (3D volumetric)",
+       "y": 13.3
+      },
+      {
+       "x": "Agartala (light gauge steel)",
+       "y": 16.3
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "contech-src2",
+    "contech-src10"
+   ],
+   "note": "Derived: sanctioned project cost divided by planned units. Agartala later reported at Rs 20 lakh per flat."
+  },
+  {
+   "id": "contech-c2",
+   "title": "Construction equipment sales by segment, FY26",
+   "type": "hbar",
+   "unit": "units",
+   "x_label": "Segment",
+   "series": [
+    {
+     "name": "FY26",
+     "points": [
+      {
+       "x": "Earthmoving",
+       "y": 97236
+      },
+      {
+       "x": "Material handling",
+       "y": 15290
+      },
+      {
+       "x": "Concrete",
+       "y": 14486
+      },
+      {
+       "x": "Road construction",
+       "y": 7445
+      },
+      {
+       "x": "Material processing",
+       "y": 2538
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "contech-src4"
+   ],
+   "note": "ICEMA data via NBMCW, 8 May 2026."
+  },
+  {
+   "id": "contech-c3",
+   "title": "Construction equipment sales, FY25 vs FY26",
+   "type": "bar",
+   "unit": "units",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Total",
+     "points": [
+      {
+       "x": "FY25",
+       "y": 140191
+      },
+      {
+       "x": "FY26",
+       "y": 136995
+      }
+     ]
+    },
+    {
+     "name": "Domestic",
+     "points": [
+      {
+       "x": "FY25",
+       "y": 121301
+      },
+      {
+       "x": "FY26",
+       "y": 113229
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "contech-src4",
+    "contech-src11"
+   ],
+   "note": "Domestic figures from snippet (Outlook Business)."
+  },
+  {
+   "id": "contech-c4",
+   "title": "Indian proptech funding by year",
+   "type": "bar",
+   "unit": "USD mn",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Funding",
+     "points": [
+      {
+       "x": "2021",
+       "y": 1560
+      },
+      {
+       "x": "2022",
+       "y": 680
+      },
+      {
+       "x": "2023",
+       "y": 126.7
+      },
+      {
+       "x": "2025",
+       "y": 552
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "contech-src5"
+   ],
+   "note": "2024 given only as above USD 500 mn, so omitted."
+  },
+  {
+   "id": "contech-c5",
+   "title": "Infra.Market revenue mix, FY25",
+   "type": "donut",
+   "unit": "Rs crore",
+   "x_label": "Segment",
+   "series": [
+    {
+     "name": "FY25",
+     "points": [
+      {
+       "x": "Structural products",
+       "y": 11176
+      },
+      {
+       "x": "Allied services",
+       "y": 2884
+      },
+      {
+       "x": "Lifestyle",
+       "y": 2487
+      },
+      {
+       "x": "Finishing",
+       "y": 1924
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "contech-src6"
+   ],
+   "note": "RoC filings via Entrackr, 12 Jan 2026."
+  },
+  {
+   "id": "contech-c6",
+   "title": "Light House Project cost by city",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Project cost",
+     "points": [
+      {
+       "x": "Agartala",
+       "y": 162.5
+      },
+      {
+       "x": "Ranchi",
+       "y": 134.0
+      },
+      {
+       "x": "Lucknow",
+       "y": 130.9
+      },
+      {
+       "x": "Indore",
+       "y": 128.0
+      },
+      {
+       "x": "Rajkot",
+       "y": 118.9
+      },
+      {
+       "x": "Chennai",
+       "y": 116.27
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "contech-src2",
+    "contech-src10",
+    "contech-src12",
+    "contech-src3"
+   ],
+   "note": "",
+   "auto": "viz1",
+   "derived_from": [
+    "contech-t1"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "contech-t1",
+   "title": "Light House Projects: technology, builder, homes",
+   "columns": [
+    "City",
+    "Technology",
+    "Builder",
+    "Homes (storeys)",
+    "Cost (Rs cr)",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Chennai",
+     "Precast components assembled at site",
+     "B.G. Shirke Construction Technology",
+     "1,152 (G+5)",
+     "116.27",
+     "Completed May 2022"
+    ],
+    [
+     "Rajkot",
+     "Monolithic concrete, tunnel formwork",
+     "Malani Construction Co.",
+     "1,144 (S+13)",
+     "118.90",
+     "Completed by Oct 2023"
+    ],
+    [
+     "Indore",
+     "Prefab sandwich panel + steel frame",
+     "KPR Projectcon",
+     "1,024 (S+8)",
+     "128.00",
+     "Completed Oct 2023"
+    ],
+    [
+     "Lucknow",
+     "PVC stay-in-place formwork",
+     "JAM Sustainable Housing LLP",
+     "1,040 (S+13)",
+     "130.90",
+     "Completed Mar 2024"
+    ],
+    [
+     "Ranchi",
+     "Precast 3D volumetric",
+     "SGC Magicrete LLP",
+     "1,008 (G+8)",
+     "134.00",
+     "Completed Mar 2024"
+    ],
+    [
+     "Agartala",
+     "Light gauge steel + pre-engineered steel",
+     "Mitsumi Housing",
+     "1,000 (G+6)",
+     "162.50",
+     "278 flats handed over 29 Oct 2026"
+    ]
+   ],
+   "source_ids": [
+    "contech-src2",
+    "contech-src10",
+    "contech-src12",
+    "contech-src3"
+   ]
+  },
+  {
+   "id": "contech-t2",
+   "title": "Selected 3D printed buildings in India",
+   "columns": [
+    "Project",
+    "Builder",
+    "Year",
+    "Fact"
+   ],
+   "rows": [
+    [
+     "Post office, Bengaluru",
+     "L&T with IIT Madras input",
+     "2023",
+     "1,021 sq ft, 43 days, about Rs 23 lakh"
+    ],
+    [
+     "Army houses, Gandhinagar",
+     "MES with Tvasta",
+     "2022",
+     "Two houses printed in about 30 days"
+    ],
+    [
+     "Army dwelling unit, Ahmedabad",
+     "MES with MiCoB",
+     "2022",
+     "Ground plus one, about 12 weeks"
+    ],
+    [
+     "Temple, Siddipet",
+     "Apsuja Infratech with Simpliforge",
+     "2023",
+     "About 3,800 sq ft, design by IIT Hyderabad"
+    ],
+    [
+     "Bunker, Leh (Project PRABAL)",
+     "Simpliforge, IIT Hyderabad, Army",
+     "2025",
+     "Printed at about 11,000 ft"
+    ]
+   ],
+   "source_ids": [
+    "contech-src13",
+    "contech-src14",
+    "contech-src15",
+    "contech-src16",
+    "contech-src17"
+   ]
+  },
+  {
+   "id": "contech-t3",
+   "title": "Digital and standards rules in force or in draft",
+   "columns": [
+    "Instrument",
+    "Owner",
+    "Status",
+    "Date"
+   ],
+   "rows": [
+    [
+     "Monthly drone video on all NH projects (Circular 18.69)",
+     "NHAI",
+     "Issued",
+     "2021-06-10"
+    ],
+    [
+     "BIM mandate for public buildings",
+     "CPWD / MoHUA",
+     "No official text found; blog claims conflict",
+     "NF"
+    ],
+    [
+     "NBC Part 6 Sec 7 prefab draft with 3D printing annex",
+     "BIS CED 46",
+     "Draft for comment",
+     "2025-03"
+    ],
+    [
+     "IS 15916 second revision with 3D printing annex",
+     "BIS CED 32",
+     "Draft, comments due 9 Jun 2025",
+     "2025-05"
+    ],
+    [
+     "Technology Innovation Grant, Rs 1,000 per sq m",
+     "MoHUA PMAY-U 2.0",
+     "In scheme",
+     "2024"
+    ]
+   ],
+   "source_ids": [
+    "contech-src18",
+    "contech-src19",
+    "contech-src20",
+    "contech-src7"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Agartala LHP cost per home",
+   "values": [
+    "Rs 16.25 lakh, derived from Rs 162.50 cr for 1,000 units (GHTC compendium summary)",
+    "Rs 20 lakh per flat (All India Radio, 29 Oct 2026)"
+   ],
+   "source_ids": [
+    "contech-src10",
+    "contech-src3"
+   ]
+  },
+  {
+   "topic": "CPWD BIM mandate threshold",
+   "values": [
+    "Projects above Rs 20 crore from 2024 (Novatr blog)",
+    "Large central projects above Rs 500 crore (Studio Matrx)"
+   ],
+   "source_ids": [
+    "contech-src19"
+   ]
+  },
+  {
+   "topic": "Elematic acquisition in India context",
+   "values": [
+    "Acquired Vollert India in 2025 (earlier note, snippet)",
+    "Acquisition cited is Waller Precast Solutions, Germany (Business India, Nov 2026)"
+   ],
+   "source_ids": [
+    "contech-src1"
+   ]
+  },
+  {
+   "topic": "Indian ConTech funding 2025",
+   "values": [
+    "USD 358 mn across 25 rounds (aggregator citing ConTech Roundup)",
+    "Proptech incl. construction USD 552 mn across 32 deals (Entrackr)"
+   ],
+   "source_ids": [
+    "contech-src5",
+    "contech-src21"
+   ]
+  },
+  {
+   "topic": "Skilled construction worker shortfall",
+   "values": [
+    "About 2 million (Construction World)",
+    "About 4 million (NSDC 2023 via Construction Times)"
+   ],
+   "source_ids": [
+    "contech-src22"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: official share of precast or prefab in construction output.",
+  "NF: national count of precast plants.",
+  "NF: LHP occupancy, thermal comfort and defect studies.",
+  "NF: how many of the 54 GHTC technologies are used beyond the LHPs.",
+  "NF: official CPWD, MoHUA or NHAI BIM mandate text.",
+  "NF: final BIS code for 3D printed concrete; whether NBCS 2026 includes it.",
+  "NF: 3D printing startup funding 2025 to 2026 (Tvasta, Simpliforge).",
+  "NF: CBIC notification confirming GST rate on prefab buildings after GST 2.0.",
+  "NF: official construction labour productivity series.",
+  "NF: Mivan or aluminium formwork share in housing; MHADA technology choices.",
+  "NF: Nest-In, L&T precast, KEF Infra capacity or revenue."
+ ],
+ "actors_mentioned": [
+  "MoHUA",
+  "BMTPC",
+  "CPWD",
+  "BIS",
+  "NHAI",
+  "ICEMA",
+  "Elematic India",
+  "B.G. Shirke Construction Technology",
+  "KPR Projectcon",
+  "Malani Construction Co.",
+  "SGC Magicrete",
+  "Mitsumi Housing",
+  "JAM Sustainable Housing",
+  "L&T",
+  "Tata Steel Nest-In",
+  "Katerra India",
+  "Tvasta",
+  "Simpliforge Creations",
+  "MiCoB",
+  "Apsuja Infratech",
+  "IIT Madras",
+  "IIT Hyderabad",
+  "IIT Gandhinagar",
+  "IIT Palakkad",
+  "Military Engineer Services",
+  "Infra.Market",
+  "Zetwerk",
+  "OfBusiness",
+  "Powerplay",
+  "Onsite",
+  "MHADA",
+  "Gleeds",
+  "ADB"
+ ],
+ "sources": [
+  {
+   "id": "contech-src1",
+   "title": "Elematic Group bets on India's construction revolution with precast technology",
+   "publisher": "Business India",
+   "date": "2026-11-17",
+   "url": "https://businessindia.co/magazine/corporate-report/elematic-group-bets-on-indias-construction-revolution-with-precast-technology",
+   "verify": "fetched"
+  },
+  {
+   "id": "contech-src2",
+   "title": "Light House Project at Indore booklet (incl. six-LHP table)",
+   "publisher": "MoHUA",
+   "date": "2019-08",
+   "url": "https://pmay-urban.gov.in/storage/cms/awas-par-samvaad-kit/technology-and-innovation/LHP_Indore_Booklet_final.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "contech-src3",
+   "title": "Tripura hands over keys to 278 flats under Lighthouse housing project",
+   "publisher": "News On AIR",
+   "date": "2026-10-29",
+   "url": "https://newsonair.gov.in/tripura-hands-over-keys-to-278-flats-under-lighthouse-housing-project/",
+   "verify": "fetched"
+  },
+  {
+   "id": "contech-src4",
+   "title": "India construction equipment sales decline 2% in FY26, exports jump 31.5%: ICEMA",
+   "publisher": "NBMCW",
+   "date": "2026-05-08",
+   "url": "https://www.nbmcw.com/news/equipment-machinery/india-construction-equipment-sales-decline-2-in-fy26-exports-jump-31-5-icema",
+   "verify": "fetched"
+  },
+  {
+   "id": "contech-src5",
+   "title": "After 2024 revival, Indian proptech raises $550 mn in 2025",
+   "publisher": "Entrackr",
+   "date": "2026-02-03",
+   "url": "https://entrackr.com/report/after-2024-revival-indian-proptech-raises-550-mn-in-2025-amid-full-stack-shift-and-ipo-wave-11069442",
+   "verify": "fetched"
+  },
+  {
+   "id": "contech-src6",
+   "title": "Infra.Market reports over $2 bn gross revenue in FY25, profit falls 42%",
+   "publisher": "Entrackr",
+   "date": "2026-01-12",
+   "url": "https://entrackr.com/fintrackr/inframarket-reports-over-2-bn-gross-revenue-in-fy25-profit-falls-42-10991551",
+   "verify": "fetched"
+  },
+  {
+   "id": "contech-src7",
+   "title": "PMAY-U 2.0 Cabinet approval (Technology Innovation Grant)",
+   "publisher": "PIB",
+   "date": "2024-08-09",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2043924",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src8",
+   "title": "BMTPC list of Performance Appraisal Certificates",
+   "publisher": "BMTPC",
+   "date": "2025",
+   "url": "https://ibmct.bmtpc.org/ctp.html",
+   "verify": "fetched"
+  },
+  {
+   "id": "contech-src9",
+   "title": "India Biannual Construction Market Report 1Q/2Q FY2025: labour rate trends",
+   "publisher": "Gleeds",
+   "date": "2025",
+   "url": "https://focus.gleeds.com/india-biannual-construction-market-report-1q2q-fy2025/labour-rate-trends",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src10",
+   "title": "LHP Rajkot Compendium",
+   "publisher": "GHTC-India, MoHUA",
+   "date": "NF",
+   "url": "https://ghtc-india.gov.in/IUHC/Content/pdf/Rajkot_Compendium.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src11",
+   "title": "Construction equipment sales dip 2 pc in FY26 despite 32 pc export surge: ICEMA",
+   "publisher": "Outlook Business",
+   "date": "2026-05",
+   "url": "https://www.outlookbusiness.com/industry/construction-equipment-sales-dip-2-pc-in-fy26-despite-32-pc-export-surge-icema",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src12",
+   "title": "PMAY-Urban e-Newsletter, March 2024",
+   "publisher": "MoHUA",
+   "date": "2024-03",
+   "url": "https://www.pmay-urban.gov.in/uploads/newsletters/65f297461eb12-PMAY-Urban_E%20Newsletter_10",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src13",
+   "title": "L&T and IIT Madras develop India's first 3D printed post office in 43 days",
+   "publisher": "3D Printing Industry",
+   "date": "2023-08",
+   "url": "https://3dprintingindustry.com/news/lt-and-iit-madras-develop-indias-first-3d-printed-post-office-in-just-43-days-224284/",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src14",
+   "title": "Indian Army builds its first green 3D printed houses",
+   "publisher": "3D Printing Industry",
+   "date": "2022",
+   "url": "https://3dprintingindustry.com/news/indian-army-builds-its-first-green-3d-printed-houses-205988/",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src15",
+   "title": "Army inaugurates first 3D printed dwelling unit for soldiers in Ahmedabad",
+   "publisher": "Deccan Herald",
+   "date": "2022-12-28",
+   "url": "https://www.deccanherald.com/india/army-inaugurates-first-3d-printed-dwelling-unit-for-soldiers-in-ahmedabad-1176160.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src16",
+   "title": "Apsuja Infratech and Simpliforge bring the world's first 3D printed temple to life",
+   "publisher": "3D Printing Industry",
+   "date": "2023",
+   "url": "https://3dprintingindustry.com/news/apsuja-infratech-and-simpliforge-bring-the-worlds-first-3d-printed-temple-to-life-224042/",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src17",
+   "title": "IIT Hyderabad helps Indian Army build on-site 3D printed military bunker in Leh",
+   "publisher": "The Hitavada",
+   "date": "2025-04-18",
+   "url": "https://www.thehitavada.com/Encyc/2025/4/18/IIT-Hyderabad-helps-Indian-Army-build-world-sfirst-on-site-3D-printed-military-bunker-in-Leh.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src18",
+   "title": "NHAI makes drone survey mandatory for all NH projects",
+   "publisher": "PIB",
+   "date": "2021-06-16",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1727537",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src19",
+   "title": "How CPWD is embracing digital construction in 2026",
+   "publisher": "Novatr (vendor blog)",
+   "date": "2026",
+   "url": "https://www.novatr.com/blog/digital-construction-shift-with-cpwd",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src20",
+   "title": "BIS draft NBC Part 6 Section 7 Prefabrication (with 3D printed concrete annex)",
+   "publisher": "BIS",
+   "date": "2025-03-27",
+   "url": "https://www.services.bis.gov.in/tmp/WCCED21427021_27032025_2.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src21",
+   "title": "Top ConTech companies in India",
+   "publisher": "ConstructionPlacements",
+   "date": "2026-06-24",
+   "url": "https://www.constructionplacements.com/top-contech-companies-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "contech-src22",
+   "title": "Wanted: 2 Million Workers",
+   "publisher": "Construction World",
+   "date": "NF",
+   "url": "https://www.constructionworld.in/gold/policy-updates-and-economic-news/wanted--2-million-workers-/88737",
+   "verify": "snippet"
+  }
+ ]
+}

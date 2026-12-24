@@ -1,0 +1,1570 @@
+{
+ "meta": {
+  "title": "Rainmatter Foundation partners whose work touches the built environment",
+  "as_of": "grove-landscape partners.json refreshed 2026-12-24T06:36:49Z",
+  "sources": {
+   "grove_landscape": "Ashwask/grove-landscape index.html embedded model (rebuilt daily from rainmatter.org/partners and grove.rainmatter.org public posts); data/work.json read 2026-11-25 onwards",
+   "rfpartnermap": "Ashwask/RFPartnerMap partners.js and artefacts.js (CC BY-NC 4.0, Rainmatter Foundation)"
+  },
+  "method": "Hand selection from the 86 partners on rainmatter.org/partners as mirrored by grove-landscape: keyword screen of the Foundation's description and of Grove work items (housing, building, construction, materials, bamboo, heat, cool roof, informal settlements, cities, municipal), then read and tiered by hand. core = built environment is central to the described work; adjacent = cities, materials supply, heat communication or governance that a built-environment dashboard would reference.",
+  "honesty_flags": [
+   "States: only states_named_by_rainmatter and states_declared_by_partner are counted as places of work in grove-landscape's own rule; states_from_partner_website is the partner's own claim; states_named_in_grove_posts_indicative is indicative only.",
+   "Grove work items are an AI reading of partner posts, reviewed by hand in the grove repo; each carries the source post and a verbatim quote.",
+   "No funding amounts: none are published on the pages read.",
+   "No Rainmatter partner on the public list describes itself as a housing finance, building materials manufacturing or construction-worker welfare organisation; that is a gap, not an omission in extraction."
+  ],
+  "counts": {
+   "core": 5,
+   "adjacent": 13,
+   "ecosystem_entries_rfpartnermap": 5
+  },
+  "text_note": "Em-dashes and en-dashes in source text are replaced with a spaced hyphen."
+ },
+ "partners": [
+  {
+   "name": "Ethos Foundation",
+   "website": "https://ethosfoundation.in/arcause/",
+   "relevance": "core",
+   "built_env_touch": [
+    "buildings",
+    "design education",
+    "construction workers"
+   ],
+   "why_included": "Arcause trains architecture, civil engineering and design students (400+ colleges) to treat buildings as tools for climate adaptation, comfort and equity; RFPartnerMap files it under the Buildings lens.",
+   "rainmatter_description": "Ethos Foundation, under Arcause (Our Cause), reimagines design education to be more grounded, inclusive, and connected to real-world challenges. With over 400 architecture colleges, they are building a community where young designers learn to see buildings as tools for climate adaptation, comfort, and equity. Partnering with the Ethos Foundation is important for the future of the built environment in India because they integrate sustainability and design as tools for solving societal and environmental problems into the way young ACEDs (Architects, Civil Engineers, Designers, and others) are trained, connected, and exposed.",
+   "partner_since": 2025,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Bihar",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Odisha",
+    "Tamil Nadu",
+    "Uttar Pradesh"
+   ],
+   "office": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "source": "https://ethosfoundation.in/",
+    "address": "109, Century Renata, Raja Ram Mohan Roy Road, Sampangi Rama Nagara, Bengaluru, Karnataka - 560027",
+    "note": "only office listed"
+   },
+   "grove_work_items_built_env": [
+    {
+     "state": "Odisha",
+     "strand": "Arcause Immersion Workshop at KIIT Bhubaneswar",
+     "what": "Immersion workshop on 12, 13 and 14 March 2026 at KIIT, Bhubaneswar (and PDSSSA, Kalaburagi); at KIIT, Ar. Santosh Sathpathy led live CV building, portfolio refinement and mock interviews for architecture students.",
+     "date": "2026-04-08",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/50",
+     "quote": "The Arcause Immersion Workshops at PDSSSA, Kalaburagi and KIIT, Bhubaneswar, focused on bridging academic learning with professional realities."
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Kasoothi: Banjara art in contemporary design",
+     "what": "Project Support grant to IIA Kalaburagi for integrating Banjara art forms into contemporary architecture and interior design; KASOOTHI was inaugurated on 26 October 2026 at Baladev Banquet Hall in Kalaburagi.",
+     "date": "2026-10-30",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/105",
+     "quote": "The initiative celebrates the cultural heritage of Banjara art and explores its integration into contemporary architecture and interior design."
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Project Udaan bridge school design competition",
+     "what": "National design competition for architecture students to design a flexible learning space for children of migrant workers, centred on a government school in Marathahalli; college workshops held at Acharya's NRV, Gopalan and Nitte schools of architecture.",
+     "date": "2026-11-25",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/112",
+     "quote": "The third Project Udaan college workshop was conducted at Nitte School of Architecture, Planning and Design on 31 October 2026, led by Ar. Madhusudan Sridhar."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Spot Fix: architecture sites as gendered domains",
+     "what": "Spot Fix roundtable with educators from BNCA Pune and IGDTUW Delhi and practising architects examined how women navigate sites and professional fields with safety and dignity; phase two is capacity building for students of both colleges.",
+     "date": "2026-01-13",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/28",
+     "quote": "The dialogue brought together educators from BNCA Pune and IGDTUW Delhi, as well as practising architects from M+P Architects, Space Matters, and SJK Architects"
+    },
+    {
+     "state": "Tamil Nadu",
+     "strand": "Pedagogy Meets Practice, Coimbatore Edition",
+     "what": "A 2 to 3 day professional immersion for architecture faculty from Coimbatore and surrounding regions, built around large firms, design studios and a client simulation, with a professional development certificate.",
+     "date": "2026-06-26",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/71",
+     "quote": "The Coimbatore Edition brings together faculty from institutions across the region"
+    },
+    {
+     "state": "Tamil Nadu",
+     "strand": "Universal Design Electives, Chennai 2026",
+     "what": "A four-day elective for architecture students on accessibility, empathy and inclusive design, starting with a visit to the Museum of Possibilities followed by workshops at three architecture colleges.",
+     "date": "2026-08-06",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/82",
+     "quote": "The Chennai Electives held from 27th-30th July brought together over 110 architecture students"
+    },
+    {
+     "state": "Rajasthan",
+     "strand": "ShramA: student interviews with construction workers",
+     "what": "In ShramA's Inclusion phase, students of Mohanlal Sukhadia University, Udaipur, attended an orientation and began field visits to construction sites, interviewing workers about their journeys, challenges and aspirations.",
+     "date": "2025-11-10",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/12",
+     "quote": "They have begun their field visits to construction sites, conducting interviews with workers to understand their journeys, challenges, and aspirations."
+    },
+    {
+     "state": "Gujarat",
+     "strand": "Project Support Grant: Angan back to Anganwadi",
+     "what": "Grant-supported research by Aryan Iyer and Elangkumar Sampath rethinks neglected Anganwadis in urban relocation settlements, focusing on Ahmedabad's resettlement sites, exploring design-led interventions to revive defunct social infrastructure.",
+     "date": "2026-05-15",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/60",
+     "quote": "the research explores how design-led interventions can revive defunct social infrastructure and restore the ‘angan’ as a shared space for care and collective growth"
+    },
+    {
+     "state": "Goa",
+     "strand": "APNA Arcause Purple Walk: Goa 100",
+     "what": "Architect Gita Balakrishnan walked 100 km across Goa from 4 October 2025 leading up to the International Purple Fest, holding conversations on universal accessibility at a library, primary health care center and tribal school; the team ran parallel BingCause activities.",
+     "date": "2025-10-29",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/10",
+     "quote": "As Ar. Gita walked across Goa spreading the message of Universal Design, the team ensured that the momentum continued through action and reflection."
+    },
+    {
+     "state": "Delhi",
+     "strand": "Spot Fix: architecture sites as gendered domains",
+     "what": "Spot Fix roundtable with educators from IGDTUW Delhi and BNCA Pune and practising architects examined how women navigate sites and professional fields with safety and dignity; phase two is capacity building for students of both colleges.",
+     "date": "2026-01-13",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/28",
+     "quote": "Phase two of this engagement will focus on capacity building for the students of BNCA Pune and IGDTUW Delhi"
+    },
+    {
+     "state": "Haryana",
+     "strand": "Participatory feedback session, Hisar township",
+     "what": "Under the Mainstreaming Responsible Design initiative, a participatory feedback session with on-ground mapping of movement, gathering places, access routes and landmarks around a township project, done by architects, faculty, students and volunteers.",
+     "date": "2026-08-24",
+     "source_post": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/86",
+     "quote": "a Participatory Feedback Session was conducted with Aura Architecture for their ongoing 120-acre integrated plotted township project in Hisar, Haryana"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Indian Institute for Human Settlements (IIHS)",
+   "website": "https://iihs.co.in/",
+   "relevance": "core",
+   "built_env_touch": [
+    "cities",
+    "habitat",
+    "urban planning"
+   ],
+   "why_included": "National institution on the transformation of India's cities, towns and villages (research, practice, capacity). RFPartnerMap files it under the Buildings lens.",
+   "rainmatter_description": "India will urbanise for another generation, and the institutions that can think about that at the necessary scale are few. IIHS is a national institution dedicated to the transformation of India's cities, towns and villages, bringing together academics, research, practice and capacity development rather than treating them as separate trades. The Foundation supports the making of practitioners as much as the making of knowledge.",
+   "partner_since": 2026,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [],
+   "office": null,
+   "grove_work_items_built_env": [],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Saath Charitable Trust",
+   "website": "https://saath.org/",
+   "relevance": "core",
+   "built_env_touch": [
+    "informal settlements",
+    "urban heat",
+    "cool roofs",
+    "habitat"
+   ],
+   "why_included": "Climate adaptation for informal settlements through multipurpose cooperatives; Grove posts describe heat resilience and cool-roof work via Urban Resource Centres (Ahmedabad, Agra, Giridih).",
+   "rainmatter_description": "Saath is an urban resilience initiative integrating communities working in informal sectors into sustainable city ecosystems. It focuses on economic empowerment, climate action, and circular economy. Our partnership is to support their work in building multipurpose cooperatives as a self-sustaining infrastructure to enable climate adaptation for informal settlements",
+   "partner_since": 2025,
+   "focus_area": "urban",
+   "natural_assets": [
+    "materials"
+   ],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [
+    "Gujarat"
+   ],
+   "states_named_in_grove_posts_indicative": [],
+   "office": {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "source": "https://saath.org/",
+    "address": "0/102, Nandanvan V, Nr. Prernatirth Derasar, Jodhpur Tekra, Satellite, Ahmedabad - 380015",
+    "note": "only office listed"
+   },
+   "grove_work_items_built_env": [
+    {
+     "state": "Maharashtra",
+     "strand": "Youth Capacity-Building on Climate Resilience, Mumbai",
+     "what": "URC-IS project led by Blue Ribbon Movement: Actathons, Community Connect Challenges and a Climate Fellowship Programme in which young people run WISE locality surveys and file civic complaints with municipal corporations.",
+     "date": "2026-10-22",
+     "source_post": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+     "quote": "giving six months of mentoring to about 20 young people who will run local climate projects"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Building a WISE Mumbai",
+     "what": "URC-IS project led by Blue Ribbon Movement: established the WISE Council, conducted cross-city learning sessions and launched the Somaiya Vidyavihar University Experience Centre.",
+     "date": "2026-07-28",
+     "source_post": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/9",
+     "quote": "Established the WISE Council with five member organisations."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Navi Mumbai community mapping",
+     "what": "URC-IS Year Two proposal reviewed: Shelter Associates and YUVA will map households, services and land ownership with the community and use the data to talk to local authorities about drainage, sanitation and waste.",
+     "date": "2026-10-22",
+     "source_post": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+     "quote": "Shelter Associates and YUVA will map households, services and land ownership with the community"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Garmi aur Hum: heat in Agra",
+     "what": "URC-IS project led by CURE in Surjepur Settlement, Agra: household surveys, focus group discussions, participatory mapping and vulnerability data collection on mWater with women workers, street vendors and home-based workers.",
+     "date": "2026-10-22",
+     "source_post": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+     "quote": "Continuing work in Agra and extending it to Giridih, Jharkhand, with training for NGOs and a practical toolkit."
+    },
+    {
+     "state": "Gujarat",
+     "strand": "Urban Resilience Collaborative for Informal Sector (URC-IS)",
+     "what": "Saath anchors URC-IS: a Second Partners Convening in Ahmedabad on 21-22 June 2026, six collaborative task forces, a webinar series and a Steering Committee that reviewed Year Two project proposals on 6 October 2026.",
+     "date": "2026-10-22",
+     "source_post": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+     "quote": "New partnerships are being explored with Neighbourhoods of the Future (NOTF) in Ahmedabad"
+    },
+    {
+     "state": "Gujarat",
+     "strand": "Ahmedabad heat resilience through Urban Resource Centres",
+     "what": "Communities in Ahmedabad are working through Urban Resource Centres on cool roofs, drain cleaning, health awareness and coordination with government; a community leader from SAATH reported that extreme heat affects health, income and household finances.",
+     "date": "2026-10-22",
+     "source_post": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+     "quote": "Communities are working through Urban Resource Centres on cool roofs, drain cleaning, health awareness and coordination with government."
+    },
+    {
+     "state": "Jharkhand",
+     "strand": "Heat resilience extension to Giridih",
+     "what": "URC-IS Year Two proposal reviewed by the Steering Committee: continuing heat resilience work in Agra and extending it to Giridih, Jharkhand, with training for NGOs and a practical toolkit.",
+     "date": "2026-10-22",
+     "source_post": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+     "quote": "Continuing work in Agra and extending it to Giridih, Jharkhand, with training for NGOs and a practical toolkit."
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "CSTEP",
+   "website": "https://www.cstep.in/",
+   "relevance": "core",
+   "built_env_touch": [
+    "low-carbon buildings",
+    "affordable housing",
+    "urban heat",
+    "urban planning"
+   ],
+   "why_included": "Grove posts describe low-carbon buildings and affordable housing work, Bengaluru ward climate action plans and climate risk-informed urban planning (Dibrugarh, Silchar).",
+   "rainmatter_description": "The Center for Study of Science, Technology and Policy (CSTEP) is a team of systems thinkers that research connected problems from a science and evidence lens, and inform policy about the same. Their modelling tools and approaches effectively enable decision making. The Rainmatter Foundation is in sync with their new focus on intersectionality across sectors for better policy inputs to address climate-related issues.",
+   "partner_since": 2022,
+   "focus_area": "cross",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Assam",
+    "Himachal Pradesh",
+    "Karnataka"
+   ],
+   "office": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "source": "https://www.cstep.in/",
+    "address": "No. 18, 10th Cross, Mayura Street, Papanna Layout, Nagashettyhalli (RMV II Stage), Bengaluru 560094",
+    "note": "first of several offices listed"
+   },
+   "grove_work_items_built_env": [
+    {
+     "state": "Karnataka",
+     "strand": "Low-carbon buildings and affordable housing",
+     "what": "Analysing thermal comfort and embodied emissions in Karnataka affordable housing with RGHCL, and working with Nirmithi Kendras across the state on low-carbon construction, including the Villages of Opportunities project with the Nirmithi Kendra in Mandya.",
+     "date": "2026-10-21",
+     "source_post": "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+     "quote": "We are continuing to work with Nirmithi Kendras across the state to promote low-carbon construction practices"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Bengaluru Ward Climate Action Plans",
+     "what": "Prepared the Energy and Buildings chapter of Bengaluru's Ward Climate Action Plans as a working group member, gave inputs for municipal corporation budgets, submitted the WCAP reports to the GBA Special Commissioner and holds monthly follow-up meetings.",
+     "date": "2026-10-21",
+     "source_post": "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+     "quote": "We submitted the WCAP reports to Smt Shilpa Nag C T, IAS, Special Commissioner, FECCM, GBA, and continue to hold monthly meetings"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Bengaluru urban air quality sensor plan",
+     "what": "Developed a scientific methodology to plan an air quality sensor network in Bengaluru, shared the report with Aurassure, is working with Aurassure on the planned deployment, and is partnering with Oorvani Foundation for the Bengaluru Hyperlocal Air Quality Design Jam.",
+     "date": "2026-07-21",
+     "source_post": "https://grove.rainmatter.org/t/cstep-updates-from-may-to-july-2026/5082/1",
+     "quote": "CSTEP has developed a scientific methodology to plan a sensor network in Bengaluru."
+    },
+    {
+     "state": "Assam",
+     "strand": "Climate risk-informed urban planning, Dibrugarh and Silchar",
+     "what": "CSTEP is doing multi-hazard (heat and flood) risk mapping and co-creating decision-support tools for urban planning in Silchar and Dibrugarh, using low-cost flood sensors, under an MoU signed on 30th March 2026.",
+     "date": "2026-10-21",
+     "source_post": "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+     "quote": "take stock of the progress on the multi-hazard (heat and flood) risk mapping for Silchar and Dibrugarh"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "WRI India",
+   "website": "https://www.wri-india.org/",
+   "relevance": "core",
+   "built_env_touch": [
+    "cities",
+    "urban heat",
+    "city-regions",
+    "informal settlements"
+   ],
+   "why_included": "Works with city and state governments on urban transitions; Grove posts cover the Bengaluru Heat Collective, Mumbai climate action, peri-urban frameworks and the Jalandhar eco city-region fellowship.",
+   "rainmatter_description": "WRI India uses data and technical expertise to catalyse change across the systems that decide emissions and wellbeing together: food, land and water, energy, and cities. It works alongside city and state governments on the transitions they have already committed to and often cannot resource. The Foundation supports the translation of national commitments into what a city can do on Monday.",
+   "partner_since": 2023,
+   "focus_area": "urban",
+   "natural_assets": [
+    "soil",
+    "energy",
+    "water"
+   ],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Gujarat",
+    "Karnataka",
+    "Maharashtra",
+    "Punjab",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh"
+   ],
+   "office": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "source": "https://www.wri-india.org/",
+    "address": "1st Floor, Godrej & Boyce Premises, Gasworks Lane, Lalbaug, Parel Mumbai 400012, India",
+    "note": "first of several offices listed"
+   },
+   "grove_work_items_built_env": [
+    {
+     "state": "Karnataka",
+     "strand": "Ward Climate Action Plans and Budget-to-Action",
+     "what": "A seven-member working group prepared ward-level climate action plans for five pilot wards; Shantinagar's WCAP was submitted to the GBA Climate Action Cell and BCCC. Budget-to-Action workshops and project pipelines supported city corporations.",
+     "date": "2026-10-30",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/18",
+     "quote": "Shantinagar was one of five pilot wards in Bengaluru."
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Bengaluru Heat Collective",
+     "what": "A collective of 11 organisations agreed a charter, developed a Strategy Note for heat resilience, launched on 15 July 2026, and convened in August to begin a theory of change and strategic workplan.",
+     "date": "2026-10-30",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/18",
+     "quote": "The Bengaluru Heat Collective convened in August to begin developing a theory of change and a strategic workplan."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Mumbai climate budget",
+     "what": "Knowledge partner to Brihanmumbai Municipal Corporation to institutionalize climate budgeting and integrate the Mumbai Climate Action Plan into financial planning; the FY 2026-27 report, released 18 June 2026, explores ward-level climate budgeting for the first time.",
+     "date": "2026-07-20",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/8",
+     "quote": "This cycle spanned 27 central BMC departments, the Transport and Electricity Supply sections of BEST Undertaking, and four wards in Zone 2"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "1000+ urban climate projects pipeline, 44 cities",
+     "what": "Under the Accelerating Climate Action in 44 Cities Across Maharashtra Programme, a pipeline of 1,000+ urban climate projects launched at Mumbai Climate Week 2026 is being validated and strengthened through consultations with city departments.",
+     "date": "2026-10-30",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/17",
+     "quote": "WRI India consulted 70+ officials across climate-related departments in 23 cities spanning the Konkan, Nashik, Pune, Nagpur, and Amravati divisions."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Make Mumbai Green Again",
+     "what": "Public engagement initiative building awareness of the city's green cover vision, including an immersive exhibition with a large ecology map where visitors located neighbourhoods, documented green spaces and shared greening ideas; outputs gathered on citieswithnature.in.",
+     "date": "2026-10-30",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/17",
+     "quote": "Make Mumbai Green Again is a collaborative public engagement initiative by WRI India and Hunger Inc., with YUVA as a partner organisation."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Grounding Climate Action in Mumbai",
+     "what": "Convened the kick-off meeting of an initiative to build shared ownership of climate action, encourage public participation and involvement of elected representatives, and develop a local, people-centred approach, beginning a coalition for climate resilience.",
+     "date": "2026-08-31",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/13",
+     "quote": "It also aims to inform the revision of the Mumbai Climate Action Plan (MCAP), scheduled for 2027."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Mumbai Tree Risk Assessment and Preservation",
+     "what": "Agreed with Brihanmumbai Municipal Corporation to take forward a science-based initiative assessing roadside trees through satellite mapping, rapid visual risk assessments and arborist assessments of high-risk trees, with a citywide task force and Garden Department capacity-building.",
+     "date": "2026-08-31",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/13",
+     "quote": "The meeting resulted in an agreement to take forward a science-based Tree Risk Assessment and Preservation initiative."
+    },
+    {
+     "state": "Tamil Nadu",
+     "strand": "Peri-urban management frameworks for State Planning Commission",
+     "what": "Submitted on 14th June an Inception report for the Tamil Nadu State Planning Commission on building frameworks for sustainable peri-urban areas management, including a methodology for identification of settlement typologies.",
+     "date": "2024-07-10",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+     "quote": "Submission of the Inception report for the Tamil Nadu State Planning Commission on building frameworks for sustainable peri-urban areas management"
+    },
+    {
+     "state": "Tamil Nadu",
+     "strand": "Peri-urban mapping and management framework",
+     "what": "Study commissioned by the State Planning Commission mapping peri-urban areas with GIS and remote sensing and developing a sustainable urban management framework, validated through a Coimbatore pilot; final report submitted September 2025 and showcased at Ideas to Impact in Chennai.",
+     "date": "2026-10-30",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/16",
+     "quote": "work on the Peri-Urban Management Framework was also featured"
+    },
+    {
+     "state": "Tamil Nadu",
+     "strand": "Hill region development risk working groups",
+     "what": "Team members sit on state working groups on Geological Hazards, Climate and Meteorological Risks, and Urban Planning in Hill Regions, to recommend strategies for sustainable and resilient development in hill regions.",
+     "date": "2024-11-19",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/49",
+     "quote": "Three working groups have been established, each focusing on Geological Hazards, Climate and Meteorological Risks, and Urban Planning in Hill Regions."
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "CM GRIDS road data management support",
+     "what": "Advising the Directorate of Urban Transport and URIDA PMU on a data management system for roads selected under the CM GRIDS scheme, sharing frameworks and best practices for real-time road data management; earlier discussed road safety and stormwater drainage.",
+     "date": "2024-06-14",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/46",
+     "quote": "to offer insights on developing a data management system for roads selected under the CM GRIDS scheme"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "State stormwater drain policy",
+     "what": "Under an MoU with the Directorate of Urban Local Bodies (6th March 2024), provided data insights and a water security approach for the state Stormwater Drainage scheme, and submitted the draft stormwater drain policy on August 23, 2024.",
+     "date": "2024-09-18",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/48",
+     "quote": "the draft stormwater drain policy was officially submitted to Principal Secretary Amrit Abhijat (IAS) and Special Secretary Satya Prakash Patel"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Review of UP urban greening policy",
+     "what": "Submitted research insights and reviews on the draft Greening and Horticulture Policy (June 2024) and presented a policy review with recommendations for an ecosystems-based approach to greening at a multi-stakeholder meeting with GoUP on August 27.",
+     "date": "2024-09-18",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/48",
+     "quote": "The GoUP aims to finalize and release the policy by October 2, 2024, with bi-weekly online meetings scheduled to monitor progress."
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Aspirational Cities handbook and perception survey",
+     "what": "Supporting the UP Aspirational Cities programme with a planning handbook for ecologically resilient small cities; trained the programme team and CM Fellows online on August 13 and 14 to run a multi-sited perception survey.",
+     "date": "2024-09-18",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/48",
+     "quote": "effectively preparing them for data collection and ground scenario observations in 100 aspirational cities"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Mathura Vrindavan 2031 draft master plan review",
+     "what": "Rejeet Mathews took part in the review of the draft master plan for Mathura Vrindavan 2031 with members of the Shaskiya Samiti in Lucknow, covering regional connectivity, urban mobility and proposed land use planning.",
+     "date": "2024-01-10",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/33",
+     "quote": "It was suggested that such a guideline would be particularly beneficial for Tier-II and Tier-III cities in Uttar Pradesh"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Aspirational Cities small cities handbook",
+     "what": "Knowledge partner to the Government of Uttar Pradesh for an illustrated handbook on urban services for small cities: perception survey, field documentation of best practices, capacity building workshop, handbook submission, and a dialogue with the State Transformation Commission.",
+     "date": "2026-08-31",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/14",
+     "quote": "WRI India, with the Uttar Pradesh State Transformation Commission, convened a dialogue in Lucknow"
+    },
+    {
+     "state": "Gujarat",
+     "strand": "AmdavadNXT public transport immersive platform",
+     "what": "Co-created an immersive platform on the future of public transport in Ahmedabad with local organisations and the municipal corporation, bringing together government, civil society, academia, industry and citizens.",
+     "date": "2026-06-27",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/7",
+     "quote": "The convening has led to the formation of nine thematic working groups and a city-level white paper"
+    },
+    {
+     "state": "Gujarat",
+     "strand": "High-Level Committee on Urban Planning",
+     "what": "Rejeet Mathews was engaged as an expert on the State High-Level Committee on Urban Planning, Government of Gujarat, contributing to deliberations on City Economic Regions and integrated regional planning.",
+     "date": "2026-06-27",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/2",
+     "quote": "engaged as an expert on the State High-Level Committee on Urban Planning, Government of Gujarat"
+    },
+    {
+     "state": "Delhi",
+     "strand": "ConnectKaro 2025 roundtable on city-regions",
+     "what": "The Thriving Eco City-Regions team hosted a roundtable on building a place-based approach for thriving eco city-regions at ConnectKaro 2025, held 2 to 3 September, sharing process learnings and stories from the ground.",
+     "date": "2025-10-15",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/58",
+     "quote": "hosted a roundtable on Building a Place-Based Approach for Thriving Eco City-Regions at #ConnectKaro2025 held on September 2"
+    },
+    {
+     "state": "Punjab",
+     "strand": "Jalandhar Eco City-Region Fellowship training",
+     "what": "Runs MANTHAN and Expert Talks sessions for Jalandhar Eco City-Region fellows on GIS (QGIS), statistics, research design, biodiversity, urban water ecosystems and informal settlements, including review of a fellow's slum assessment report of Jalandhar city.",
+     "date": "2024-05-21",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/45",
+     "quote": "served as a forum for exploring structured approaches for analyzing existing informal settlements in Jalandhar"
+    },
+    {
+     "state": "Punjab",
+     "strand": "Jalandhar pond and drain rejuvenation",
+     "what": "With Jalandhar Smart City and fellows, working on rejuvenation of Bulandpur and Nangal Karar Khan ponds and the Kala Sanghian drain (stone pitching instead of concrete lining); consultation, site visits and a review with the Municipal Commissioner held.",
+     "date": "2024-04-22",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/44",
+     "quote": "Rishab Gaba from WRI India presented updates from ongoing projects like Kala Sanghain Drain rejuvenation and Pond Rejuvenation"
+    },
+    {
+     "state": "Punjab",
+     "strand": "Nurpur Pond and Kala Sanghian drain rejuvenation",
+     "what": "Supporting Jalandhar Smart City and the Municipal Corporation on Nurpur Pond rejuvenation: surveys, DPR, bund and bank stabilisation works, biodiversity mapping, a social baseline assessment and a community-led clean-up strategy.",
+     "date": "2026-06-27",
+     "source_post": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/3",
+     "quote": "A community-led clean-up strategy is being developed, with partnerships with Pahal and Reap Benefit for volunteer mobilisation and stewardship."
+    },
+    {
+     "state": "Punjab",
+     "strand": "Jalandhar solid waste and waste-worker integration",
+     "what": "A two-day solid waste management workshop with the Municipal Corporation of Jalandhar in November 2024 led to the Corporation onboarding Hasiru Dala under the NAMASTE scheme to survey and integrate waste pickers across the city.",
+     "date": "2026-02-11",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/59",
+     "quote": "the Municipal Corporation has formally onboarded Hasiru Dala under the Government of India"
+    },
+    {
+     "state": "Jammu and Kashmir",
+     "strand": "Knowledge partner to Srinagar Development Authority",
+     "what": "Signed an MoU with the Srinagar Development Authority to provide technical inputs for master planning, flagship projects and schemes, frameworks for consultations and public engagement, research insights and capacity-building support.",
+     "date": "2025-09-11",
+     "source_post": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57",
+     "quote": "WRI India signed a Memorandum of Understanding (MoU) with the Srinagar Development Authority (SDA), formalizing its role as SDA"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Janaagraha",
+   "website": "https://www.janaagraha.org/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "cities",
+    "municipal finance",
+    "city climate action plans"
+   ],
+   "why_included": "City-systems and municipal finance reform; climate-friendly city action plans in 10 cities of Assam with Rainmatter support.",
+   "rainmatter_description": "For nearly 25 years, Janaagraha has been working with a mission to transform quality of life in India’s cities and towns. Their strengths lie in municipal finance, government capacity building, and unlocking of funds to enable effective delivery of municipal services. An integral part of their city-systems work is making it easier for citizens to actively participate in the governance of their neighbourhoods and cities. With Rainmatter Foundation’s support, they are creating climate-friendly city action plans in 10 cities of Assam which will be taken to many other states.",
+   "partner_since": 2021,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [
+    "Assam"
+   ],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [
+    "Karnataka",
+    "Odisha"
+   ],
+   "states_named_in_grove_posts_indicative": [
+    "Uttar Pradesh"
+   ],
+   "office": null,
+   "grove_work_items_built_env": [
+    {
+     "state": "Odisha",
+     "strand": "State Urban Transformation Agenda in Odisha",
+     "what": "Partnership with the state government of Odisha under the State Urban Transformation Agenda (SUTrA), covering public finance management, workforce efficiency through people-process reengineering and community participation.",
+     "date": "2025-09-04",
+     "source_post": "https://grove.rainmatter.org/t/janaagraha-reimagining-sustainable-urbanisation-dser-and-beyond/4243/1",
+     "quote": "Odisha, where our work involves improved public finance management, improved workforce efficiency through people-process reengineering and strengthened community participation"
+    },
+    {
+     "state": "Assam",
+     "strand": "DSER City Action Plans and Investment Framework",
+     "what": "Anchor partner to Assam's Doh Shaher Ek Rupayan programme: city dossiers, City Action Plans, and a City Investment Framework ranking capital projects; prioritised project list presented to DoHUA and the Minister.",
+     "date": "2026-10-31",
+     "source_post": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+     "quote": "a prioritised list of projects was presented to the Department of Housing and Urban Affairs (DoHUA)"
+    },
+    {
+     "state": "Assam",
+     "strand": "Councillor Leadership Development Programme",
+     "what": "Councillor Leadership Development Programme: Phase 1 pilot in Nagaon in January 2026, baseline assessment with women councillors of Nalbari, Training of Trainers and councillor training sessions in Tinsukia and Dibrugarh.",
+     "date": "2026-10-31",
+     "source_post": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+     "quote": "a Training of Trainers (ToT) programme for five experienced trainers and councillor training sessions in Tinsukia and Dibrugarh"
+    },
+    {
+     "state": "Assam",
+     "strand": "Assam Municipal Budget Manual rollout",
+     "what": "Assam Municipal Budget Manual piloted in six cities (three DSER, three non DSER); Janaagraha then developed a Standard Operating Procedure to support its implementation across the state's urban local governments.",
+     "date": "2026-10-31",
+     "source_post": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+     "quote": "Janaagraha developed a Standard Operating Procedure (SOP) to support the implementation of the Assam Municipal Budget Manual"
+    },
+    {
+     "state": "Assam",
+     "strand": "North Lakhimpur Urban Forest lighthouse project",
+     "what": "Lighthouse project under DSER converting a remediated former dumpsite into an urban forest with public zones; inaugurated by the Chief Minister on June 17. Landfill waste treated by organic decomposition.",
+     "date": "2025-11-20",
+     "source_post": "https://grove.rainmatter.org/t/dser-shaping-vibrant-cities/4427/1",
+     "quote": "transforming a 40-year-old landfill into a thriving ecological park"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Praja",
+   "website": "https://www.praja.org/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "cities",
+    "municipal governance"
+   ],
+   "why_included": "Urban governance and the Prajatantra Program for Urban Leadership (municipal finance, climate-responsive development).",
+   "rainmatter_description": "Praja is a non-partisan organisation working towards enabling accountable governance. The Prajatantra Program for Urban Leadership (PPUL) is designed to address gaps in governance at the grassroots by developing a network of trained urban leaders who can navigate governance complexities, optimise municipal finance, and drive climate-responsive development.",
+   "partner_since": 2025,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [
+    "Maharashtra"
+   ],
+   "states_named_in_grove_posts_indicative": [
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Gujarat",
+    "Haryana",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Nagaland",
+    "Odisha",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttar Pradesh"
+   ],
+   "office": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "source": "https://www.praja.org/contact_us",
+    "address": "Basement Gala No. B, Chanchal Smruti Co-op Hsg Soc Ltd., G.D. Ambekar Marg",
+    "note": "first of several offices listed"
+   },
+   "grove_work_items_built_env": [
+    {
+     "state": "Odisha",
+     "strand": "Urban Seminar on Inclusive Cities, Bhubaneswar",
+     "what": "Two-day seminar on 19 to 20 June 2026 at the Odisha Urban Academy for elected representatives and municipal administrators from other states, with field visits to sanitation facilities in Bhubaneswar and transit and WATCO facilities in Puri.",
+     "date": "2026-07-20",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/11",
+     "quote": "Hosted at the Odisha Urban Academy (OUA) in Bhubaneswar, the two-day seminar brought together elected representatives and municipal administrators"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Vasai Virar citizen feedback portal",
+     "what": "Following Praja's efforts and recommendations, the Vasai Virar City Municipal Corporation updated its official website and soft-launched a dedicated Suggestions & Feedback portal.",
+     "date": "2026-01-19",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/5",
+     "quote": "the Vasai Virar City Municipal Corporation has updated its official website and soft-launched a dedicated Suggestions & Feedback portal"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Capacity building for municipal elected representatives",
+     "what": "Workshops for councillors on municipal acts, council procedure and budgeting: two-day workshop at Sangamner Municipal Council, orientation and MMC Act workshops for Mumbai corporators; Jalgaon City Municipal Corporation has requested structured orientation for its corporators.",
+     "date": "2026-09-21",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/13",
+     "quote": "He has asked Praja to outline a separate scope for training municipal staff, to be planned alongside the workshop for elected representatives."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "State of Municipal Education in Mumbai 2026",
+     "what": "Praja, in collaboration with Brihanmumbai Municipal Corporation, launched the State of Municipal Education in Mumbai 2026 report on enrolment, budget, allocation and learning outcomes in BMC schools, with a roadmap for a more resilient education system.",
+     "date": "2026-03-23",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/7",
+     "quote": "which highlights key trends in enrolment, budget, allocation, and learning outcomes in BMC schools"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Pune citizen feedback and open data",
+     "what": "Praja met the IT Head of Pune Municipal Corporation on the Needs and Wants portal and open data portal, and proposed extending QR-code citizen feedback from public toilets to other municipal assets and construction sites.",
+     "date": "2026-10-23",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/14",
+     "quote": "PMC has also asked Praja to suggest datasets that could be added to the Pune Open Data Portal."
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Residential workshop for women elected representatives",
+     "what": "Three-day residential workshop for women elected representatives on urban governance, municipal law, budgeting and institutional processes, with an exposure visit to Pune Municipal Corporation; each participant developed an individual ward-level action plan.",
+     "date": "2026-08-18",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/12",
+     "quote": "Praja Foundation conducted a three-day residential workshop for 24 women elected representatives from 6-8 August"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "MMR Fellows outreach to city governments",
+     "what": "Praja organised a field visit to Navi Mumbai Municipal Corporation for its MMR Fellows, with introductory meetings with NMMC administrative and political leadership, and established engagements with the city governments of PCMC and PMC.",
+     "date": "2026-04-17",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/8",
+     "quote": "organising a field visit to the Navi Mumbai Municipal Corporation (NMMC) for its MMR Fellows"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Urban Leadership Programme Mumbai meet",
+     "what": "The Leadership Programme cohort met in Mumbai from April 22nd to 25th, 2026 for Design Thinking workshops, exposure visits to BMC headquarters and its D-Ward office, and city-specific Individual Action Plans.",
+     "date": "2026-05-20",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/9",
+     "quote": "the cohort reconvened in Mumbai from April 22nd to 25th, 2026"
+    },
+    {
+     "state": "Assam",
+     "strand": "Councillor capacity-building workshops",
+     "what": "Conducted capacity-building workshops for councillors of Dibrugarh Municipal Corporation on municipal finance, budgeting and Municipal Acts, and for Guwahati Municipal Corporation councillors on urban planning and solid waste management; advised on the new DMC website and Needs & Wants portal.",
+     "date": "2026-01-19",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/5",
+     "quote": "The Dibrugarh Capacity Building Workshop recorded 100% attendance from elected representatives."
+    },
+    {
+     "state": "Assam",
+     "strand": "Solid waste management workshop at Dibrugarh",
+     "what": "A workshop on Solid Waste Management was conducted by Siddh Doshi of CEPT University at Dibrugarh Municipal Corporation, with elected representatives and officials of Chabua, Naharkatia and Namrup Municipal Boards.",
+     "date": "2026-06-18",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/10",
+     "quote": "Another workshop on Solid Waste Management was conducted by Siddh Doshi, CEPT University at Dibrugarh Municipal Corporation"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Councillor capacity-building workshops",
+     "what": "Conducted capacity-building workshops for elected representatives in Uttar Pradesh on urban planning, municipal finance and service delivery; in Gorakhpur the Mayor and Additional Municipal Commissioner attended, and councillors then met the Development Authority.",
+     "date": "2025-12-22",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/4",
+     "quote": "In Gorakhpur, the Mayor and the Additional Municipal Commissioner attended the urban planning workshop"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Gorakhpur Nagar Nigam governance reform engagement",
+     "what": "After signing an MoU with Gorakhpur Municipal Corporation, Praja is engaging on transparency and municipal finance: a Central Grievance Redressal System, a Needs and Wants portal, ward profiles, council minutes online and double-entry accounting.",
+     "date": "2026-11-24",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/15",
+     "quote": "Praja has been engaging with Gorakhpur’s Corporation on transparency and municipal finance"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Lucknow Governance Fellowship Programme 2026",
+     "what": "Praja launched the Lucknow Governance Fellowship Programme 2026; Fellows went through sessions on urban governance, the Urban Development Department, basics of municipal finance and an introduction to Municipal Acts.",
+     "date": "2026-03-23",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/7",
+     "quote": "Praja Foundation launched the Lucknow Governance Fellowship Programme 2026."
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Solid Waste Management Rules 2026 councillor workshops",
+     "what": "Praja conducted capacity building workshops on the Solid Waste Management Rules, 2026 for councillors of Nagar Nigam Meerut, Varanasi Nagar Nigam and Gorakhpur Nagar Nigam, led by Mercy Samuel of CEPT University, within a month of the rules' notification.",
+     "date": "2026-06-18",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/10",
+     "quote": "for the Councillors of the Nagar Nigam Meerut, Varanasi Nagar Nigam and Gorakhpur Nagar Nigam"
+    },
+    {
+     "state": "Uttar Pradesh",
+     "strand": "Training modules for UTRI on iGOT Karmayogi",
+     "what": "The Uttar Pradesh Training and Research Institute asked Praja to contribute modules for training municipal officials on the iGOT Karmayogi platform; Praja shared two modules, on urban governance and on municipal finance.",
+     "date": "2026-10-23",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/14",
+     "quote": "Praja shared content for two complete training modules"
+    },
+    {
+     "state": "Telangana",
+     "strand": "Urban Leadership Programme residential launch",
+     "what": "Launched the Leadership Programme on 29th January 2026 with a residential knowledge programme planned for Hyderabad on 29 to 31 January, with sessions on urban governance, finance and spatial planning for a cohort of urban leaders.",
+     "date": "2026-02-19",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/6",
+     "quote": "The programme brought together 24 urban leaders from 11 cities across 5 states and Delhi NCT"
+    },
+    {
+     "state": "Bihar",
+     "strand": "Patna councillor's vending zone action plan",
+     "what": "A Patna Councillor in Praja's Urban Leadership Programme built his Individual Action Plan on vending zones and used the programme's municipal finance session to assess Patna's readiness for a municipal bond, which is now listed on the NSE.",
+     "date": "2026-11-24",
+     "source_post": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/15",
+     "quote": "His Individual Action Plan centres on vending zones and related projects to tackle encroachment."
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "B.PAC (Bangalore Political Action Committee)",
+   "website": "https://bpac.in/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "cities",
+    "construction and demolition waste",
+    "neighbourhoods"
+   ],
+   "why_included": "Neighbourhoods of the Future approach in Bengaluru; Grove posts describe a Construction and Demolition Waste Management Framework.",
+   "rainmatter_description": "Acting as a bridge between communities and governance, B.PAC is solution-agnostic and engages with political and bureaucratic layers to enhance the quality of life and enable effective progress at the local level. Our partnership supports B.PAC's work in bringing together political and administrative actors to engage effectively with local communities, thus strengthening the Neighbourhoods for the Future approach, where climate action is owned and implemented locally.",
+   "partner_since": 2025,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [
+    "Karnataka"
+   ],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [],
+   "office": null,
+   "grove_work_items_built_env": [
+    {
+     "state": "Karnataka",
+     "strand": "Bengaluru Climate Friendly Political Leadership Program",
+     "what": "A programme focusing on urban climate change and resilience planning, aiming to foster collaboration among political leaders, stakeholders and the community on climate challenges in Bengaluru.",
+     "date": "2025-09-09",
+     "source_post": "https://grove.rainmatter.org/t/b-pac-climate-friendly-political-leadership/4263/1",
+     "quote": "Bengaluru Climate Friendly Political Leadership Program, focusing on urban climate change and resilience planning."
+    },
+    {
+     "state": "Karnataka",
+     "strand": "B.CLIP Civic Leadership Incubator Program",
+     "what": "B.PAC selects, trains and mentors civic leaders through classroom training and field projects in public policy, municipal administration and electoral dynamics. Batch 10 learners were trained and mentored by domain experts.",
+     "date": "2026-02-11",
+     "source_post": "https://grove.rainmatter.org/t/b-pac-climate-friendly-political-leadership/4263/13",
+     "quote": "B.CLIP Batch 10 brought together 54 passionate learners, who were trained and mentored by domain experts"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "B.ENGAGED citizen-government dialogues",
+     "what": "B.PAC convenes dialogues between RWAs, CSOs and city administration: a Greater Bengaluru Authority conclave with the Deputy Chief Minister, a West City Corporation Commissioner interaction with a consolidated report submitted, and a Central City Corporation meet.",
+     "date": "2026-07-13",
+     "source_post": "https://grove.rainmatter.org/t/b-pac-climate-friendly-political-leadership/4263/23",
+     "quote": "This is an opportunity for RWAs and CSOs to share areas of interest, suggestions, and insights for improving urban governance"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Yuva Hasiru Rakshaka school climate programme",
+     "what": "Activity-based environmental awareness sessions for government school children across BBMP schools and colleges, to support the Bengaluru Climate Action Cell and the Climate Action and Resilience Plan (BCAP) in their wards.",
+     "date": "2025-11-07",
+     "source_post": "https://grove.rainmatter.org/t/b-pac-climate-friendly-political-leadership/4263/5",
+     "quote": "We are currently conducting these sessions across BBMP schools and colleges, with over 2,000 students actively participating so far."
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Community-led public toilet audit",
+     "what": "B.PAC ran a community-led audit of public toilets in April and May 2026, documenting functionality, maintenance, hygiene, accessibility, safety and user experience. The assessment report was presented to the Bengaluru Development Minister.",
+     "date": "2026-07-24",
+     "source_post": "https://grove.rainmatter.org/t/b-pac-climate-friendly-political-leadership/4263/24",
+     "quote": "The initiative assessed 142 public toilets across the Central, North, West and South Corporations"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Construction and Demolition Waste Management Framework",
+     "what": "B.PAC's framework gives policy recommendations for C&D waste: a single point of responsibility for collection, zones aligned with corporation boundaries, generator categorisation, mandatory Debris on Call services and end-to-end digital tracking. It was presented to government.",
+     "date": "2026-08-04",
+     "source_post": "https://grove.rainmatter.org/t/b-pac-climate-friendly-political-leadership/4263/25",
+     "quote": "The framework proposes a single point of responsibility for waste collection, alignment of C&D collection zones with corporation boundaries"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Campaign against open garbage burning",
+     "what": "B.PAC extended its annual Deepawali sweet distribution to Pourakarmikas and sanitation workers into an air quality effort: a social media campaign against open garbage burning, ward-level outreach and a collective cleanliness pledge.",
+     "date": "2026-11-18",
+     "source_post": "https://grove.rainmatter.org/t/b-pac-climate-friendly-political-leadership/4263/29",
+     "quote": "on-ground outreach across 198 wards , through the distribution of 33,000 sweet boxes among Pourakarmikas, sanitation workers and civic officials"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "India Civic Summit (Oorvani Foundation)",
+   "website": "https://oorvani.org/civic-summit",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "cities",
+    "urban heat"
+   ],
+   "why_included": "Civic information and networks for better cities; Grove post notes planned heat work in Mumbai.",
+   "rainmatter_description": "Oorvani Foundation is committed to civic engagement, citizenship and communities. Their mission is to connect people who want better cities with civic information, tools, networks and resources they need to make it happen.",
+   "partner_since": 2021,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Maharashtra",
+    "Tamil Nadu"
+   ],
+   "office": null,
+   "grove_work_items_built_env": [
+    {
+     "state": "Maharashtra",
+     "strand": "Planned heat work in Mumbai",
+     "what": "Oorvani says it is looking to collaborate with Asar and some other local community organisations for heat work in Mumbai.",
+     "date": "2026-05-13",
+     "source_post": "https://grove.rainmatter.org/t/oorvani-in-april-2026/4877/1",
+     "quote": "looking to collaborate with Asar for heat work in Mumbai along with some other local community organisations"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Socratus",
+   "website": "https://socratus.org/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "neighbourhoods",
+    "physical infrastructure"
+   ],
+   "why_included": "Neighbourhood Initiative combining physical and digital infrastructure and experience centres for place-based change.",
+   "rainmatter_description": "Through the Neighbourhood Initiative, Socratus is focusing on nurturing long-term, place-based change. The initiative engages and empowers people by combining physical and digital infrastructure, innovative experience centres, and a revival of collective wisdom within the neighbourhood. This approach embeds sustainable choices in people’s everyday environments and nurtures values beyond self-interest to strengthen community responsibility. It’s a step towards building subsidiarity.",
+   "partner_since": 2023,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Odisha"
+   ],
+   "office": null,
+   "grove_work_items_built_env": [
+    {
+     "state": "Odisha",
+     "strand": "Odisha Sandbox narrative",
+     "what": "Sandbox with the objective of a flourishing Odisha in the era of climate change, applying ecosystems thinking to three landscapes and bringing communities, the State, CSOs and local influencers together to develop and test responses.",
+     "date": "2024-04-10",
+     "source_post": "https://grove.rainmatter.org/t/socratus-odisha-sand-box-narrative/3176/1",
+     "quote": "The principal objective of the The Odisha Sandbox narrative is Flourishing Odisha in the era of Climate Change."
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Proximity Project neighbourhood Experience Centres",
+     "what": "Socratus runs neighbourhood Experience Centres in Bengaluru on rivers, textiles, everyday materials, Channapatna craft and zero waste (Namma Hasiru Gnana Kalika Kendra, JP Nagar, also a rest space for pourakarmikas), with tours, workshops and walks.",
+     "date": "2026-07-01",
+     "source_post": "https://grove.rainmatter.org/t/socratus-the-proximity-project/4236/15",
+     "quote": "Today, that same site is home to the Zero-Waste Experience Centre, Namma Hasiru Gnana Kalika Kendra."
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Ward Climate Action Plan working group",
+     "what": "Socratus is part of the Working Group set up by the Climate Action Cell to develop Ward Climate Action Plan reports for pilot wards, beginning with Shanthinagar, addressing flooding, pollution and water stress.",
+     "date": "2026-01-30",
+     "source_post": "https://grove.rainmatter.org/t/socratus-the-proximity-project/4236/10",
+     "quote": "Socratus is part of the Working Group set up by the Climate Action Cell (CAC) to develop Ward Climate Action Plan (WCAP) reports"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "ReapBenefit",
+   "website": "https://reapbenefit.org",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "cities",
+    "civic problem solving"
+   ],
+   "why_included": "Solve Ninja programme for local civic and environmental problem solving by young people.",
+   "rainmatter_description": "Reap Benefit is engaged in local problem solving for civic issues through its Solve Ninja program, which enables young people with tools, knowledge and networks. Rainmatter's funding was to enable a climate lens to this problem solving approach, creating playbooks and expanding their work to newer parts of the country through collaborations and partnerships.",
+   "partner_since": 2021,
+   "focus_area": "urban",
+   "natural_assets": [],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [
+    "Assam",
+    "Karnataka",
+    "Punjab"
+   ],
+   "states_named_in_grove_posts_indicative": [
+    "Andhra Pradesh",
+    "Bihar",
+    "Delhi",
+    "Haryana",
+    "Himachal Pradesh",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Odisha",
+    "Rajasthan",
+    "Tamil Nadu",
+    "Uttar Pradesh"
+   ],
+   "office": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "source": "https://reapbenefit.org",
+    "address": "149, 12th Cross Rd, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078",
+    "note": "only office listed"
+   },
+   "grove_work_items_built_env": [],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "IndusTree",
+   "website": "https://www.industree.org.in",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "materials",
+    "bamboo"
+   ],
+   "why_included": "Bamboo and natural-fibre value chains with state livelihood missions (Odisha, Jharkhand, Nagaland, Telangana, Andhra Pradesh, NE); a building-materials supply signal, not construction work.",
+   "rainmatter_description": "Industree Foundation works with creative producers, mostly women, from marginalised communities in India and other parts of the globe. The Foundation has supported the organisation to enable the development of value chains (know-how and capacity to use natural material to developing market connects) for natural resources such as bamboo and natural fibres and engage with a few states to enable friendly policies around such livelihood options.",
+   "partner_since": 2022,
+   "focus_area": "rural",
+   "natural_assets": [
+    "materials"
+   ],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Jharkhand",
+    "Karnataka",
+    "Nagaland",
+    "Odisha",
+    "Telangana",
+    "Tripura"
+   ],
+   "office": null,
+   "grove_work_items_built_env": [
+    {
+     "state": "Odisha",
+     "strand": "Bamboo subsector with Odisha Livelihoods Mission",
+     "what": "Five-year partnership entered in 2025 under the DAY-NRLM Bamboo Subsector program, with Industree as technical and knowledge partner. Women farmers plant commercially suitable bamboo. A 2nd state level workshop was held on 23 to 24 February.",
+     "date": "2026-09-10",
+     "source_post": "https://grove.rainmatter.org/t/30-000-smallholder-women-farmers-are-now-planting-bamboo-across-odisha/5220/1",
+     "quote": "Cumulatively, 35,000 women farmers are now bamboo growers across the state"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Bamboo R&D partnership with IWST",
+     "what": "Signed a partnership agreement on 13th November 2025 with the Institute of Wood Science & Technology, Bengaluru, for bamboo-based product development and R&D on additives, glues and bamboo composites viable in rural production setups.",
+     "date": "2026-02-10",
+     "source_post": "https://grove.rainmatter.org/t/industree-collaborates-with-iwst-iwst-bengaluru-india-s-premier-wood-research-institute/4644/1",
+     "quote": "This MoU establishes a long-term collaboration focused on advancing bamboo-based product development"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "FSC-certified privately owned bamboo plantations",
+     "what": "India's first FSC certification for privately owned bamboo plantations covers women farmers' plantations in Maharashtra and Karnataka; presented at the FSC Responsible Business Forum 2026 in Mumbai.",
+     "date": "2026-06-09",
+     "source_post": "https://grove.rainmatter.org/t/from-traceability-to-transformation-industree-foundation-at-the-fsc-responsible-business-forum-2026/4938/1",
+     "quote": "covering 6,671 women farmers across 1,112 hectares in Maharashtra and Karnataka"
+    },
+    {
+     "state": "Assam",
+     "strand": "Bamboo research collaboration talks with RFRI",
+     "what": "Industree team visited ICFRE - Rain Forest Research Institute, Jorhat, to explore collaboration on bamboo resource availability, value addition and composites, nursery technology and propagation, and carbon and biomass profiling of commercial bamboo species.",
+     "date": "2026-02-02",
+     "source_post": "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+     "quote": "visited the ICFRE - Rain Forest Research Institute (RFRI), Jorhat, to explore collaborative opportunities for expanding bamboo initiatives in the North East"
+    },
+    {
+     "state": "Andhra Pradesh",
+     "strand": "Bamboo Primary Processing Unit and plantation",
+     "what": "Foundation stone laid virtually by the Chief Minister for a Bamboo Primary Processing Unit, part of a 5-year Industree and SERP AP partnership under the DAY-NRLM Bamboo Sub-sector programme; women farmers to plant bamboo on degraded land.",
+     "date": "2026-03-23",
+     "source_post": "https://grove.rainmatter.org/t/boosting-rural-livelihoods-bamboo-processing-unit-launched-under-serp-industree-partnership/4725/1",
+     "quote": "Over 100,000 smallholder women farmers are expected to plant Bamboo across the state over the next 3 years"
+    },
+    {
+     "state": "Jharkhand",
+     "strand": "Bamboo value chain MoU for women farmers",
+     "what": "MoU signed with Jharkhand to introduce commercially viable bamboo as a livelihood for smallholder women farmers on unutilized land, with Industree as technical and knowledge partner and women joining collective enterprises.",
+     "date": "2026-05-06",
+     "source_post": "https://grove.rainmatter.org/t/industree-signs-mou-with-jharkhand-integrating-1-lakh-smallholder-farmers/4857/1",
+     "quote": "beginning with 10,000 women across five tribal districts this monsoon"
+    },
+    {
+     "state": "Telangana",
+     "strand": "DAY-NRLM Bamboo Subsector Initiative",
+     "what": "Industree is technical and knowledge partner to SERP Telangana under the Bamboo sub-sector Initiative of DAY-NRLM, for sustainable bamboo cultivation and value addition by women farmers.",
+     "date": "2026-02-04",
+     "source_post": "https://grove.rainmatter.org/t/industree-enters-into-a-five-year-mou-with-the-apex-body-of-forestry-in-the-country/4615/1",
+     "quote": "Industree aims to impact a million women farmers through sustainable bamboo cultivation and value addition"
+    },
+    {
+     "state": "Arunachal Pradesh",
+     "strand": "DAY-NRLM Bamboo Subsector Initiative",
+     "what": "Industree is already working in Arunachal Pradesh on bamboo-based livelihoods for women under the DAY-NRLM Bamboo Subsector Initiative, as technical and knowledge partner to the Arunachal State Rural Livelihoods Mission.",
+     "date": "2026-02-02",
+     "source_post": "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+     "quote": "Industree is already working in two northeastern states, Tripura and Arunachal Pradesh"
+    },
+    {
+     "state": "Tripura",
+     "strand": "DAY-NRLM Bamboo Subsector Initiative",
+     "what": "Industree is already working in Tripura on bamboo-based livelihoods for women under the DAY-NRLM Bamboo Subsector Initiative, as technical and knowledge partner to the Tripura Rural Livelihood Mission.",
+     "date": "2026-02-02",
+     "source_post": "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+     "quote": "Industree is already working in two northeastern states, Tripura and Arunachal Pradesh"
+    },
+    {
+     "state": "Nagaland",
+     "strand": "Women-led bamboo value chains with NSRLM",
+     "what": "MoU signed with Nagaland State Rural Livelihoods Mission; Industree is technical and knowledge partner for bamboo value chain work covering plantations, processing, product development, traceability and market access. NSRLM delegation later visited Industree in Bengaluru.",
+     "date": "2026-10-06",
+     "source_post": "https://grove.rainmatter.org/t/building-the-next-phase-of-nagalands-bamboo-economy/5268/1",
+     "quote": "proposed areas of collaboration include quality planting material, plantations, primary and secondary processing infrastructure, and strengthening local enterprise capabilities"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Punarchith",
+   "website": "http://www.punarchith.org/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "materials",
+    "bamboo construction"
+   ],
+   "why_included": "Living lab in Chamarajanagar whose experiments include bamboo construction.",
+   "rainmatter_description": "Punarchith is located in Chamarajanagar, which is one of Karnataka’s most environmentally distressed districts. With Rainmatter Foundation’s support, Punarchith is continuing its restoration effort of a degraded plot of land in Nagavalli village. The place, called Angarike Maala, is a kind of a “living lab” for regenerative and traditional experiments be it for crop rotation, slash-and-burn, seed bank, bamboo construction and so on. The team is also engaging with the Solega community of BR Hills to document their language and traditional knowledge.",
+   "partner_since": 2021,
+   "focus_area": "cons",
+   "natural_assets": [
+    "biodiversity",
+    "soil"
+   ],
+   "states_named_by_rainmatter": [
+    "Karnataka"
+   ],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Tamil Nadu"
+   ],
+   "office": null,
+   "grove_work_items_built_env": [],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Biome Environmental Trust",
+   "website": "https://biometrust.org",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "ecological architecture",
+    "rainwater harvesting",
+    "cities"
+   ],
+   "why_included": "Groundwater and recharge outreach for Bangalore; RFPartnerMap describes it as ecological architecture, rainwater harvesting and responsible land use.",
+   "rainmatter_description": "Rainmatter decided to support the Biome Trust chiefly to create an outreach and communications program to advocate the organisation's work in visibilising the problem of depleting groundwater and recharging aquifers, such as their Million Wells campaign for Bangalore.",
+   "partner_since": 2022,
+   "focus_area": "urban",
+   "natural_assets": [
+    "water"
+   ],
+   "states_named_by_rainmatter": [
+    "Karnataka"
+   ],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Maharashtra",
+    "Telangana"
+   ],
+   "office": null,
+   "grove_work_items_built_env": [
+    {
+     "state": "Karnataka",
+     "strand": "Devanahalli treated wastewater reuse Living Lab",
+     "what": "Treated wastewater is recharged through lakes, open wells and filter borewells into the shallow aquifer and supplied for domestic use. A KUWSDB scale-up DPR under AMRUT 2.0 is under review; IISc is testing samples; the TMC affirmed social acceptability.",
+     "date": "2026-10-19",
+     "source_post": "https://grove.rainmatter.org/t/biome-environmental-trust-advancing-integrated-urban-water-management/4432/10",
+     "quote": "scientifically treated waste-water that has been received over the past 4 years and supplied to 13 wards"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Bengaluru open wells and recharge work",
+     "what": "Under the Million wells for Bengaluru campaign, Biome restores open wells and expands recharge structures, and presented rainwater harvesting, well revival and park water practices at city corporations' Budget to Action workshops.",
+     "date": "2026-10-19",
+     "source_post": "https://grove.rainmatter.org/t/biome-environmental-trust-advancing-integrated-urban-water-management/4432/10",
+     "quote": "The Bangalore North Corporation has been in touch with Biome for open well rejuvenation and the use of filter borewells"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "School rainwater harvesting and water literacy",
+     "what": "Biome implements rainwater harvesting, improved sanitation and water literacy programmes in schools across urban, peri-urban and rural Karnataka, including government schools in Tumakuru, Yelahanka Taluk and Peenya supported by CSRs.",
+     "date": "2026-02-01",
+     "source_post": "https://grove.rainmatter.org/t/biome-environmental-trust-advancing-integrated-urban-water-management/4432/3",
+     "quote": "engaged with 5,700 students and teachers across urban, peri-urban, and rural Karnataka"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Solid Waste Management Round Table (SWMRT)",
+   "website": "https://www.swmrt.com",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "cities",
+    "municipal waste"
+   ],
+   "why_included": "Sustainable waste management with citizens and municipalities; builds similar organisations in other towns and cities.",
+   "rainmatter_description": "SWMRT is a collective of solid-waste management (SWM) practitioners working since 2009 for the adoption of sustainable waste management practices by citizens and municipalities, to improve public health, clean air and water, safe food, healthy soil and inclusive livelihoods. The Rainmatter Foundation has offered institutional support to SWMRT to build internal capacity and to help create similar organisations in other towns and cities for advocacy and training.",
+   "partner_since": 2022,
+   "focus_area": "urban",
+   "natural_assets": [
+    "materials"
+   ],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [
+    "Karnataka",
+    "Telangana"
+   ],
+   "states_named_in_grove_posts_indicative": [],
+   "office": null,
+   "grove_work_items_built_env": [
+    {
+     "state": "Karnataka",
+     "strand": "SwachaGraha Compost Connect",
+     "what": "Campaign that links communities producing compost from kitchen waste with farmers and urban terrace gardeners in and around Bengaluru who buy it.",
+     "date": "2024-05-13",
+     "source_post": "https://grove.rainmatter.org/t/swmrt-programs-and-campaigns/3262/1",
+     "quote": "we help 50 producers in Bengaluru sell their compost to farmers and urban terrace gardeners"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Asar",
+   "website": "https://asar.co.in/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "urban heat communication"
+   ],
+   "why_included": "Grove posts describe regional heatwave workshops for journalists and theatre on heat across many states.",
+   "rainmatter_description": "Climate action in India tends to be organised nationally while the change itself has to happen locally. Asar builds the connective tissue in between, convening state-level ecosystems on clean air, energy transition, commons governance and climate education, and running the country's largest clean air network across more than 500 stakeholders. The Foundation supports this because coordination, not conviction, is usually the binding constraint.",
+   "partner_since": 2026,
+   "focus_area": "cross",
+   "natural_assets": [
+    "air",
+    "energy"
+   ],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [
+    "Chandigarh",
+    "Delhi",
+    "Goa",
+    "Haryana",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Odisha",
+    "Punjab",
+    "Tamil Nadu",
+    "Telangana",
+    "Uttarakhand",
+    "West Bengal"
+   ],
+   "office": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "source": "https://asar.co.in/contact-us/",
+    "address": "No 16, 7th Temple Road, 15th Cross Malleswaram, Bangalore, Karnataka- 560003",
+    "note": "only office listed"
+   },
+   "grove_work_items_built_env": [
+    {
+     "state": "Odisha",
+     "strand": "Heatwave workshop for journalists, Bhubaneswar",
+     "what": "One of six regional workshops held between April and May 2026 for regional journalists and stringers on rising heat, meteorological science and data-backed, people-centred stories on extreme heat and public health was held in Bhubaneswar.",
+     "date": "2026-06-15",
+     "source_post": "https://grove.rainmatter.org/t/regional-communicatons-hub-asar/4969/1",
+     "quote": "6 workshops across 5 states (Mumbai, Nagpur, Bengaluru, Chandigarh, Ranchi, and Bhubaneswar)"
+    },
+    {
+     "state": "Karnataka",
+     "strand": "Heatwave workshop for journalists, Bengaluru",
+     "what": "Asar held a regional workshop in Bengaluru, one of six between April and May 2026, for journalists on rising heat, meteorological science and data-backed, people-centred stories on extreme heat and public health.",
+     "date": "2026-06-15",
+     "source_post": "https://grove.rainmatter.org/t/regional-communicatons-hub-asar/4969/1",
+     "quote": "Minister for Environment and Forests, Government of Karnataka (Inaugurated the Bengaluru workshop)"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Regional heatwave workshops for journalists",
+     "what": "Asar held heat workshops for journalists in Mumbai (April 16, 2026) and Nagpur (April 22, 2026) on humidity and wet-bulb temperature, heat as a health crisis, and media monitoring of Nagpur's Heat Action Plan.",
+     "date": "2026-06-15",
+     "source_post": "https://grove.rainmatter.org/t/regional-communicatons-hub-asar/4969/1",
+     "quote": "Attendance: 31 journalists across key digital and print media houses"
+    },
+    {
+     "state": "Maharashtra",
+     "strand": "Theatre on heat: Fever Dream, Great Indian Ukada",
+     "what": "Asar co-created the play Fever Dream with Tafreehwale, staged in Mumbai and Pune, and collaborated on The Great Indian Ukada, a Marathi musical on heat launched on World Environment Day.",
+     "date": "2026-07-06",
+     "source_post": "https://grove.rainmatter.org/t/asar-arts-and-culture-engagement/5041/1",
+     "quote": "The Great Indian Ukada, a Marathi musical on heat co-produced by theatre group Vanyavani Foundation"
+    },
+    {
+     "state": "Tamil Nadu",
+     "strand": "Veppathin Veriyattam Kattaikuthu school tour",
+     "what": "Asar and Kattaikuthu artist Thilagavathi Palani created Veppathin Veriyattam, a folk theatre performance teaching climate science, toured through schools in July 2026 and also performed at MS Swaminathan Research Foundation in Chennai.",
+     "date": "2026-10-27",
+     "source_post": "https://grove.rainmatter.org/t/asar-arts-and-culture-veppathin-veriyattam-the-frenzied-dance-of-heat/5319/1",
+     "quote": "three of the hottest districts in Tamil Nadu"
+    },
+    {
+     "state": "West Bengal",
+     "strand": "National Heatwave Workshop, Kolkata",
+     "what": "Asar held the seventh of its heatwave workshops for media persons in Kolkata on July 3, 2026, covering cardiovascular and renal heat risks, the gendered impact of heat, and simplifying science for reporters.",
+     "date": "2026-07-09",
+     "source_post": "https://grove.rainmatter.org/t/regional-communicatons-hub-asar/5050/1",
+     "quote": "Attendance: 65 participants, including approximately 40 reporters and members of civil society"
+    },
+    {
+     "state": "Goa",
+     "strand": "Cultural interventions at Emergence Festival",
+     "what": "At Emergence: Festival of Future Cities (29 to 31 October 2026) Asar curated The Great Indian Ukada musical, the Scorched photo exhibition on extreme heat, and a Climate Mixer hosted with Doolally.",
+     "date": "2026-11-05",
+     "source_post": "https://grove.rainmatter.org/t/asar-arts-and-culture-engagement-at-the-emergence-festival-goa/5346/1",
+     "quote": "Asar curated three cultural interventions"
+    },
+    {
+     "state": "Delhi",
+     "strand": "Fever Dream play on heat",
+     "what": "Fever Dream, a play on heat co-created by Asar with theatre group Tafreehwale, ran two shows in Delhi at WIP Adda Labs and Akshara Theatre on July 3 and 4, 2026.",
+     "date": "2026-07-06",
+     "source_post": "https://grove.rainmatter.org/t/asar-arts-and-culture-engagement/5041/1",
+     "quote": "two in Delhi ( WIP Adda Labs and Akshara Theatre on July 3 and 4)"
+    },
+    {
+     "state": "Jharkhand",
+     "strand": "Regional heatwave workshops for journalists",
+     "what": "One of Asar's six regional heat workshops for journalists was held in Ranchi. Those engaged include a Senior Scientist of IMD Ranchi, the Resident Editor of Prabhat Khabar, and an expert on urban heat islands in Jharkhand.",
+     "date": "2026-06-15",
+     "source_post": "https://grove.rainmatter.org/t/regional-communicatons-hub-asar/4969/1",
+     "quote": "Expert on urban heat islands in Jharkhand"
+    },
+    {
+     "state": "Chandigarh",
+     "strand": "Regional heatwave workshops for journalists",
+     "what": "One of Asar's six regional workshops for journalists on rising heat, meteorological science and public health, held between April and May 2026, took place in Chandigarh. No Chandigarh-specific detail is given.",
+     "date": "2026-06-15",
+     "source_post": "https://grove.rainmatter.org/t/regional-communicatons-hub-asar/4969/1",
+     "quote": "6 workshops across 5 states (Mumbai, Nagpur, Bengaluru, Chandigarh, Ranchi, and Bhubaneswar)"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Goonj",
+   "website": "https://goonj.org/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "materials reuse",
+    "disaster rehab",
+    "local infrastructure"
+   ],
+   "why_included": "Uses cities' discards for rural development, disaster relief and rehab, and local infrastructure.",
+   "rainmatter_description": "The Rainmatter Foundation’s support for Goonj is towards Gram Swabhiman - to foster village empowerment and development by catalysing collective participation, setting positive narratives, building environmental consciousness and capacitating youth to encourage a solution-based approach for complex issues such as environmental resilience. Goonj works on poverty alleviation, rural development, and disaster relief & rehab, by using the cities’ discards as a fuel for wide-spread development work across villages in India addressing issues around water, sanitation, agriculture, education and local infrastructure.",
+   "partner_since": 2023,
+   "focus_area": "rural",
+   "natural_assets": [
+    "materials"
+   ],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [
+    "Maharashtra",
+    "Tamil Nadu"
+   ],
+   "states_named_in_grove_posts_indicative": [
+    "Delhi",
+    "Odisha",
+    "Rajasthan"
+   ],
+   "office": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "source": "https://goonj.org/our-offices/",
+    "address": "Rajesh Pilot Marg, Madan Pur Khadar, Near Sunder Public School, New Delhi - 110076",
+    "note": "head office"
+   },
+   "grove_work_items_built_env": [
+    {
+     "state": "Rajasthan",
+     "strand": "Gram Swabhimaan village and cluster meetings",
+     "what": "Gram Swabhimaan village meetings, cluster meetings and a six-month internship in villages of Banswara, Pratapgarh and Udaipur districts, reframing rural narratives from scarcity to dignity; a dialogue was held with Vaagdhara's team in Banswara.",
+     "date": "2025-05-13",
+     "source_post": "https://grove.rainmatter.org/t/goonj-reigniting-the-swabhimaan-of-indian-villages/2548/13",
+     "quote": "through Gram Swabhimaan, we reached 317 villages across Odisha, Maharashtra, and Rajasthan"
+    }
+   ],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  },
+  {
+   "name": "Council on Energy, Environment and Water (CEEW)",
+   "website": "https://www.ceew.in/",
+   "relevance": "adjacent",
+   "built_env_touch": [
+    "energy",
+    "cooling",
+    "resources"
+   ],
+   "why_included": "Policy research on energy transition, water, air, industry and land. Built-environment link (cooling, buildings energy) is from its public research areas, not stated in the Rainmatter description; verify before use.",
+   "rainmatter_description": "CEEW is one of Asia's leading policy research institutions, using data and integrated analysis to explain and change how India uses, reuses and misuses its resources. Its work spans energy transition, water security, air quality, industry and land, and it is read by the people who write the rules. The Foundation supports research that is designed to be used rather than cited.",
+   "partner_since": 2023,
+   "focus_area": "cross",
+   "natural_assets": [
+    "water",
+    "energy",
+    "air"
+   ],
+   "states_named_by_rainmatter": [],
+   "states_declared_by_partner": [],
+   "states_from_partner_website": [],
+   "states_named_in_grove_posts_indicative": [],
+   "office": null,
+   "grove_work_items_built_env": [],
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://github.com/Ashwask/grove-landscape (index.html model, partners.json, data/work.json)"
+   ]
+  }
+ ],
+ "rfpartnermap_ecosystem_entries": [
+  {
+   "name": "CEEW",
+   "rfpartnermap_category": "Urban",
+   "rfpartnermap_desc": "Policy research on energy, climate, air, water, and resource use.",
+   "states": [
+    "Pan India"
+   ],
+   "rm_flag": false,
+   "note": "Listed in RFPartnerMap partners.js with rm:false (ecosystem partner, not on rainmatter.org/partners per that file). Grove (rebuilt daily from rainmatter.org/partners) does list it as a Rainmatter partner, so the rm flag in RFPartnerMap is stale."
+  },
+  {
+   "name": "Habitat for Humanity India",
+   "rfpartnermap_category": "Urban",
+   "rfpartnermap_desc": "Research on urban green spaces and human-wildlife interactions.",
+   "states": [
+    "Maharashtra",
+    "Tamil Nadu",
+    "Karnataka",
+    "Andhra Pradesh",
+    "Telangana",
+    "West Bengal",
+    "Odisha"
+   ],
+   "rm_flag": false,
+   "note": "Listed in RFPartnerMap partners.js with rm:false (ecosystem partner, not on rainmatter.org/partners per that file). RFPartnerMap desc for this entry looks mismatched (describes green spaces and wildlife); its artefacts.js describes affordable housing and disaster shelter. Verify on habitatindia.org."
+  },
+  {
+   "name": "IIHS",
+   "rfpartnermap_category": "Buildings",
+   "rfpartnermap_desc": "Indian Institute of Human Settlements.",
+   "states": [
+    "Karnataka",
+    "Tamil Nadu",
+    "Maharashtra"
+   ],
+   "rm_flag": false,
+   "note": "Listed in RFPartnerMap partners.js with rm:false (ecosystem partner, not on rainmatter.org/partners per that file). Grove (rebuilt daily from rainmatter.org/partners) does list it as a Rainmatter partner, so the rm flag in RFPartnerMap is stale."
+  },
+  {
+   "name": "Jana Urban Space",
+   "rfpartnermap_category": "Urban",
+   "rfpartnermap_desc": "Fixing spatial dimensions of Indian cities via policy, planning, and design.",
+   "states": [
+    "Karnataka",
+    "Maharashtra",
+    "Tamil Nadu",
+    "Madhya Pradesh",
+    "Rajasthan"
+   ],
+   "rm_flag": false,
+   "note": "Listed in RFPartnerMap partners.js with rm:false (ecosystem partner, not on rainmatter.org/partners per that file)."
+  },
+  {
+   "name": "WRI India",
+   "rfpartnermap_category": "Urban",
+   "rfpartnermap_desc": "Urban planning, climate resilience, nature-based solutions, and urban water.",
+   "states": [
+    "Pan India"
+   ],
+   "rm_flag": false,
+   "note": "Listed in RFPartnerMap partners.js with rm:false (ecosystem partner, not on rainmatter.org/partners per that file). Grove (rebuilt daily from rainmatter.org/partners) does list it as a Rainmatter partner, so the rm flag in RFPartnerMap is stale."
+  }
+ ]
+}

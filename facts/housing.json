@@ -1,0 +1,1209 @@
+{
+  "lens": "housing",
+  "title": "Housing shortage and adequacy",
+  "takeaways": [
+    "India's only official housing shortage figures date from 2012: 18.78 million urban and 43.12 million rural.",
+    "Most of the urban shortage comes from crowded homes, not from people without any roof.",
+    "In 2020-21, 85% of households lived in pucca houses, but only 28.4% also had basic amenities.",
+    "PMAY has completed about 2.99 crore rural and over 1 crore urban houses by 2026.",
+    "NFHS-6 dropped sanitation and cooking fuel, so the latest national figures for these are from 2019-21."
+  ],
+  "headline_stats": [
+    {
+      "id": "housing-s1",
+      "label": "Urban housing shortage (official, TG-12)",
+      "value": "18.78",
+      "unit": "million households",
+      "as_of": "2012",
+      "source_ids": [
+        "housing-src1"
+      ],
+      "verify": "official",
+      "note": "Latest official estimate; about 80% is congestion."
+    },
+    {
+      "id": "housing-s2",
+      "label": "Urban housing shortage (ICRIER re-estimate)",
+      "value": "29",
+      "unit": "million",
+      "as_of": "2018",
+      "source_ids": [
+        "housing-src2",
+        "housing-src3"
+      ],
+      "verify": "snippet",
+      "note": "Same TG-12 method; upper bound about 50 million."
+    },
+    {
+      "id": "housing-s3",
+      "label": "Rural housing shortage (Working Group)",
+      "value": "43.12",
+      "unit": "million",
+      "as_of": "2012",
+      "source_ids": [
+        "housing-src4"
+      ],
+      "verify": "snippet",
+      "note": "Critics put rural shortfall near 140 million units."
+    },
+    {
+      "id": "housing-s4",
+      "label": "PMAY-G houses completed",
+      "value": "2.99",
+      "unit": "crore",
+      "as_of": "26 Mar 2026",
+      "source_ids": [
+        "housing-src5"
+      ],
+      "verify": "official",
+      "note": "Against 4.15 crore allocated, 3.90 crore sanctioned."
+    },
+    {
+      "id": "housing-s5",
+      "label": "PMAY-U houses completed and delivered",
+      "value": "more than 1",
+      "unit": "crore",
+      "as_of": "11 Sep 2026",
+      "source_ids": [
+        "housing-src6"
+      ],
+      "verify": "official",
+      "note": "More than 1.25 crore sanctioned (PMAY-U plus 2.0)."
+    },
+    {
+      "id": "housing-s6",
+      "label": "Households in pucca houses",
+      "value": "85",
+      "unit": "%",
+      "as_of": "2020-21",
+      "source_ids": [
+        "housing-src10"
+      ],
+      "verify": "fetched",
+      "note": "NSS 78 MIS; urban 96.7%, rural 79.5%."
+    },
+    {
+      "id": "housing-s7",
+      "label": "Pucca house with basic amenities",
+      "value": "28.4",
+      "unit": "% of households",
+      "as_of": "2020-21",
+      "source_ids": [
+        "housing-src10"
+      ],
+      "verify": "fetched",
+      "note": "Urban 60.6%, rural 13.3%."
+    },
+    {
+      "id": "housing-s8",
+      "label": "Rural households with no toilet",
+      "value": "21.3",
+      "unit": "%",
+      "as_of": "2020-21",
+      "source_ids": [
+        "housing-src10"
+      ],
+      "verify": "fetched",
+      "note": "Urban 2.9%, all 15%."
+    },
+    {
+      "id": "housing-s9",
+      "label": "Households in structures in bad condition",
+      "value": "12.2",
+      "unit": "%",
+      "as_of": "2018",
+      "source_ids": [
+        "housing-src7"
+      ],
+      "verify": "fetched",
+      "note": "Rural 14.9%, urban 6.9% (NSS 76)."
+    },
+    {
+      "id": "housing-s10",
+      "label": "Population in households with electricity",
+      "value": "98.3",
+      "unit": "%",
+      "as_of": "2023-24",
+      "source_ids": [
+        "housing-src11"
+      ],
+      "verify": "snippet",
+      "note": "NFHS-6; improved drinking water 96.5%."
+    },
+    {
+      "id": "housing-s11",
+      "label": "Home loans as share of GDP",
+      "value": "about 11",
+      "unit": "% of GDP",
+      "as_of": "2024-25",
+      "source_ids": [
+        "housing-src18"
+      ],
+      "verify": "snippet",
+      "note": "Economic Survey 2025-26 as reported; 8% in 2015."
+    },
+    {
+      "id": "housing-s12",
+      "label": "Mumbai EMI-to-income ratio",
+      "value": "47",
+      "unit": "%",
+      "as_of": "2025",
+      "source_ids": [
+        "housing-src16"
+      ],
+      "verify": "snippet",
+      "note": "Knight Frank; first time below 50% limit. Ahmedabad 18%."
+    }
+  ],
+  "charts": [
+    {
+      "id": "housing-c1",
+      "title": "What makes up the 2012 urban housing shortage",
+      "type": "donut",
+      "unit": "million households",
+      "x_label": "Component",
+      "series": [
+        {
+          "name": "Urban shortage 2012",
+          "points": [
+            {
+              "x": "Congested houses",
+              "y": 14.99
+            },
+            {
+              "x": "Obsolescent houses",
+              "y": 2.27
+            },
+            {
+              "x": "Non-serviceable kutcha",
+              "y": 0.99
+            },
+            {
+              "x": "Homeless households",
+              "y": 0.53
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src1"
+      ],
+      "note": "Total 18.78 million (TG-12, Table 26)."
+    },
+    {
+      "id": "housing-c2",
+      "title": "Urban housing shortage estimates",
+      "type": "bar",
+      "unit": "million",
+      "x_label": "Estimate",
+      "series": [
+        {
+          "name": "Urban shortage",
+          "points": [
+            {
+              "x": "11th Plan start (TG)",
+              "y": 24.71
+            },
+            {
+              "x": "2012 (TG-12)",
+              "y": 18.78
+            },
+            {
+              "x": "2018 (ICRIER, TG-12 method)",
+              "y": 29
+            },
+            {
+              "x": "2018 (ICRIER, broad upper bound)",
+              "y": 50
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src1",
+        "housing-src2"
+      ],
+      "note": "Upper bound is about 50 million; definitions differ."
+    },
+    {
+      "id": "housing-c3",
+      "title": "Type of structure, rural vs urban, 2018",
+      "type": "stacked",
+      "unit": "% of households",
+      "x_label": "Area",
+      "series": [
+        {
+          "name": "Pucca",
+          "points": [
+            {
+              "x": "Rural",
+              "y": 76.7
+            },
+            {
+              "x": "Urban",
+              "y": 96.0
+            },
+            {
+              "x": "All",
+              "y": 83.3
+            }
+          ]
+        },
+        {
+          "name": "Semi-pucca",
+          "points": [
+            {
+              "x": "Rural",
+              "y": 17.4
+            },
+            {
+              "x": "Urban",
+              "y": 3.2
+            },
+            {
+              "x": "All",
+              "y": 12.5
+            }
+          ]
+        },
+        {
+          "name": "Serviceable katcha",
+          "points": [
+            {
+              "x": "Rural",
+              "y": 4.5
+            },
+            {
+              "x": "Urban",
+              "y": 0.6
+            },
+            {
+              "x": "All",
+              "y": 3.2
+            }
+          ]
+        },
+        {
+          "name": "Unserviceable katcha",
+          "points": [
+            {
+              "x": "Rural",
+              "y": 1.4
+            },
+            {
+              "x": "Urban",
+              "y": 0.2
+            },
+            {
+              "x": "All",
+              "y": 1.0
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src7"
+      ],
+      "note": "NSS 76th round, Statements 21 to 23."
+    },
+    {
+      "id": "housing-c4",
+      "title": "Basic amenities, rural vs urban, 2018",
+      "type": "bar",
+      "unit": "% of households",
+      "x_label": "Amenity",
+      "series": [
+        {
+          "name": "Rural",
+          "points": [
+            {
+              "x": "Latrine access",
+              "y": 71.3
+            },
+            {
+              "x": "Bathroom access",
+              "y": 56.6
+            },
+            {
+              "x": "Drinking water in premises",
+              "y": 58.2
+            },
+            {
+              "x": "Separate kitchen",
+              "y": 52.4
+            },
+            {
+              "x": "LPG for cooking",
+              "y": 48.3
+            }
+          ]
+        },
+        {
+          "name": "Urban",
+          "points": [
+            {
+              "x": "Latrine access",
+              "y": 96.2
+            },
+            {
+              "x": "Bathroom access",
+              "y": 91.2
+            },
+            {
+              "x": "Drinking water in premises",
+              "y": 80.7
+            },
+            {
+              "x": "Separate kitchen",
+              "y": 75.3
+            },
+            {
+              "x": "LPG for cooking",
+              "y": 86.6
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src7",
+        "housing-src8"
+      ],
+      "note": "MoSPI flags possible respondent bias on latrine access."
+    },
+    {
+      "id": "housing-c5",
+      "title": "PMAY-G progress, March 2026",
+      "type": "bar",
+      "unit": "crore houses",
+      "x_label": "Stage",
+      "series": [
+        {
+          "name": "PMAY-G",
+          "points": [
+            {
+              "x": "Allocated target",
+              "y": 4.15
+            },
+            {
+              "x": "Sanctioned",
+              "y": 3.9
+            },
+            {
+              "x": "Completed",
+              "y": 2.99
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src5"
+      ],
+      "note": "Cumulative target 4.95 crore by 2029."
+    },
+    {
+      "id": "housing-c6",
+      "title": "Knight Frank Affordability Index 2025 (EMI to income)",
+      "type": "hbar",
+      "unit": "%",
+      "x_label": "City",
+      "series": [
+        {
+          "name": "EMI to income 2025",
+          "points": [
+            {
+              "x": "Mumbai",
+              "y": 47
+            },
+            {
+              "x": "Hyderabad",
+              "y": 30
+            },
+            {
+              "x": "Delhi-NCR",
+              "y": 28
+            },
+            {
+              "x": "Bengaluru",
+              "y": 27
+            },
+            {
+              "x": "Pune",
+              "y": 22
+            },
+            {
+              "x": "Kolkata",
+              "y": 22
+            },
+            {
+              "x": "Ahmedabad",
+              "y": 18
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src16"
+      ],
+      "note": "Above 50% counts as unaffordable. Covers market buyers only."
+    },
+    {
+      "id": "housing-c7",
+      "title": "Largest state urban housing shortages, 2012",
+      "type": "hbar",
+      "unit": "million households",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Shortage",
+          "points": [
+            {
+              "x": "Uttar Pradesh",
+              "y": 3.07
+            },
+            {
+              "x": "Maharashtra",
+              "y": 1.94
+            },
+            {
+              "x": "West Bengal",
+              "y": 1.33
+            },
+            {
+              "x": "Andhra Pradesh (undivided)",
+              "y": 1.27
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 1.25
+            },
+            {
+              "x": "Bihar",
+              "y": 1.19
+            },
+            {
+              "x": "Rajasthan",
+              "y": 1.15
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 1.1
+            },
+            {
+              "x": "Karnataka",
+              "y": 1.02
+            },
+            {
+              "x": "Gujarat",
+              "y": 0.99
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src1"
+      ],
+      "note": "",
+      "auto": "viz1",
+      "derived_from": [
+        "housing-t1"
+      ]
+    },
+    {
+      "id": "housing-c8",
+      "title": "Slum population share by state, 2011",
+      "type": "hbar",
+      "unit": "% of state population",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Slum share",
+          "points": [
+            {
+              "x": "Andhra Pradesh",
+              "y": 12.0
+            },
+            {
+              "x": "Puducherry",
+              "y": 11.6
+            },
+            {
+              "x": "Delhi",
+              "y": 10.7
+            },
+            {
+              "x": "Maharashtra",
+              "y": 10.5
+            },
+            {
+              "x": "Chandigarh",
+              "y": 9.0
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 8.0
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 7.8
+            },
+            {
+              "x": "Chhattisgarh",
+              "y": 7.4
+            },
+            {
+              "x": "Mizoram",
+              "y": 7.2
+            },
+            {
+              "x": "West Bengal",
+              "y": 7.0
+            },
+            {
+              "x": "Haryana",
+              "y": 6.6
+            },
+            {
+              "x": "Karnataka",
+              "y": 5.4
+            },
+            {
+              "x": "Assam",
+              "y": 0.6
+            },
+            {
+              "x": "Kerala",
+              "y": 0.6
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src14"
+      ],
+      "note": "",
+      "auto": "viz1",
+      "derived_from": [
+        "housing-t2"
+      ]
+    },
+    {
+      "id": "housing-c9",
+      "title": "Condition of structure, rural vs urban, 2018",
+      "type": "stacked",
+      "unit": "% of households",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Good",
+          "points": [
+            {
+              "x": "Rural",
+              "y": 34.7
+            },
+            {
+              "x": "Urban",
+              "y": 58.2
+            },
+            {
+              "x": "All",
+              "y": 42.7
+            }
+          ]
+        },
+        {
+          "name": "Satisfactory",
+          "points": [
+            {
+              "x": "Rural",
+              "y": 50.4
+            },
+            {
+              "x": "Urban",
+              "y": 35.0
+            },
+            {
+              "x": "All",
+              "y": 45.1
+            }
+          ]
+        },
+        {
+          "name": "Bad",
+          "points": [
+            {
+              "x": "Rural",
+              "y": 14.9
+            },
+            {
+              "x": "Urban",
+              "y": 6.9
+            },
+            {
+              "x": "All",
+              "y": 12.2
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src7"
+      ],
+      "note": "NSS 76th round.",
+      "auto": "viz1",
+      "derived_from": [
+        "housing-t3"
+      ]
+    },
+    {
+      "id": "housing-c10",
+      "title": "SDG India Index Goal 11 national score, by edition",
+      "type": "bar",
+      "unit": "score (0 to 100)",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Score",
+          "points": [
+            {
+              "x": "2018",
+              "y": 39.0
+            },
+            {
+              "x": "2020-21",
+              "y": 79.0
+            },
+            {
+              "x": "2023-24",
+              "y": 83.0
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "housing-src20"
+      ],
+      "note": "",
+      "auto": "viz1",
+      "derived_from": [
+        "housing-t4"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "housing-t1",
+      "title": "Largest state urban housing shortages, 2012",
+      "columns": [
+        "State",
+        "Shortage (million)"
+      ],
+      "rows": [
+        [
+          "Uttar Pradesh",
+          "3.07"
+        ],
+        [
+          "Maharashtra",
+          "1.94"
+        ],
+        [
+          "West Bengal",
+          "1.33"
+        ],
+        [
+          "Andhra Pradesh (undivided)",
+          "1.27"
+        ],
+        [
+          "Tamil Nadu",
+          "1.25"
+        ],
+        [
+          "Bihar",
+          "1.19"
+        ],
+        [
+          "Rajasthan",
+          "1.15"
+        ],
+        [
+          "Madhya Pradesh",
+          "1.10"
+        ],
+        [
+          "Karnataka",
+          "1.02"
+        ],
+        [
+          "Gujarat",
+          "0.99"
+        ]
+      ],
+      "source_ids": [
+        "housing-src1"
+      ]
+    },
+    {
+      "id": "housing-t2",
+      "title": "Slum population as share of total state population, 2011",
+      "columns": [
+        "State/UT",
+        "Slum share (%)"
+      ],
+      "rows": [
+        [
+          "Andhra Pradesh",
+          "12.0"
+        ],
+        [
+          "Puducherry",
+          "11.6"
+        ],
+        [
+          "Delhi",
+          "10.7"
+        ],
+        [
+          "Maharashtra",
+          "10.5"
+        ],
+        [
+          "Chandigarh",
+          "9.0"
+        ],
+        [
+          "Tamil Nadu",
+          "8.0"
+        ],
+        [
+          "Madhya Pradesh",
+          "7.8"
+        ],
+        [
+          "Chhattisgarh",
+          "7.4"
+        ],
+        [
+          "Mizoram",
+          "7.2"
+        ],
+        [
+          "West Bengal",
+          "7.0"
+        ],
+        [
+          "Haryana",
+          "6.6"
+        ],
+        [
+          "Karnataka",
+          "5.4"
+        ],
+        [
+          "Assam",
+          "0.6"
+        ],
+        [
+          "Kerala",
+          "0.6"
+        ]
+      ],
+      "source_ids": [
+        "housing-src14"
+      ]
+    },
+    {
+      "id": "housing-t3",
+      "title": "Condition of structure, 2018 (NSS 76)",
+      "columns": [
+        "Condition",
+        "Rural (%)",
+        "Urban (%)",
+        "All (%)"
+      ],
+      "rows": [
+        [
+          "Good",
+          "34.7",
+          "58.2",
+          "42.7"
+        ],
+        [
+          "Satisfactory",
+          "50.4",
+          "35.0",
+          "45.1"
+        ],
+        [
+          "Bad",
+          "14.9",
+          "6.9",
+          "12.2"
+        ]
+      ],
+      "source_ids": [
+        "housing-src7"
+      ]
+    },
+    {
+      "id": "housing-t4",
+      "title": "Housing composites: SDG India Index Goal 11 national score",
+      "columns": [
+        "Edition",
+        "Score"
+      ],
+      "rows": [
+        [
+          "2018",
+          "39"
+        ],
+        [
+          "2020-21",
+          "79"
+        ],
+        [
+          "2023-24",
+          "83"
+        ]
+      ],
+      "source_ids": [
+        "housing-src20"
+      ]
+    },
+    {
+      "id": "housing-t5",
+      "title": "Census 2011 housing stock headline numbers",
+      "columns": [
+        "Indicator",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Total census houses",
+          "330.84 million"
+        ],
+        [
+          "Vacant census houses",
+          "24.67 million (urban 11.09 million)"
+        ],
+        [
+          "Households",
+          "246.69 million"
+        ],
+        [
+          "Households in one dwelling room",
+          "37%"
+        ],
+        [
+          "Slum population",
+          "about 65.5 million (5.4% of population)"
+        ],
+        [
+          "Houseless population",
+          "1,772,889 (urban 9,38,348)"
+        ]
+      ],
+      "source_ids": [
+        "housing-src1",
+        "housing-src14",
+        "housing-src15",
+        "housing-src21"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Urban housing shortage size",
+      "values": [
+        "18.78 million, 2012 (TG-12, MoHUPA)",
+        "29 million, 2018 (ICRIER, TG-12 method)",
+        "about 50 million, 2018 (ICRIER broad definition)",
+        "about 10 million revised, 2017 (MoHUA demand survey, via ORF)"
+      ],
+      "source_ids": [
+        "housing-src1",
+        "housing-src2",
+        "housing-src23"
+      ]
+    },
+    {
+      "topic": "Rural housing shortage size",
+      "values": [
+        "43.12 million, 2012 (Working Group, Twelfth Plan)",
+        "about 140 million units (Singh, Swaminathan and Ramachandran)"
+      ],
+      "source_ids": [
+        "housing-src4"
+      ]
+    },
+    {
+      "topic": "Share of households in pucca houses",
+      "values": [
+        "83.3%, 2018 (NSS 76)",
+        "85%, 2020-21 (NSS 78 MIS, via CEDA)",
+        "60.3%, 2019-21 (NFHS-5, stricter definition incl. floor)"
+      ],
+      "source_ids": [
+        "housing-src7",
+        "housing-src10"
+      ]
+    },
+    {
+      "topic": "Improved sanitation, NFHS-5",
+      "values": [
+        "70.2% (Economic Survey 2021-22)",
+        "69% (PARI)"
+      ],
+      "source_ids": [
+        "housing-src12",
+        "housing-src24"
+      ]
+    },
+    {
+      "topic": "Electricity access, NFHS-4 (2015-16)",
+      "values": [
+        "88% (Economic Survey 2021-22)",
+        "99.2% (Down to Earth)"
+      ],
+      "source_ids": [
+        "housing-src12",
+        "housing-src11"
+      ]
+    },
+    {
+      "topic": "Home loans to GDP, FY25",
+      "values": [
+        "about 11% (Economic Survey 2025-26, as reported)",
+        "11.23% (Ken Research)",
+        "12.18% (Homefirst)",
+        "12% (Square Yards)"
+      ],
+      "source_ids": [
+        "housing-src18",
+        "housing-src19"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: Any official post-2012 TG-style housing shortage estimate, urban or rural.",
+    "NF: NITI Aayog, RBI and Knight Frank/NAREDCO national shortage estimates.",
+    "NF: Rural shortage breakdown by kutcha, congestion and homeless.",
+    "NF: Floor area per person (needs NSS 76 microdata).",
+    "NF: NFHS-6 sanitation and clean cooking fuel (left out of fact sheets).",
+    "NF: Census 2027 provisional housing tables (houselisting ran Apr to Sep 2026).",
+    "NF: Slum share of urban population and city slum counts; post-2011 slum estimates.",
+    "NF: National official price-to-income ratio.",
+    "NF: SDG Goal 11 indicator list and state scores; EoLI housing scores after 2020.",
+    "NF: Post-2011 national homelessness count."
+  ],
+  "actors_mentioned": [
+    "MoHUA (formerly MoHUPA)",
+    "National Buildings Organisation",
+    "Planning Commission",
+    "ICRIER",
+    "Ministry of Rural Development",
+    "MoSPI / NSO",
+    "MoHFW (NFHS)",
+    "NITI Aayog",
+    "Reserve Bank of India",
+    "Knight Frank",
+    "CEDA",
+    "NHSRC",
+    "Office of the Registrar General (Census)",
+    "Ministry of Home Affairs"
+  ],
+  "sources": [
+    {
+      "id": "housing-src1",
+      "title": "State of Housing in India: A Statistical Compendium",
+      "publisher": "MoHUPA / NBO",
+      "date": "2013",
+      "url": "https://pmay-urban.gov.in/material/component4/Housing_in_India_Compendium_English_Version2.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src2",
+      "title": "ICRIER WP 402, urban housing shortage (Roy and Meera)",
+      "publisher": "ICRIER via EconPapers",
+      "date": "Dec 2020",
+      "url": "https://econpapers.repec.org/RePEc:bdc:wpaper:402",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src3",
+      "title": "India's urban housing shortage rises 54% to 29 mn in 2018",
+      "publisher": "Business Standard",
+      "date": "2020",
+      "url": "https://business-standard.com/amp/article/current-affairs/india-s-urban-housing-shortage-rises-54-to-29-mn-in-2018-report-120122300948_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src4",
+      "title": "Housing Shortages in Rural India",
+      "publisher": "Review of Agrarian Studies",
+      "date": "NF",
+      "url": "https://ras.org.in/articles/77/text/article.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src5",
+      "title": "PMAY-G progress document",
+      "publisher": "PIB",
+      "date": "Mar 2026",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026331836801.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src6",
+      "title": "PMAY-U and PMAY-U 2.0 progress",
+      "publisher": "PIB / MoHUA",
+      "date": "Sep 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2309343",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src7",
+      "title": "NSS Report 584: Drinking Water, Sanitation, Hygiene and Housing Condition in India (76th round)",
+      "publisher": "MoSPI",
+      "date": "23 Nov 2019",
+      "url": "https://mospi.gov.in/sites/default/files/publication_reports/Report_584_final_0.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "housing-src8",
+      "title": "Press note, NSS Report 584",
+      "publisher": "MoSPI",
+      "date": "Nov 2019",
+      "url": "https://mospi.gov.in/sites/default/files/press_release/Press+Note_Report+No+584_DWS_76th%20Final.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "housing-src9",
+      "title": "NSS 78th round Multiple Indicator Survey, Report 589 press note",
+      "publisher": "PIB / MoSPI",
+      "date": "7 Mar 2023",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1904907",
+      "verify": "fetched"
+    },
+    {
+      "id": "housing-src10",
+      "title": "How many Indians live in a pucca house with basic amenities?",
+      "publisher": "CEDA (Dhruvika Dhamija)",
+      "date": "9 Jun 2023",
+      "url": "https://ceda.ifre.org.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities/",
+      "verify": "fetched"
+    },
+    {
+      "id": "housing-src11",
+      "title": "Data on access to clean cooking fuel missing from NFHS-6 report",
+      "publisher": "Down to Earth",
+      "date": "2026",
+      "url": "https://www.downtoearth.org.in/energy/data-on-access-to-clean-cooking-fuel-missing-from-nfhs-6-report",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src12",
+      "title": "Economic Survey 2021-22 (NFHS-5 indicators)",
+      "publisher": "Ministry of Finance",
+      "date": "2022",
+      "url": "https://www.indiabudget.gov.in/economicsurvey/ebook_es2022/files/basic-html/page410.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src13",
+      "title": "Missing indicators in NFHS-6",
+      "publisher": "The Wire",
+      "date": "2026",
+      "url": "https://thewire.in/health/missing-indicators-in-nfhs-6-shield-two-modi-govt-flagship-schemes-from-scrutiny",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src14",
+      "title": "Slum Population Analysis using Census 2011 data",
+      "publisher": "NHSRC",
+      "date": "2013",
+      "url": "https://www.nhsrcindia.org/sites/default/files/2021-05/Slum%20Population%20Analysis%20using%20Census%202011%20data.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src15",
+      "title": "Rajya Sabha reply on slum population",
+      "publisher": "Rajya Sabha",
+      "date": "6 Aug 2015",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/650077/2/PQ_236_06082015_U1985_p392_p395.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src16",
+      "title": "Lower home loan rates improve affordability: Knight Frank index",
+      "publisher": "Business Standard",
+      "date": "23 Dec 2025",
+      "url": "https://www.business-standard.com/industry/news/lower-home-loan-rates-improve-affordability-knight-frank-index-125122301024_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src17",
+      "title": "All-India House Price Index Q2 2026-27",
+      "publisher": "Reserve Bank of India",
+      "date": "30 Nov 2026",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64079",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src18",
+      "title": "Home loans at 11% of GDP (Economic Survey 2025-26, as reported)",
+      "publisher": "Daily Excelsior",
+      "date": "2026",
+      "url": "https://www.dailyexcelsior.com/?p=2147874",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src19",
+      "title": "Key to India's booming affordable home lending market",
+      "publisher": "Homefirst",
+      "date": "NF",
+      "url": "https://homefirstindia.com/blog/article/key-to-india-booming-affordable-home-lending-market/",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src20",
+      "title": "SDG India Index 2023-24",
+      "publisher": "PIB / NITI Aayog",
+      "date": "2024",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2032857",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src21",
+      "title": "Lok Sabha reply on houseless population (Census 2011)",
+      "publisher": "Lok Sabha",
+      "date": "NF",
+      "url": "https://eparlib.nic.in/bitstream/123456789/650030/1/149249.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src22",
+      "title": "PMAY-G: 3.86 crore sanctioned, 2.92 crore completed",
+      "publisher": "Free Press Journal",
+      "date": "Dec 2025",
+      "url": "https://www.freepressjournal.in/business/pmay-g-386-crore-houses-sanctioned-292-crore-completed-under-rural-housing-scheme",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src23",
+      "title": "India's enduring urban housing shortage",
+      "publisher": "ORF (Manpreet Batra)",
+      "date": "NF",
+      "url": "https://www.orfonline.org/research/indias-enduring-urban-housing-shortage",
+      "verify": "snippet"
+    },
+    {
+      "id": "housing-src24",
+      "title": "NFHS-5 2019-21 India",
+      "publisher": "PARI (Rural India Online)",
+      "date": "NF",
+      "url": "https://ruralindiaonline.org/pa/library/resource/national-family-health-survey-nfhs-5-2019-21-india/",
+      "verify": "snippet"
+    }
+  ]
+}

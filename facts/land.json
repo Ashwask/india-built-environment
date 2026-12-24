@@ -1,0 +1,979 @@
+{
+  "lens": "land",
+  "title": "Land and planning",
+  "takeaways": [
+    "Only 2,216 of 7,933 towns had an approved master plan in 2021; no recount since.",
+    "Rural records are 99.90% digital, but only 76.16% of parcels are georeferenced.",
+    "NAKSHA finished aerial survey in 145 of 150 pilot cities and plans 1,000.",
+    "Delhi's 2026 TOD rules allow FAR 500 and reserve 65% for small homes.",
+    "Satellite data shows India 63% urban in 2015, against 31% in the Census."
+  ],
+  "headline_stats": [
+    {
+      "id": "land-s1",
+      "label": "Towns with an approved master plan",
+      "value": "2,216 of 7,933",
+      "unit": "towns",
+      "as_of": "2021-07",
+      "source_ids": [
+        "land-src1"
+      ],
+      "verify": "fetched",
+      "note": "627 more under preparation. 52% of statutory towns and 76% of census towns had no approved or under-preparation plan."
+    },
+    {
+      "id": "land-s13",
+      "label": "Towns with an approved master plan, share",
+      "value": "27.9",
+      "unit": "%",
+      "as_of": "2021-07",
+      "source_ids": [
+        "land-src1"
+      ],
+      "verify": "fetched",
+      "note": "Computed from 2,216 towns with an approved plan and 7,933 towns (Jul 2021). Approved plans only; 627 more were under preparation. The Who holds what lens cites a separate published figure of 65% with no master plan.",
+      "computed": true,
+      "derived_from": [
+        "land-s1"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "land-s2",
+      "label": "AMRUT cities with finalised GIS master plans",
+      "value": "288",
+      "unit": "towns",
+      "as_of": "2026-02",
+      "source_ids": [
+        "land-src2"
+      ],
+      "verify": "snippet",
+      "note": "461 cities onboarded, 404 drafts, outlay Rs 408.94 crore. 229 in a Feb 2025 reply (see conflicts)."
+    },
+    {
+      "id": "land-s3",
+      "label": "Records of Rights computerised",
+      "value": "99.90",
+      "unit": "%",
+      "as_of": "2026-08-27",
+      "source_ids": [
+        "land-src12"
+      ],
+      "verify": "fetched",
+      "note": ""
+    },
+    {
+      "id": "land-s4",
+      "label": "Land parcels fully georeferenced",
+      "value": "76.16",
+      "unit": "%",
+      "as_of": "2026-08-27",
+      "source_ids": [
+        "land-src12"
+      ],
+      "verify": "fetched",
+      "note": ""
+    },
+    {
+      "id": "land-s5",
+      "label": "Parcels with 14-digit ULPIN",
+      "value": "40.58+",
+      "unit": "crore parcels",
+      "as_of": "2026-08-27",
+      "source_ids": [
+        "land-src12"
+      ],
+      "verify": "fetched",
+      "note": ""
+    },
+    {
+      "id": "land-s6",
+      "label": "NAKSHA aerial flying complete",
+      "value": "145 of 150",
+      "unit": "ULBs",
+      "as_of": "2026-08-27",
+      "source_ids": [
+        "land-src12",
+        "land-src14"
+      ],
+      "verify": "fetched",
+      "note": "Roadmap for expansion to 1,000 ULBs set at Dec 2026 symposium."
+    },
+    {
+      "id": "land-s14",
+      "label": "NAKSHA ULBs with aerial flying complete, share",
+      "value": "96.7",
+      "unit": "%",
+      "as_of": "2026-08-27",
+      "source_ids": [
+        "land-src12",
+        "land-src14"
+      ],
+      "verify": "fetched",
+      "note": "Computed from 145 ULBs and 150 ULBs (Aug 2026).",
+      "computed": true,
+      "derived_from": [
+        "land-s6"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "land-s7",
+      "label": "SVAMITVA villages drone-surveyed",
+      "value": "3.29 of 3.44",
+      "unit": "lakh villages",
+      "as_of": "2026-03-19",
+      "source_ids": [
+        "land-src15"
+      ],
+      "verify": "fetched",
+      "note": ""
+    },
+    {
+      "id": "land-s15",
+      "label": "SVAMITVA villages drone-surveyed, share",
+      "value": "95.6",
+      "unit": "%",
+      "as_of": "2026-03-19",
+      "source_ids": [
+        "land-src15"
+      ],
+      "verify": "fetched",
+      "note": "Computed from 3.29 lakh villages and 3.44 lakh villages (Mar 2026).",
+      "computed": true,
+      "derived_from": [
+        "land-s7"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "land-s8",
+      "label": "SVAMITVA property cards prepared",
+      "value": "3.10",
+      "unit": "crore cards",
+      "as_of": "2026-03-19",
+      "source_ids": [
+        "land-src15"
+      ],
+      "verify": "fetched",
+      "note": "For 1.87 lakh villages; 2.65 crore distributed."
+    },
+    {
+      "id": "land-s9",
+      "label": "DILRMP 3.0 outlay, 2026 to 2031",
+      "value": "565.50",
+      "unit": "Rs crore",
+      "as_of": "2026-09-10",
+      "source_ids": [
+        "land-src13"
+      ],
+      "verify": "fetched",
+      "note": "100% central funding; GIS Land Stack, universal ULPIN, NAKSHA UrPro cards."
+    },
+    {
+      "id": "land-s10",
+      "label": "Delhi TOD maximum FAR",
+      "value": "500",
+      "unit": "FAR",
+      "as_of": "2026-04-06",
+      "source_ids": [
+        "land-src18"
+      ],
+      "verify": "fetched",
+      "note": "207 sq km opened; 65% of FAR must be homes of 99 sq m or less; minimum plot 2,000 sq m."
+    },
+    {
+      "id": "land-s11",
+      "label": "New homes planned in MPD 2047",
+      "value": "30 to 40",
+      "unit": "lakh homes",
+      "as_of": "2026-08-20",
+      "source_ids": [
+        "land-src7"
+      ],
+      "verify": "fetched",
+      "note": "Projected 3.2 crore people; about 180 sq km of Yamuna floodplain and Ridge protected."
+    },
+    {
+      "id": "land-s12",
+      "label": "Urban share by satellite (GHSL, 2015)",
+      "value": "63",
+      "unit": "% (vs 31% Census)",
+      "as_of": "2026-03",
+      "source_ids": [
+        "land-src20",
+        "land-src19"
+      ],
+      "verify": "snippet",
+      "note": "EAC-PM working paper on hidden urbanisation."
+    }
+  ],
+  "charts": [
+    {
+      "id": "land-c1",
+      "title": "Master plan status by town type (2021)",
+      "type": "bar",
+      "unit": "towns",
+      "x_label": "Town type",
+      "series": [
+        {
+          "name": "Total",
+          "points": [
+            {
+              "x": "Statutory towns",
+              "y": 4041
+            },
+            {
+              "x": "Census towns",
+              "y": 3892
+            }
+          ]
+        },
+        {
+          "name": "Approved plan",
+          "points": [
+            {
+              "x": "Statutory towns",
+              "y": 1566
+            },
+            {
+              "x": "Census towns",
+              "y": 650
+            }
+          ]
+        },
+        {
+          "name": "Under preparation",
+          "points": [
+            {
+              "x": "Statutory towns",
+              "y": 359
+            },
+            {
+              "x": "Census towns",
+              "y": 268
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "land-src1"
+      ],
+      "note": "TCPO compilation for NITI, July 2021. No national recount since."
+    },
+    {
+      "id": "land-c2",
+      "title": "AMRUT cities with finalised GIS master plans",
+      "type": "line",
+      "unit": "towns",
+      "x_label": "Reply date",
+      "series": [
+        {
+          "name": "Finalised plans",
+          "points": [
+            {
+              "x": "2024-12-16",
+              "y": 219
+            },
+            {
+              "x": "2025-02-10",
+              "y": 229
+            },
+            {
+              "x": "2026-02",
+              "y": 288
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "land-src4",
+        "land-src3",
+        "land-src2"
+      ],
+      "note": "Parliament reply figures from search summaries; the sequence needs checking against the PDFs."
+    },
+    {
+      "id": "land-c3",
+      "title": "Land records modernisation progress",
+      "type": "hbar",
+      "unit": "%",
+      "x_label": "Component",
+      "series": [
+        {
+          "name": "27 Aug 2026",
+          "points": [
+            {
+              "x": "RoRs computerised",
+              "y": 99.9
+            },
+            {
+              "x": "SROs computerised",
+              "y": 98.96
+            },
+            {
+              "x": "Cadastral maps digitised",
+              "y": 97.43
+            },
+            {
+              "x": "Revenue courts computerised",
+              "y": 94.11
+            },
+            {
+              "x": "Spatial-textual integration",
+              "y": 85.24
+            },
+            {
+              "x": "Parcels fully georeferenced",
+              "y": 76.16
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "land-src12"
+      ],
+      "note": ""
+    },
+    {
+      "id": "land-c4",
+      "title": "How urban is India? By definition",
+      "type": "bar",
+      "unit": "% of population",
+      "x_label": "Measure",
+      "series": [
+        {
+          "name": "Urban share",
+          "points": [
+            {
+              "x": "Census 2011",
+              "y": 31
+            },
+            {
+              "x": "Satellite GHSL estimate, 2015",
+              "y": 63
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "land-src20",
+        "land-src19",
+        "land-src32"
+      ],
+      "note": "Census value is about 31% (Census 2011 urban 377 million). The two methods define urban differently."
+    },
+    {
+      "id": "land-c5",
+      "title": "Delhi land pooling progress",
+      "type": "bar",
+      "unit": "sectors",
+      "x_label": "Measure",
+      "series": [
+        {
+          "name": "Sectors",
+          "points": [
+            {
+              "x": "Policy sectors",
+              "y": 138
+            },
+            {
+              "x": "Sectors past 70% threshold",
+              "y": 16
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "land-src17"
+      ],
+      "note": "By Jul 2026: 7,615+ applications, 7,885+ ha registered or pooled. DDA figures are tentative."
+    }
+  ],
+  "tables": [
+    {
+      "id": "land-t1",
+      "title": "Big-city master plan status",
+      "columns": [
+        "City",
+        "Plan",
+        "Status",
+        "As of",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "Delhi",
+          "MPD 2047",
+          "Approved by DDA 12 Aug 2026, unveiled 20 Aug 2026; sent to MoHUA for notification",
+          "2026-08-20",
+          "fetched"
+        ],
+        [
+          "Bengaluru",
+          "RMP 2041",
+          "Agency selection began 15 Apr 2026; running on a plan nearly two decades old",
+          "2026-04-15",
+          "fetched"
+        ],
+        [
+          "Chennai",
+          "Third Master Plan",
+          "Slipped; expected 2027",
+          "2026-10-28",
+          "fetched"
+        ],
+        [
+          "Hyderabad",
+          "Mega Master Plan 2050",
+          "Sectoral plans first; HMDA area about 7,257 to 10,472 sq km",
+          "",
+          "snippet"
+        ],
+        [
+          "State capitals",
+          "ASICS 2023",
+          "39% have no active master plan",
+          "2023-10",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "land-src6",
+        "land-src7",
+        "land-src8",
+        "land-src9",
+        "land-src10",
+        "land-src31",
+        "land-src25"
+      ]
+    },
+    {
+      "id": "land-t2",
+      "title": "Land records and surveys progress",
+      "columns": [
+        "Programme",
+        "Earlier",
+        "Latest",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "NAKSHA (urban survey)",
+          "157 ULBs, aerial flying done in 116 (Nov 2025)",
+          "Aerial flying done in 145 of 150 ULBs (Aug 2026)",
+          "fetched"
+        ],
+        [
+          "ULPIN",
+          "36 crore+ parcels, 29 states/UTs (Nov 2025)",
+          "40.58 crore+ parcels (Aug 2026)",
+          "fetched"
+        ],
+        [
+          "RoR computerisation",
+          "97.27% of villages (Jan 2026)",
+          "99.90% of RoRs (Aug 2026)",
+          "fetched"
+        ],
+        [
+          "SVAMITVA cards",
+          "3.06 crore for 1.86 lakh villages (10 Feb 2026)",
+          "3.10 crore for 1.87 lakh villages (19 Mar 2026)",
+          "fetched"
+        ],
+        [
+          "DILRMP 3.0",
+          "",
+          "Rs 565.50 crore, 2026 to 2031, launched 10 Sep 2026",
+          "fetched"
+        ]
+      ],
+      "source_ids": [
+        "land-src11",
+        "land-src12",
+        "land-src16",
+        "land-src15",
+        "land-src13"
+      ]
+    },
+    {
+      "id": "land-t3",
+      "title": "Delhi TOD Regulations 2026",
+      "columns": [
+        "Rule",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Area opened",
+          "207 sq km (500 m each side of metro corridors; 500 m radius of RRTS and railway stations)"
+        ],
+        [
+          "Newly included",
+          "About 80 sq km of land pooling, low-density and unauthorised colony areas"
+        ],
+        [
+          "Minimum plot",
+          "2,000 sq m"
+        ],
+        [
+          "Maximum FAR",
+          "500 (plots 2,000 sq m+ on 18 m road)"
+        ],
+        [
+          "FAR mix",
+          "65% homes of 99 sq m or less; 10% commercial and amenities; 25% flexible"
+        ]
+      ],
+      "source_ids": [
+        "land-src18"
+      ]
+    },
+    {
+      "id": "land-t4",
+      "title": "Land supply instruments, 2025 to 2026",
+      "columns": [
+        "Instrument",
+        "Place",
+        "Figure",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "Land pooling",
+          "Delhi",
+          "7,885+ ha pooled; 16 of 138 sectors past 70% (Jul 2026)",
+          "fetched"
+        ],
+        [
+          "TP schemes",
+          "Delhi MPD 2047",
+          "20 ha minimum",
+          "fetched"
+        ],
+        [
+          "Land pooling phase 2",
+          "Amaravati",
+          "16,666.57 acres in seven villages (Nov 2025)",
+          "snippet"
+        ],
+        [
+          "Premium FAR",
+          "Karnataka",
+          "Up to 0.4 premium FAR plus 0.2 TDR; gazetted 21 Feb 2025",
+          "snippet"
+        ],
+        [
+          "Deemed farmland conversion",
+          "Karnataka",
+          "Deemed converted within master plan areas; DC has 30 days",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "land-src17",
+        "land-src22",
+        "land-src26",
+        "land-src29"
+      ]
+    },
+    {
+      "id": "land-t5",
+      "title": "Hazard-sensitive land rules",
+      "columns": [
+        "Rule",
+        "Change",
+        "Date",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "Karnataka lake buffers",
+          "Uniform 30 m to size-based 3 m to 30 m",
+          "2025-12",
+          "snippet"
+        ],
+        [
+          "Western Ghats ESA",
+          "Seventh draft, about 56,825.7 sq km, six states",
+          "2026-07-27",
+          "snippet"
+        ],
+        [
+          "Delhi MPD 2047",
+          "About 180 sq km of Yamuna floodplain and Ridge protected",
+          "2026-08-20",
+          "fetched"
+        ]
+      ],
+      "source_ids": [
+        "land-src23",
+        "land-src24",
+        "land-src7"
+      ]
+    },
+    {
+      "id": "land-t6",
+      "title": "National urbanisation policy signals, 2026",
+      "columns": [
+        "Document",
+        "Key point",
+        "Date",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "EAC-PM working paper, hidden urbanisation",
+          "Classify urban by built-up volume, growth and volume per person",
+          "2026-03",
+          "fetched"
+        ],
+        [
+          "WRI India report for EAC-PM",
+          "7,428 small towns; statutory city-region plans; National Urbanization Council",
+          "2026-08",
+          "fetched"
+        ]
+      ],
+      "source_ids": [
+        "land-src19",
+        "land-src21"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "AMRUT GIS master plans finalised",
+      "values": [
+        "229 towns (RS reply, 10 Feb 2025)",
+        "288 towns (reply cited for both 2025 and Feb 2026)"
+      ],
+      "source_ids": [
+        "land-src3",
+        "land-src2"
+      ]
+    },
+    {
+      "topic": "AMRUT 2.0 Class-II towns covered",
+      "values": [
+        "875 towns, 87,500 sq km, Rs 801 crore (LS AU3193, Dec 2025)",
+        "675 towns (RS reply)"
+      ],
+      "source_ids": [
+        "land-src5",
+        "land-src28"
+      ]
+    },
+    {
+      "topic": "MPD 2047 legal status",
+      "values": [
+        "Approved by DDA, sent to MoHUA for final approval and notification (Business Standard, 12 Aug 2026)",
+        "'Notified' (Outlook Money)"
+      ],
+      "source_ids": [
+        "land-src6",
+        "land-src27"
+      ]
+    },
+    {
+      "topic": "Karnataka deemed conversion rules notification date",
+      "values": [
+        "23 Dec 2025 (one source)",
+        "17 Sep 2025 (another)"
+      ],
+      "source_ids": [
+        "land-src29",
+        "land-src30"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: Any 2025 or 2026 national recount of master plan coverage.",
+    "NF: Number of NAKSHA UrPro cards issued; outcomes of the Dec 2026 symposium.",
+    "NF: Status of conclusive titling pilots or law.",
+    "NF: Pending land cases share in courts; RCCMS pendency.",
+    "NF: National status table of Metropolitan Planning Committees.",
+    "NF: State-by-state CZMP approvals under CRZ 2019.",
+    "NF: Land share of housing cost in India.",
+    "NF: Delivery data for homes built on pooled or TOD land."
+  ],
+  "actors_mentioned": [
+    "DoLR (MoRD)",
+    "MoHUA",
+    "TCPO",
+    "MoPR",
+    "Survey of India",
+    "NRSC (ISRO)",
+    "DDA",
+    "BDA",
+    "Greater Bengaluru Authority",
+    "CMDA",
+    "HMDA",
+    "EAC-PM",
+    "WRI India",
+    "Janaagraha",
+    "ITPI",
+    "CAG",
+    "World Bank",
+    "MoEFCC"
+  ],
+  "sources": [
+    {
+      "id": "land-src1",
+      "title": "Reforms in Urban Planning Capacity in India (Table 3)",
+      "publisher": "NITI Aayog",
+      "date": "2021-09",
+      "url": "https://niti.gov.in/sites/default/files/2023-02/UrbanPlanningCapacity-in-India-16092021.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src2",
+      "title": "Lok Sabha AU2137 on AMRUT GIS master plans",
+      "publisher": "Lok Sabha",
+      "date": "2026-02",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/3022395/1/AU2137_b5j5ro.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src3",
+      "title": "Rajya Sabha PQ267 on AMRUT master plans",
+      "publisher": "Rajya Sabha",
+      "date": "2025-02-10",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/758418/1/PQ_267_10022025_U701_p250_p251.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src4",
+      "title": "Rajya Sabha PQ266 on AMRUT master plans",
+      "publisher": "Rajya Sabha",
+      "date": "2024-12-16",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/752608/1/PQ_266_16122024_U2281_p211_p211.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src5",
+      "title": "Lok Sabha AU3193 on Class-II towns master plans",
+      "publisher": "Lok Sabha",
+      "date": "2025-12-18",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/3018616/1/AU3193_O8nwGM.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src6",
+      "title": "DDA approves Master Plan Delhi 2047",
+      "publisher": "Business Standard / PTI",
+      "date": "2026-08-12",
+      "url": "https://www.business-standard.com/india-news/dda-pushes-back-2041-deadline-approves-master-plan-delhi-2047-126081201301_1.html",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src7",
+      "title": "Government unveils Master Plan Delhi 2047",
+      "publisher": "Outlook India",
+      "date": "2026-08-20",
+      "url": "https://www.outlookindia.com/national/government-unveils-master-plan-delhi-2047-695-km-metro-40-lakh-new-homes-planned",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src8",
+      "title": "Government unveils Delhi Master Plan 2047",
+      "publisher": "News On AIR",
+      "date": "2026-08-20",
+      "url": "https://newsonair.gov.in/government-unveils-delhi-master-plan-2047/",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src9",
+      "title": "BDA takes steps to prepare long-delayed master plan",
+      "publisher": "Deccan Herald",
+      "date": "2026-04-15",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bda-takes-steps-to-prepare-long-delayed-master-plan-3968039",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src10",
+      "title": "Chennai's Third Master Plan likely to be out in 2027",
+      "publisher": "DT Next",
+      "date": "2026-10-28",
+      "url": "https://www.dtnext.in/news/chennai/chennais-third-master-plan-likely-to-be-out-in-2027",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src11",
+      "title": "DoLR year-end review",
+      "publisher": "PIB",
+      "date": "2026-01-01",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210412",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src12",
+      "title": "DILRMP progress and Bharat Land Stack",
+      "publisher": "PIB",
+      "date": "2026-08-27",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2303882",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src13",
+      "title": "DILRMP 3.0 Operational Guidelines launched",
+      "publisher": "PIB",
+      "date": "2026-09-10",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2308966",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src14",
+      "title": "National Symposium on NAKSHA",
+      "publisher": "PIB",
+      "date": "2026-12-15",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350043",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src15",
+      "title": "SVAMITVA progress",
+      "publisher": "PIB",
+      "date": "2026-03-25",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244931",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src16",
+      "title": "SVAMITVA progress",
+      "publisher": "PIB",
+      "date": "2026-02-10",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225839",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src17",
+      "title": "DDA says MPD-2047 to boost land pooling development (IANS)",
+      "publisher": "newkerala",
+      "date": "2026-08-22",
+      "url": "https://www.newkerala.com/news/a/delhi-dda-says-mpd-2047-boost-land-pooling-development-360.htm",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src18",
+      "title": "Regulations for Transit Oriented Development and Charges, 2026",
+      "publisher": "PIB (MoHUA)",
+      "date": "2026-04-07",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2249682",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src19",
+      "title": "India needs outcome-based urban policy amid rising hidden urbanisation: EAC-PM paper",
+      "publisher": "KNN India",
+      "date": "2026-03-19",
+      "url": "https://knnindia.co.in/news/newsdetails/economy/india-needs-outcome-based-urban-policy-amid-rising-hidden-urbanisation-eac-pm-paper",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src20",
+      "title": "How much of India is urban? Census put it at 31% but PM-EAC paper says it was 63% in 2015",
+      "publisher": "ThePrint",
+      "date": "2026-03",
+      "url": "https://theprint.in/india/how-much-of-india-is-urban-census-put-it-at-31-but-pm-eac-paper-says-it-was-63-in-2015/2943153/",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src21",
+      "title": "Equitable, productive, low-carbon and resilient system of cities in India (WRI report)",
+      "publisher": "Vision IAS",
+      "date": "2026-08-13",
+      "url": "https://visionias.in/current-affairs/news-today/2026-08-13/society/equitable-productive-low-carbon-and-resilient-system-of-cities-in-india-report-by-wri",
+      "verify": "fetched"
+    },
+    {
+      "id": "land-src22",
+      "title": "AP cabinet approves pooling 16,666 acres for Amaravati",
+      "publisher": "Siasat",
+      "date": "2025-11",
+      "url": "https://www.siasat.com/ap-cabinet-approves-pooling-16666-acres-for-amaravati-under-second-phase-3306061",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src23",
+      "title": "Concerns over size-based buffer zones for water bodies",
+      "publisher": "Mongabay India",
+      "date": "2025-12",
+      "url": "https://india.mongabay.com/2025/12/environmentalists-concerned-over-size-based-buffer-zones-for-water-bodies/",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src24",
+      "title": "Centre notifies seventh draft of Western Ghats ESA",
+      "publisher": "GKToday",
+      "date": "2026-07",
+      "url": "https://www.gktoday.in/centre-notifies-seventh-draft-of-western-ghats-esa/",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src25",
+      "title": "39% of capitals have no active master plan (Janaagraha ASICS)",
+      "publisher": "ThePrint",
+      "date": "2023-10",
+      "url": "https://theprint.in/india/39-capitals-in-india-have-no-active-master-plan-bengaluru-think-tank-flags-unplanned-urbanisation/1807437",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src26",
+      "title": "GBA begins accepting premium FAR applications",
+      "publisher": "Deccan Herald",
+      "date": "",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/tdr-may-lose-sheen-as-gba-begins-accepting-premium-far-applications-3825830",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src27",
+      "title": "Delhi Master Plan 2047 notified",
+      "publisher": "Outlook Money",
+      "date": "2026-08",
+      "url": "https://www.outlookmoney.com/invest/delhi-master-plan-2047-notified-4-million-homes-land-pooling-to-reshape-capitals-growth",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src28",
+      "title": "Rajya Sabha PQ267 (Class-II towns)",
+      "publisher": "Rajya Sabha",
+      "date": "2025-02-10",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/758391/1/PQ_267_10022025_U686_p217_p218.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src29",
+      "title": "Streamlining land conversion within master plan limits in Karnataka",
+      "publisher": "Cyril Amarchand Mangaldas blog",
+      "date": "2026-11",
+      "url": "https://corporate.cyrilamarchandblogs.com/2026/11/streamlining-land-conversion-for-lands-within-master-plan-limits-in-karnataka/",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src30",
+      "title": "Auto-conversion of lands if DCs fail to act",
+      "publisher": "Star of Mysore",
+      "date": "",
+      "url": "https://starofmysore.com/amended-karnataka-land-revenue-act-1964-revenue-directorate-notifies-auto-conversion-of-lands-if-dcs-fail-to-act/amp/",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src31",
+      "title": "Hyderabad Mega Master Plan 2050",
+      "publisher": "Deccan Chronicle",
+      "date": "",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/hmda-grows-to-10472-sq-km-plans-new-master-plan-2050-1865943",
+      "verify": "snippet"
+    },
+    {
+      "id": "land-src32",
+      "title": "Census 2011 Primary Census Abstract A-01",
+      "publisher": "Census of India",
+      "date": "2011",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "verify": "fetched"
+    }
+  ]
+}

@@ -1,0 +1,943 @@
+{
+ "lens": "heat",
+ "title": "Heat and cooling",
+ "takeaways": [
+  "2024 was India's warmest year on record, with 536 heatwave days in summer.",
+  "Agencies count heat deaths in different ways, so their totals differ by ten times.",
+  "Officials claim 250+ heat plans, but counts depend on what each source counts.",
+  "Only about 7% of homes own an AC, so most people face heat without cooling.",
+  "Cool roofs are cheap, but nobody reports how much roof area they cover."
+ ],
+ "headline_stats": [
+  {
+   "id": "heat-s1",
+   "label": "2024 temperature anomaly, warmest since 1901",
+   "value": "+0.65",
+   "unit": "deg C vs 1991-2020",
+   "as_of": "2024",
+   "source_ids": [
+    "heat-src1"
+   ],
+   "verify": "fetched",
+   "note": "2025 was 8th warmest at +0.28 C."
+  },
+  {
+   "id": "heat-s2",
+   "label": "Heatwave days, summer 2024",
+   "value": "536",
+   "unit": "days",
+   "as_of": "2024",
+   "source_ids": [
+    "heat-src2"
+   ],
+   "verify": "snippet",
+   "note": "Highest since 2010 (578). National totals for 2025 and 2026: NF."
+  },
+  {
+   "id": "heat-s3",
+   "label": "Highest April temperature recorded (Banda, UP)",
+   "value": "47.6",
+   "unit": "deg C",
+   "as_of": "2026-04-27",
+   "source_ids": [
+    "heat-src4"
+   ],
+   "verify": "snippet",
+   "note": "India all-time high 51.0 C, Phalodi, 19 May 2016."
+  },
+  {
+   "id": "heat-s4",
+   "label": "Districts at high or very high heat risk",
+   "value": "57",
+   "unit": "% of 734 districts",
+   "as_of": "2025-05-20",
+   "source_ids": [
+    "heat-src5"
+   ],
+   "verify": "snippet",
+   "note": "417 districts, home to about 76% of people."
+  },
+  {
+   "id": "heat-s5",
+   "label": "Heat/sunstroke deaths, NCRB 2024",
+   "value": "1,832",
+   "unit": "deaths",
+   "as_of": "CY 2024",
+   "source_ids": [
+    "heat-src6"
+   ],
+   "verify": "snippet",
+   "note": "Police records. Up from 804 in 2023. Do not merge with NCDC or HeatWatch."
+  },
+  {
+   "id": "heat-s6",
+   "label": "Heat deaths, HeatWatch tracker, 2026",
+   "value": "359",
+   "unit": "deaths (86 confirmed, 273 suspected)",
+   "as_of": "Mar to Jul 2026",
+   "source_ids": [
+    "heat-src13"
+   ],
+   "verify": "snippet",
+   "note": "NCDC confirmed 20 deaths in a similar period."
+  },
+  {
+   "id": "heat-s13",
+   "label": "HeatWatch 2026 heat deaths that are confirmed",
+   "value": "24.0",
+   "unit": "%",
+   "as_of": "Mar to Jul 2026",
+   "source_ids": [
+    "heat-src13"
+   ],
+   "verify": "snippet",
+   "note": "Computed from 86 confirmed deaths and 359 tracked deaths (Mar to Jul 2026).",
+   "computed": true,
+   "derived_from": [
+    "heat-s6"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "heat-s7",
+   "label": "Cities and districts with heat action plans",
+   "value": "250+ (official claim)",
+   "unit": "cities and districts",
+   "as_of": "2026-05",
+   "source_ids": [
+    "heat-src18"
+   ],
+   "verify": "fetched",
+   "note": "Counts vary by counting rule; see conflicts. Not a time series."
+  },
+  {
+   "id": "heat-s8",
+   "label": "Heatwave added to notified disasters",
+   "value": "Yes, SDRF/NDRF 2026-31",
+   "unit": "",
+   "as_of": "2026-08-07",
+   "source_ids": [
+    "heat-src11"
+   ],
+   "verify": "fetched",
+   "note": "Recommended by 16th Finance Commission."
+  },
+  {
+   "id": "heat-s9",
+   "label": "Households owning an AC",
+   "value": "about 7",
+   "unit": "%",
+   "as_of": "c.2025",
+   "source_ids": [
+    "heat-src22"
+   ],
+   "verify": "snippet",
+   "note": "ICAP baseline about 8% (2017-18)."
+  },
+  {
+   "id": "heat-s10",
+   "label": "Telangana cool roof target by 2028",
+   "value": "300",
+   "unit": "sq km",
+   "as_of": "policy 2023-2028",
+   "source_ids": [
+    "heat-src31",
+    "heat-src32"
+   ],
+   "verify": "snippet",
+   "note": "Area achieved: NF. Adoption reported as dismal."
+  },
+  {
+   "id": "heat-s11",
+   "label": "Kigali HFC freeze year for India",
+   "value": "2028",
+   "unit": "",
+   "as_of": "ratified 2021",
+   "source_ids": [
+    "heat-src27",
+    "heat-src29"
+   ],
+   "verify": "snippet",
+   "note": "80% cut by 2047 (CEEW cites 85%)."
+  },
+  {
+   "id": "heat-s12",
+   "label": "Labour hours lost to heat, 2024",
+   "value": "247 billion",
+   "unit": "potential hours",
+   "as_of": "2024",
+   "source_ids": [
+    "heat-src18"
+   ],
+   "verify": "fetched",
+   "note": "Lancet Countdown figure reported by Down To Earth; +124% vs 1990-1999."
+  }
+ ],
+ "charts": [
+  {
+   "id": "heat-c1",
+   "title": "Heat deaths by source (do not merge)",
+   "type": "bar",
+   "unit": "deaths",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "NCRB ADSI (police records)",
+     "points": [
+      {
+       "x": "2022",
+       "y": 730
+      },
+      {
+       "x": "2023",
+       "y": 804
+      },
+      {
+       "x": "2024",
+       "y": 1832
+      }
+     ]
+    },
+    {
+     "name": "NCDC/IDSP confirmed (hospital-based)",
+     "points": [
+      {
+       "x": "2023",
+       "y": 189
+      },
+      {
+       "x": "2024",
+       "y": 161
+      },
+      {
+       "x": "2025",
+       "y": 14
+      },
+      {
+       "x": "2026",
+       "y": 20
+      }
+     ]
+    },
+    {
+     "name": "HeatWatch (media tracker)",
+     "points": [
+      {
+       "x": "2024",
+       "y": 733
+      },
+      {
+       "x": "2025",
+       "y": 84
+      },
+      {
+       "x": "2026",
+       "y": 359
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "heat-src7",
+    "heat-src6",
+    "heat-src8",
+    "heat-src9",
+    "heat-src10",
+    "heat-src11",
+    "heat-src12",
+    "heat-src13"
+   ],
+   "note": "Different definitions. NCDC 2025 covers 1 Mar to 24 Jun; NCDC 2026 covers 1 Mar to 26 Jul; HeatWatch 2025 Feb to Jul; HeatWatch 2026 Mar to Jul. NCRB 2022 (730) taken via the india-loss-damage repo."
+  },
+  {
+   "id": "heat-c2",
+   "title": "All-India annual temperature anomaly",
+   "type": "bar",
+   "unit": "deg C vs 1991-2020",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Annual anomaly",
+     "points": [
+      {
+       "x": "2024",
+       "y": 0.65
+      },
+      {
+       "x": "2025",
+       "y": 0.28
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "heat-src1"
+   ],
+   "note": "2024 warmest since 1901; 2025 8th warmest."
+  },
+  {
+   "id": "heat-c3",
+   "title": "2025 seasonal temperature anomaly",
+   "type": "bar",
+   "unit": "deg C vs 1991-2020",
+   "x_label": "Season",
+   "series": [
+    {
+     "name": "2025",
+     "points": [
+      {
+       "x": "Jan-Feb",
+       "y": 1.17
+      },
+      {
+       "x": "Mar-May",
+       "y": 0.29
+      },
+      {
+       "x": "Jun-Sep",
+       "y": 0.09
+      },
+      {
+       "x": "Oct-Dec",
+       "y": -0.1
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "heat-src1"
+   ],
+   "note": ""
+  },
+  {
+   "id": "heat-c4",
+   "title": "District heat risk (CEEW, 734 districts)",
+   "type": "donut",
+   "unit": "districts",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Districts",
+     "points": [
+      {
+       "x": "High or very high",
+       "y": 417
+      },
+      {
+       "x": "Moderate",
+       "y": 201
+      },
+      {
+       "x": "Low",
+       "y": 116
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "heat-src5"
+   ],
+   "note": ""
+  },
+  {
+   "id": "heat-c5",
+   "title": "India HFC phase-down schedule (Kigali, Group 2)",
+   "type": "bar",
+   "unit": "% cut from 2024-2026 baseline",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Reduction",
+     "points": [
+      {
+       "x": "2028 (freeze)",
+       "y": 0
+      },
+      {
+       "x": "2032",
+       "y": 10
+      },
+      {
+       "x": "2037",
+       "y": 20
+      },
+      {
+       "x": "2042",
+       "y": 30
+      },
+      {
+       "x": "2047",
+       "y": 80
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "heat-src27",
+    "heat-src28"
+   ],
+   "note": "CEEW cites 85% by 2047 in GWP terms."
+  },
+  {
+   "id": "heat-c6",
+   "title": "Cooling access risk change, 2023 to 2024 (SEforALL)",
+   "type": "bar",
+   "unit": "% change in population",
+   "x_label": "Risk group",
+   "series": [
+    {
+     "name": "Change",
+     "points": [
+      {
+       "x": "High risk (no cooling access)",
+       "y": -4.4
+      },
+      {
+       "x": "Low risk",
+       "y": 13.3
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "heat-src26"
+   ],
+   "note": "Medium-risk group grew 55 million since 2019, projected over 1 billion by 2030."
+  }
+ ],
+ "tables": [
+  {
+   "id": "heat-t1",
+   "title": "Cool roof costs",
+   "columns": [
+    "Material",
+    "Cost (Rs per sq ft)",
+    "Source note"
+   ],
+   "rows": [
+    [
+     "Lime-based paint",
+     "from 0.5",
+     "NRDC guide"
+    ],
+    [
+     "Lime wash (Telangana draft policy)",
+     "1.5 plus labour",
+     "NRDC"
+    ],
+    [
+     "HDPE membrane (Hyderabad pilot)",
+     "about 13",
+     "NRDC"
+    ],
+    [
+     "Basic coatings",
+     "20 to 50",
+     "Down To Earth"
+    ]
+   ],
+   "source_ids": [
+    "heat-src33",
+    "heat-src34",
+    "heat-src35"
+   ]
+  },
+  {
+   "id": "heat-t2",
+   "title": "Temperature records",
+   "columns": [
+    "Date",
+    "Place",
+    "Max (deg C)",
+    "Note"
+   ],
+   "rows": [
+    [
+     "2016-05-19",
+     "Phalodi, Rajasthan",
+     "51.0",
+     "India all-time high"
+    ],
+    [
+     "2024-05-28",
+     "Churu, Rajasthan",
+     "50.5",
+     "2024 national peak"
+    ],
+    [
+     "2026-04-27",
+     "Banda, UP",
+     "47.6",
+     "Highest April temperature reported"
+    ]
+   ],
+   "source_ids": [
+    "heat-src3",
+    "heat-src4"
+   ]
+  },
+  {
+   "id": "heat-t3",
+   "title": "Heat governance milestones",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "First HAP",
+     "Ahmedabad, 2013"
+    ],
+    [
+     "Ahmedabad HAP effect",
+     "Estimated 1,190 avoided deaths a year (95% CI 162 to 2,218), 2014-2015 vs 2007-2010"
+    ],
+    [
+     "SFC 2025 study (9 cities, 11% of urban population)",
+     "All cities run short-term responses; big gap in long-term preparedness"
+    ],
+    [
+     "ICAP targets by 2037-38",
+     "Cut cooling demand 20 to 25%, cooling energy 25 to 40%; no public tracking"
+    ],
+    [
+     "Global Cooling Pledge (COP28)",
+     "India did not sign"
+    ],
+    [
+     "MHT cool roofs",
+     "Indoor reductions up to 6 C reported; 17,000 new Ahmedabad public homes got heat-reducing roofs"
+    ],
+    [
+     "Night heat (CSE, six megacities)",
+     "Day-to-night drop narrowed from 6.2 to 13.2 C (2001-2010) to 6.2 to 11.5 C (2014-2023); green cover cuts day but not night heat"
+    ]
+   ],
+   "source_ids": [
+    "heat-src18",
+    "heat-src38",
+    "heat-src20",
+    "heat-src24",
+    "heat-src25",
+    "heat-src30",
+    "heat-src36",
+    "heat-src21"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Heat action plan counts (counting rules differ; not a time series)",
+   "values": [
+    "37 HAPs reviewed in 18 states (CPR, Mar 2023)",
+    "250 for cities (NDMA via Business Standard, May 2025)",
+    "200+ districts and cities in 23 states (NDMA slide, Nov 2025)",
+    "100+ cities and districts (NRDC, undated)",
+    "250+ cities and districts (Union government, May 2026)",
+    "130+ cities (Greenpeace India, May 2026)",
+    "23 states with HAPs (MoES reply, Aug 2025)"
+   ],
+   "source_ids": [
+    "heat-src14",
+    "heat-src19",
+    "heat-src16",
+    "heat-src17",
+    "heat-src18",
+    "heat-src15"
+   ]
+  },
+  {
+   "topic": "Heat deaths 2024 by agency",
+   "values": [
+    "1,832 (NCRB ADSI)",
+    "161 confirmed, 269 suspected (NCDC/IDSP)",
+    "360 (separate MoHFW figure)",
+    "733 (HeatWatch)"
+   ],
+   "source_ids": [
+    "heat-src6",
+    "heat-src9"
+   ]
+  },
+  {
+   "topic": "Household AC ownership",
+   "values": [
+    "about 8% in 2017-18 (ICAP)",
+    "about 7% c.2025 (Sunday Guardian)"
+   ],
+   "source_ids": [
+    "heat-src23",
+    "heat-src22"
+   ]
+  },
+  {
+   "topic": "Kigali 2047 reduction step",
+   "values": [
+    "80% (NRDC)",
+    "85% in GWP terms (CEEW)"
+   ],
+   "source_ids": [
+    "heat-src27",
+    "heat-src28"
+   ]
+  },
+  {
+   "topic": "MHT cool roof count",
+   "values": [
+    "more than 30,000 across nine states (one source)",
+    "over 20,000 slum homes in Ahmedabad (another)"
+   ],
+   "source_ids": [
+    "heat-src36",
+    "heat-src37"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: IMD national heatwave-day totals for 2025 and 2026.",
+  "NF: NCRB ADSI 2025 heat deaths.",
+  "NF: Telangana cool roof area achieved, 2023 to 2026.",
+  "NF: final NDMA national heat framework text.",
+  "NF: official MHA gazette text of the SDRF 2026-31 calamity list.",
+  "NF: nationally representative AC, cooler and fan ownership for 2024 to 2026.",
+  "NF: ICAP official progress report.",
+  "NF: formal notification of the 20 to 28 C AC setting range.",
+  "NF: city UHI intensity numbers for Ahmedabad and Hyderabad, 2024 to 2026."
+ ],
+ "actors_mentioned": [
+  "NDMA",
+  "MHA",
+  "IMD",
+  "MoEFCC Ozone Cell",
+  "BEE",
+  "Ministry of Labour and Employment",
+  "NCDC",
+  "NCRB",
+  "CEEW",
+  "NRDC India",
+  "IIPH Gandhinagar",
+  "Sustainable Futures Collaborative (SFC)",
+  "CPR",
+  "CSE",
+  "TERI",
+  "WRI India",
+  "HeatWatch",
+  "Greenpeace India",
+  "Mahila Housing Trust",
+  "SEWA",
+  "Saath",
+  "Clean Cooling Collaborative",
+  "Arsht-Rock",
+  "Rohini Nilekani Philanthropies",
+  "SEforALL",
+  "Telangana government",
+  "GIFT City",
+  "Tabreed"
+ ],
+ "sources": [
+  {
+   "id": "heat-src1",
+   "title": "IMD Statement on Climate of India during 2025",
+   "publisher": "WMO (news from members) / IMD",
+   "date": "2026-01-12",
+   "url": "https://wmo.int/media/news-from-members/statement-climate-of-india-during-2025",
+   "verify": "fetched"
+  },
+  {
+   "id": "heat-src2",
+   "title": "India logged 536 heatwave days this summer, highest since 2010: IMD",
+   "publisher": "Scroll",
+   "date": "2024-07",
+   "url": "https://scroll.in/latest/1070056/india-logged-536-heatwave-days-this-summer-highest-since-2010-imd",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src3",
+   "title": "Heat wave in India: maximum temperature crosses 50 C",
+   "publisher": "Business Today",
+   "date": "2024-05-29",
+   "url": "https://www.businesstoday.in/amp/india/story/heat-wave-in-india-maximum-temperature-crosses-50-just-a-whisker-away-from-all-time-high-431255-2024-05-29",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src4",
+   "title": "UP's Banda hottest place in country, mercury touches 47.6 degrees",
+   "publisher": "ThePrint",
+   "date": "2026-04",
+   "url": "https://theprint.in/india/ups-banda-hottest-place-in-country-mercury-touches-47-6-degrees-celsius/2915867/",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src5",
+   "title": "Mapping climate risks and impacts of extreme heatwave disaster in Indian districts",
+   "publisher": "CEEW",
+   "date": "2025-05-20",
+   "url": "https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src6",
+   "title": "India heatwave: heatstroke deaths and mortality data",
+   "publisher": "The Quint",
+   "date": "2026",
+   "url": "https://www.thequint.com/climate-change/india-heatwave-heatstroke-deaths-mortality-data",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src7",
+   "title": "Accidental Deaths and Suicides in India 2022",
+   "publisher": "NCRB",
+   "date": "2023",
+   "url": "https://ncrb.gov.in/uploads/nationalcrimerecordsbureau/custom/adsiyearwise2022/1701611156012ADSI2022Publication2022.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src8",
+   "title": "Number of heatwave-related deaths: different government organizations provide different answers",
+   "publisher": "Factly",
+   "date": "2024",
+   "url": "https://factly.in/what-is-the-number-of-heatwave-related-deaths-in-india-different-government-organizations-provide-different-answers",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src9",
+   "title": "Govt report says only 32% hospitals equipped to treat heatstrokes",
+   "publisher": "ThePrint",
+   "date": "2025",
+   "url": "https://theprint.in/health/ahead-of-unusually-warm-summer-govt-report-says-only-32-hospitals-equipped-to-treat-heatstrokes/2535053",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src10",
+   "title": "India recorded over 7,000 suspected heatstroke cases, 14 deaths in March-June: RTI",
+   "publisher": "ThePrint",
+   "date": "2025-07",
+   "url": "https://theprint.in/india/india-recorded-over-7000-suspected-heatstroke-cases-14-deaths-in-march-june-period-rti/2703771",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src11",
+   "title": "India updates disaster list to include heatwaves and lightning after Finance Commission push",
+   "publisher": "Down To Earth",
+   "date": "2026-08-07",
+   "url": "https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push",
+   "verify": "fetched"
+  },
+  {
+   "id": "heat-src12",
+   "title": "India recorded at least 84 heatstroke deaths in 2025 summer: study",
+   "publisher": "ThePrint",
+   "date": "2025",
+   "url": "https://theprint.in/india/india-recorded-at-least-84-heatstroke-deaths-in-2025-summer-study/2726866",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src13",
+   "title": "Struck by Heat: a stocktake of India's 2026 summer",
+   "publisher": "PreventionWeb (HeatWatch)",
+   "date": "2026",
+   "url": "https://www.preventionweb.net/news/struck-heat-stocktake-indias-2026-summer",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src14",
+   "title": "Heat action plan review (37 HAPs)",
+   "publisher": "CPR",
+   "date": "2023-03",
+   "url": "https://cprindia.org/wp-content/uploads/2023/03/Heat-Report_Final_27March-23.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src15",
+   "title": "MoES Lok Sabha reply on heat action plans",
+   "publisher": "PIB, Ministry of Earth Sciences",
+   "date": "2025-08",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2158403",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src16",
+   "title": "NDMA presentation (S. Rakesh Kumar)",
+   "publisher": "NDMA via Cool Coalition",
+   "date": "2025-11",
+   "url": "https://coolcoalition.org/wp-content/uploads/2025/11/S-Rakesh-Kumar_NDMA.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src17",
+   "title": "Expanding resilience to fight brutal heat across India",
+   "publisher": "NRDC",
+   "date": "",
+   "url": "https://www.nrdc.org/bio/anjali-jaiswal/expanding-resilience-fight-brutal-heat-across-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src18",
+   "title": "India's heat plans are growing but the real test lies beyond policy: experts",
+   "publisher": "Down To Earth",
+   "date": "2026-05-12",
+   "url": "https://www.downtoearth.org.in/climate-change/indias-heat-plans-are-growing-but-the-real-test-lies-beyond-policy-experts",
+   "verify": "fetched"
+  },
+  {
+   "id": "heat-src19",
+   "title": "Govt working on financial mechanism for heat action plans: NDMA",
+   "publisher": "Business Standard",
+   "date": "2025-05-27",
+   "url": "https://www.business-standard.com/india-news/govt-financial-mechanism-heat-action-plans-ndma-125052701378_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src20",
+   "title": "Is India Ready for a Warming World? How heat resilience measures are being implemented for 11 percent of India's urban population",
+   "publisher": "Sustainable Futures Collaborative (SFC)",
+   "date": "2025-03",
+   "url": "https://heathealth.info/wp-content/uploads/Is-India-Ready-for-a-Warming-World-How-Heat-Resilience-Measures-Are-Being-Implemented-for-11-Percent-of-Indias-Urban-Population-in-Some-of-Its-Most-At-Risk-Cities-compressed.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "heat-src21",
+   "title": "CSE study tracks heat wave, exposes dangerous trends in India's biggest cities",
+   "publisher": "CSE",
+   "date": "2024-05-24",
+   "url": "https://www.cseindia.org/cse-study-tracks-heat-wave-exposes-dangerous-trends-in-india-s-biggest-cities-12205",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src22",
+   "title": "Report on household AC ownership in India",
+   "publisher": "Sunday Guardian",
+   "date": "c.2025",
+   "url": "https://sundayguardianlive.com/?p=147975",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src23",
+   "title": "India Cooling Action Plan",
+   "publisher": "MoEFCC Ozone Cell",
+   "date": "2019-03",
+   "url": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src24",
+   "title": "India advances ground-breaking plan to keep planet and people cool",
+   "publisher": "UNEP",
+   "date": "2019",
+   "url": "https://www.unep.org/news-and-stories/story/india-advances-ground-breaking-plan-keep-planet-and-people-cool",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src25",
+   "title": "India Cooling Action Plan 2025",
+   "publisher": "IMPRI",
+   "date": "2025",
+   "url": "https://www.impriindia.com/insights/india-cooling-action-plan-icap-2025/",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src26",
+   "title": "Chilling Prospects 2025: country highlights, the critical 9",
+   "publisher": "SEforALL",
+   "date": "2025-07",
+   "url": "https://www.seforall.org/data-stories/chilling-prospects-2025/country-highlights-the-critical-9",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src27",
+   "title": "India to ratify Kigali Amendment, develop HFC strategy",
+   "publisher": "NRDC",
+   "date": "2021",
+   "url": "https://www.nrdc.org/bio/sameer-kwatra/india-ratify-kigali-amendment-develop-hfc-strategy",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src28",
+   "title": "India HFC phasedown and PFAS refrigerants brief",
+   "publisher": "CEEW",
+   "date": "",
+   "url": "https://www.ceew.in/sites/default/files/ceew-india-hfc-phasedown-pfas-refrigerants.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src29",
+   "title": "Cabinet approves ratification of Kigali Amendment",
+   "publisher": "PIB",
+   "date": "2021-08",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1746948",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src30",
+   "title": "India unlikely to join global cooling pledge at COP28",
+   "publisher": "Business Recorder / Reuters",
+   "date": "2023-12",
+   "url": "https://www.brecorder.com/news/40270334/india-unlikely-to-join-global-cooling-pledge-at-cop28",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src31",
+   "title": "India's first cool roof policy launched in Telangana",
+   "publisher": "Telangana Today",
+   "date": "2023",
+   "url": "https://telanganatoday.com/indias-first-cool-roof-policy-launched-in-telangana",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src32",
+   "title": "Adoption of ambitiously carved cool roof policy remains dismal",
+   "publisher": "Deccan Chronicle",
+   "date": "2024",
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/adoption-of-ambitiously-carved-cool-roof-policy-remains-dismal-894896",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src33",
+   "title": "Keeping it cool: models for city cool roof programs",
+   "publisher": "NRDC",
+   "date": "",
+   "url": "https://www.nrdc.org/experts/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src34",
+   "title": "New cool roof programs in India: Hyderabad, part 1",
+   "publisher": "NRDC",
+   "date": "",
+   "url": "https://www.nrdc.org/experts/anjali-jaiswal/new-cool-roof-programs-india-hyderabad-part-1",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src35",
+   "title": "Why cool roofs remain a missed opportunity in India",
+   "publisher": "Down To Earth",
+   "date": "",
+   "url": "https://www.downtoearth.org.in/climate-change/why-cool-roofs-remain-a-missed-opportunity-in-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src36",
+   "title": "Mahila Housing Trust (Ashden award winner)",
+   "publisher": "Ashden",
+   "date": "",
+   "url": "https://ashden.org/winners/mahila-housing-trust/",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src37",
+   "title": "When extreme heat hits India's slums, these women cool things down",
+   "publisher": "NRDC",
+   "date": "",
+   "url": "https://www.nrdc.org/stories/when-extreme-heat-hits-indias-slums-these-women-cool-things-down-and-save-lives",
+   "verify": "snippet"
+  },
+  {
+   "id": "heat-src38",
+   "title": "Ahmedabad heat action plan evaluation (Hess et al. 2018)",
+   "publisher": "PMC",
+   "date": "2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972",
+   "verify": "snippet"
+  }
+ ]
+}

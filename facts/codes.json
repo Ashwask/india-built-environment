@@ -1,0 +1,1021 @@
+{
+  "lens": "codes",
+  "title": "Codes, standards and ratings",
+  "takeaways": [
+    "BIS replaced NBC 2016 with NBCS 2026 on 30 Apr 2026; reports call it voluntary.",
+    "BIS withdrew the 2025 seismic code in March 2026, so the 2016 code applies again.",
+    "Energy codes bind only after state notification; no state has notified ECSBC 2024.",
+    "IGBC lists 20,795 registered projects but only 8,650 certified and operational.",
+    "India has no official composite housing adequacy score."
+  ],
+  "headline_stats": [
+    {
+      "id": "codes-s1",
+      "label": "Items in codes and standards register",
+      "value": "40",
+      "unit": "items",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "codes-src1"
+      ],
+      "verify": "fetched",
+      "note": "7 mandatory, 6 binding only once notified or referenced, 18 voluntary or model, 9 other (dashboard grouping of the register's legal_status field)."
+    },
+    {
+      "id": "codes-s2",
+      "label": "NBCS 2026 established, NBC 2016 withdrawn",
+      "value": "30 Apr 2026",
+      "unit": "date",
+      "as_of": "2026-04-30",
+      "source_ids": [
+        "codes-src2",
+        "codes-src3"
+      ],
+      "verify": "fetched",
+      "note": "Reported as voluntary and advisory; residential fire threshold raised from 15 m to 24 m; 'shall' to 'should' (secondary, BIS text not seen)."
+    },
+    {
+      "id": "codes-s3",
+      "label": "Seismic code IS 1893:2025 withdrawn",
+      "value": "3 Mar 2026",
+      "unit": "gazette date",
+      "as_of": "2026-03-03",
+      "source_ids": [
+        "codes-src4",
+        "codes-src5",
+        "codes-src25"
+      ],
+      "verify": "fetched",
+      "note": "Gazette does not name the standard; secondary sources link it to IS 1893:2025. IS 1893 (Part 1):2016 back in effect. The withdrawn map put 61% of India in moderate to high zones (snippet)."
+    },
+    {
+      "id": "codes-s4",
+      "label": "States/UTs that notified ECBC 2017",
+      "value": "27",
+      "unit": "states/UTs",
+      "as_of": "2025-11-15",
+      "source_ids": [
+        "codes-src7"
+      ],
+      "verify": "fetched",
+      "note": "SEEI 2024 (released 29 Aug 2025) said 24 states. See conflicts."
+    },
+    {
+      "id": "codes-s5",
+      "label": "States that notified ECSBC 2024",
+      "value": "0",
+      "unit": "states",
+      "as_of": "2026-02",
+      "source_ids": [
+        "codes-src7",
+        "codes-src11"
+      ],
+      "verify": "fetched",
+      "note": "SEEI 2025 names none; NITI (Feb 2026) says 'yet to be adopted by states'. A blog claims Kerala (unverified)."
+    },
+    {
+      "id": "codes-s6",
+      "label": "States with Eco Niwas Samhita at draft stage",
+      "value": "21",
+      "unit": "states",
+      "as_of": "2025-11-15",
+      "source_ids": [
+        "codes-src7"
+      ],
+      "verify": "fetched",
+      "note": "SEEI 2025 Table 3-5: draft or under-approval stage. None notified."
+    },
+    {
+      "id": "codes-s7",
+      "label": "IGBC registered projects",
+      "value": "20,795+",
+      "unit": "projects",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "codes-src12"
+      ],
+      "verify": "fetched",
+      "note": "16.60 billion sq ft footprint."
+    },
+    {
+      "id": "codes-s8",
+      "label": "IGBC projects certified and fully operational",
+      "value": "8,650+",
+      "unit": "projects",
+      "as_of": "2026-12-01",
+      "source_ids": [
+        "codes-src12"
+      ],
+      "verify": "fetched",
+      "note": ""
+    },
+    {
+      "id": "codes-s9",
+      "label": "BMTPC performance appraisal certificates listed",
+      "value": "88",
+      "unit": "PACs (2003 to 2025)",
+      "as_of": "accessed 2026-12-24",
+      "source_ids": [
+        "codes-src14"
+      ],
+      "verify": "fetched",
+      "note": "No earth-block PAC listed. Whether all 88 are currently valid: NF."
+    },
+    {
+      "id": "codes-s10",
+      "label": "CII GreenPro certified products",
+      "value": "16,000+",
+      "unit": "products",
+      "as_of": "accessed 2026-12-24",
+      "source_ids": [
+        "codes-src18"
+      ],
+      "verify": "fetched",
+      "note": "800+ companies, 54 categories, 18 PWDs/PSUs use it for green procurement."
+    },
+    {
+      "id": "codes-s11",
+      "label": "LEED projects certified in India, 2025",
+      "value": "611",
+      "unit": "projects",
+      "as_of": "2026-02-03",
+      "source_ids": [
+        "codes-src17"
+      ],
+      "verify": "snippet",
+      "note": "16,111,512 GSM certified in 2025."
+    },
+    {
+      "id": "codes-s12",
+      "label": "SDG India Index Goal 11 score",
+      "value": "83",
+      "unit": "score (0 to 100)",
+      "as_of": "2024-07",
+      "source_ids": [
+        "codes-src19"
+      ],
+      "verify": "snippet",
+      "note": "Closest official proxy. No official composite housing adequacy score exists; Ease of Living Index last edition 2020."
+    }
+  ],
+  "charts": [
+    {
+      "id": "codes-c1",
+      "title": "Register items by legal force",
+      "type": "donut",
+      "unit": "items",
+      "x_label": "Legal force",
+      "series": [
+        {
+          "name": "Items",
+          "points": [
+            {
+              "x": "Mandatory",
+              "y": 7
+            },
+            {
+              "x": "Binding only once notified or referenced",
+              "y": 6
+            },
+            {
+              "x": "Voluntary or model",
+              "y": 18
+            },
+            {
+              "x": "Index, scheme rule or other",
+              "y": 9
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "codes-src1"
+      ],
+      "note": "Dashboard grouping of each item's legal_status text in the register."
+    },
+    {
+      "id": "codes-c2",
+      "title": "Register items by category",
+      "type": "hbar",
+      "unit": "items",
+      "x_label": "Category",
+      "series": [
+        {
+          "name": "Items",
+          "points": [
+            {
+              "x": "rating",
+              "y": 6
+            },
+            {
+              "x": "template",
+              "y": 6
+            },
+            {
+              "x": "state dcr",
+              "y": 4
+            },
+            {
+              "x": "material standard",
+              "y": 3
+            },
+            {
+              "x": "energy code",
+              "y": 3
+            },
+            {
+              "x": "building code",
+              "y": 2
+            },
+            {
+              "x": "structural code",
+              "y": 2
+            },
+            {
+              "x": "housing score",
+              "y": 2
+            },
+            {
+              "x": "quality monitoring",
+              "y": 2
+            },
+            {
+              "x": "planning guideline",
+              "y": 1
+            },
+            {
+              "x": "fire code",
+              "y": 1
+            },
+            {
+              "x": "accessibility",
+              "y": 1
+            },
+            {
+              "x": "permitting",
+              "y": 1
+            },
+            {
+              "x": "schedule of rates",
+              "y": 1
+            },
+            {
+              "x": "technology certification",
+              "y": 1
+            },
+            {
+              "x": "ecolabel",
+              "y": 1
+            },
+            {
+              "x": "epd lca",
+              "y": 1
+            },
+            {
+              "x": "rating incentive",
+              "y": 1
+            },
+            {
+              "x": "regulation",
+              "y": 1
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "codes-src1"
+      ],
+      "note": ""
+    },
+    {
+      "id": "codes-c3",
+      "title": "States notifying ECBC 2017 over time",
+      "type": "line",
+      "unit": "states or states/UTs",
+      "x_label": "As of",
+      "series": [
+        {
+          "name": "Notified ECBC",
+          "points": [
+            {
+              "x": "2017-08",
+              "y": 11
+            },
+            {
+              "x": "2023-04-10",
+              "y": 23
+            },
+            {
+              "x": "2024-12",
+              "y": 25
+            },
+            {
+              "x": "2025-08-29",
+              "y": 24
+            },
+            {
+              "x": "2025-11-15",
+              "y": 27
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "codes-src10",
+        "codes-src9",
+        "codes-src8",
+        "codes-src6",
+        "codes-src7"
+      ],
+      "note": "Sources count differently (states vs states/UTs). Dec 2024 value (IMPRI) is a snippet. Notification is not enforcement."
+    },
+    {
+      "id": "codes-c4",
+      "title": "BMTPC performance appraisal certificates, reported counts",
+      "type": "bar",
+      "unit": "PACs",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "PACs",
+          "points": [
+            {
+              "x": "2020",
+              "y": 69
+            },
+            {
+              "x": "2022",
+              "y": 77
+            },
+            {
+              "x": "2025 list",
+              "y": 88
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "codes-src15",
+        "codes-src16",
+        "codes-src14"
+      ],
+      "note": "2020 and 2022 counts are snippets; counts differ from list numbering."
+    },
+    {
+      "id": "codes-c5",
+      "title": "IGBC projects: registered vs certified",
+      "type": "bar",
+      "unit": "projects",
+      "x_label": "Status",
+      "series": [
+        {
+          "name": "1 Dec 2026",
+          "points": [
+            {
+              "x": "Registered",
+              "y": 20795
+            },
+            {
+              "x": "Certified and operational",
+              "y": 8650
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "codes-src12"
+      ],
+      "note": "Values are floors ('20,795+', '8,650+')."
+    }
+  ],
+  "tables": [
+    {
+      "id": "codes-t1",
+      "title": "Key code status lines",
+      "columns": [
+        "Instrument",
+        "Owner",
+        "Status",
+        "Date",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "NBCS 2026 (SP 7:2026)",
+          "BIS",
+          "Established; NBC 2016 withdrawn; reported voluntary",
+          "2026-04-30",
+          "fetched"
+        ],
+        [
+          "IS 1893 (Part 1):2025 seismic",
+          "BIS",
+          "Withdrawn; 2016 edition back in effect",
+          "2026-03-03",
+          "fetched"
+        ],
+        [
+          "ECBC 2017",
+          "BEE",
+          "Notified by 27 states/UTs (SEEI 2025)",
+          "2025-11-15",
+          "fetched"
+        ],
+        [
+          "ECSBC 2024 and ENS 2024",
+          "BEE",
+          "No state notified; 21 states with ENS at draft stage",
+          "2025-11-15",
+          "fetched"
+        ],
+        [
+          "Accessibility (RPwD Rule 15)",
+          "DEPwD",
+          "Rule 15(1) struck down; non-negotiable rules in draft; final NF",
+          "2024-11-08",
+          "snippet"
+        ],
+        [
+          "BMTPC PACS",
+          "BMTPC",
+          "88 certificates listed",
+          "accessed 2026-12-24",
+          "fetched"
+        ],
+        [
+          "C&D Waste Rules 2025",
+          "MoEFCC",
+          "In force; 5% recycled content 2026-27",
+          "2026-04-01",
+          "snippet"
+        ],
+        [
+          "Telangana Cool Roof Policy 2023-28",
+          "Govt of Telangana",
+          "Target 300 sq km; adoption reported 'dismal'",
+          "2023-04-01",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "codes-src2",
+        "codes-src4",
+        "codes-src7",
+        "codes-src33",
+        "codes-src23",
+        "codes-src24",
+        "codes-src14",
+        "codes-src1",
+        "codes-src31",
+        "codes-src32"
+      ]
+    },
+    {
+      "id": "codes-t2",
+      "title": "State incentives for green-rated buildings (as listed by IGBC)",
+      "columns": [
+        "State or body",
+        "Incentive"
+      ],
+      "rows": [
+        [
+          "MoEFCC",
+          "Fast-track environmental clearance for IGBC precertified projects"
+        ],
+        [
+          "Chhattisgarh",
+          "+5/7/10% FAR (Silver/Gold/Platinum)"
+        ],
+        [
+          "Punjab",
+          "+5% FAR (Gold+); Housing Dept +5/7.5/10% FAR and 100% scrutiny fee exemption"
+        ],
+        [
+          "Rajasthan",
+          "+5/7.5/10% BAR"
+        ],
+        [
+          "Madhya Pradesh",
+          "+3/5% FAR (Gold/Platinum)"
+        ],
+        [
+          "Assam",
+          "+3/6/9% FAR"
+        ],
+        [
+          "West Bengal",
+          "+10% FAR (KMC and NKDA, Gold+)"
+        ],
+        [
+          "Uttar Pradesh",
+          "+3/5/7% FAR; GNIDA +5% FAR (Gold+)"
+        ],
+        [
+          "Andhra Pradesh",
+          "Impact-fee discount 10/15/20%, 20% permit fee reduction"
+        ],
+        [
+          "Maharashtra (UDCPR 2020)",
+          "+3/5/7% incentive FSI"
+        ]
+      ],
+      "source_ids": [
+        "codes-src13"
+      ]
+    },
+    {
+      "id": "codes-t3",
+      "title": "Housing score status",
+      "columns": [
+        "Instrument",
+        "What it measures",
+        "Latest",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "SDG India Index Goal 11",
+          "Composite city goal score; 39 (2018) to 83 (2023-24)",
+          "2024-07",
+          "snippet"
+        ],
+        [
+          "Ease of Living Index",
+          "'Housing and Shelter' category; no edition after 2020",
+          "2020",
+          "snippet"
+        ],
+        [
+          "PMAY-U TPQMA and geo-tagging",
+          "Process monitoring, not adequacy",
+          "",
+          "snippet"
+        ],
+        [
+          "CAG Report 8 of 2025 (PMAY-G)",
+          "2,178 houses verified; some 'completed' houses were incomplete",
+          "2025-05",
+          "snippet"
+        ],
+        [
+          "Official composite adequacy score",
+          "None found",
+          "",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "codes-src19",
+        "codes-src20",
+        "codes-src21",
+        "codes-src1"
+      ]
+    },
+    {
+      "id": "codes-t4",
+      "title": "Ratings and labels",
+      "columns": [
+        "System",
+        "India figure",
+        "As of",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "IGBC",
+          "20,795+ registered; 8,650+ certified and operational",
+          "2026-12-01",
+          "fetched"
+        ],
+        [
+          "LEED",
+          "611 projects certified in 2025",
+          "2026-02-03",
+          "snippet"
+        ],
+        [
+          "GRIHA",
+          "NF (counters not readable)",
+          "",
+          "fetched"
+        ],
+        [
+          "IFC EDGE",
+          "Official India count NF; global 13,355 projects",
+          "2025-04",
+          "snippet"
+        ],
+        [
+          "BEE star rating",
+          ">250 star labels incl. renewals",
+          "undated",
+          "snippet"
+        ],
+        [
+          "BEE star plus Shunya",
+          "only ~500 buildings rated (NITI)",
+          "2026-02",
+          "snippet"
+        ],
+        [
+          "WELL",
+          "NF",
+          "",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "codes-src12",
+        "codes-src17",
+        "codes-src27",
+        "codes-src26",
+        "codes-src11"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "States that notified ECBC 2017",
+      "values": [
+        "24 states (SEEI 2024, PIB 29 Aug 2025)",
+        "25 states/UTs by Dec 2024 (IMPRI)",
+        "27 states/UTs (SEEI 2025, data as of 15 Nov 2025)"
+      ],
+      "source_ids": [
+        "codes-src6",
+        "codes-src8",
+        "codes-src7"
+      ]
+    },
+    {
+      "topic": "ECSBC 2024 state adoption",
+      "values": [
+        "Yet to be adopted by states (NITI, Feb 2026)",
+        "Kerala first to notify (AOPL blog citing Jun 2025 Ministry of Power note)"
+      ],
+      "source_ids": [
+        "codes-src11",
+        "codes-src30"
+      ]
+    },
+    {
+      "topic": "Date of IS 1893:2025 withdrawal",
+      "values": [
+        "3 Mar 2026 (BIS gazette notification 1452)",
+        "26 Feb 2026 (some reports)"
+      ],
+      "source_ids": [
+        "codes-src4",
+        "codes-src29"
+      ]
+    },
+    {
+      "topic": "CII GreenPro scale",
+      "values": [
+        "16,000+ products, 800+ companies, 54 categories (GreenPro page, accessed Dec 2026)",
+        "11,500+ products, 450+ companies, 39 categories (GreenPro Summit 2025)"
+      ],
+      "source_ids": [
+        "codes-src18",
+        "codes-src28"
+      ]
+    },
+    {
+      "topic": "IGBC registered projects, 2026",
+      "values": [
+        "20,012 projects, 16.33 bn sq ft (31 Aug 2026)",
+        "20,795+ projects, 16.60 bn sq ft (1 Dec 2026)"
+      ],
+      "source_ids": [
+        "codes-src22",
+        "codes-src12"
+      ]
+    },
+    {
+      "topic": "BMTPC PAC count",
+      "values": [
+        "69 (handbook, 2020)",
+        "77 (PIB, 2022)",
+        "88 listed (list, 2025)"
+      ],
+      "source_ids": [
+        "codes-src15",
+        "codes-src16",
+        "codes-src14"
+      ]
+    },
+    {
+      "topic": "Telangana cool roof deadline",
+      "values": [
+        "2028",
+        "2028-29",
+        "2030 (reports differ)"
+      ],
+      "source_ids": [
+        "codes-src31",
+        "codes-src32"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: NBCS 2026 full text (fire, structural, sustainability parts) and BIS's own explanation of 'voluntary'.",
+    "NF: Number of states that re-referenced bye-laws to NBCS 2026.",
+    "NF: Final RPwD non-negotiable accessibility rules.",
+    "NF: Measured ECBC compliance rates or count of ECBC-compliant buildings in any state.",
+    "NF: GRIHA registered and rated totals; official EDGE India count; Shunya list; WELL India.",
+    "NF: Domestic EPD programme operator or public Indian embodied carbon database.",
+    "NF: Latest editions of IS 13920, IS 4326, IS 13827 and IS 13828.",
+    "NF: Valid vs expired BMTPC PACs.",
+    "NF: Any official composite housing adequacy score."
+  ],
+  "actors_mentioned": [
+    "BIS",
+    "BEE",
+    "AEEE",
+    "BMTPC",
+    "TCPO",
+    "CPWD",
+    "DEPwD",
+    "CII-IGBC",
+    "CII-GBC GreenPro",
+    "GRIHA Council",
+    "TERI",
+    "USGBC",
+    "IFC",
+    "NRDC India",
+    "ASCI",
+    "NITI Aayog",
+    "NALSAR-CDS",
+    "Vidhi",
+    "IIT Roorkee",
+    "NIUA",
+    "CEPT",
+    "RMI"
+  ],
+  "sources": [
+    {
+      "id": "codes-src1",
+      "title": "Codes, standards, ratings register (data/codes_standards.json, 40 items)",
+      "publisher": "India Built Environment dashboard (compiled from cited sources)",
+      "date": "2026-12-24",
+      "url": "data/codes_standards.json",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src2",
+      "title": "Gazette of India No. 299: SP 7:2026 established, SP 7:2016 withdrawn",
+      "publisher": "BIS / eGazette",
+      "date": "2026-04-30",
+      "url": "https://egazette.gov.in/WriteReadData/2026/272177.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src3",
+      "title": "National Building Construction Standards 2026 (citing TOI)",
+      "publisher": "Drishti IAS (secondary)",
+      "date": "2026-05-01",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-building-construction-standards-2026",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src4",
+      "title": "BIS notification HQ-PUB-BIS (1452) withdrawing notification (1361)",
+      "publisher": "BIS / eGazette",
+      "date": "2026-03-03",
+      "url": "https://egazette.gov.in/WriteReadData/2026/270643.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src5",
+      "title": "Rollback of seismic code of 2025",
+      "publisher": "Drishti IAS (secondary)",
+      "date": "2026-03-13",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src6",
+      "title": "State Energy Efficiency Index 2024 release",
+      "publisher": "PIB (Ministry of Power)",
+      "date": "2025-08-29",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161803",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src7",
+      "title": "State Energy Efficiency Index 2025, Tables 3-3 and 3-5",
+      "publisher": "BEE and AEEE",
+      "date": "2025-11-15",
+      "url": "https://beeindia.gov.in/WriteReadData/L45218/1386057920042276.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src8",
+      "title": "Energy policy update (ECBC states, bye-laws)",
+      "publisher": "IMPRI",
+      "date": "2024-12",
+      "url": "https://www.impriindia.com/insights/policy-update/energy/",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src9",
+      "title": "More states adopt building energy codes in India",
+      "publisher": "NRDC",
+      "date": "2023-04-10",
+      "url": "https://www.nrdc.org/bio/prima-madan/more-states-adopt-building-energy-codes-india",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src10",
+      "title": "Roadmap to fast-track adoption of ECBC at urban and local levels",
+      "publisher": "NITI Aayog",
+      "date": "2025-07",
+      "url": "https://www.niti.gov.in/sites/default/files/2025-07/Roadmap-to-Fast-Track-Adoption-and-Implementation-of-Energy-Conservation-Building-Code-ECBC-at-the-Urban-and-Local-levels.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src11",
+      "title": "Scenarios Towards Viksit Bharat and Net Zero: Buildings",
+      "publisher": "NITI Aayog",
+      "date": "2026-02",
+      "url": "https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src12",
+      "title": "IGBC home page counters",
+      "publisher": "IGBC (CII)",
+      "date": "2026-12-01",
+      "url": "https://igbc.in/",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src13",
+      "title": "Government incentives to IGBC rated projects",
+      "publisher": "IGBC (CII)",
+      "date": "accessed 2026-12-24",
+      "url": "https://igbc.in/governmentincentivestoigbc",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src14",
+      "title": "PACS certificate list (pages 1 to 3)",
+      "publisher": "BMTPC",
+      "date": "accessed 2026-12-24",
+      "url": "https://ibmct.bmtpc.org/ctp.html",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src15",
+      "title": "PACS Handbook 2020",
+      "publisher": "BMTPC",
+      "date": "2020-09-29",
+      "url": "https://www.bmtpc.org/DataFiles/CMS/file/PDF_Files/03_PACS_Handbook_BMTPC_2020.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src16",
+      "title": "PIB document on BMTPC PACs",
+      "publisher": "PIB",
+      "date": "2022-03",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202231424601.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src17",
+      "title": "USGBC global LEED rankings 2025",
+      "publisher": "ESG Broadcast",
+      "date": "2026-02-03",
+      "url": "https://esgbroadcast.com/broadcast/usgbc-global-leed-green-building-rankings-2025/",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src18",
+      "title": "CII GreenPro",
+      "publisher": "CII-GBC",
+      "date": "accessed 2026-12-24",
+      "url": "https://greenbusinesscentre.com/greenpro.php",
+      "verify": "fetched"
+    },
+    {
+      "id": "codes-src19",
+      "title": "SDG India Index 2023-24",
+      "publisher": "PIB (NITI Aayog)",
+      "date": "2024-07",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2032857",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src20",
+      "title": "Ease of Living Index (HUDCO Shelter Apr 2021)",
+      "publisher": "HUDCO",
+      "date": "2021-04",
+      "url": "https://hudco.org.in/writereaddata/EB/HUDCO-SHELTER-APR21/files/basic-html/page65.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src21",
+      "title": "CAG Report No. 8 of 2025, performance audit of PMAY-G",
+      "publisher": "CAG",
+      "date": "2025-05",
+      "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/Full_PA_PMAY-ReportNo-8_English_05-15-2025-signed-0694bb6ecc93c28.69875526.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src22",
+      "title": "CII-IGBC Green Synergy",
+      "publisher": "Construction World",
+      "date": "2026-08-31",
+      "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/cii-igbc-green-synergy-focuses-on-climate-resilient-development/96971",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src23",
+      "title": "Rajive Raturi v. Union of India (2024 INSC 858)",
+      "publisher": "Supreme Court of India",
+      "date": "2024-11-08",
+      "url": "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src24",
+      "title": "Draft rules for non-negotiable accessibility standards",
+      "publisher": "DEPwD",
+      "date": "2025 to 2026",
+      "url": "https://depwd.gov.in/gazette-notification-on-draft-rules-for-non-negotiable-accessibility-standards-for-buildings-and-built-environment/",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src25",
+      "title": "New quake map: 61% of India high risk",
+      "publisher": "Business Today",
+      "date": "2025-11-28",
+      "url": "https://www.businesstoday.in/amp/india/story/with-61-of-india-now-high-risk-new-quake-map-pushes-himalayan-belt-into-highest-danger-category-504182-2025-11-28",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src26",
+      "title": "BEE commercial buildings star rating",
+      "publisher": "BEE",
+      "date": "undated",
+      "url": "https://beeindia.gov.in/en/node/39597",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src27",
+      "title": "IFC/UNEP CCC brochure (EDGE global)",
+      "publisher": "IFC / UNEP CCC",
+      "date": "2025-07",
+      "url": "https://c2e2.unepccc.org/wp-content/uploads/sites/3/2025/07/access-sustainable-finance-with-green-resilient-buildings.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src28",
+      "title": "GreenPro Summit 2025",
+      "publisher": "MGS Architecture",
+      "date": "2025",
+      "url": "https://mgsarchitecture.in/updates/news/greenpro-summit-2025-opens-with-global-commitments-towards-low-carbon-innovation.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src29",
+      "title": "Next IAS: safer building codes delay",
+      "publisher": "Next IAS",
+      "date": "2026-03-25",
+      "url": "https://www.nextias.com/ca/current-affairs/25-03-2026/safer-building-codes-delay",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src30",
+      "title": "ECSBC 2024: what commercial buildings must do",
+      "publisher": "AOPL blog",
+      "date": "2025-06",
+      "url": "https://aopl.tech/blog/energy-conservation-building-code-ecsbc-2024-what-commercial-buildings-must-do",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src31",
+      "title": "Telangana cool roof policy",
+      "publisher": "NRDC",
+      "date": "2023",
+      "url": "https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src32",
+      "title": "Adoption of cool roof policy remains dismal",
+      "publisher": "Deccan Chronicle",
+      "date": "",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/adoption-of-ambitiously-carved-cool-roof-policy-remains-dismal-894896",
+      "verify": "snippet"
+    },
+    {
+      "id": "codes-src33",
+      "title": "Odisha government and BEE talk energy-efficient buildings",
+      "publisher": "Odisha Plus",
+      "date": "2026-12",
+      "url": "https://odisha.plus/2026/12/odisha-govt-bee-talks-energy-efficient-buildings/",
+      "verify": "snippet"
+    }
+  ]
+}

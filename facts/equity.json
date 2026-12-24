@@ -1,0 +1,1100 @@
+{
+  "lens": "equity",
+  "title": "Equity and exclusion",
+  "takeaways": [
+    "Most PMAY-G houses in women's names are joint titles; women hold sole title in about one in four.",
+    "Muslim and Scheduled Caste neighbourhoods get worse schools, clinics, water and sewerage in the same cities.",
+    "Over 38% of Scheduled Tribe members lived in kutcha houses in 2020-21, against 8.5% of others.",
+    "HLRN recorded 5,15,752 people evicted in 2023, the highest since its series began in 2017.",
+    "The Supreme Court in November 2024 barred demolition without a 15-day show-cause notice."
+  ],
+  "headline_stats": [
+    {
+      "id": "equity-s1",
+      "label": "Women owning house or land (alone/jointly)",
+      "value": "43.3",
+      "unit": "% of women 15-49",
+      "as_of": "2019-21",
+      "source_ids": [
+        "equity-src1",
+        "equity-src2"
+      ],
+      "verify": "snippet",
+      "note": "NFHS-5; combined house-or-land measure. Up from 38.4%."
+    },
+    {
+      "id": "equity-s2",
+      "label": "PMAY-G completed houses owned by women",
+      "value": "73",
+      "unit": "%",
+      "as_of": "13 Dec 2024",
+      "source_ids": [
+        "equity-src3"
+      ],
+      "verify": "snippet",
+      "note": "72.66 lakh sole, 1.22 crore joint, of 2.68 crore."
+    },
+    {
+      "id": "equity-s3",
+      "label": "PMAY-U houses in women's names",
+      "value": "more than 89",
+      "unit": "lakh",
+      "as_of": "5 Aug 2024",
+      "source_ids": [
+        "equity-src4"
+      ],
+      "verify": "fetched",
+      "note": "49.63 lakh sole, 39.44 lakh joint; men 16.79 lakh."
+    },
+    {
+      "id": "equity-s4",
+      "label": "People evicted in 2023",
+      "value": "5,15,752",
+      "unit": "people",
+      "as_of": "2023",
+      "source_ids": [
+        "equity-src9"
+      ],
+      "verify": "fetched",
+      "note": "HLRN; 2,22,686 in 2022."
+    },
+    {
+      "id": "equity-s5",
+      "label": "Homes demolished in 2023",
+      "value": "1,07,449",
+      "unit": "homes",
+      "as_of": "2023",
+      "source_ids": [
+        "equity-src10"
+      ],
+      "verify": "snippet",
+      "note": "HLRN; highest since 2017."
+    },
+    {
+      "id": "equity-s6",
+      "label": "People under threat of eviction",
+      "value": "about 17 million",
+      "unit": "people",
+      "as_of": "Mar 2024",
+      "source_ids": [
+        "equity-src9"
+      ],
+      "verify": "fetched",
+      "note": "HLRN estimate (1.7 crore)."
+    },
+    {
+      "id": "equity-s7",
+      "label": "Functional shelters for urban homeless (SUH)",
+      "value": "1,995",
+      "unit": "shelters",
+      "as_of": "3 Apr 2025",
+      "source_ids": [
+        "equity-src7"
+      ],
+      "verify": "snippet",
+      "note": "DAY-NULM; capacity 96,386 in 2022."
+    },
+    {
+      "id": "equity-s8",
+      "label": "Scheduled Tribe members in kutcha houses",
+      "value": "over 38",
+      "unit": "%",
+      "as_of": "2020-21",
+      "source_ids": [
+        "equity-src13"
+      ],
+      "verify": "fetched",
+      "note": "SC 18.4%, OBC 12.1%, others 8.5%. Kutcha includes semi-pucca."
+    },
+    {
+      "id": "equity-s9",
+      "label": "Rural households landless, mainly manual labour",
+      "value": "5.37 crore (29.97%)",
+      "unit": "households",
+      "as_of": "2011",
+      "source_ids": [
+        "equity-src14"
+      ],
+      "verify": "snippet",
+      "note": "SECC 2011, of 17.91 crore rural households."
+    },
+    {
+      "id": "equity-s10",
+      "label": "PMAY-G landless beneficiaries sanctioned houses",
+      "value": "2,68,480",
+      "unit": "beneficiaries",
+      "as_of": "25 Jul 2025",
+      "source_ids": [
+        "equity-src15"
+      ],
+      "verify": "fetched",
+      "note": "States must provide land."
+    },
+    {
+      "id": "equity-s11",
+      "label": "SVAMITVA property cards prepared",
+      "value": "about 3.10 crore",
+      "unit": "cards",
+      "as_of": "19 Mar 2026",
+      "source_ids": [
+        "equity-src12"
+      ],
+      "verify": "snippet",
+      "note": "For 1.87 lakh villages; 2.65 crore distributed."
+    },
+    {
+      "id": "equity-s12",
+      "label": "Garima Greh transgender shelter residents",
+      "value": "429",
+      "unit": "people",
+      "as_of": "19 Aug 2025",
+      "source_ids": [
+        "equity-src17"
+      ],
+      "verify": "fetched",
+      "note": "18 homes in 15 States/UTs."
+    }
+  ],
+  "charts": [
+    {
+      "id": "equity-c1",
+      "title": "People evicted, 2022 vs 2023",
+      "type": "bar",
+      "unit": "people",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "People evicted",
+          "points": [
+            {
+              "x": "2022",
+              "y": 222686
+            },
+            {
+              "x": "2023",
+              "y": 515752
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src9"
+      ],
+      "note": "HLRN. Over 1.68 million evicted 2017 to 2023."
+    },
+    {
+      "id": "equity-c2",
+      "title": "Persons living in kutcha houses by social group, 2020-21",
+      "type": "bar",
+      "unit": "%",
+      "x_label": "Social group",
+      "series": [
+        {
+          "name": "Kutcha incl. semi-pucca",
+          "points": [
+            {
+              "x": "ST",
+              "y": 38
+            },
+            {
+              "x": "SC",
+              "y": 18.4
+            },
+            {
+              "x": "OBC",
+              "y": 12.1
+            },
+            {
+              "x": "Others",
+              "y": 8.5
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src13"
+      ],
+      "note": "ST value is 'over 38%'. NSS 78 MIS via CEDA."
+    },
+    {
+      "id": "equity-c3",
+      "title": "PMAY-U ownership by gender, Aug 2024",
+      "type": "donut",
+      "unit": "lakh houses",
+      "x_label": "Owner",
+      "series": [
+        {
+          "name": "PMAY-U houses",
+          "points": [
+            {
+              "x": "Women sole",
+              "y": 49.63
+            },
+            {
+              "x": "Joint",
+              "y": 39.44
+            },
+            {
+              "x": "Men",
+              "y": 16.79
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src4"
+      ],
+      "note": "105.86 lakh houses with ownership recorded."
+    },
+    {
+      "id": "equity-c4",
+      "title": "PMAY-G houses owned by women, Dec 2024",
+      "type": "bar",
+      "unit": "lakh houses",
+      "x_label": "Title type",
+      "series": [
+        {
+          "name": "Women ownership",
+          "points": [
+            {
+              "x": "Sole (women)",
+              "y": 72.66
+            },
+            {
+              "x": "Joint with husband",
+              "y": 122
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src3"
+      ],
+      "note": "Of 268 lakh (2.68 crore) completed houses."
+    },
+    {
+      "id": "equity-c5",
+      "title": "Landlord response probability by applicant group (online audit)",
+      "type": "bar",
+      "unit": "probability",
+      "x_label": "Applicant",
+      "series": [
+        {
+          "name": "Callback probability",
+          "points": [
+            {
+              "x": "Upper-caste Hindu",
+              "y": 0.35
+            },
+            {
+              "x": "Muslim",
+              "y": 0.22
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src6"
+      ],
+      "note": "Datta and Pathania 2016; no clear SC or OBC penalty."
+    },
+    {
+      "id": "equity-c6",
+      "title": "Shelters for urban homeless operational",
+      "type": "line",
+      "unit": "shelters",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "Operational/functional SUH",
+          "points": [
+            {
+              "x": "2019",
+              "y": 1411
+            },
+            {
+              "x": "2022",
+              "y": 1678
+            },
+            {
+              "x": "2025",
+              "y": 1995
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src27",
+        "equity-src8",
+        "equity-src7"
+      ],
+      "note": "Lok Sabha replies; exact PDFs unconfirmed."
+    },
+    {
+      "id": "equity-c7",
+      "title": "Stamp duty for women vs men",
+      "type": "bar",
+      "unit": "% of property value",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Women",
+          "points": [
+            {
+              "x": "Delhi",
+              "y": 4.0
+            },
+            {
+              "x": "Haryana urban",
+              "y": 5.0
+            },
+            {
+              "x": "Haryana rural",
+              "y": 3.0
+            },
+            {
+              "x": "Uttar Pradesh",
+              "y": 6.0
+            }
+          ]
+        },
+        {
+          "name": "Men",
+          "points": [
+            {
+              "x": "Delhi",
+              "y": 6.0
+            },
+            {
+              "x": "Haryana urban",
+              "y": 7.0
+            },
+            {
+              "x": "Haryana rural",
+              "y": 5.0
+            },
+            {
+              "x": "Uttar Pradesh",
+              "y": 7.0
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src23"
+      ],
+      "note": "Maharashtra gives a 1 point concession and is not plotted. Haryana urban joint rate 6%.",
+      "auto": "viz1",
+      "derived_from": [
+        "equity-t3"
+      ]
+    },
+    {
+      "id": "equity-c8",
+      "title": "Shelters for urban homeless: operational vs sanctioned, Jan 2018",
+      "type": "bar",
+      "unit": "shelters",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Operational",
+          "points": [
+            {
+              "x": "Delhi",
+              "y": 201.0
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 129.0
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 102.0
+            },
+            {
+              "x": "Bihar",
+              "y": 31.0
+            },
+            {
+              "x": "Uttar Pradesh",
+              "y": 5.0
+            }
+          ]
+        },
+        {
+          "name": "Sanctioned",
+          "points": [
+            {
+              "x": "Delhi",
+              "y": 216.0
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 133.0
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 141.0
+            },
+            {
+              "x": "Bihar",
+              "y": 114.0
+            },
+            {
+              "x": "Uttar Pradesh",
+              "y": 92.0
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src20"
+      ],
+      "note": "",
+      "auto": "viz1",
+      "derived_from": [
+        "equity-t4"
+      ]
+    },
+    {
+      "id": "equity-c9",
+      "title": "Share of sanctioned homeless shelters operational, Jan 2018",
+      "type": "hbar",
+      "unit": "% of sanctioned",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Operational",
+          "points": [
+            {
+              "x": "Madhya Pradesh",
+              "y": 97.0
+            },
+            {
+              "x": "Delhi",
+              "y": 93.1
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 72.3
+            },
+            {
+              "x": "Bihar",
+              "y": 27.2
+            },
+            {
+              "x": "Uttar Pradesh",
+              "y": 5.4
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "equity-src20"
+      ],
+      "note": "Computed from the operational and sanctioned counts for each state in the same table.",
+      "auto": "viz1",
+      "derived_from": [
+        "equity-t4"
+      ],
+      "computed": true
+    }
+  ],
+  "tables": [
+    {
+      "id": "equity-t1",
+      "title": "Supreme Court demolition guidelines, 13 Nov 2024 (press summaries)",
+      "columns": [
+        "Rule",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Show-cause notice",
+          "Returnable in 15 days or local-law time, whichever is later"
+        ],
+        [
+          "Service",
+          "Registered post and affixed to structure"
+        ],
+        [
+          "After final order",
+          "Further 15 days to remove or appeal"
+        ],
+        [
+          "Record",
+          "Demolitions to be videographed"
+        ],
+        [
+          "Admin",
+          "District nodal officer in 1 month; digital portal in 3 months"
+        ],
+        [
+          "Liability",
+          "Contempt; officials personally liable for restitution"
+        ]
+      ],
+      "source_ids": [
+        "equity-src11"
+      ]
+    },
+    {
+      "id": "equity-t2",
+      "title": "SVAMITVA progress",
+      "columns": [
+        "Date",
+        "Villages drone-surveyed",
+        "Property cards prepared"
+      ],
+      "rows": [
+        [
+          "6 Aug 2025",
+          "3.26 lakh of 3.44 lakh",
+          "2.63 crore (1.73 lakh villages)"
+        ],
+        [
+          "10 Feb 2026",
+          "NF",
+          "3.06 crore (1.86 lakh villages)"
+        ],
+        [
+          "19 Mar 2026",
+          "3.29 lakh of 3.44 lakh",
+          "about 3.10 crore (1.87 lakh villages); 2.65 crore distributed"
+        ]
+      ],
+      "source_ids": [
+        "equity-src30",
+        "equity-src31",
+        "equity-src12"
+      ]
+    },
+    {
+      "id": "equity-t3",
+      "title": "Stamp duty for women vs men (secondary portals, 2024 to 2026)",
+      "columns": [
+        "State",
+        "Women",
+        "Men"
+      ],
+      "rows": [
+        [
+          "Delhi",
+          "4%",
+          "6%"
+        ],
+        [
+          "Haryana urban",
+          "5%",
+          "7% (joint 6%)"
+        ],
+        [
+          "Haryana rural",
+          "3%",
+          "5%"
+        ],
+        [
+          "Uttar Pradesh",
+          "6%",
+          "7%"
+        ],
+        [
+          "Maharashtra",
+          "1 point concession (sole name)",
+          "NF"
+        ]
+      ],
+      "source_ids": [
+        "equity-src23"
+      ]
+    },
+    {
+      "id": "equity-t4",
+      "title": "Shelters for urban homeless operational by state, Jan 2018",
+      "columns": [
+        "State",
+        "Operational",
+        "Sanctioned"
+      ],
+      "rows": [
+        [
+          "Delhi",
+          "201",
+          "216"
+        ],
+        [
+          "Madhya Pradesh",
+          "129",
+          "133"
+        ],
+        [
+          "Tamil Nadu",
+          "102",
+          "141"
+        ],
+        [
+          "Bihar",
+          "31",
+          "114"
+        ],
+        [
+          "Uttar Pradesh",
+          "5",
+          "92"
+        ]
+      ],
+      "source_ids": [
+        "equity-src20"
+      ]
+    },
+    {
+      "id": "equity-t5",
+      "title": "State homestead land support for PMAY-G landless (Jul 2025)",
+      "columns": [
+        "State",
+        "Scheme",
+        "Support"
+      ],
+      "rows": [
+        [
+          "Bihar",
+          "Mukhyamantri Awaas Sthal Kray Sahayata Yojana",
+          "Rs 60,000 to buy land"
+        ],
+        [
+          "Odisha",
+          "Vasundhara",
+          "Land rights and housing for landless poor"
+        ],
+        [
+          "Maharashtra",
+          "Pandit Deen Dayal Upadhyay Gharkool Jaga Kharedi Arthsahay Yojana",
+          "Rs 1,00,000 for 500 sq ft"
+        ],
+        [
+          "Tamil Nadu",
+          "NF",
+          "Land free of cost"
+        ]
+      ],
+      "source_ids": [
+        "equity-src15"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "NFHS-5 women owning house or land",
+      "values": [
+        "43.3% all-India final (ForumIAS, Next IAS)",
+        "41.6% Phase 1, 32 states/UTs (Scroll)"
+      ],
+      "source_ids": [
+        "equity-src1",
+        "equity-src21"
+      ]
+    },
+    {
+      "topic": "PMAY-U 2.0 share allotted to women",
+      "values": [
+        "92%, 17.19 of 18.77 lakh, Sep 2026 (PIB)",
+        "97%, PIB release 17 Jun 2026 (search summary, PRID not identified)"
+      ],
+      "source_ids": [
+        "equity-src29"
+      ]
+    },
+    {
+      "topic": "Dalit rental discrimination",
+      "values": [
+        "Exclusion of Dalits in person; phone rejection 18% Dalit vs 31% Muslim vs 0% upper caste (Thorat et al. 2015, low-confidence repost)",
+        "No clear SC callback penalty (Datta and Pathania 2016)"
+      ],
+      "source_ids": [
+        "equity-src6",
+        "equity-src32"
+      ]
+    },
+    {
+      "topic": "SC demolition notice period wording",
+      "values": [
+        "15 days or local-law time, whichever is later (most summaries)",
+        "whichever comes first (one press summary)"
+      ],
+      "source_ids": [
+        "equity-src11"
+      ]
+    },
+    {
+      "topic": "SUH shelter capacity",
+      "values": [
+        "1,678 functional, capacity 96,386, 2022 (Lok Sabha)",
+        "2,443 sanctioned, 1,712 operational, over 1.2 lakh capacity (PIB, undated)"
+      ],
+      "source_ids": [
+        "equity-src8",
+        "equity-src28"
+      ]
+    },
+    {
+      "topic": "Homeless population",
+      "values": [
+        "1,772,889, Census 2011 (Lok Sabha reply)",
+        "over 4 million (HLRN)"
+      ],
+      "source_ids": [
+        "equity-src33",
+        "equity-src9"
+      ]
+    },
+    {
+      "topic": "PMAY-G landless beneficiaries given land",
+      "values": [
+        "3,60,837 of 5,73,311 identified (Rajya Sabha, presumed Feb 2024)",
+        "3.26 lakh of 5.62 lakh had land or assistance (Organiser, Aug 2026)"
+      ],
+      "source_ids": [
+        "equity-src16",
+        "equity-src26"
+      ]
+    },
+    {
+      "topic": "Delhi stamp duty concession for women",
+      "values": [
+        "2 points: 4% vs 6% (Urban Money, Housing.com)",
+        "1 point (some other sources)"
+      ],
+      "source_ids": [
+        "equity-src23"
+      ]
+    },
+    {
+      "topic": "Senior living demand by 2030",
+      "values": [
+        "2.1 million units (JLL-ASLI, Sep 2026)",
+        "2.3 million units (JLL-ASLI, Nov 2024)"
+      ],
+      "source_ids": [
+        "equity-src18",
+        "equity-src34"
+      ]
+    },
+    {
+      "topic": "Sanctioned SUH shelters, Jan 2018",
+      "values": [
+        "1,330 (Rajya Sabha reply, as reported)",
+        "1,331 (same article)"
+      ],
+      "source_ids": [
+        "equity-src20"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: PMAY-U 2.0 sole vs joint split for women.",
+    "NF: Stamp duty rates verified from state notifications (2025-26).",
+    "NF: Single women and widows' housing schemes and outcomes.",
+    "NF: Safetipin audit findings.",
+    "NF: NSS 76 or NFHS-5 housing condition by social group from primary tables.",
+    "NF: Gujarat Disturbed Areas Act coverage and permissions.",
+    "NF: Muslim ghettoisation figures for Ahmedabad (Juhapura) and Mumbai.",
+    "NF: ARHC occupancy and Model 2 progress for 2025-26.",
+    "NF: HLRN eviction figures for 2024 and 2025.",
+    "NF: Compliance with Nov 2024 Supreme Court guidelines.",
+    "NF: Disability housing data (RPwD s.37 outcomes).",
+    "NF: Old age homes and residents (AVYAY/IPSrC).",
+    "NF: Women's names on SVAMITVA property cards.",
+    "NF: Post-2011 official homeless count."
+  ],
+  "actors_mentioned": [
+    "Housing and Land Rights Network (HLRN)",
+    "Supreme Court of India",
+    "MoHUA",
+    "Ministry of Rural Development",
+    "Ministry of Panchayati Raj (SVAMITVA)",
+    "MoSJE",
+    "DAY-NULM",
+    "Development Data Lab (SHRUG)",
+    "UNU-WIDER",
+    "CEDA",
+    "LBSNAA",
+    "JLL",
+    "ASLI",
+    "CAG",
+    "MoHFW (NFHS)"
+  ],
+  "sources": [
+    {
+      "id": "equity-src1",
+      "title": "What they own: NFHS on women property ownership",
+      "publisher": "ForumIAS",
+      "date": "NF",
+      "url": "https://forumias.com/blog/what-they-own-nfhs-on-women-property-ownership-isnt-conclusive/",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src2",
+      "title": "Women-specific findings of NFHS-5",
+      "publisher": "Next IAS",
+      "date": "30 Nov 2021",
+      "url": "https://www.nextias.com/ca/current-affairs/30-11-2021/women-specific-findings-of-nfhs-5",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src3",
+      "title": "2.68 crore rural houses completed under PMAY-G, women ownership at 73%",
+      "publisher": "Elets eGov",
+      "date": "Dec 2024",
+      "url": "https://egov.eletsonline.com/2024/12/2-68-crore-rural-houses-completed-under-pmay-g-scheme-women-ownership-at-73-per-cent/",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src4",
+      "title": "PMAY-U ownership by gender (Parliament reply)",
+      "publisher": "PIB / MoHUA",
+      "date": "5 Aug 2024",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2041569",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src5",
+      "title": "Residential Segregation and Unequal Access to Local Public Services in India (Asher et al.)",
+      "publisher": "American Economic Review",
+      "date": "2026",
+      "url": "https://www.aeaweb.org/doi/10.1257/aer.20240179",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src6",
+      "title": "UNU-WIDER WP 2016/55 (Datta and Pathania)",
+      "publisher": "UNU-WIDER",
+      "date": "2016",
+      "url": "https://www3.wider.unu.edu/sites/default/files/wp2016-55.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src7",
+      "title": "Lok Sabha AU1601 (SUH shelters)",
+      "publisher": "Lok Sabha",
+      "date": "3 Apr 2025",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2988834/1/AU1601_Ex1g5y.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src8",
+      "title": "Lok Sabha AU739 (SUH 2022)",
+      "publisher": "Lok Sabha",
+      "date": "2022",
+      "url": "https://eparlib.nic.in/bitstream/123456789/968097/1/AU739.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src9",
+      "title": "Report: 294 houses demolished on a daily basis in 2023 in India (HLRN)",
+      "publisher": "SabrangIndia",
+      "date": "6 Mar 2024",
+      "url": "https://sabrangindia.in/report-294-houses-demolished-on-a-daily-basis-in-2023-in-india/",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src10",
+      "title": "7.4 lakh evicted in past 2 yrs, highest in 2023 (HLRN)",
+      "publisher": "ThePrint",
+      "date": "Mar 2024",
+      "url": "https://theprint.in/india/7-4-lakh-evicted-in-past-2-yrs-highest-in-2023-shows-report-by-housing-rights-body/1987648",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src11",
+      "title": "Bulldozer judgement: SC lays down guidelines",
+      "publisher": "Deccan Herald",
+      "date": "13 Nov 2024",
+      "url": "https://www.deccanherald.com/india/bulldozer-judgement-sc-lays-down-guidelines-says-no-demolition-without-15-days-notice-3274899",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src12",
+      "title": "SVAMITVA progress release",
+      "publisher": "PIB",
+      "date": "25 Mar 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244931",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src13",
+      "title": "How many Indians live in a pucca house with basic amenities?",
+      "publisher": "CEDA",
+      "date": "9 Jun 2023",
+      "url": "https://ceda.ifre.org.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities/",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src14",
+      "title": "First caste census released in 80 years (SECC 2011)",
+      "publisher": "The Wire",
+      "date": "Jul 2015",
+      "url": "https://thewire.in/economy/first-caste-census-released-in-80-years",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src15",
+      "title": "PMAY-G landless beneficiaries",
+      "publisher": "PIB / MoRD",
+      "date": "25 Jul 2025",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2148467",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src16",
+      "title": "Rajya Sabha reply on PMAY-G landless",
+      "publisher": "Rajya Sabha",
+      "date": "7 Feb 2024 (presumed)",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/747721/1/PQ_263_07022024_U543_p276_p279.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src17",
+      "title": "Garima Greh shelters (Lok Sabha reply)",
+      "publisher": "PIB / MoSJE",
+      "date": "19 Aug 2025",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2157945",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src18",
+      "title": "India's Silver Economy: From Niche to Necessity",
+      "publisher": "JLL and ASLI",
+      "date": "7 Sep 2026",
+      "url": "https://www.jll.com/en-in/insights/india-silver-economy-from-niche-to-necessity",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src19",
+      "title": "Rajya Sabha U3580 (ARHC Model 1)",
+      "publisher": "Rajya Sabha",
+      "date": "4 Apr 2022",
+      "url": "https://rsdebate.nic.in/bitstream/123456789/727000/1/PQ_256_04042022_U3580_p172_p173.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src20",
+      "title": "DAY-NULM: 60 pc of sanctioned shelters operational in 25 states",
+      "publisher": "Greater Kashmir",
+      "date": "9 Jan 2018",
+      "url": "https://www.greaterkashmir.com/business/day-nulm-scheme-60-pc-of-sanctioned-shelters-for-homeless-operational-in-25-states/",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src21",
+      "title": "NFHS-5 Phase 1 women ownership",
+      "publisher": "Scroll",
+      "date": "NF",
+      "url": "https://scroll.in/article/989157/scroll_in",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src22",
+      "title": "Lok Sabha reply on PMAY-G women ownership",
+      "publisher": "Lok Sabha",
+      "date": "Aug 2023",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2993578/1/AS362_ZRAiGf.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src23",
+      "title": "Stamp duty concession for women",
+      "publisher": "Urban Money",
+      "date": "NF",
+      "url": "https://www.urbanmoney.com/home-loan/stamp-duty-concession-for-women-hloth",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src24",
+      "title": "Women property buyers: stamp duty concession study (Singh and Arora)",
+      "publisher": "LBSNAA",
+      "date": "Dec 2013",
+      "url": "https://www.lbsnaa.gov.in/storage/uploads/pdf_data/1740657833_11-women_property_buyers_cover.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "equity-src25",
+      "title": "CAG audit chapter, Odisha PMAY-G landless",
+      "publisher": "CAG",
+      "date": "2024",
+      "url": "https://cag.gov.in/uploads/download_audit_report/2024/22.Chapter-8---Copy-066e27b7bee4885.31552820.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src26",
+      "title": "From landless to homeowners: PMAY-G push for 5.62 lakh rural families",
+      "publisher": "Organiser",
+      "date": "14 Aug 2026",
+      "url": "https://organiser.org/2026/08/14/375143/bharat/from-landless-to-homeowners-centre-pushes-pmay-g-housing-for-5-62-lakh-rural-families/",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src27",
+      "title": "Lok Sabha AS368 (SUH 2019)",
+      "publisher": "Lok Sabha",
+      "date": "2019",
+      "url": "https://eparlib.nic.in/bitstream/123456789/953214/1/AS368.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src28",
+      "title": "PIB release on SUH shelters (undated)",
+      "publisher": "PIB",
+      "date": "NF",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1846994",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src29",
+      "title": "PMAY-U 2.0 sanctions and women allotment",
+      "publisher": "PIB / MoHUA",
+      "date": "Sep 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2309343",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src30",
+      "title": "Lok Sabha AU3747 (SVAMITVA)",
+      "publisher": "Lok Sabha",
+      "date": "6 Aug 2025",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2995493/1/AU3747_2uhiCX.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src31",
+      "title": "SVAMITVA release",
+      "publisher": "PIB",
+      "date": "10 Feb 2026",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225839",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src32",
+      "title": "Study shows national capital rental discrimination (repost of Indian Express table, Thorat et al.)",
+      "publisher": "communalism.blogspot.com",
+      "date": "Jun 2015",
+      "url": "https://communalism.blogspot.com/2015/06/india-study-shows-national-capital.html?m=1",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src33",
+      "title": "Lok Sabha reply on houseless population (Census 2011)",
+      "publisher": "Lok Sabha",
+      "date": "NF",
+      "url": "https://eparlib.nic.in/bitstream/123456789/650030/1/149249.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "equity-src34",
+      "title": "Demand for senior living expected to hit 2.3 million units by 2030",
+      "publisher": "Business Today",
+      "date": "15 Nov 2024",
+      "url": "https://businesstoday.in/personal-finance/retirement-planning/story/demand-for-senior-living-expected-to-hit-23-million-units-by-2030-453908-2024-11-15",
+      "verify": "snippet"
+    }
+  ]
+}

@@ -1,0 +1,913 @@
+{
+ "lens": "public",
+ "title": "Public buildings and heritage",
+ "takeaways": [
+  "India has 14.7 lakh schools, but only 36.8% have toilets for disabled children.",
+  "About 3.36 lakh Anganwadi centres ran in rented buildings in 2023.",
+  "Odisha's 879 shelters helped move about 1.2 million people before Cyclone Fani.",
+  "Government rooftops carry 1,825 MW of solar, but no green rating is mandatory.",
+  "Heritage counts move year to year, so every count needs its date."
+ ],
+ "headline_stats": [
+  {
+   "id": "public-s1",
+   "label": "Schools in India",
+   "value": "14,71,473",
+   "unit": "schools",
+   "as_of": "2024-25",
+   "source_ids": [
+    "public-src1"
+   ],
+   "verify": "fetched",
+   "note": "Serving 24,69,32,680 students."
+  },
+  {
+   "id": "public-s2",
+   "label": "Schools with disabled-accessible (CWSN) toilets",
+   "value": "36.8",
+   "unit": "% (5,23,143 schools)",
+   "as_of": "2024-25",
+   "source_ids": [
+    "public-src1"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "public-s3",
+   "label": "Schools with ramps and handrails",
+   "value": "54.9",
+   "unit": "%",
+   "as_of": "2024-25",
+   "source_ids": [
+    "public-src3"
+   ],
+   "verify": "snippet",
+   "note": "EFA gives 72.0%; denominators differ (see conflicts)."
+  },
+  {
+   "id": "public-s4",
+   "label": "Sub-centres in government buildings",
+   "value": "69.1",
+   "unit": "%",
+   "as_of": "2022",
+   "source_ids": [
+    "public-src6",
+    "public-src5"
+   ],
+   "verify": "snippet",
+   "note": "PHCs: 91.1%. Total sub-centres 1,69,615 (HDI 2022-23)."
+  },
+  {
+   "id": "public-s5",
+   "label": "Anganwadis in rented buildings",
+   "value": "3,36,237 of 13,92,171",
+   "unit": "centres",
+   "as_of": "2023-08",
+   "source_ids": [
+    "public-src7"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "public-s13",
+   "label": "Anganwadis in rented buildings, share",
+   "value": "24.2",
+   "unit": "%",
+   "as_of": "2023-08",
+   "source_ids": [
+    "public-src7"
+   ],
+   "verify": "snippet",
+   "note": "Computed from 3,36,237 centres in rented buildings and 13,92,171 centres (Aug 2023).",
+   "computed": true,
+   "derived_from": [
+    "public-s5"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "public-s6",
+   "label": "Anganwadis in own buildings",
+   "value": "6,78,449",
+   "unit": "centres",
+   "as_of": "2025-02-28",
+   "source_ids": [
+    "public-src8"
+   ],
+   "verify": "snippet",
+   "note": "Exact source document not confirmed."
+  },
+  {
+   "id": "public-s7",
+   "label": "Odisha multipurpose cyclone/flood shelters",
+   "value": "879",
+   "unit": "shelters",
+   "as_of": "2019",
+   "source_ids": [
+    "public-src10",
+    "public-src13"
+   ],
+   "verify": "snippet",
+   "note": "Other counts: 814 and 844 (see conflicts). 2026 count: NF."
+  },
+  {
+   "id": "public-s8",
+   "label": "Rooftop solar on government buildings",
+   "value": "1,825.62",
+   "unit": "MW on 91,574 buildings",
+   "as_of": "2025-11-04",
+   "source_ids": [
+    "public-src16"
+   ],
+   "verify": "snippet",
+   "note": "Central plus state buildings combined."
+  },
+  {
+   "id": "public-s9",
+   "label": "Govt buildings given GRIHA rating fee support",
+   "value": "97",
+   "unit": "buildings",
+   "as_of": "date NF",
+   "source_ids": [
+    "public-src18"
+   ],
+   "verify": "snippet",
+   "note": "No proposal to make GRIHA or rooftop solar mandatory."
+  },
+  {
+   "id": "public-s10",
+   "label": "UNESCO World Heritage properties in India",
+   "value": "44",
+   "unit": "properties",
+   "as_of": "2025-07-11",
+   "source_ids": [
+    "public-src21"
+   ],
+   "verify": "snippet",
+   "note": "62 on the Tentative List."
+  },
+  {
+   "id": "public-s11",
+   "label": "ASI centrally protected monuments",
+   "value": "3,686",
+   "unit": "monuments",
+   "as_of": "date NF (likely 2025-26)",
+   "source_ids": [
+    "public-src22"
+   ],
+   "verify": "snippet",
+   "note": "Earlier counts 3,693 and 3,696."
+  },
+  {
+   "id": "public-s12",
+   "label": "Children killed in Jhalawar school collapse",
+   "value": "7",
+   "unit": "children (28 injured)",
+   "as_of": "2025-07-25",
+   "source_ids": [
+    "public-src35",
+    "public-src36"
+   ],
+   "verify": "snippet",
+   "note": "Building was not on the district list of unsafe schools."
+  }
+ ],
+ "charts": [
+  {
+   "id": "public-c1",
+   "title": "School facilities, 2024-25",
+   "type": "hbar",
+   "unit": "% of schools",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Share of schools",
+     "points": [
+      {
+       "x": "Drinking water",
+       "y": 99.3
+      },
+      {
+       "x": "Boys' toilets",
+       "y": 94.5
+      },
+      {
+       "x": "Electricity",
+       "y": 93.7
+      },
+      {
+       "x": "Ramps",
+       "y": 75.5
+      },
+      {
+       "x": "CWSN toilets",
+       "y": 36.8
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "public-src2",
+    "public-src1"
+   ],
+   "note": "CWSN toilets from CRY; others from Education for All in India. Functional rates are lower (electricity 92.0%, boys' toilets 90.7%)."
+  },
+  {
+   "id": "public-c2",
+   "title": "Schools with ramps and handrails",
+   "type": "line",
+   "unit": "% of schools",
+   "x_label": "UDISE+ year",
+   "series": [
+    {
+     "name": "Ramps with handrails",
+     "points": [
+      {
+       "x": "2022-23",
+       "y": 51.0
+      },
+      {
+       "x": "2023-24",
+       "y": 52.3
+      },
+      {
+       "x": "2024-25",
+       "y": 54.9
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "public-src3"
+   ],
+   "note": "A 2026 PIB document reportedly gives 58.2%, year unverified."
+  },
+  {
+   "id": "public-c3",
+   "title": "Where Anganwadi centres run (Aug 2023)",
+   "type": "donut",
+   "unit": "centres",
+   "x_label": "",
+   "series": [
+    {
+     "name": "AWCs",
+     "points": [
+      {
+       "x": "Government buildings",
+       "y": 674771
+      },
+      {
+       "x": "Rented buildings",
+       "y": 336237
+      },
+      {
+       "x": "Schools",
+       "y": 240120
+      },
+      {
+       "x": "Panchayat or community buildings",
+       "y": 141043
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "public-src7"
+   ],
+   "note": "Total operational 13,92,171."
+  },
+  {
+   "id": "public-c4",
+   "title": "Rural health facilities in government buildings",
+   "type": "bar",
+   "unit": "% of facilities",
+   "x_label": "Facility",
+   "series": [
+    {
+     "name": "2005",
+     "points": [
+      {
+       "x": "Sub-centres",
+       "y": 43.8
+      },
+      {
+       "x": "PHCs",
+       "y": 69
+      }
+     ]
+    },
+    {
+     "name": "2022",
+     "points": [
+      {
+       "x": "Sub-centres",
+       "y": 69.1
+      },
+      {
+       "x": "PHCs",
+       "y": 91.1
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "public-src6"
+   ],
+   "note": "Rural Health Statistics via search summary."
+  },
+  {
+   "id": "public-c5",
+   "title": "Schools with electricity",
+   "type": "bar",
+   "unit": "% of schools",
+   "x_label": "UDISE+ year",
+   "series": [
+    {
+     "name": "Electricity",
+     "points": [
+      {
+       "x": "2022-23",
+       "y": 91.7
+      },
+      {
+       "x": "2024-25",
+       "y": 93.6
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "public-src3"
+   ],
+   "note": ""
+  }
+ ],
+ "tables": [
+  {
+   "id": "public-t1",
+   "title": "Odisha cyclone shelters",
+   "columns": [
+    "Item",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Multipurpose cyclone/flood shelters",
+     "879 (2019)"
+    ],
+    [
+     "Fani 2019 evacuation",
+     "9,177 shelters used; record 1.2 million people in 24 hours (CM)"
+    ],
+    [
+     "Management",
+     "Village Cyclone Shelter Management and Maintenance Committees; Sarpanch ex officio President"
+    ]
+   ],
+   "source_ids": [
+    "public-src10",
+    "public-src13",
+    "public-src14",
+    "public-src15"
+   ]
+  },
+  {
+   "id": "public-t2",
+   "title": "Government building energy",
+   "columns": [
+    "Item",
+    "Figure",
+    "As of"
+   ],
+   "rows": [
+    [
+     "Rooftop solar on central and state govt buildings",
+     "1,825.62 MW on 91,574 buildings",
+     "2025-11-04"
+    ],
+    [
+     "Central govt buildings solarised (action plans)",
+     "about 854 MW, 41,972 buildings, about 58%",
+     "date NF"
+    ],
+    [
+     "GRIHA rating fee support",
+     "97 government buildings; no mandate",
+     "date NF"
+    ],
+    [
+     "EESL buildings programme",
+     "more than 10,000 buildings retrofitted (incl. railway stations)",
+     "date NF"
+    ],
+    [
+     "Mumbai municipal buildings",
+     "about 16.5% of BMC electricity use",
+     "2025"
+    ]
+   ],
+   "source_ids": [
+    "public-src16",
+    "public-src17",
+    "public-src18",
+    "public-src19",
+    "public-src20"
+   ]
+  },
+  {
+   "id": "public-t3",
+   "title": "Heritage at a glance",
+   "columns": [
+    "Item",
+    "Figure"
+   ],
+   "rows": [
+    [
+     "UNESCO World Heritage properties",
+     "44 (Jul 2025); 62 on Tentative List"
+    ],
+    [
+     "Missing ASI monuments flagged by CAG (2013)",
+     "92; 68 traced, 24 untraced by Feb 2023"
+    ],
+    [
+     "HRIDAY (Dec 2014 to Mar 2019)",
+     "77 projects, Rs 418.06 crore, 12 cities"
+    ],
+    [
+     "New Parliament Building estimate",
+     "Rs 971 crore (2021)"
+    ],
+    [
+     "Hall of Nations, Pragati Maidan",
+     "Demolished overnight around 23 Apr 2017"
+    ],
+    [
+     "Ahmedabad World Heritage City (2017)",
+     "UNESCO flags weak implementation of management plan"
+    ]
+   ],
+   "source_ids": [
+    "public-src21",
+    "public-src25",
+    "public-src27",
+    "public-src29",
+    "public-src32",
+    "public-src34"
+   ]
+  },
+  {
+   "id": "public-t4",
+   "title": "Anganwadi buildings pipeline",
+   "columns": [
+    "Item",
+    "Figure"
+   ],
+   "rows": [
+    [
+     "New AWC buildings planned (Saksham Anganwadi)",
+     "50,000 over five years (10,000 a year)"
+    ],
+    [
+     "AWCs in own buildings (Feb 2025)",
+     "6,78,449"
+    ]
+   ],
+   "source_ids": [
+    "public-src9",
+    "public-src8"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Schools with ramps and handrails 2024-25",
+   "values": [
+    "54.9% (PIB)",
+    "72.0% (Education for All in India)"
+   ],
+   "source_ids": [
+    "public-src3",
+    "public-src2"
+   ]
+  },
+  {
+   "topic": "Girls' toilets in schools 2024-25",
+   "values": [
+    "97.3% (PIB)",
+    "96.6% (CRY, computed)",
+    "96.8% and 96.6% on same page (EFA)"
+   ],
+   "source_ids": [
+    "public-src3",
+    "public-src1",
+    "public-src2"
+   ]
+  },
+  {
+   "topic": "Schools with electricity",
+   "values": [
+    "93.6% (PIB, 2024-25)",
+    "93.7% (EFA, 2024-25)",
+    "95% (PIB document Aug 2026, year unverified)"
+   ],
+   "source_ids": [
+    "public-src3",
+    "public-src2",
+    "public-src4"
+   ]
+  },
+  {
+   "topic": "Odisha multipurpose shelters",
+   "values": [
+    "879 (Kalahandi district, WEF)",
+    "814 = 503 cyclone + 311 flood (OSDMA brochure)",
+    "844 (Outlook)"
+   ],
+   "source_ids": [
+    "public-src10",
+    "public-src11",
+    "public-src12"
+   ]
+  },
+  {
+   "topic": "ASI centrally protected monuments",
+   "values": [
+    "3,696 (Lok Sabha, Feb 2023)",
+    "3,693 (2023 reply)",
+    "3,686 (ThePrint, later)"
+   ],
+   "source_ids": [
+    "public-src23",
+    "public-src24",
+    "public-src22"
+   ]
+  },
+  {
+   "topic": "Untraced monuments",
+   "values": [
+    "24 untraced (Feb 2023)",
+    "none untraceable at present (later reply via ThePrint)"
+   ],
+   "source_ids": [
+    "public-src25",
+    "public-src22"
+   ]
+  },
+  {
+   "topic": "HRIDAY funds released",
+   "values": [
+    "Rs 310.43 crore of Rs 422.61 crore (PIB, Dec 2018)",
+    "Rs 276.39 crore of about Rs 421 crore (Lok Sabha reply)"
+   ],
+   "source_ids": [
+    "public-src26",
+    "public-src28"
+   ]
+  },
+  {
+   "topic": "Central Vista cost",
+   "values": [
+    "about Rs 13,450 crore (Wikipedia)",
+    "Rs 20,000 crore cited by others; government calls it a rough estimate"
+   ],
+   "source_ids": [
+    "public-src30",
+    "public-src31"
+   ]
+  },
+  {
+   "topic": "Hall of Nations demolition date",
+   "values": [
+    "about 23 Apr 2017 (PTI)",
+    "24 Mar 2017 (The Wire item)"
+   ],
+   "source_ids": [
+    "public-src32",
+    "public-src33"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: share of schools in pucca buildings and dilapidated classrooms (UDISE+ 2024-25).",
+  "NF: national tally of school building collapses 2024 to 2026.",
+  "NF: exact HDI 2022-23 counts of SCs, PHCs, CHCs in government vs rented buildings.",
+  "NF: share of Anganwadis in own pucca buildings; Saksham upgrades achieved.",
+  "NF: current (2026) OSDMA shelter count.",
+  "NF: panchayat bhawan coverage and community building counts.",
+  "NF: current EESL building retrofit counts and savings; any GRIHA mandate for central buildings.",
+  "NF: state-protected and INTACH-listed building counts.",
+  "NF: final Central Vista spend; UNESCO 2026 inscriptions."
+ ],
+ "actors_mentioned": [
+  "Ministry of Education",
+  "MoHFW",
+  "Ministry of Women and Child Development",
+  "OSDMA",
+  "CPWD",
+  "MNRE",
+  "EESL",
+  "GRIHA Council",
+  "BMC (MCGM)",
+  "ASI",
+  "UNESCO",
+  "INTACH",
+  "MoHUA (HRIDAY)",
+  "ITPO",
+  "Ahmedabad Municipal Corporation",
+  "CRY",
+  "Raj Rewal"
+ ],
+ "sources": [
+  {
+   "id": "public-src1",
+   "title": "UDISE+ 2024-25 analysis",
+   "publisher": "CRY",
+   "date": "2025",
+   "url": "https://www.cry.org/downloads/education/udise-analysis-of-year-2024-25-nep-existing-structure.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "public-src2",
+   "title": "School infrastructure insights from UDISE+ 2024-25",
+   "publisher": "Education for All in India",
+   "date": "2025-09",
+   "url": "https://educationforallinindia.com/school-infrastructure-insights-from-udise-2024-25/",
+   "verify": "fetched"
+  },
+  {
+   "id": "public-src3",
+   "title": "UDISE+ 2024-25 school infrastructure",
+   "publisher": "PIB, Ministry of Education",
+   "date": "2025-08-28",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2161543",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src4",
+   "title": "PIB document, Aug 2026 (school infrastructure)",
+   "publisher": "PIB",
+   "date": "2026-08",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src5",
+   "title": "Large number of health sub-centres in rural India do not have own building: govt report",
+   "publisher": "ThePrint",
+   "date": "2024-09",
+   "url": "https://theprint.in/india/large-number-of-health-sub-centres-in-rural-india-do-not-have-own-building-govt-report/2260132",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src6",
+   "title": "Rural health care system in India (Rural Health Statistics)",
+   "publisher": "Vikaspedia",
+   "date": "",
+   "url": "https://en.vikaspedia.in/viewcontent/health/health-directory/rural-health-care-system-in-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src7",
+   "title": "Lok Sabha answer on Anganwadi centre buildings",
+   "publisher": "Lok Sabha",
+   "date": "2023-08",
+   "url": "https://eparlib.nic.in/bitstream/123456789/2501903/1/AU3708.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src8",
+   "title": "Rajya Sabha answer on AWCs in own buildings (Poshan Tracker)",
+   "publisher": "Rajya Sabha",
+   "date": "2025-04-02",
+   "url": "https://eparlib.nic.in/bitstream/123456789/2977769/1/AU734_DIQESO.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src9",
+   "title": "Rajya Sabha PQ on Saksham Anganwadi construction",
+   "publisher": "Rajya Sabha",
+   "date": "2025-03-19",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/757596/1/PQ_267_19032025_U2220_p444_p447.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src10",
+   "title": "Disaster management directory",
+   "publisher": "Kalahandi district administration, Odisha",
+   "date": "",
+   "url": "https://kalahandi.odisha.gov.in/en/directory/disaster-management",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src11",
+   "title": "OSDMA brochure",
+   "publisher": "OSDMA",
+   "date": "2020-08",
+   "url": "https://www.osdma.org/wp-content/uploads/2020/08/Brochure-English-con.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src12",
+   "title": "Odisha to construct 500 more multi-purpose buildings",
+   "publisher": "Outlook",
+   "date": "",
+   "url": "https://outlookindia.com/brand-studio/blogs/odisha-to-construct-500-more-multi-purpose-buildings-as-disaster-preparedness",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src13",
+   "title": "Disaster relief lessons from Cyclone Fani",
+   "publisher": "World Economic Forum",
+   "date": "2019-12",
+   "url": "https://weforum.org/agenda/2019/12/disaster-relief-lessons-cyclone-fani-odisha",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src14",
+   "title": "How lessons from 1999 prepared Odisha to face Cyclone Fani",
+   "publisher": "Onmanorama",
+   "date": "2019-05-10",
+   "url": "https://www.onmanorama.com/news/india/2019/05/10/how-lessons-from-1999-prepared-odisha-to-face-cyclone-fani.amp.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src15",
+   "title": "Arrangement for maintenance and management of multipurpose cyclone shelters",
+   "publisher": "OSDMA",
+   "date": "",
+   "url": "https://www.osdma.org/faq/what-is-the-arrangement-for-maintenance-and-management-the-multi-purpose-cyclone-shelters/",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src16",
+   "title": "Over 1,825 MW rooftop solar installed on 91,574 govt buildings",
+   "publisher": "Free Press Journal",
+   "date": "2025-12",
+   "url": "https://www.freepressjournal.in/tech/over-1825-mw-capacity-rooftop-solar-installed-on-91574-govt-buildings",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src17",
+   "title": "India's plan to solarise govt buildings mixed with myriad challenges",
+   "publisher": "Saur Energy",
+   "date": "",
+   "url": "https://www.saurenergy.com/solar-energy-news/indias-plan-to-solarise-govt-buildings-mixed-with-myriad-challenges-12441990",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src18",
+   "title": "Lok Sabha reply on GRIHA and rooftop solar for government buildings",
+   "publisher": "Lok Sabha",
+   "date": "",
+   "url": "https://eparlib.nic.in/bitstream/123456789/993608/1/AU3723.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src19",
+   "title": "EESL National Energy Efficient Buildings Programme",
+   "publisher": "IEA policies database",
+   "date": "",
+   "url": "https://www.iea.org/policies/7448-eesl-national-energy-efficient-buildings-programme",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src20",
+   "title": "Net Zero Action Plan for Municipal Buildings in Mumbai (executive summary)",
+   "publisher": "BMC (MCGM)",
+   "date": "2025",
+   "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/Environment/Home/Executive%20Summary%20of%20Net%20Zero%20Action%20Plan%20for%20Municipal%20Buildings%20in%20Mumbai.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src21",
+   "title": "Maratha Military Landscapes gets UNESCO tag; India now has 44 properties",
+   "publisher": "ThePrint",
+   "date": "2025-07",
+   "url": "https://theprint.in/india/maratha-military-landscapes-gets-unesco-tag-india-now-has-44-properties-on-world-heritage-list/2687843",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src22",
+   "title": "3,686 sites under ASI, no protected monument untraceable at present, govt tells RS",
+   "publisher": "ThePrint",
+   "date": "",
+   "url": "https://theprint.in/india/3686-sites-under-asi-no-protected-monument-or-sites-untraceable-at-present-govt-tells-rs/2847150",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src23",
+   "title": "Lok Sabha annexure: centrally protected monuments",
+   "publisher": "Lok Sabha",
+   "date": "2023-02",
+   "url": "https://eparlib.nic.in/bitstream/123456789/707702/1/6056.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src24",
+   "title": "50 of 3,693 centrally protected monuments are missing: govt",
+   "publisher": "Deccan Herald",
+   "date": "2023",
+   "url": "https://deccanherald.com/amp/story/india%2F50-of-3693-centrally-protected-monuments-are-missing-govt-tells-parliament-1176943.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src25",
+   "title": "ASI traced 68 of 92 missing monuments: govt",
+   "publisher": "ThePrint",
+   "date": "2023-02",
+   "url": "https://theprint.in/india/asi-traced-68-of-92-missing-monuments-govt/1369807",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src26",
+   "title": "HRIDAY year-end review 2018",
+   "publisher": "PIB, MoHUA",
+   "date": "2018-12",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1557336",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src27",
+   "title": "HRIDAY: 77 projects worth Rs 418.06 crore",
+   "publisher": "Asian Age via PressReader",
+   "date": "2019-11-23",
+   "url": "https://www.pressreader.com/india/the-asian-age/20191123/282110638451566",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src28",
+   "title": "Lok Sabha reply on HRIDAY funds released",
+   "publisher": "Lok Sabha",
+   "date": "",
+   "url": "https://eparlib.nic.in/bitstream/123456789/804110/1/AU3440.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src29",
+   "title": "Rajya Sabha PQ 1820 on Central Vista costs",
+   "publisher": "Rajya Sabha",
+   "date": "2021-08-04",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/720991/1/PQ_254_04082021_U1820_p171_p172.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src30",
+   "title": "Central Vista Redevelopment Project",
+   "publisher": "Wikipedia",
+   "date": "",
+   "url": "https://en.wikipedia.com/wiki/Central_Vista_Redevelopment_Project",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src31",
+   "title": "Central Vista: myths and realities",
+   "publisher": "centralvista.gov.in",
+   "date": "",
+   "url": "https://centralvista.gov.in/myths-and-realities.php",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src32",
+   "title": "Delhi's iconic Hall of Nations demolished",
+   "publisher": "Business Standard / PTI",
+   "date": "2017-04-24",
+   "url": "https://www.business-standard.com/article/pti-stories/delhi-s-iconic-hall-of-nations-demolished-117042401007_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src33",
+   "title": "Hall of Nations and India's urban heritage",
+   "publisher": "The Wire",
+   "date": "2017",
+   "url": "https://thewire.in/culture/break-india-urban-heritage-hall-of-nations",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src34",
+   "title": "State of Conservation: Historic City of Ahmadabad",
+   "publisher": "UNESCO World Heritage Centre",
+   "date": "",
+   "url": "https://whc.unesco.org/en/soc/4420",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src35",
+   "title": "7 children killed, 28 injured after govt school building collapse in Jhalawar",
+   "publisher": "Deccan Herald",
+   "date": "2025-07-25",
+   "url": "https://www.deccanherald.com/amp/story/india%2Frajasthan%2F7-children-killed-28-injured-after-govt-school-building-collapse-in-rajasthans-jhalawar-3647910",
+   "verify": "snippet"
+  },
+  {
+   "id": "public-src36",
+   "title": "Rajasthan Jhalawar school building collapse",
+   "publisher": "Onmanorama",
+   "date": "2025-07-25",
+   "url": "https://www.onmanorama.com/news/india/2025/07/25/rajasthan-jhalawar-accident-school-building-collapse.amp.html",
+   "verify": "snippet"
+  }
+ ]
+}

@@ -1,0 +1,964 @@
+{
+ "lens": "regional",
+ "title": "Regions and reconstruction",
+ "takeaways": [
+  "Owner-driven rebuilding in Gujarat satisfied 93.3% of families; contractor relocation satisfied 22.8%.",
+  "Contractor-built relocation houses cost about three times more than owner-built houses.",
+  "Officials blamed weak building control for Himalayan damage at Joshimath and in Himachal.",
+  "Hill and Northeast vernacular houses are giving way to concrete; nobody measures the rate.",
+  "PM-JANMAN finished 2.50 lakh of 4.90 lakh target houses by December 2025."
+ ],
+ "headline_stats": [
+  {
+   "id": "regional-s1",
+   "label": "Joshimath houses affected by subsidence",
+   "value": "1,403 of 2,152",
+   "unit": "houses (about 65%)",
+   "as_of": "2023-09",
+   "source_ids": [
+    "regional-src1"
+   ],
+   "verify": "snippet",
+   "note": "NDMA assessment as reported: 472 need reconstruction, 931 repairs."
+  },
+  {
+   "id": "regional-s2",
+   "label": "Himachal houses fully damaged, monsoon 2023",
+   "value": "2,614",
+   "unit": "houses",
+   "as_of": "2023-09-26",
+   "source_ids": [
+    "regional-src2"
+   ],
+   "verify": "fetched",
+   "note": "More than 11,000 partly damaged; CM blamed indiscriminate construction."
+  },
+  {
+   "id": "regional-s3",
+   "label": "Himachal monsoon 2023 loss",
+   "value": "8,679",
+   "unit": "Rs crore",
+   "as_of": "2023-09",
+   "source_ids": [
+    "regional-src2"
+   ],
+   "verify": "fetched",
+   "note": "About 8.5 times the average of the previous six years."
+  },
+  {
+   "id": "regional-s4",
+   "label": "Houses damaged by Cyclone Fani",
+   "value": "3,61,743",
+   "unit": "houses",
+   "as_of": "2019",
+   "source_ids": [
+    "regional-src9"
+   ],
+   "verify": "fetched",
+   "note": "Pucca buildings mostly withstood wind; many kutcha homes flattened."
+  },
+  {
+   "id": "regional-s5",
+   "label": "Fani housing recovery need",
+   "value": "8,996",
+   "unit": "Rs crore",
+   "as_of": "2019-07-15",
+   "source_ids": [
+    "regional-src9"
+   ],
+   "verify": "fetched",
+   "note": "Owner-driven strategy with 99 housing facilitation centres."
+  },
+  {
+   "id": "regional-s6",
+   "label": "Satisfaction: owner-driven vs contractor relocation",
+   "value": "93.3 vs 22.8",
+   "unit": "% satisfied",
+   "as_of": "survey Dec 2004 to Feb 2005",
+   "source_ids": [
+    "regional-src12"
+   ],
+   "verify": "fetched",
+   "note": "Gujarat, N = 434. Contractor relocation houses cost about three times more."
+  },
+  {
+   "id": "regional-s7",
+   "label": "Gujarat houses self-rebuilt after 2001 quake",
+   "value": "over 1,97,000",
+   "unit": "houses (about 87% of fully damaged)",
+   "as_of": "post-2001",
+   "source_ids": [
+    "regional-src12"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "regional-s8",
+   "label": "PM-JANMAN houses completed",
+   "value": "2,50,374",
+   "unit": "houses (target 4.90 lakh)",
+   "as_of": "2025-12-31",
+   "source_ids": [
+    "regional-src14"
+   ],
+   "verify": "snippet",
+   "note": "4,73,939 sanctioned."
+  },
+  {
+   "id": "regional-s13",
+   "label": "PM-JANMAN houses completed, share of target",
+   "value": "51.1",
+   "unit": "%",
+   "as_of": "2025-12-31",
+   "source_ids": [
+    "regional-src14"
+   ],
+   "verify": "snippet",
+   "note": "Computed from 2,50,374 houses completed and the 4.90 lakh target (31 Dec 2025).",
+   "computed": true,
+   "derived_from": [
+    "regional-s8"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "regional-s9",
+   "label": "Wayanad township houses handed over",
+   "value": "178 of 410",
+   "unit": "houses",
+   "as_of": "2026-03-01",
+   "source_ids": [
+    "regional-src16"
+   ],
+   "verify": "fetched",
+   "note": "177 families moved in by 10 Sep 2026."
+  },
+  {
+   "id": "regional-s14",
+   "label": "Wayanad township houses handed over, share",
+   "value": "43.4",
+   "unit": "%",
+   "as_of": "2026-03-01",
+   "source_ids": [
+    "regional-src16"
+   ],
+   "verify": "fetched",
+   "note": "Computed from 178 houses handed over and 410 houses (1 Mar 2026).",
+   "computed": true,
+   "derived_from": [
+    "regional-s9"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "regional-s10",
+   "label": "Sikkim GLOF pucca houses totally damaged",
+   "value": "128",
+   "unit": "houses",
+   "as_of": "2023-10 (PDNA)",
+   "source_ids": [
+    "regional-src18"
+   ],
+   "verify": "fetched",
+   "note": "Plus 138 kutcha houses completely damaged."
+  },
+  {
+   "id": "regional-s11",
+   "label": "People facing annual coastal flooding by 2050",
+   "value": "about 36 million",
+   "unit": "people",
+   "as_of": "2019-10-30",
+   "source_ids": [
+    "regional-src20"
+   ],
+   "verify": "snippet",
+   "note": "No count of exposed houses found."
+  },
+  {
+   "id": "regional-s12",
+   "label": "Uttarakhand 2013 houses rebuilt (owner-driven)",
+   "value": "nearly 2,400 of 2,500",
+   "unit": "houses",
+   "as_of": "c.2017 to 2018",
+   "source_ids": [
+    "regional-src24"
+   ],
+   "verify": "snippet",
+   "note": "World Bank self-report; USD 7,800 per house in four instalments."
+  }
+ ],
+ "charts": [
+  {
+   "id": "regional-c1",
+   "title": "Gujarat 2001: satisfaction with housing by reconstruction approach",
+   "type": "hbar",
+   "unit": "% satisfied",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Satisfied with housing quality",
+     "points": [
+      {
+       "x": "Owner-driven with NGO material top-up",
+       "y": 100
+      },
+      {
+       "x": "Owner-driven",
+       "y": 93.3
+      },
+      {
+       "x": "Participatory NGO",
+       "y": 90.8
+      },
+      {
+       "x": "Contractor in-situ",
+       "y": 71.6
+      },
+      {
+       "x": "Contractor relocation",
+       "y": 22.8
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "regional-src12"
+   ],
+   "note": "Survey of 434 households. Mostly one research group; needs independent corroboration."
+  },
+  {
+   "id": "regional-c2",
+   "title": "Cyclone Fani 2019: house damage by type",
+   "type": "stacked",
+   "unit": "houses",
+   "x_label": "House type",
+   "series": [
+    {
+     "name": "Completely damaged",
+     "points": [
+      {
+       "x": "Rural pucca",
+       "y": 937
+      },
+      {
+       "x": "Urban pucca",
+       "y": 379
+      },
+      {
+       "x": "Urban kutcha",
+       "y": 3125
+      }
+     ]
+    },
+    {
+     "name": "Substantially damaged",
+     "points": [
+      {
+       "x": "Rural pucca",
+       "y": 14181
+      },
+      {
+       "x": "Urban pucca",
+       "y": 5435
+      },
+      {
+       "x": "Urban kutcha",
+       "y": 12571
+      }
+     ]
+    },
+    {
+     "name": "Partially damaged",
+     "points": [
+      {
+       "x": "Rural pucca",
+       "y": 61074
+      },
+      {
+       "x": "Urban pucca",
+       "y": 27352
+      },
+      {
+       "x": "Urban kutcha",
+       "y": 17178
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "regional-src9"
+   ],
+   "note": "Rural kutcha breakdown not in the notes. Many 'partially damaged pucca' were semi-pucca with CGI or asbestos roofs."
+  },
+  {
+   "id": "regional-c3",
+   "title": "PM-JANMAN housing for PVTGs (to 31 Dec 2025)",
+   "type": "bar",
+   "unit": "houses",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Houses",
+     "points": [
+      {
+       "x": "Target",
+       "y": 490000
+      },
+      {
+       "x": "Sanctioned",
+       "y": 473939
+      },
+      {
+       "x": "Completed",
+       "y": 250374
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "regional-src14"
+   ],
+   "note": ""
+  },
+  {
+   "id": "regional-c4",
+   "title": "Joshimath building survey (CBRI, 2,364 buildings)",
+   "type": "donut",
+   "unit": "% of buildings",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Status",
+     "points": [
+      {
+       "x": "Usable",
+       "y": 37
+      },
+      {
+       "x": "Further assessment",
+       "y": 42
+      },
+      {
+       "x": "Unusable",
+       "y": 20
+      },
+      {
+       "x": "Demolish",
+       "y": 1
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "regional-src1"
+   ],
+   "note": "Different base from NDMA count of 2,152 houses; do not combine."
+  },
+  {
+   "id": "regional-c5",
+   "title": "Odisha 1999 super cyclone: houses destroyed vs documented rebuild finance",
+   "type": "bar",
+   "unit": "houses",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Houses",
+     "points": [
+      {
+       "x": "Houses totally destroyed",
+       "y": 1714000
+      },
+      {
+       "x": "Extra IAY houses sanctioned",
+       "y": 400000
+      },
+      {
+       "x": "HUDCO-funded houses",
+       "y": 347000
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "regional-src26",
+    "regional-src28"
+   ],
+   "note": "Overlap and self-rebuilding unknown. Another HUDCO figure: 3,75,000 houses."
+  },
+  {
+   "id": "regional-c6",
+   "title": "Wayanad township progress",
+   "type": "bar",
+   "unit": "houses or families",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Count",
+     "points": [
+      {
+       "x": "Houses planned",
+       "y": 410
+      },
+      {
+       "x": "Handed over, 1 Mar 2026",
+       "y": 178
+      },
+      {
+       "x": "Families moved in, 10 Sep 2026",
+       "y": 177
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "regional-src16"
+   ],
+   "note": "On 28 Mar 2026 the 178 houses were still empty due to pending work."
+  }
+ ],
+ "tables": [
+  {
+   "id": "regional-t1",
+   "title": "Reconstruction evidence: owner-driven vs contractor-driven",
+   "columns": [
+    "Case",
+    "Approach",
+    "Outcome",
+    "Source note"
+   ],
+   "rows": [
+    [
+     "Latur 1993 (Maharashtra)",
+     "Contractor-driven relocation of about 52 villages",
+     "Nearly half of units at relocated sites abandoned or used for storage (study)",
+     "NICEE; dates NF"
+    ],
+    [
+     "Gujarat 2001",
+     "Owner-driven cash support (87% chose it)",
+     "93.3% satisfied; over 1,97,000 houses self-rebuilt",
+     "Duyne Barenstein 2008"
+    ],
+    [
+     "Gujarat 2001",
+     "Contractor relocation (ex-nihilo)",
+     "22.8% satisfied; 3.5% happy with build quality; about 3 times the cost",
+     "Duyne Barenstein 2008"
+    ],
+    [
+     "Tamil Nadu tsunami 2004",
+     "Contractor and NGO-led, relocation within 200 m mandatory",
+     "Low occupancy; undamaged houses demolished; trees cut",
+     "Duyne Barenstein 2008; ODI HPN"
+    ],
+    [
+     "Uttarakhand 2013",
+     "Owner-driven, USD 7,800 in four tranches",
+     "Nearly 2,400 of 2,500 houses rebuilt",
+     "World Bank/GFDRR self-report"
+    ],
+    [
+     "Odisha Fani 2019",
+     "Owner-driven, 99 facilitation centres",
+     "Houses rebuilt by 2026: NF",
+     "Fani DLNA"
+    ],
+    [
+     "Wayanad 2024",
+     "State-built township",
+     "178 of 410 handed over Mar 2026; empty for weeks",
+     "Onmanorama"
+    ],
+    [
+     "Kerala 2018 Care Home",
+     "Cooperative-built",
+     "About 2,000 houses vs 15,463 fully damaged",
+     "inkl / NewsClick"
+    ]
+   ],
+   "source_ids": [
+    "regional-src23",
+    "regional-src12",
+    "regional-src31",
+    "regional-src24",
+    "regional-src9",
+    "regional-src16",
+    "regional-src17",
+    "regional-src11",
+    "regional-src10"
+   ]
+  },
+  {
+   "id": "regional-t2",
+   "title": "Regional building risk at a glance",
+   "columns": [
+    "Region",
+    "Finding"
+   ],
+   "rows": [
+    [
+     "Himalaya: Shimla",
+     "Supreme Court (11 Jan 2024) set aside NGT 2017 curbs and allowed Development Plan 2041"
+    ],
+    [
+     "Himalaya: Kath-Kuni",
+     "Timber-and-stone building giving way to RCC; rate of loss not measured"
+    ],
+    [
+     "Northeast: Assam-type house",
+     "Good seismic record; being replaced by unreinforced masonry and concrete in Zone V"
+    ],
+    [
+     "Coasts: CRZ 2019",
+     "No Development Zone on dense rural coasts cut from 200 m to 50 m; FSI unfrozen"
+    ],
+    [
+     "Arid: Kutch 2001",
+     "Over 85% of rebuilding in semi-arid zones; RCC curing water competed with homes and farms"
+    ],
+    [
+     "Tribal: PM-JANMAN",
+     "2,50,374 of 4.90 lakh target houses completed by Dec 2025"
+    ]
+   ],
+   "source_ids": [
+    "regional-src4",
+    "regional-src6",
+    "regional-src7",
+    "regional-src8",
+    "regional-src21",
+    "regional-src22",
+    "regional-src12",
+    "regional-src14"
+   ]
+  },
+  {
+   "id": "regional-t3",
+   "title": "Housing needs in past cyclone assessments",
+   "columns": [
+    "Event",
+    "Total recovery need",
+    "Housing need"
+   ],
+   "rows": [
+    [
+     "Phailin, Odisha 2013",
+     "about USD 1.45 billion",
+     "about USD 480 million"
+    ],
+    [
+     "Hudhud, Andhra 2014",
+     "about USD 2.16 billion",
+     "USD 439 million (World Bank project had no housing component)"
+    ],
+    [
+     "Fani, Odisha 2019",
+     "NF in notes",
+     "Rs 8,996 crore (USD 1,285 million)"
+    ]
+   ],
+   "source_ids": [
+    "regional-src29",
+    "regional-src30",
+    "regional-src9"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Joshimath building counts (different bases)",
+   "values": [
+    "1,403 of 2,152 houses affected (NDMA)",
+    "2,364 buildings surveyed, 20% unusable (CBRI)"
+   ],
+   "source_ids": [
+    "regional-src1"
+   ]
+  },
+  {
+   "topic": "Himachal 2023 house damage during season",
+   "values": [
+    "2,022 fully, 9,615 partly (PTI, 19 Aug 2023)",
+    "2,614 fully, 11,000+ partly (state data to 13 Sep 2023)"
+   ],
+   "source_ids": [
+    "regional-src3",
+    "regional-src2"
+   ]
+  },
+  {
+   "topic": "Gujarat 2001 earthquake magnitude",
+   "values": [
+    "6.9 (Duyne Barenstein paper)",
+    "7.9 (WHO)"
+   ],
+   "source_ids": [
+    "regional-src12",
+    "regional-src13"
+   ]
+  },
+  {
+   "topic": "PM-JANMAN progress Dec 2025",
+   "values": [
+    "4,73,939 sanctioned, 2,50,374 completed (PIB)",
+    "4.71 lakh sanctioned, 2.42 lakh completed (Housivity)"
+   ],
+   "source_ids": [
+    "regional-src14",
+    "regional-src15"
+   ]
+  },
+  {
+   "topic": "Sikkim GLOF house damage",
+   "values": [
+    "PDNA: 128 pucca totally, 303 semi-pucca severely, 858 partially; 138 kutcha completely (DTE)",
+    "2,516 houses partly or fully damaged (ACAPS early estimate); do not add"
+   ],
+   "source_ids": [
+    "regional-src18",
+    "regional-src19"
+   ]
+  },
+  {
+   "topic": "Odisha 1999 houses lost",
+   "values": [
+    "1,714,000 houses totally destroyed (IFRC/OCHA)",
+    "houses of 19 lakh families razed (Lok Sabha)"
+   ],
+   "source_ids": [
+    "regional-src26",
+    "regional-src27"
+   ]
+  },
+  {
+   "topic": "Uttarakhand 2013 houses rebuilt",
+   "values": [
+    "nearly 2,400 (GFDRR)",
+    "2,382 (World Bank blog)"
+   ],
+   "source_ids": [
+    "regional-src24",
+    "regional-src25"
+   ]
+  },
+  {
+   "topic": "Latur relocated villages",
+   "values": [
+    "52 relocated plus 22 rebuilt (NICEE)",
+    "49, 62, 67 and 74 in other documents"
+   ],
+   "source_ids": [
+    "regional-src23",
+    "regional-src32"
+   ]
+  },
+  {
+   "topic": "Shimla NGT height limit",
+   "values": [
+    "two storeys plus attic",
+    "2.5 storeys in some reports"
+   ],
+   "source_ids": [
+    "regional-src5"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: original NDMA Joshimath PDNA document.",
+  "NF: status of carrying-capacity studies for 13 Himalayan states (Supreme Court matter) as of Dec 2026.",
+  "NF: number of Kath-Kuni buildings lost; Ladakh earthen and passive solar building data.",
+  "NF: share of NE housing in Seismic Zone V; rate of shift from bamboo to concrete.",
+  "NF: houses or housing units exposed to sea-level rise; any study newer than 2019.",
+  "NF: Fani houses actually rebuilt as pucca by Dec 2026.",
+  "NF: official final Rebuild Kerala housing completion total.",
+  "NF: Wayanad status after Sep 2026, cost per house.",
+  "NF: Sikkim GLOF rehousing status.",
+  "NF: houses rebuilt after Phailin; Hudhud houses damaged and rebuilt.",
+  "NF: PM-JANMAN figures after Dec 2025 and unit cost; evidence on PMAY design fit in tribal areas.",
+  "NF: city-level building-related heat and flood hotspot data (Delhi, Chennai, Bengaluru, Mumbai, Guwahati)."
+ ],
+ "actors_mentioned": [
+  "NDMA",
+  "CBRI",
+  "Himachal Pradesh government",
+  "Himdhara",
+  "HIMCOSTE",
+  "Supreme Court of India",
+  "NGT",
+  "OSDMA",
+  "World Bank",
+  "ADB",
+  "GFDRR",
+  "UNDP",
+  "Abhiyan",
+  "Hunnarshala",
+  "Rebuild Kerala",
+  "Kerala Cooperation Department",
+  "Ministry of Tribal Affairs",
+  "SSDMA",
+  "MoEFCC (CRZ)",
+  "Climate Central",
+  "HUDCO",
+  "IUML",
+  "IFRC"
+ ],
+ "sources": [
+  {
+   "id": "regional-src1",
+   "title": "Joshimath: 65 per cent houses impacted by land subsidence, says govt report",
+   "publisher": "Outlook India",
+   "date": "2023-09",
+   "url": "https://www.outlookindia.com/national/joshimath-65-per-cent-houses-impacted-by-land-subsidence-says-govt-report-news-320928",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src2",
+   "title": "Monsoon left widespread destruction and uneasy questions in Himachal",
+   "publisher": "Mongabay India",
+   "date": "2023-09-26",
+   "url": "https://india.mongabay.com/2023/09/monsoon-left-widespread-destruction-and-uneasy-questions-in-himachal/",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src3",
+   "title": "Himachal monsoon mayhem (SDMA coverage)",
+   "publisher": "Business Standard / PTI",
+   "date": "2023-08",
+   "url": "https://www.business-standard.com/india-news/himachal-monsoon-mayhem-199-people-dead-31-missing-till-now-sdma-123080400064_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src4",
+   "title": "Supreme Court judgment on Shimla Development Plan 2041",
+   "publisher": "Supreme Court of India",
+   "date": "2024-01-11",
+   "url": "https://api.sci.gov.in/supremecourt/2019/4763/4763_2019_3_1501_49504_Judgement_11-Jan-2024.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src5",
+   "title": "It's illegal: NGT sets aside Shimla development plan",
+   "publisher": "Tribune India",
+   "date": "2022-10",
+   "url": "https://www.tribuneindia.com/news/himachal/its-illegal-ngt-sets-aside-shimla-development-plan-441913",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src6",
+   "title": "Planning gaps and modern construction keep vulnerabilities alive",
+   "publisher": "Mongabay India",
+   "date": "2025-12",
+   "url": "https://india.mongabay.com/2025/12/planning-gaps-and-modern-construction-keep-vulnerabilities-alive/",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src7",
+   "title": "World Housing Encyclopedia report 100172: Assam-type house",
+   "publisher": "World Housing Encyclopedia",
+   "date": "",
+   "url": "https://www.world-housing.net/WHEReports/wh100172.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src8",
+   "title": "TU Delft thesis on bamboo and timber housing in Assam",
+   "publisher": "TU Delft repository",
+   "date": "2026",
+   "url": "https://repository.tudelft.nl/record/uuid:b1920a7a-73b7-4ff6-a9d3-936d0754b01b",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src9",
+   "title": "Cyclone Fani 2019 Odisha Damage, Loss and Needs Assessment",
+   "publisher": "OSDMA, Govt of Odisha with UN, World Bank, ADB",
+   "date": "2019-07-15",
+   "url": "https://www.osdma.org/wp-content/uploads/2019/08/Cyclone-Fani-2019-Odisha-DLNA-Report.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src10",
+   "title": "Rebuild Kerala housing data",
+   "publisher": "NewsClick",
+   "date": "",
+   "url": "https://www.newsclick.in/node/19109",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src11",
+   "title": "2,000 houses built under Care Home",
+   "publisher": "inkl / The Hindu syndication",
+   "date": "",
+   "url": "https://www.inkl.com/news/2-000-houses-built-under-care-home",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src12",
+   "title": "Duyne Barenstein, i-Rec 2008: post-disaster reconstruction in Gujarat and Tamil Nadu",
+   "publisher": "i-Rec conference paper (CIB)",
+   "date": "2008",
+   "url": "https://www.irbnet.de/daten/iconda/CIB11511.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src13",
+   "title": "Resilient reconstruction 20 years after Gujarat earthquake",
+   "publisher": "WHO India",
+   "date": "2021",
+   "url": "https://www.who.int/india/news-room/feature-stories/detail/resilient-reconstruction-20-years-after-gujarat-earthquake",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src14",
+   "title": "PM-JANMAN housing progress (Rajya Sabha reply)",
+   "publisher": "PIB, Ministry of Tribal Affairs",
+   "date": "2026-02-11",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226306",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src15",
+   "title": "PMAY-G crosses 2.92 crore homes",
+   "publisher": "Housivity",
+   "date": "2025-12",
+   "url": "https://housivity.com/blog/pmay-g-crosses-2-92-crore-homes-see-what-this-means-for-rural-housing",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src16",
+   "title": "Wayanad township housing completion",
+   "publisher": "Onmanorama",
+   "date": "2026-09-10",
+   "url": "https://www.onmanorama.com/news/kerala/2026/09/10/wayanad-township-housing-completion.html",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src17",
+   "title": "Wayanad township beneficiaries unable to move to houses",
+   "publisher": "Onmanorama",
+   "date": "2026-03-28",
+   "url": "https://www.onmanorama.com/news/kerala/2026/03/28/wayanad-township-project-beneficiaries-unable-to-move-to-houses.amp.html",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src18",
+   "title": "The 2023 Sikkim disaster exposes growing risk of GLOFs in a warming Himalaya",
+   "publisher": "Down To Earth",
+   "date": "2025-05-27",
+   "url": "https://www.downtoearth.org.in/climate-change/the-2023-sikkim-disaster-exposes-growing-risk-of-glofs-in-a-warming-himalaya",
+   "verify": "fetched"
+  },
+  {
+   "id": "regional-src19",
+   "title": "ACAPS briefing note: India floods, Sikkim",
+   "publisher": "ReliefWeb / ACAPS",
+   "date": "2023-10-12",
+   "url": "https://reliefweb.int/report/india/acaps-briefing-note-india-floods-sikkim-state-12-october-2023",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src20",
+   "title": "Sea level rise to affect 36 million people in India by 2050",
+   "publisher": "Weather.com India (Climate Central study)",
+   "date": "2019-10-30",
+   "url": "https://weather.com/en-IN/india/science/news/2019-10-30-sea-level-rise-affect-36-million-people-india-2050",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src21",
+   "title": "Coastal Regulation Zone",
+   "publisher": "Wikipedia",
+   "date": "",
+   "url": "https://en.wikipedia.org/wiki/Coastal_Regulation_Zone",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src22",
+   "title": "CRZ Notification 2019 explainer",
+   "publisher": "Vajiram and Ravi",
+   "date": "",
+   "url": "https://vajiramandravi.com/upsc-exam/?p=29120",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src23",
+   "title": "Latur earthquake rehabilitation (WCEE paper)",
+   "publisher": "IIT Kanpur NICEE",
+   "date": "",
+   "url": "https://www.iitk.ac.in/nicee/wcee/article/2290.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src24",
+   "title": "GFDRR stories of impact: Uttarakhand",
+   "publisher": "World Bank / GFDRR",
+   "date": "c.2017 to 2018",
+   "url": "https://www.worldbank.org/content/dam/Worldbank/document/drm/gfdrr-stories-of-impact-uttarakhand.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src25",
+   "title": "Building safer houses in Northern India",
+   "publisher": "World Bank blog",
+   "date": "",
+   "url": "https://blogs.worldbank.org/en/endpovertyinsouthasia/building-safer-houses-northern-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src26",
+   "title": "India: Orissa cyclone appeal final report",
+   "publisher": "IFRC via ReliefWeb",
+   "date": "",
+   "url": "https://reliefweb.int/report/india/india-orissa-cyclone-appeal-no-281999-final-report",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src27",
+   "title": "Lok Sabha answer on Orissa super cyclone houses",
+   "publisher": "Lok Sabha",
+   "date": "",
+   "url": "https://eparlib.nic.in/bitstream/123456789/715023/1/3642.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src28",
+   "title": "Rajya Sabha reply on IAY houses and HUDCO loans for Orissa cyclone",
+   "publisher": "PIB",
+   "date": "2002-12-18",
+   "url": "https://archive.pib.gov.in/release02/lyr2002/rdec2002/18122002/r1812200214.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src29",
+   "title": "Cyclone Phailin recovery and reconstruction needs assessment",
+   "publisher": "World Bank Open Knowledge",
+   "date": "2013",
+   "url": "https://openknowledge.worldbank.org/entities/publication/369d4fed-41a4-570e-b4e8-788a5d383b5f",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src30",
+   "title": "World Bank approves USD 250 million Andhra Pradesh Disaster Recovery Project",
+   "publisher": "World Bank",
+   "date": "2015-06-16",
+   "url": "https://www.worldbank.org/en/news/press-release/2015/06/16/approves-250-million-andhra-pradesh-disaster-recovery-project",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src31",
+   "title": "Challenges and risks in post-tsunami housing reconstruction in Tamil Nadu",
+   "publisher": "ODI HPN",
+   "date": "",
+   "url": "https://odihpn.org/magazine/challenges-and-risks-in-post-tsunami-housing-reconstruction-in-tamil-nadu/",
+   "verify": "snippet"
+  },
+  {
+   "id": "regional-src32",
+   "title": "Latur rehabilitation (Forced Migration Review RPN 21)",
+   "publisher": "Forced Migration Review",
+   "date": "1996-04",
+   "url": "https://www.fmreview.org/sites/fmr/files/HTMLcontent/rpn214.htm",
+   "verify": "snippet"
+  }
+ ]
+}

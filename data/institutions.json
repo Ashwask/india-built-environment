@@ -1,0 +1,950 @@
+{
+ "meta": {
+  "title": "India built environment institutional architecture",
+  "as_of": "2026-12-24",
+  "notes": "Tags: fetched = read on source; snippet = search-result summary. Companion notes: research_notes/India built environment state/institutional_architecture.md. Levels: constitutional, union, state, local, market, civil-society."
+ },
+ "nodes": [
+  {
+   "id": "const_s7",
+   "name": "Constitution Seventh Schedule",
+   "level": "constitutional",
+   "type": "legal-allocation",
+   "mandate": "State List 5 local govt, 6 public health, 17 water, 18 land; Concurrent 6 transfer of property, 7 contracts, 20 planning, 22-24 labour, 38 electricity, 42 acquisition; housing/town planning not enumerated",
+   "source": "https://en.wikipedia.org/wiki/Seventh_Schedule_to_the_Constitution_of_India",
+   "tag": "fetched"
+  },
+  {
+   "id": "const_s12",
+   "name": "Twelfth Schedule (74th Amendment)",
+   "level": "constitutional",
+   "type": "legal-allocation",
+   "mandate": "18 municipal functions incl. 1 urban planning, 2 land use and building regulation, 10 slum improvement",
+   "source": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "tag": "fetched"
+  },
+  {
+   "id": "const_s11",
+   "name": "Eleventh Schedule (73rd Amendment)",
+   "level": "constitutional",
+   "type": "legal-allocation",
+   "mandate": "29 panchayat subjects incl. 10 rural housing, 11 drinking water, 14 rural electrification, 15 non-conventional energy",
+   "source": "https://www.constitutionofindia.net/schedules/eleventh-schedule/",
+   "tag": "fetched"
+  },
+  {
+   "id": "mohua",
+   "name": "Ministry of Housing and Urban Affairs",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "Urban housing (PMAY-U), AMRUT, SBM-U, Smart Cities; supplements States as land and colonization are State subjects",
+   "source": "https://eparlib.sansad.in/bitstream/123456789/2993494/1/AS278_TVE9yy.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "csmc",
+   "name": "Central Sanctioning and Monitoring Committee (PMAY-U 2.0)",
+   "level": "union",
+   "type": "committee",
+   "mandate": "Inter-ministerial, chaired by Secretary MoHUA; approves and monitors PMAY-U 2.0",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "bmtpc",
+   "name": "Building Materials and Technology Promotion Council",
+   "level": "union",
+   "type": "autonomous-body",
+   "mandate": "Under MoHUA; bridges R&D and field application of innovative building materials and technologies",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "hudco",
+   "name": "HUDCO",
+   "level": "union",
+   "type": "psu-financier",
+   "mandate": "Housing and urban infra lender; a Central Nodal Agency for PMAY-U 2.0 ISS",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "nhb",
+   "name": "National Housing Bank",
+   "level": "union",
+   "type": "refinancer",
+   "mandate": "Refinance; CNA for PMAY-U 2.0 ISS; HFC regulation moved to RBI from 9 Aug 2019",
+   "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=47871",
+   "tag": "snippet"
+  },
+  {
+   "id": "sbi",
+   "name": "State Bank of India",
+   "level": "union",
+   "type": "bank",
+   "mandate": "Named CNA in PMAY-U 2.0 ISS MoU template",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "mord",
+   "name": "Ministry of Rural Development",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "PMAY-G rural housing: Rs 1.20 lakh plains / Rs 1.30 lakh hilly unit assistance, to Mar 2029",
+   "source": "https://rsdebate.nic.in/bitstream/123456789/748730/1/PQ_265_09082024_U2208_p380_p381.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "mgnregs",
+   "name": "MGNREGS",
+   "level": "union",
+   "type": "scheme",
+   "mandate": "90/95 person-days unskilled wage support per PMAY-G house; toilet funding option",
+   "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202232932601.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "sbm_g",
+   "name": "Swachh Bharat Mission (Gramin)",
+   "level": "union",
+   "type": "scheme",
+   "mandate": "Rs 12,000 toilet support converged with PMAY-G",
+   "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202232932601.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "mop",
+   "name": "Ministry of Power",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "Electricity rules incl. Rights of Consumers Rules 2020 and amendments; EC Act; RDSS; CCTS jointly",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1934673",
+   "tag": "snippet"
+  },
+  {
+   "id": "bee",
+   "name": "Bureau of Energy Efficiency",
+   "level": "union",
+   "type": "statutory-body",
+   "mandate": "EC Act body; writes ECBC/ECSBC/ENS; administers CCTS",
+   "source": "https://beeindia.gov.in/en/node/39872",
+   "tag": "snippet"
+  },
+  {
+   "id": "grid_india",
+   "name": "Grid Controller of India",
+   "level": "union",
+   "type": "psu",
+   "mandate": "CCTS registry",
+   "source": "https://beeindia.gov.in/en/node/39872",
+   "tag": "snippet"
+  },
+  {
+   "id": "cerc",
+   "name": "Central Electricity Regulatory Commission",
+   "level": "union",
+   "type": "regulator",
+   "mandate": "Regulates carbon credit trading under CCTS",
+   "source": "https://beeindia.gov.in/en/node/39872",
+   "tag": "snippet"
+  },
+  {
+   "id": "nscicm",
+   "name": "National Steering Committee for Indian Carbon Market",
+   "level": "union",
+   "type": "committee",
+   "mandate": "Apex CCTS body: sectors, targets, compliance oversight",
+   "source": "https://beeindia.gov.in/en/node/39872",
+   "tag": "snippet"
+  },
+  {
+   "id": "mnre",
+   "name": "Ministry of New and Renewable Energy",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "PM Surya Ghar rooftop solar",
+   "source": "https://eparlib.sansad.in/bitstream/123456789/2996122/1/AU4376_QBsTnl.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "rec",
+   "name": "REC Ltd",
+   "level": "union",
+   "type": "psu",
+   "mandate": "National Programme Implementation Agency for PM Surya Ghar",
+   "source": "https://eparlib.sansad.in/bitstream/123456789/2996122/1/AU4376_QBsTnl.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "moefcc",
+   "name": "Ministry of Environment, Forest and Climate Change",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "Emission-intensity targets under CCTS; C&D Waste Rules 2025; fly ash notification 2021; sand guidelines",
+   "source": "https://beeindia.gov.in/sites/default/files/Detailed%20Procedure%20for%20Compliance%20Mechanism.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "mole",
+   "name": "Ministry of Labour and Employment",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "Four Labour Codes in force 21 Nov 2025 (OSH Code subsumes BOCW Act); e-Shram",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+   "tag": "snippet"
+  },
+  {
+   "id": "eshram",
+   "name": "e-Shram portal",
+   "level": "union",
+   "type": "registry",
+   "mandate": "Registry of unorganised workers aged 16-59 not in EPFO/ESIC; data shared with BOCW boards",
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086193",
+   "tag": "snippet"
+  },
+  {
+   "id": "mha",
+   "name": "Ministry of Home Affairs",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "DM Act; SDRF/NDRF norms incl. house damage assistance",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+   "tag": "snippet"
+  },
+  {
+   "id": "ndma",
+   "name": "National Disaster Management Authority",
+   "level": "union",
+   "type": "statutory-body",
+   "mandate": "National DM plans and guidelines; role strengthened by DM (Amendment) Act 2025",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+   "tag": "snippet"
+  },
+  {
+   "id": "mof",
+   "name": "Ministry of Finance / GST Council",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "GST 1% on affordable residential apartments (Notif. 03/2019); income tax 80-IBA/80EEA (closed 31 Mar 2022)",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1569106",
+   "tag": "snippet"
+  },
+  {
+   "id": "rbi",
+   "name": "Reserve Bank of India",
+   "level": "union",
+   "type": "regulator",
+   "mandate": "PSL housing definitions (MD 24 Mar 2025); regulates HFCs since Aug 2019",
+   "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12799",
+   "tag": "fetched"
+  },
+  {
+   "id": "mosteel",
+   "name": "Ministry of Steel",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "Green Steel Taxonomy (Dec 2024): below 2.2 tCO2e/t",
+   "source": "https://steel.gov.in/node/680",
+   "tag": "snippet"
+  },
+  {
+   "id": "mopr",
+   "name": "Ministry of Panchayati Raj",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "SVAMITVA rural property cards",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244931",
+   "tag": "snippet"
+  },
+  {
+   "id": "motribal",
+   "name": "Ministry of Tribal Affairs",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "PM-JANMAN PVTG housing with MoRD",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226306",
+   "tag": "snippet"
+  },
+  {
+   "id": "mca",
+   "name": "Ministry of Corporate Affairs",
+   "level": "union",
+   "type": "ministry",
+   "mandate": "CSR Schedule VII incl. (xi) slum area development, (iii) homes for women, orphans, elderly",
+   "source": "https://ca2013.com/schedule/schedule7-3/",
+   "tag": "fetched"
+  },
+  {
+   "id": "slsmc",
+   "name": "State Level Sanctioning and Monitoring Committee",
+   "level": "state",
+   "type": "committee",
+   "mandate": "Chaired by Chief Secretary; approves PMAY-U 2.0 projects, selects Implementing Agencies",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "slna",
+   "name": "State Level Nodal Agency (PMAY-U 2.0)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "Designated by State to implement PMAY-U 2.0",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "sda",
+   "name": "State Designated Agencies (EC Act)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "State nodal agencies for energy efficiency; vary: RE agency, power dept, electrical inspectorate or discom",
+   "source": "https://beeindia.gov.in/en/sdas-0",
+   "tag": "snippet"
+  },
+  {
+   "id": "sda_mh",
+   "name": "Maharashtra Energy Development Agency (SDA)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "Maharashtra SDA",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "sda_od",
+   "name": "SDA Odisha, Department of Energy",
+   "level": "state",
+   "type": "agency",
+   "mandate": "Odisha SDA",
+   "source": "https://www.beeindia.gov.in/sites/default/files/SDA%20List%281%29.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "sda_jh",
+   "name": "JREDA (SDA Jharkhand)",
+   "level": "state",
+   "type": "agency",
+   "mandate": "Jharkhand SDA",
+   "source": "https://www.jreda.com/Content/getHeadersMenuContents/34",
+   "tag": "snippet"
+  },
+  {
+   "id": "discoms",
+   "name": "State distribution companies (DISCOMs)",
+   "level": "state",
+   "type": "utility",
+   "mandate": "New connections, metering, ToD tariffs, smart meters; State Implementation Agencies for PM Surya Ghar",
+   "source": "https://eparlib.sansad.in/bitstream/123456789/2996122/1/AU4376_QBsTnl.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "sercs",
+   "name": "State Electricity Regulatory Commissions",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Tariffs and net/gross metering regulations (e.g., MERC, GERC 2024 amendments)",
+   "source": "https://merc.gov.in/wp-content/uploads/2024/05/EM-2nd-Amendment-to-Rooftop-Regulations.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "bocw_boards",
+   "name": "State BOCW Welfare Boards",
+   "level": "state",
+   "type": "welfare-board",
+   "mandate": "Hold BOCW cess funds; can co-fund PMAY-U 2.0 houses",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "state_rera",
+   "name": "State RERAs",
+   "level": "state",
+   "type": "regulator",
+   "mandate": "Real estate project registration and complaints (e.g., MahaRERA)",
+   "source": "https://www.therealtytoday.com/news/news/maharera-sets-record-6045-complaints-resolved-in-2025-as-efficiency-soars/",
+   "tag": "snippet"
+  },
+  {
+   "id": "sdma",
+   "name": "State Disaster Management Authorities",
+   "level": "state",
+   "type": "statutory-body",
+   "mandate": "State DM plans",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+   "tag": "snippet"
+  },
+  {
+   "id": "state_tcp",
+   "name": "State Town and Country Planning departments",
+   "level": "state",
+   "type": "department",
+   "mandate": "Share master/development plan preparation with ULBs",
+   "source": "https://cag.gov.in/uploads/download_audit_report/2022/Chapter-IV-06239c581d1cd26.54306180.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "ulb",
+   "name": "Urban Local Bodies",
+   "level": "local",
+   "type": "local-government",
+   "mandate": "Twelfth Schedule functions; PMAY-U 2.0 Implementing Agencies; ECBC bye-law adoption (about 476 ULBs)",
+   "source": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "tag": "fetched"
+  },
+  {
+   "id": "dev_auth",
+   "name": "Development Authorities",
+   "level": "local",
+   "type": "parastatal",
+   "mandate": "PMAY-U 2.0 Implementing Agencies; planning bodies (e.g., BDA, Srinagar DA)",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "housing_boards",
+   "name": "State Housing Boards",
+   "level": "state",
+   "type": "parastatal",
+   "mandate": "PMAY-U 2.0 Implementing Agencies",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "udma",
+   "name": "Urban Disaster Management Authorities",
+   "level": "local",
+   "type": "statutory-body",
+   "mandate": "Optional under s.41A DM Act (2025) in state capitals and municipal corporation cities",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+   "tag": "snippet"
+  },
+  {
+   "id": "panchayats",
+   "name": "Panchayats",
+   "level": "local",
+   "type": "local-government",
+   "mandate": "Eleventh Schedule incl. rural housing",
+   "source": "https://www.constitutionofindia.net/schedules/eleventh-schedule/",
+   "tag": "fetched"
+  },
+  {
+   "id": "gba",
+   "name": "Greater Bengaluru Authority",
+   "level": "local",
+   "type": "metropolitan-authority",
+   "mandate": "Replaced BBMP with five corporations; automated building plan approval (Nambike Naksha 2.0)",
+   "source": "https://prsindia.org/bills/state-legislative-briefs/the-greater-bengaluru-governance-bill-2024",
+   "tag": "snippet"
+  },
+  {
+   "id": "bda",
+   "name": "Bangalore Development Authority",
+   "level": "local",
+   "type": "parastatal",
+   "mandate": "Planning authority; powers proposed to move to GBA (status unconfirmed)",
+   "source": "https://newskarnataka.com/bengaluru/bda-set-to-lose-planning-powers-as-greater-bengaluru-authority-gains-clout/09092025/",
+   "tag": "snippet"
+  },
+  {
+   "id": "plis",
+   "name": "Primary Lending Institutions",
+   "level": "market",
+   "type": "lenders",
+   "mandate": "Banks, HFCs, RRBs, coop banks, SFBs, NBFC-MFIs delivering PMAY-U 2.0 ISS",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "private_dev",
+   "name": "Private developers",
+   "level": "market",
+   "type": "developer",
+   "mandate": "Can be PMAY-U 2.0 Implementing Agencies; AHP whitelisted projects",
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "id": "igbc",
+   "name": "Indian Green Building Council (CII)",
+   "level": "market",
+   "type": "standard-setter",
+   "mandate": "Private green rating: 20,012 projects, 16.33 bn sq ft (Aug 2026)",
+   "source": "https://www.constructionworld.in/latest-construction-news/real-estate-news/cii-igbc-green-synergy-focuses-on-climate-resilient-development/96971",
+   "tag": "snippet"
+  },
+  {
+   "id": "griha",
+   "name": "GRIHA Council (TERI)",
+   "level": "market",
+   "type": "standard-setter",
+   "mandate": "National Rating System for Green Buildings, developed by TERI with MNRE support",
+   "source": "https://teriin.org/buildings",
+   "tag": "snippet"
+  },
+  {
+   "id": "anarock",
+   "name": "Anarock",
+   "level": "market",
+   "type": "consultancy",
+   "mandate": "Defines affordable as below Rs 40 lakh",
+   "source": "https://www.tribuneindia.com/news/business/luxury-houses-over-rs-1-5-crore-buying-up-by-24-as-affordable-homes-decline-anarock",
+   "tag": "snippet"
+  },
+  {
+   "id": "knightfrank",
+   "name": "Knight Frank India",
+   "level": "market",
+   "type": "consultancy",
+   "mandate": "Segments below Rs 50 lakh / 50 lakh-1 cr / above 1 cr",
+   "source": "https://content.knightfrank.com/research/3070/documents/en/india-real-estate-office-and-residential-market-h2-2025-12597.pdf",
+   "tag": "snippet"
+  },
+  {
+   "id": "wri_india",
+   "name": "WRI India",
+   "level": "civil-society",
+   "type": "intermediary",
+   "mandate": "Knowledge partner to BMC (climate budget) and Srinagar DA (master planning)",
+   "source": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/8",
+   "tag": "snippet"
+  },
+  {
+   "id": "janaagraha",
+   "name": "Janaagraha",
+   "level": "civil-society",
+   "type": "intermediary",
+   "mandate": "Anchor partner to Assam DSER; Odisha SUTrA partnership",
+   "source": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+   "tag": "snippet"
+  },
+  {
+   "id": "saath",
+   "name": "Saath Charitable Trust",
+   "level": "civil-society",
+   "type": "intermediary",
+   "mandate": "Anchors URC-IS; Urban Resource Centres in Ahmedabad (cool roofs, coordination with government)",
+   "source": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+   "tag": "snippet"
+  },
+  {
+   "id": "iihs",
+   "name": "Indian Institute for Human Settlements",
+   "level": "civil-society",
+   "type": "institution",
+   "mandate": "National institution on transformation of cities, towns and villages",
+   "source": "https://rainmatter.org/partners",
+   "tag": "snippet"
+  }
+ ],
+ "edges": [
+  {
+   "source": "const_s12",
+   "target": "ulb",
+   "relationship": "assigns",
+   "detail": "Urban planning, building regulation, slum improvement listed as municipal functions",
+   "citation": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+   "tag": "fetched"
+  },
+  {
+   "source": "const_s11",
+   "target": "panchayats",
+   "relationship": "assigns",
+   "detail": "Rural housing, drinking water, rural electrification",
+   "citation": "https://www.constitutionofindia.net/schedules/eleventh-schedule/",
+   "tag": "fetched"
+  },
+  {
+   "source": "state_tcp",
+   "target": "ulb",
+   "relationship": "shares-function-with",
+   "detail": "Master/development/zonal plans shared between TCP dept and ULBs",
+   "citation": "https://cag.gov.in/uploads/download_audit_report/2022/Chapter-IV-06239c581d1cd26.54306180.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "mohua",
+   "target": "csmc",
+   "relationship": "chairs",
+   "detail": "Secretary MoHUA chairs CSMC",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "csmc",
+   "target": "slsmc",
+   "relationship": "approves-projects-from",
+   "detail": "Projects appraised by SLAC/SLSMC go to CSMC",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "slsmc",
+   "target": "ulb",
+   "relationship": "selects-implementing-agency",
+   "detail": "ULBs, development authorities, housing boards, private developers",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "slsmc",
+   "target": "dev_auth",
+   "relationship": "selects-implementing-agency",
+   "detail": "",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "slsmc",
+   "target": "housing_boards",
+   "relationship": "selects-implementing-agency",
+   "detail": "",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "slsmc",
+   "target": "private_dev",
+   "relationship": "selects-implementing-agency",
+   "detail": "",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mohua",
+   "target": "slna",
+   "relationship": "funds",
+   "detail": "Central assistance BLC/AHP Rs 1.5-2.5 lakh/unit by state category",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mohua",
+   "target": "hudco",
+   "relationship": "designates-cna",
+   "detail": "ISS via CNA MoU",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mohua",
+   "target": "nhb",
+   "relationship": "designates-cna",
+   "detail": "ISS via CNA MoU",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mohua",
+   "target": "sbi",
+   "relationship": "designates-cna",
+   "detail": "ISS via CNA MoU",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "hudco",
+   "target": "plis",
+   "relationship": "channels-subsidy-via",
+   "detail": "CNA to PLI subsidy flow",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "nhb",
+   "target": "plis",
+   "relationship": "channels-subsidy-via",
+   "detail": "",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "bocw_boards",
+   "target": "mohua",
+   "relationship": "converges-with",
+   "detail": "BOCW welfare funds may co-fund PMAY-U 2.0 houses",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mohua",
+   "target": "mnre",
+   "relationship": "converges-with",
+   "detail": "PMAY-U 2.0 convergence list includes PM Surya Ghar",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mohua",
+   "target": "bmtpc",
+   "relationship": "oversees",
+   "detail": "BMTPC under aegis of MoHUA",
+   "citation": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched"
+  },
+  {
+   "source": "mord",
+   "target": "mgnregs",
+   "relationship": "converges-with",
+   "detail": "90/95 person-days unskilled wages per PMAY-G house",
+   "citation": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202232932601.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "mord",
+   "target": "sbm_g",
+   "relationship": "converges-with",
+   "detail": "Rs 12,000 toilet",
+   "citation": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202232932601.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "motribal",
+   "target": "mord",
+   "relationship": "converges-with",
+   "detail": "PM-JANMAN houses for PVTGs",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226306",
+   "tag": "snippet"
+  },
+  {
+   "source": "mop",
+   "target": "bee",
+   "relationship": "oversees",
+   "detail": "BEE is the EC Act statutory body",
+   "citation": "https://beeindia.gov.in/en/sdas-0",
+   "tag": "snippet"
+  },
+  {
+   "source": "bee",
+   "target": "sda",
+   "relationship": "coordinates",
+   "detail": "Two-tier EC Act structure",
+   "citation": "https://beeindia.gov.in/en/sdas-0",
+   "tag": "snippet"
+  },
+  {
+   "source": "sda",
+   "target": "ulb",
+   "relationship": "enforces-via",
+   "detail": "ECBC binds after state notification and bye-law incorporation; 13 states, about 476 ULBs (Dec 2024)",
+   "citation": "https://www.impriindia.com/insights/policy-update/energy/",
+   "tag": "snippet"
+  },
+  {
+   "source": "nscicm",
+   "target": "bee",
+   "relationship": "directs",
+   "detail": "CCTS apex committee",
+   "citation": "https://beeindia.gov.in/en/node/39872",
+   "tag": "snippet"
+  },
+  {
+   "source": "bee",
+   "target": "grid_india",
+   "relationship": "designates-registry",
+   "detail": "",
+   "citation": "https://beeindia.gov.in/en/node/39872",
+   "tag": "snippet"
+  },
+  {
+   "source": "cerc",
+   "target": "grid_india",
+   "relationship": "regulates",
+   "detail": "Carbon credit trading",
+   "citation": "https://beeindia.gov.in/en/node/39872",
+   "tag": "snippet"
+  },
+  {
+   "source": "moefcc",
+   "target": "bee",
+   "relationship": "co-manages",
+   "detail": "CCTS compliance mechanism managed jointly by MoP, MoEFCC, BEE",
+   "citation": "https://beeindia.gov.in/sites/default/files/Detailed%20Procedure%20for%20Compliance%20Mechanism.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "mop",
+   "target": "discoms",
+   "relationship": "regulates",
+   "detail": "Rights of Consumers Rules: ToD tariffs from Apr 2024/2025; smart meter rules",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=1934673",
+   "tag": "snippet"
+  },
+  {
+   "source": "mop",
+   "target": "discoms",
+   "relationship": "funds",
+   "detail": "RDSS smart meters: 20.33 crore sanctioned",
+   "citation": "https://www.tndindia.com/indias-smart-meter-population-at-7-24-crore-parliament/",
+   "tag": "snippet"
+  },
+  {
+   "source": "sercs",
+   "target": "discoms",
+   "relationship": "regulates",
+   "detail": "Tariffs, net/gross metering regulations",
+   "citation": "https://merc.gov.in/wp-content/uploads/2024/05/EM-2nd-Amendment-to-Rooftop-Regulations.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "mnre",
+   "target": "rec",
+   "relationship": "designates",
+   "detail": "REC as NPIA for PM Surya Ghar",
+   "citation": "https://eparlib.sansad.in/bitstream/123456789/2996122/1/AU4376_QBsTnl.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "mnre",
+   "target": "discoms",
+   "relationship": "implements-via",
+   "detail": "DISCOMs as State Implementation Agencies; incentives component",
+   "citation": "https://eparlib.sansad.in/bitstream/123456789/2996122/1/AU4376_QBsTnl.pdf",
+   "tag": "snippet"
+  },
+  {
+   "source": "mole",
+   "target": "eshram",
+   "relationship": "operates",
+   "detail": "",
+   "citation": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086193",
+   "tag": "snippet"
+  },
+  {
+   "source": "eshram",
+   "target": "bocw_boards",
+   "relationship": "shares-data-with",
+   "detail": "Construction worker data shared",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2109828",
+   "tag": "snippet"
+  },
+  {
+   "source": "mole",
+   "target": "bocw_boards",
+   "relationship": "regulates",
+   "detail": "BOCW Act now subsumed in OSH Code (21 Nov 2025)",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+   "tag": "snippet"
+  },
+  {
+   "source": "mha",
+   "target": "ndma",
+   "relationship": "oversees",
+   "detail": "",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+   "tag": "snippet"
+  },
+  {
+   "source": "ndma",
+   "target": "sdma",
+   "relationship": "guides",
+   "detail": "",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+   "tag": "snippet"
+  },
+  {
+   "source": "sdma",
+   "target": "udma",
+   "relationship": "enables",
+   "detail": "States may constitute UDMAs (s.41A)",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+   "tag": "snippet"
+  },
+  {
+   "source": "rbi",
+   "target": "plis",
+   "relationship": "regulates",
+   "detail": "PSL housing definitions; HFC regulation since Aug 2019",
+   "citation": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12799",
+   "tag": "fetched"
+  },
+  {
+   "source": "rbi",
+   "target": "nhb",
+   "relationship": "took-over-regulation-from",
+   "detail": "HFC regulation moved from NHB to RBI, 9 Aug 2019",
+   "citation": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=47871",
+   "tag": "snippet"
+  },
+  {
+   "source": "mof",
+   "target": "private_dev",
+   "relationship": "taxes",
+   "detail": "GST 1% on affordable units (60/90 sqm, Rs 45 lakh)",
+   "citation": "https://pib.gov.in/PressReleasePage.aspx?PRID=1569106",
+   "tag": "snippet"
+  },
+  {
+   "source": "mca",
+   "target": "private_dev",
+   "relationship": "regulates",
+   "detail": "CSR Schedule VII slum area development and homes for women/orphans/elderly",
+   "citation": "https://ca2013.com/schedule/schedule7-3/",
+   "tag": "fetched"
+  },
+  {
+   "source": "gba",
+   "target": "bda",
+   "relationship": "takes-over-from",
+   "detail": "Planning powers proposed to shift from BDA to GBA (Sep 2025)",
+   "citation": "https://newskarnataka.com/bengaluru/bda-set-to-lose-planning-powers-as-greater-bengaluru-authority-gains-clout/09092025/",
+   "tag": "snippet"
+  },
+  {
+   "source": "wri_india",
+   "target": "ulb",
+   "relationship": "advises",
+   "detail": "Knowledge partner to BMC on climate budgeting",
+   "citation": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/8",
+   "tag": "snippet"
+  },
+  {
+   "source": "wri_india",
+   "target": "dev_auth",
+   "relationship": "advises",
+   "detail": "MoU with Srinagar Development Authority",
+   "citation": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57",
+   "tag": "snippet"
+  },
+  {
+   "source": "wri_india",
+   "target": "gba",
+   "relationship": "advises",
+   "detail": "Ward climate action plan submitted to GBA Climate Action Cell",
+   "citation": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/18",
+   "tag": "snippet"
+  },
+  {
+   "source": "janaagraha",
+   "target": "ulb",
+   "relationship": "advises",
+   "detail": "Assam Municipal Budget Manual SOP; DSER city action plans",
+   "citation": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+   "tag": "snippet"
+  },
+  {
+   "source": "saath",
+   "target": "ulb",
+   "relationship": "intermediates",
+   "detail": "Urban Resource Centres coordinate communities with government",
+   "citation": "https://grove.rainmatter.org/t/urban-collaboration-for-resilience-and-scale-for-informal-sector/4202/11",
+   "tag": "snippet"
+  },
+  {
+   "source": "igbc",
+   "target": "private_dev",
+   "relationship": "certifies",
+   "detail": "Voluntary green rating",
+   "citation": "https://www.constructionworld.in/latest-construction-news/real-estate-news/cii-igbc-green-synergy-focuses-on-climate-resilient-development/96971",
+   "tag": "snippet"
+  },
+  {
+   "source": "griha",
+   "target": "private_dev",
+   "relationship": "certifies",
+   "detail": "Voluntary green rating",
+   "citation": "https://teriin.org/buildings",
+   "tag": "snippet"
+  }
+ ]
+}

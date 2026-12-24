@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "title": "India urban heat and cooling: machine-readable series",
+    "compiled": "2026-12-24",
+    "notes": "Every value has a source URL. tag: fetched = page read in full; snippet = from search summary. null = NF. Series from different agencies use different definitions and must not be summed or mixed.",
+    "companion_notes": "/Users/ashwinkulkarni/research_notes/India built environment state/urban_heat_cooling.md"
+  },
+  "all_india_temperature_anomaly": [
+    {"year": 2024, "anomaly_c_vs_1991_2020": 0.65, "rank": "warmest since 1901", "source": "https://wmo.int/media/news-from-members/statement-climate-of-india-during-2025", "tag": "fetched"},
+    {"year": 2025, "anomaly_c_vs_1991_2020": 0.28, "rank": "8th warmest since 1901", "seasonal": {"jan_feb": 1.17, "mar_may": 0.29, "jun_sep": 0.09, "oct_dec": -0.10}, "source": "https://wmo.int/media/news-from-members/statement-climate-of-india-during-2025", "tag": "fetched"}
+  ],
+  "heatwave_days_national": [
+    {"year": 2010, "days": 578, "period": "summer", "source": "https://scroll.in/latest/1070056/india-logged-536-heatwave-days-this-summer-highest-since-2010-imd", "tag": "snippet"},
+    {"year": 2024, "days": 536, "period": "summer", "note": "highest since 2010; June 2024 alone 181", "source": "https://scroll.in/latest/1070056/india-logged-536-heatwave-days-this-summer-highest-since-2010-imd", "tag": "snippet"},
+    {"year": 2025, "days": null, "note": "NF national total; 3 heatwave days in Feb 2025 (first Feb heatwave, 25 Feb)", "source": "https://www.downtoearth.org.in/climate-change/india-records-earliest-heatwave-and-warm-nights-in-2025", "tag": "snippet"},
+    {"year": 2026, "days": null, "note": "NF", "source": null, "tag": null}
+  ],
+  "temperature_records": [
+    {"date": "2016-05-19", "place": "Phalodi, Rajasthan", "tmax_c": 51.0, "note": "India all-time high", "source": "https://www.businesstoday.in/amp/india/story/heat-wave-in-india-maximum-temperature-crosses-50-just-a-whisker-away-from-all-time-high-431255-2024-05-29", "tag": "snippet"},
+    {"date": "2024-05-28", "place": "Churu, Rajasthan", "tmax_c": 50.5, "note": "2024 national peak", "source": "https://www.businesstoday.in/amp/india/story/heat-wave-in-india-maximum-temperature-crosses-50-just-a-whisker-away-from-all-time-high-431255-2024-05-29", "tag": "snippet"},
+    {"date": "2026-04-27", "place": "Banda, UP", "tmax_c": 47.6, "note": "reported highest April temperature in India", "source": "https://theprint.in/india/ups-banda-hottest-place-in-country-mercury-touches-47-6-degrees-celsius/2915867/", "tag": "snippet"},
+    {"date": "2026-05-19", "place": "Banda, UP", "tmax_c": 48.2, "source": "https://www.businesstoday.in/amp/bt-tv/whats-hot/video/heatwave-crisis-deepens-across-india-delhi-hits-46degc-uttar-pradeshs-banda-sizzles-at-48-2degc-532565-2026-05-21", "tag": "snippet"}
+  ],
+  "heat_deaths": [
+    {"year": 2023, "source_agency": "NCRB ADSI", "deaths": 804, "definition": "heat/sunstroke, police records", "source": "https://www.thequint.com/climate-change/india-heatwave-heatstroke-deaths-mortality-data", "tag": "snippet"},
+    {"year": 2024, "source_agency": "NCRB ADSI", "deaths": 1832, "definition": "heat/sunstroke, police records; Bihar 422", "source": "https://www.thequint.com/climate-change/india-heatwave-heatstroke-deaths-mortality-data", "tag": "snippet"},
+    {"year": 2023, "source_agency": "NCDC/IDSP (MoHFW)", "deaths_confirmed": 189, "source": "https://factly.in/what-is-the-number-of-heatwave-related-deaths-in-india-different-government-organizations-provide-different-answers", "tag": "snippet"},
+    {"year": 2024, "source_agency": "NCDC/IDSP (MoHFW)", "deaths_confirmed": 161, "deaths_suspected": 269, "cases_suspected": 48156, "note": "55% reporting units shared data", "source": "https://theprint.in/health/ahead-of-unusually-warm-summer-govt-report-says-only-32-hospitals-equipped-to-treat-heatstrokes/2535053", "tag": "snippet"},
+    {"year": 2024, "source_agency": "MoHFW (alternate figure)", "deaths": 360, "source": "https://www.thequint.com/climate-change/india-heatwave-heatstroke-deaths-mortality-data", "tag": "snippet"},
+    {"year": 2025, "source_agency": "NCDC/IDSP (RTI)", "period": "2025-03-01 to 2025-06-24", "deaths_confirmed": 14, "cases_suspected": 7192, "source": "https://theprint.in/india/india-recorded-over-7000-suspected-heatstroke-cases-14-deaths-in-march-june-period-rti/2703771", "tag": "snippet"},
+    {"year": 2026, "source_agency": "NCDC (as reported)", "period": "2026-03-01 to 2026-07-26", "deaths_confirmed": 20, "cases": "nearly 5000", "source": "https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push", "tag": "fetched"},
+    {"year": 2024, "source_agency": "HeatWatch (media tracker)", "deaths": 733, "source": "https://www.thequint.com/climate-change/india-heatwave-heatstroke-deaths-mortality-data", "tag": "snippet"},
+    {"year": 2025, "source_agency": "HeatWatch (media tracker)", "period": "Feb-Jul 2025", "deaths": 84, "source": "https://theprint.in/india/india-recorded-at-least-84-heatstroke-deaths-in-2025-summer-study/2726866", "tag": "snippet"},
+    {"year": 2026, "source_agency": "HeatWatch (media tracker)", "period": "Mar-Jul 2026", "deaths": 359, "deaths_confirmed": 86, "deaths_suspected": 273, "source": "https://www.preventionweb.net/news/struck-heat-stocktake-indias-2026-summer", "tag": "snippet"}
+  ],
+  "heat_action_plans": [
+    {"as_of": "2023-03", "count": 37, "unit": "HAPs reviewed (9 city, 13 district, 15 state) in 18 states", "source_org": "CPR", "source": "https://cprindia.org/wp-content/uploads/2023/03/Heat-Report_Final_27March-23.pdf", "tag": "snippet"},
+    {"as_of": "2025-08", "count": null, "states": 23, "unit": "states with HAPs (MoES Lok Sabha reply)", "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2158403", "tag": "snippet"},
+    {"as_of": "2025-11", "count": "200+", "states": 23, "unit": "districts and cities (NDMA slide)", "source": "https://coolcoalition.org/wp-content/uploads/2025/11/S-Rakesh-Kumar_NDMA.pdf", "tag": "snippet"},
+    {"as_of": "undated", "count": "100+", "states": 23, "unit": "cities and districts (NRDC)", "source": "https://www.nrdc.org/bio/anjali-jaiswal/expanding-resilience-fight-brutal-heat-across-india", "tag": "snippet"},
+    {"as_of": "2026-05", "count": "250+", "states": 23, "unit": "cities and districts with operational HAPs (Union government)", "source": "https://www.downtoearth.org.in/climate-change/indias-heat-plans-are-growing-but-the-real-test-lies-beyond-policy-experts", "tag": "fetched"},
+    {"as_of": "2026-05", "count": "130+", "unit": "cities (Greenpeace India, Avinash Chanchal)", "source": "https://www.downtoearth.org.in/climate-change/indias-heat-plans-are-growing-but-the-real-test-lies-beyond-policy-experts", "tag": "fetched"}
+  ],
+  "peak_power_demand_gw": [
+    {"date": "2024-05-30", "gw": 250.0, "note": "then all-time high", "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2256313", "tag": "snippet"},
+    {"date": "2025-05", "gw": 230.99, "note": "May 2025 monthly peak", "source": "https://dailypioneer.com/news/slug-lite/power-consumption-grows-11-55-to-164-98-billion-units-units-in-may?year=2026", "tag": "snippet"},
+    {"date": "2025-06", "gw": 242.77, "note": "2025 summer peak; govt estimate was 277 GW", "source": "https://www.outlookbusiness.com/industry/india-power-demand-270gw-heatwave-cooling-grid-pressure", "tag": "snippet"},
+    {"date": "2026-04-25", "gw": 256.1, "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2256313", "tag": "snippet"},
+    {"date": "2026-05-18", "gw": 257.37, "source": "https://www.devdiscourse.com/article/headlines/3916989-indias-peak-power-demand-hits-record-for-fourth-straight-day-reaches-27082-gw-on-thursday", "tag": "snippet"},
+    {"date": "2026-05-19", "gw": 260.45, "source": "https://www.devdiscourse.com/article/headlines/3916989-indias-peak-power-demand-hits-record-for-fourth-straight-day-reaches-27082-gw-on-thursday", "tag": "snippet"},
+    {"date": "2026-05-20", "gw": 265.44, "source": "https://www.devdiscourse.com/article/headlines/3916989-indias-peak-power-demand-hits-record-for-fourth-straight-day-reaches-27082-gw-on-thursday", "tag": "snippet"},
+    {"date": "2026-05-21", "gw": 270.82, "note": "all-time high, 15:45 solar hours; thermal 62.8%, solar 22.0%", "source": "https://newsonair.gov.in/government-says-indias-electricity-demand-hits-record-270-82-gigawatts-amid-soaring-temperatures/", "tag": "snippet"}
+  ],
+  "room_ac_sales_million_units": [
+    {"fy": "FY2025", "low": 12.5, "high": 13.0, "source": "https://www.tribuneindia.com/news/business/ac-sales-take-hit-as-extended-rains-dampen-demand-volumes-may-dip-10-15-in-fy26-icra", "tag": "snippet"},
+    {"fy": "FY2026 (ICRA forecast)", "low": 11.0, "high": 11.5, "source": "https://www.tribuneindia.com/news/business/ac-sales-take-hit-as-extended-rains-dampen-demand-volumes-may-dip-10-15-in-fy26-icra", "tag": "snippet"}
+  ],
+  "household_ac_ownership_pct": [
+    {"as_of": "2017-18", "pct": 8, "source": "https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf", "tag": "snippet"},
+    {"as_of": "c.2025", "pct": 7, "source": "https://sundayguardianlive.com/?p=147975", "tag": "snippet"}
+  ],
+  "cooling_access_chilling_prospects_2025": {
+    "high_risk_change_2023_2024_pct": -4.4,
+    "low_risk_change_2023_2024_pct": 13.3,
+    "rural_poor_high_risk_reduction_million": 13,
+    "medium_risk_growth_since_2019_million": 55,
+    "medium_risk_2030_projection": "over 1 billion",
+    "high_risk_change_to_2030_pct": -7.4,
+    "source": "https://www.seforall.org/data-stories/chilling-prospects-2025/country-highlights-the-critical-9",
+    "tag": "snippet"
+  },
+  "kigali_hfc_schedule_india": {
+    "group": "Article 5 Group 2",
+    "baseline_years": "2024-2026",
+    "freeze": 2028,
+    "steps": [{"year": 2032, "reduction_pct": 10}, {"year": 2037, "reduction_pct": 20}, {"year": 2042, "reduction_pct": 30}, {"year": 2047, "reduction_pct": 80}],
+    "note": "CEEW cites 85% by 2047 (GWP terms)",
+    "ratified": 2021,
+    "sources": ["https://www.nrdc.org/bio/sameer-kwatra/india-ratify-kigali-amendment-develop-hfc-strategy", "https://www.ceew.in/sites/default/files/ceew-india-hfc-phasedown-pfas-refrigerants.pdf", "https://pib.gov.in/PressReleasePage.aspx?PRID=1746948"],
+    "tag": "snippet"
+  },
+  "icap_targets_2037_38": {
+    "cooling_demand_reduction_pct": "20-25",
+    "refrigerant_demand_reduction_pct": "25-30",
+    "cooling_energy_reduction_pct": "25-40",
+    "technicians_to_train_by_2022_23": 100000,
+    "progress_report": null,
+    "source": "https://www.unep.org/news-and-stories/story/india-advances-ground-breaking-plan-keep-planet-and-people-cool",
+    "tag": "snippet"
+  },
+  "district_cooling": [
+    {"site": "GIFT City, Gujarat", "operational_tr": 10000, "operating_since": "2015-04", "planned_tr": 180000, "source": "https://www.giftgujarat.in/infrastructure/dcs", "tag": "snippet"},
+    {"site": "Amaravati govt complex, AP", "contracted_tr": 20000, "concession": "Tabreed, 30-yr BOOT, 2019", "operational": null, "source": "https://www.zawya.com/en/business/uaes-tabreed-seals-first-district-cooling-contract-in-india-nc6rc5rr?amp=1", "tag": "snippet"}
+  ],
+  "cool_roof_costs_inr_per_sqft": [
+    {"item": "lime-based paint", "inr": 0.5, "source": "https://www.nrdc.org/experts/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs", "tag": "snippet"},
+    {"item": "lime wash (Telangana draft policy), plus labour", "inr": 1.5, "source": "https://www.nrdc.org/experts/anjali-jaiswal/new-cool-roof-programs-india-hyderabad-part-1", "tag": "snippet"},
+    {"item": "HDPE membrane (Tyvek), Hyderabad pilot", "inr": 13, "source": "https://www.nrdc.org/experts/anjali-jaiswal/new-cool-roof-programs-india-hyderabad-part-1", "tag": "snippet"},
+    {"item": "basic coatings", "inr_low": 20, "inr_high": 50, "source": "https://www.downtoearth.org.in/climate-change/why-cool-roofs-remain-a-missed-opportunity-in-india", "tag": "snippet"}
+  ],
+  "telangana_cool_roof_policy": {
+    "period": "2023-2028", "effective": "2023-04-01", "target_sq_km": 300, "hyderabad_sq_km": 200,
+    "year1_target_sq_km": {"hyderabad": 5, "rest_of_state": 2.5},
+    "achieved_sq_km": null,
+    "source": "https://telanganatoday.com/indias-first-cool-roof-policy-launched-in-telangana", "tag": "snippet"
+  },
+  "heat_as_notified_disaster": {
+    "national": {"change": "Heatwave and lightning added to SDRF/NDRF notified calamities, guidelines 2026-31", "reported": "2026-08-07", "recommended_by": "16th Finance Commission", "source": "https://www.downtoearth.org.in/climate-change/india-updates-disaster-list-to-include-heatwaves-and-lightning-after-finance-commission-push", "tag": "fetched"},
+    "states_with_prior_state_specific_notification_examples": ["Haryana", "Odisha", "Kerala", "Telangana", "Tamil Nadu"],
+    "states_source": "https://india.mongabay.com/short-article/2026/08/heatwaves-and-lightning-notified-as-national-disasters-government-says/",
+    "states_tag": "snippet",
+    "complete_list": null
+  },
+  "city_lists": {
+    "cse_2024_urban_heat_cities": ["Delhi", "Mumbai", "Kolkata", "Hyderabad", "Chennai", "Bengaluru"],
+    "sfc_2025_cities": ["Ludhiana", "Meerut", "New Delhi", "Faridabad", "Gwalior", "Kota", "Surat", "Mumbai", "Bengaluru"],
+    "sources": ["https://www.cseindia.org/cse-study-tracks-heat-wave-exposes-dangerous-trends-in-india-s-biggest-cities-12205", "https://heathealth.info/wp-content/uploads/Is-India-Ready-for-a-Warming-World-How-Heat-Resilience-Measures-Are-Being-Implemented-for-11-Percent-of-Indias-Urban-Population-in-Some-of-Its-Most-At-Risk-Cities-compressed.pdf"]
+  },
+  "reusable_inhouse": [
+    {"asset": "Ashwask/IndiaTemperatureMap", "url": "https://github.com/Ashwask/IndiaTemperatureMap", "licence": "CC BY-SA 4.0", "reuse": "39-city list (cities.json), 0.25 deg 4,647-cell grid, All-India 1980-2025 ERA5 annual mean trend (india_temp_trend.json)"},
+    {"asset": "urbanmorph/mugilu", "url": "https://github.com/urbanmorph/mugilu", "licence": "MIT code; source data licences retained", "reuse": "wet-bulb/WBGT per point, 1 deg ERA5 1991-2020 heat normals (heat-normals.json), NDMA/IMD SACHET warnings"},
+    {"asset": "india-heat-explorer", "path": "/Users/ashwinkulkarni/Documents/india-heat-explorer", "reuse": null, "note": "folder not found on disk 2026-12-24"}
+  ]
+}

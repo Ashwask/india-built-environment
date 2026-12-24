@@ -1,0 +1,1301 @@
+{
+ "lens": "money",
+ "title": "Money",
+ "takeaways": [
+  "PMAY-U spent only Rs 5,865 crore in FY25, and averaged 34% underspend since FY18.",
+  "PMAY-G is the largest housing line, at Rs 54,917 crore in the FY27 budget.",
+  "Households saved Rs 38.45 lakh crore in physical assets in FY24, far above public lines.",
+  "CSR gave slum development only Rs 38.82 crore in FY24, out of about Rs 34,909 crore.",
+  "Climate gets about 0.5% of domestic philanthropy; no housing or cooling total exists."
+ ],
+ "headline_stats": [
+  {
+   "id": "money-s1",
+   "label": "MoHUA budget, FY27 BE",
+   "value": 85522,
+   "unit": "Rs crore",
+   "as_of": "2026-02",
+   "source_ids": [
+    "money-src1"
+   ],
+   "verify": "fetched",
+   "note": "Up 50% on FY26 RE of Rs 57,204 crore."
+  },
+  {
+   "id": "money-s2",
+   "label": "PMAY-U actual spend, FY25",
+   "value": 5865,
+   "unit": "Rs crore",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "money-src1"
+   ],
+   "verify": "fetched",
+   "note": "PRS combined PMAY-U and PMAY-U 2.0 line. FY26 RE Rs 7,900 crore; FY27 BE Rs 22,025 crore. Other sources conflict (see conflicts)."
+  },
+  {
+   "id": "money-s3",
+   "label": "PMAY-U average underspend, FY18 to FY26",
+   "value": 34,
+   "unit": "%",
+   "as_of": "2026-02",
+   "source_ids": [
+    "money-src1"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "money-s4",
+   "label": "PMAY-G allocation, FY27 BE",
+   "value": 54917,
+   "unit": "Rs crore",
+   "as_of": "2026-02",
+   "source_ids": [
+    "money-src2",
+    "money-src3"
+   ],
+   "verify": "snippet",
+   "note": "Up 69% on FY26 RE Rs 32,327 crore."
+  },
+  {
+   "id": "money-s5",
+   "label": "PM Surya Ghar allocation, FY27 BE",
+   "value": 22000,
+   "unit": "Rs crore",
+   "as_of": "2026-02",
+   "source_ids": [
+    "money-src8",
+    "money-src9"
+   ],
+   "verify": "snippet",
+   "note": "Largest MNRE line. Rs 14,585 crore used in FY26."
+  },
+  {
+   "id": "money-s6",
+   "label": "HUDCO loan sanctions, FY26",
+   "value": 164757,
+   "unit": "Rs crore",
+   "as_of": "FY2025-26",
+   "source_ids": [
+    "money-src11",
+    "money-src12"
+   ],
+   "verify": "snippet",
+   "note": "About figure. Disbursements about Rs 51,194 crore; loan book Rs 1,60,724 crore."
+  },
+  {
+   "id": "money-s7",
+   "label": "Total CSR spend, FY25",
+   "value": 40794,
+   "unit": "Rs crore",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "money-src15",
+    "money-src21"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "money-s8",
+   "label": "CSR to slum area development, FY24",
+   "value": 38.82,
+   "unit": "Rs crore",
+   "as_of": "FY2023-24",
+   "source_ids": [
+    "money-src20"
+   ],
+   "verify": "snippet",
+   "note": "About 0.1% of FY24 CSR (computed in notes). MCA CDM data gives Rs 39.52 crore (see conflicts)."
+  },
+  {
+   "id": "money-s9",
+   "label": "CSR to environmental sustainability, FY25",
+   "value": 3397,
+   "unit": "Rs crore",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "money-src19",
+    "money-src21"
+   ],
+   "verify": "snippet",
+   "note": "About 8% of CSR. Broad sector, mostly not buildings. MCA CDM: Rs 3,396.75 crore."
+  },
+  {
+   "id": "money-s10",
+   "label": "Private philanthropy, all causes, FY25",
+   "value": 143000,
+   "unit": "Rs crore",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "money-src22"
+   ],
+   "verify": "fetched",
+   "note": "Rs 1.43 lakh crore (USD 16 bn). No housing, urban or cooling share published."
+  },
+  {
+   "id": "money-s11",
+   "label": "Climate share of domestic philanthropy",
+   "value": 0.5,
+   "unit": "%",
+   "as_of": "2024-11",
+   "source_ids": [
+    "money-src23"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "money-s12",
+   "label": "Household saving in physical assets, FY24",
+   "value": 3844515,
+   "unit": "Rs crore",
+   "as_of": "FY2023-24",
+   "source_ids": [
+    "money-src31"
+   ],
+   "verify": "snippet",
+   "note": "Of gross household saving Rs 54,61,259 crore (base 2011-12). Revised series: Rs 40,94,766 crore. Dwelling share NF."
+  }
+ ],
+ "charts": [
+  {
+   "id": "money-c1",
+   "title": "MoHUA scheme spend: FY25 actual, FY26 RE, FY27 BE",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "Scheme",
+   "series": [
+    {
+     "name": "FY25 actual",
+     "points": [
+      {
+       "x": "MRTS and Metro",
+       "y": 28611
+      },
+      {
+       "x": "PMAY-U (1.0 and 2.0)",
+       "y": 5865
+      },
+      {
+       "x": "AMRUT",
+       "y": 5647
+      },
+      {
+       "x": "SBM-Urban",
+       "y": 1893
+      },
+      {
+       "x": "Smart Cities",
+       "y": 2126
+      },
+      {
+       "x": "Urban Challenge Fund",
+       "y": 0
+      }
+     ]
+    },
+    {
+     "name": "FY26 RE",
+     "points": [
+      {
+       "x": "MRTS and Metro",
+       "y": 29550
+      },
+      {
+       "x": "PMAY-U (1.0 and 2.0)",
+       "y": 7900
+      },
+      {
+       "x": "AMRUT",
+       "y": 7500
+      },
+      {
+       "x": "SBM-Urban",
+       "y": 2000
+      },
+      {
+       "x": "Smart Cities",
+       "y": 0
+      },
+      {
+       "x": "Urban Challenge Fund",
+       "y": 1000
+      }
+     ]
+    },
+    {
+     "name": "FY27 BE",
+     "points": [
+      {
+       "x": "MRTS and Metro",
+       "y": 30996
+      },
+      {
+       "x": "PMAY-U (1.0 and 2.0)",
+       "y": 22025
+      },
+      {
+       "x": "AMRUT",
+       "y": 8000
+      },
+      {
+       "x": "SBM-Urban",
+       "y": 2500
+      },
+      {
+       "x": "Smart Cities",
+       "y": 0
+      },
+      {
+       "x": "Urban Challenge Fund",
+       "y": 10000
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "money-src1"
+   ],
+   "note": "PRS anchor series. 0 means no allocation shown by PRS ('none')."
+  },
+  {
+   "id": "money-c2",
+   "title": "Largest Union built-environment lines, FY27 BE",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "Budget line",
+   "series": [
+    {
+     "name": "FY27 BE",
+     "points": [
+      {
+       "x": "PMAY-G (MoRD)",
+       "y": 54917
+      },
+      {
+       "x": "MRTS and Metro (MoHUA)",
+       "y": 30996
+      },
+      {
+       "x": "PMAY-U and 2.0 (MoHUA)",
+       "y": 22025
+      },
+      {
+       "x": "PM Surya Ghar (MNRE)",
+       "y": 22000
+      },
+      {
+       "x": "Urban Challenge Fund (MoHUA)",
+       "y": 10000
+      },
+      {
+       "x": "AMRUT (MoHUA)",
+       "y": 8000
+      },
+      {
+       "x": "SBM-Urban (MoHUA)",
+       "y": 2500
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "money-src1",
+    "money-src2",
+    "money-src8"
+   ],
+   "note": "BE is not money that will flow: PMAY-U averaged 34% underspend (PRS)."
+  },
+  {
+   "id": "money-c3",
+   "title": "CSR to slum area development, all India, by year",
+   "type": "line",
+   "unit": "Rs crore",
+   "x_label": "Financial year",
+   "series": [
+    {
+     "name": "Slum Area Development",
+     "points": [
+      {
+       "x": "2014-15",
+       "y": 101.14
+      },
+      {
+       "x": "2015-16",
+       "y": 14.1
+      },
+      {
+       "x": "2016-17",
+       "y": 51.49
+      },
+      {
+       "x": "2017-18",
+       "y": 39.16
+      },
+      {
+       "x": "2018-19",
+       "y": 51.06
+      },
+      {
+       "x": "2019-20",
+       "y": 42.94
+      },
+      {
+       "x": "2020-21",
+       "y": 88.95
+      },
+      {
+       "x": "2021-22",
+       "y": 58.38
+      },
+      {
+       "x": "2022-23",
+       "y": 94.22
+      },
+      {
+       "x": "2023-24",
+       "y": 39.52
+      },
+      {
+       "x": "2024-25",
+       "y": 38.42
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "money-src21"
+   ],
+   "note": "MCA CDM data via India Data Portal, incl. Pan India tagged spend. FY24 differs slightly from PIB (Rs 38.82 crore). FY25 may still be revised."
+  },
+  {
+   "id": "money-c4",
+   "title": "CSR by sector, FY25 (top five)",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "Sector",
+   "series": [
+    {
+     "name": "FY25",
+     "points": [
+      {
+       "x": "Education",
+       "y": 13877
+      },
+      {
+       "x": "Healthcare",
+       "y": 8531
+      },
+      {
+       "x": "Environmental sustainability",
+       "y": 3397
+      },
+      {
+       "x": "Livelihoods",
+       "y": 2548
+      },
+      {
+       "x": "Rural development",
+       "y": 2477
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "money-src19"
+   ],
+   "note": "Secondary compilation. Slum development (housing proxy) is too small to show here."
+  },
+  {
+   "id": "money-c5",
+   "title": "CSR to environmental sustainability by state, FY25 (top 10)",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "State",
+   "series": [
+    {
+     "name": "FY25",
+     "points": [
+      {
+       "x": "Gujarat",
+       "y": 735.81
+      },
+      {
+       "x": "Karnataka",
+       "y": 431.43
+      },
+      {
+       "x": "Maharashtra",
+       "y": 405.82
+      },
+      {
+       "x": "Madhya Pradesh",
+       "y": 208.2
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 172.87
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 163.78
+      },
+      {
+       "x": "Andhra Pradesh",
+       "y": 158.21
+      },
+      {
+       "x": "Delhi",
+       "y": 152.89
+      },
+      {
+       "x": "Rajasthan",
+       "y": 135.78
+      },
+      {
+       "x": "Haryana",
+       "y": 106.04
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "money-src21"
+   ],
+   "note": "Excludes Pan India and Not Mentioned spend (Rs 4,772.83 crore Pan India across all years). Broad sector, mostly not buildings."
+  },
+  {
+   "id": "money-c6",
+   "title": "Mapped climate philanthropy by theme, 2018 to 2023",
+   "type": "hbar",
+   "unit": "% of mapped climate philanthropy",
+   "x_label": "Theme",
+   "series": [
+    {
+     "name": "Share",
+     "points": [
+      {
+       "x": "Clean energy",
+       "y": 30.8
+      },
+      {
+       "x": "Agriculture, forests, land use",
+       "y": 23.7
+      },
+      {
+       "x": "Urban and rural resilience",
+       "y": 17.6
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "money-src24",
+    "money-src25"
+   ],
+   "note": "ICC study of 65 funders. Other themes not given in notes, so bars do not sum to 100."
+  },
+  {
+   "id": "money-c7",
+   "title": "MoHUA budget: revenue and capital",
+   "type": "stacked",
+   "unit": "Rs crore",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Revenue",
+     "points": [
+      {
+       "x": "FY25 actual",
+       "y": 21632.0
+      },
+      {
+       "x": "FY26 RE",
+       "y": 24226.0
+      },
+      {
+       "x": "FY27 BE",
+       "y": 50714.0
+      }
+     ]
+    },
+    {
+     "name": "Capital",
+     "points": [
+      {
+       "x": "FY25 actual",
+       "y": 31623.0
+      },
+      {
+       "x": "FY26 RE",
+       "y": 32978.0
+      },
+      {
+       "x": "FY27 BE",
+       "y": 34808.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "money-src1"
+   ],
+   "note": "Bars add to the MoHUA total (53,255; 57,204; 85,522).",
+   "auto": "viz1",
+   "derived_from": [
+    "money-t1"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "money-t1",
+   "title": "MoHUA budget totals (Rs crore)",
+   "columns": [
+    "Head",
+    "FY25 actual",
+    "FY26 RE",
+    "FY27 BE",
+    "Change RE26 to BE27"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     21632,
+     24226,
+     50714,
+     "109%"
+    ],
+    [
+     "Capital",
+     31623,
+     32978,
+     34808,
+     "6%"
+    ],
+    [
+     "Total MoHUA",
+     53255,
+     57204,
+     85522,
+     "50%"
+    ]
+   ],
+   "source_ids": [
+    "money-src1"
+   ]
+  },
+  {
+   "id": "money-t2",
+   "title": "Public lenders and refinancers",
+   "columns": [
+    "Actor",
+    "Metric",
+    "Value",
+    "Period",
+    "Verify"
+   ],
+   "rows": [
+    [
+     "HUDCO",
+     "Sanctions",
+     "about Rs 1,64,757 crore",
+     "FY26",
+     "snippet"
+    ],
+    [
+     "HUDCO",
+     "Disbursements",
+     "about Rs 51,194 crore",
+     "FY26",
+     "snippet"
+    ],
+    [
+     "HUDCO",
+     "Loan book",
+     "Rs 1,60,724 crore (FY25 Rs 1,24,828 crore)",
+     "FY26",
+     "snippet"
+    ],
+    [
+     "HUDCO",
+     "Sanctions, Q1 FY27 (provisional)",
+     "Rs 65,485 crore",
+     "Apr to Jun 2026",
+     "snippet"
+    ],
+    [
+     "NHB",
+     "Refinance disbursed",
+     "Rs 32,308 crore (85% to HFCs)",
+     "FY25 (Jul to Jun)",
+     "fetched"
+    ],
+    [
+     "NHB",
+     "Refinance outstanding",
+     "Rs 1,07,913 crore",
+     "30 Jun 2025",
+     "fetched"
+    ],
+    [
+     "NHB",
+     "Affordable Housing Fund refinance",
+     "Rs 5,790.90 crore, 36,300 households",
+     "FY25",
+     "fetched"
+    ],
+    [
+     "MoRD",
+     "PMAY-G first instalment to 12 states",
+     "Rs 10,021 crore",
+     "FY27",
+     "snippet"
+    ]
+   ],
+   "source_ids": [
+    "money-src11",
+    "money-src12",
+    "money-src14",
+    "money-src13",
+    "money-src7"
+   ]
+  },
+  {
+   "id": "money-t3",
+   "title": "DFI money in housing and urban (original currency, not converted)",
+   "columns": [
+    "Lender",
+    "Programme",
+    "Amount",
+    "Year"
+   ],
+   "rows": [
+    [
+     "World Bank",
+     "Tamil Nadu Housing Sector Strengthening I (DPL)",
+     "USD 200 mn",
+     "2020"
+    ],
+    [
+     "World Bank",
+     "Tamil Nadu Housing Sector Strengthening II",
+     "USD 190 mn",
+     "2022"
+    ],
+    [
+     "World Bank",
+     "Resilient Kerala (three operations)",
+     "USD 525 mn total",
+     "2019 to 2023"
+    ],
+    [
+     "AFD, KfW, EU",
+     "CITIIS 2.0 (waste, 18 cities)",
+     "EUR 212 mn (100 + 100 + 12)",
+     "2023"
+    ],
+    [
+     "Swiss SDC",
+     "BEEP (building energy codes), LC3 low carbon cement",
+     "NF",
+     "ongoing"
+    ]
+   ],
+   "source_ids": [
+    "money-src26",
+    "money-src27",
+    "money-src28",
+    "money-src29",
+    "money-src30"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "from": "Union (MoHUA)",
+   "to": "PMAY-U (urban housing)",
+   "amount_cr": 5865,
+   "year": "FY2024-25 actual",
+   "source_ids": [
+    "money-src1"
+   ]
+  },
+  {
+   "from": "Union (MoHUA)",
+   "to": "MRTS and Metro",
+   "amount_cr": 28611,
+   "year": "FY2024-25 actual",
+   "source_ids": [
+    "money-src1"
+   ]
+  },
+  {
+   "from": "Union (MoHUA)",
+   "to": "AMRUT (water, sewerage)",
+   "amount_cr": 5647,
+   "year": "FY2024-25 actual",
+   "source_ids": [
+    "money-src1"
+   ]
+  },
+  {
+   "from": "Union (MoHUA)",
+   "to": "SBM-Urban",
+   "amount_cr": 1893,
+   "year": "FY2024-25 actual",
+   "source_ids": [
+    "money-src1"
+   ]
+  },
+  {
+   "from": "Union (MoRD)",
+   "to": "PMAY-G (rural housing)",
+   "amount_cr": 54917,
+   "year": "FY2026-27 BE",
+   "source_ids": [
+    "money-src2",
+    "money-src3"
+   ]
+  },
+  {
+   "from": "Union (MoRD)",
+   "to": "States (PMAY-G first instalment, 12 states)",
+   "amount_cr": 10021,
+   "year": "FY2026-27 released",
+   "source_ids": [
+    "money-src7"
+   ]
+  },
+  {
+   "from": "Union (MNRE)",
+   "to": "PM Surya Ghar (household rooftop solar)",
+   "amount_cr": 14585,
+   "year": "FY2025-26 utilised",
+   "source_ids": [
+    "money-src10"
+   ]
+  },
+  {
+   "from": "HUDCO",
+   "to": "States, ULBs, housing agencies (loans disbursed)",
+   "amount_cr": 51194,
+   "year": "FY2025-26",
+   "source_ids": [
+    "money-src11",
+    "money-src12"
+   ]
+  },
+  {
+   "from": "NHB",
+   "to": "HFCs, banks, RRBs (refinance disbursed)",
+   "amount_cr": 32308,
+   "year": "FY2024-25 (Jul to Jun)",
+   "source_ids": [
+    "money-src14"
+   ]
+  },
+  {
+   "from": "NHB Affordable Housing Fund",
+   "to": "Lenders for EWS loans (36,300 households)",
+   "amount_cr": 5790.9,
+   "year": "FY2024-25",
+   "source_ids": [
+    "money-src14"
+   ]
+  },
+  {
+   "from": "Companies (CSR)",
+   "to": "Environmental sustainability",
+   "amount_cr": 3397,
+   "year": "FY2024-25",
+   "source_ids": [
+    "money-src19"
+   ]
+  },
+  {
+   "from": "Companies (CSR)",
+   "to": "Rural development projects",
+   "amount_cr": 2477,
+   "year": "FY2024-25",
+   "source_ids": [
+    "money-src19"
+   ]
+  },
+  {
+   "from": "Companies (CSR)",
+   "to": "Slum area development",
+   "amount_cr": 38.82,
+   "year": "FY2023-24",
+   "source_ids": [
+    "money-src20"
+   ]
+  },
+  {
+   "from": "Households",
+   "to": "Physical assets (mainly dwellings)",
+   "amount_cr": 3844515,
+   "year": "FY2023-24",
+   "source_ids": [
+    "money-src31"
+   ]
+  },
+  {
+   "from": "Union (MoHUA, via CNAs)",
+   "to": "Home buyers (CLSS interest subsidy, cumulative)",
+   "amount_cr": 58868,
+   "year": "Cumulative to Jan 2025",
+   "source_ids": [
+    "money-src35"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "PMAY-U Union budget series (PRS is anchor)",
+   "values": [
+    "FY25 Rs 5,865 cr actual, FY26 Rs 7,900 cr RE, FY27 Rs 22,025 cr BE (PRS)",
+    "FY25 Rs 30,170 cr, FY26 Rs 19,794 cr, FY27 Rs 18,625 cr, likely BE to BE (The Statesman)",
+    "FY27 Rs 21,625 cr (Resgov, cited in schemes_policy.md)"
+   ],
+   "source_ids": [
+    "money-src1",
+    "money-src5"
+   ]
+  },
+  {
+   "topic": "PMAY-G FY27 allocation",
+   "values": [
+    "Rs 54,917 cr (PRS, PIB)",
+    "Rs 32,500 cr (AngelOne, likely wrong)"
+   ],
+   "source_ids": [
+    "money-src2",
+    "money-src3",
+    "money-src4"
+   ]
+  },
+  {
+   "topic": "SBM-U and AMRUT FY27 change",
+   "values": [
+    "SBM-U Rs 2,000 cr RE to Rs 2,500 cr BE; AMRUT Rs 7,500 cr to Rs 8,000 cr (PRS, RE to BE)",
+    "SBM-U halved from Rs 5,000 cr; AMRUT cut from Rs 10,000 cr (The Statesman, BE to BE)"
+   ],
+   "source_ids": [
+    "money-src1",
+    "money-src5"
+   ]
+  },
+  {
+   "topic": "MoHUA FY26 spend",
+   "values": [
+    "RE Rs 57,204 cr (PRS)",
+    "Spent Rs 57,075.19 cr against RE Rs 57,203.78 cr (Standing Committee via Vision IAS)"
+   ],
+   "source_ids": [
+    "money-src1",
+    "money-src6"
+   ]
+  },
+  {
+   "topic": "PM Surya Ghar FY26 allocation",
+   "values": [
+    "FY26 RE Rs 17,000 cr (PSU Watch)",
+    "FY26 BE Rs 20,000 cr (other outlets)"
+   ],
+   "source_ids": [
+    "money-src8",
+    "money-src9"
+   ]
+  },
+  {
+   "topic": "Total CSR FY24",
+   "values": [
+    "Rs 34,909 cr (Bharat CSR report / csr.gov.in via Taxguru)",
+    "Rs 35,917.98 cr (MCA CDM via India Data Portal)"
+   ],
+   "source_ids": [
+    "money-src16",
+    "money-src17",
+    "money-src21"
+   ]
+  },
+  {
+   "topic": "Total CSR FY23",
+   "values": [
+    "Rs 29,987 cr (National CSR Portal via CRISIL)",
+    "Rs 31,183.27 cr (MCA CDM via India Data Portal)"
+   ],
+   "source_ids": [
+    "money-src18",
+    "money-src21"
+   ]
+  },
+  {
+   "topic": "CSR to slum area development FY24",
+   "values": [
+    "Rs 38.82 cr (Lok Sabha answer, PIB)",
+    "Rs 39.52 cr (MCA CDM via India Data Portal)"
+   ],
+   "source_ids": [
+    "money-src20",
+    "money-src21"
+   ]
+  },
+  {
+   "topic": "Household physical saving FY24",
+   "values": [
+    "Rs 38,44,515 cr (RBI, base 2011-12)",
+    "Rs 40,94,766 cr (RBI revised, base 2022-23)"
+   ],
+   "source_ids": [
+    "money-src31"
+   ]
+  },
+  {
+   "topic": "Rainmatter climate fund corpus",
+   "values": [
+    "USD 100 mn at 2021 launch (YourStory)",
+    "USD 200 mn (Rs 1,600 cr) or Rs 1,000 cr (later reports)"
+   ],
+   "source_ids": [
+    "money-src33"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: aggregate state government spend on housing (RBI State Finances figure not extracted).",
+  "NF: Centre to state sharing ratios for PMAY-U 2.0 and PMAY-G (not re-verified).",
+  "NF: FY25 actuals for PMAY-G; BEE and National Bamboo Mission lines.",
+  "NF: DMF funds used for housing.",
+  "NF: state-wise BOCW cess collected vs spent, 2025-26.",
+  "NF: split of HUDCO sanctions between housing and infrastructure.",
+  "NF: CSR for housing as a sector (MCA data has no housing sector); slum area development by company.",
+  "NF: philanthropy to housing, urban or cooling in rupees; grant totals from ClimateWorks, IKEA Foundation, Tata Trusts and others.",
+  "NF: ADB, KfW, UK PACT and GCF building commitments 2024 to 2026.",
+  "NF: dwellings share within household physical saving; self-construction share of new housing.",
+  "NF: money figures for state housing boards, ULBs, BMTPC, CPWD.",
+  "NF: DFI flows in rupees (only USD and EUR given; not converted, so not in flows)."
+ ],
+ "actors_mentioned": [
+  "MoHUA",
+  "MoRD",
+  "MNRE",
+  "Ministry of Power",
+  "PRS Legislative Research",
+  "HUDCO",
+  "NHB",
+  "MCA",
+  "Sattva",
+  "Bain and Company",
+  "Dasra",
+  "India Climate Collaborative",
+  "Shakti Sustainable Energy Foundation",
+  "AEEE",
+  "TERI",
+  "CEEW",
+  "CIFF",
+  "Hewlett Foundation",
+  "World Bank",
+  "AIIB",
+  "AFD",
+  "KfW",
+  "European Union",
+  "Swiss SDC",
+  "IFC",
+  "RBI",
+  "Rainmatter Foundation",
+  "CarbonStrong",
+  "Habitat for Humanity Terwilliger Center",
+  "Government of Tamil Nadu",
+  "Government of Kerala"
+ ],
+ "sources": [
+  {
+   "id": "money-src1",
+   "title": "Demand for Grants 2026-27 Analysis: Housing and Urban Affairs",
+   "publisher": "PRS Legislative Research",
+   "date": "2026-02",
+   "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-housing-and-urban-affairs",
+   "verify": "fetched"
+  },
+  {
+   "id": "money-src2",
+   "title": "Demand for Grants 2026-27 Analysis: Rural Development",
+   "publisher": "PRS Legislative Research",
+   "date": "2026-02",
+   "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-rural-development",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src3",
+   "title": "PIB Backgrounder on PMAY-G",
+   "publisher": "PIB",
+   "date": "2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227484",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src4",
+   "title": "Union Budget 2026: PM Awas Rural outlay",
+   "publisher": "AngelOne",
+   "date": "2026-02-02",
+   "url": "https://www.angelone.in/news/government-schemes/union-budget-2026-pm-awas-rural-outlay-reduces-by-over-3-300-crore-while-fy27-allocation-remains-strong",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src5",
+   "title": "Urban retreat (opinion)",
+   "publisher": "The Statesman",
+   "date": "2026",
+   "url": "https://www.thestatesman.com/opinion/urban-retreat-1503556005.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src6",
+   "title": "Summary of Parliamentary Standing Committee report on Housing and Urban Affairs",
+   "publisher": "Vision IAS",
+   "date": "2026-03-14",
+   "url": "https://visionias.in/current-affairs/news-today/2026-03-14/polity-and-governance/parliamentary-standing-committee-report-on-housing-and-urban-affairs-hua",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src7",
+   "title": "PMAY-G rural housing funds released for 12 states",
+   "publisher": "Goodreturns",
+   "date": "2026",
+   "url": "https://www.goodreturns.in/news/pmay-g-rural-housing-funds-released-for-12-states-011-1511681.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src8",
+   "title": "Budget 2026-27: MNRE's budget surge is a rooftop solar story",
+   "publisher": "PSU Watch",
+   "date": "2026-02",
+   "url": "https://psuwatch.com/newsupdates/budget-2026-27-mnres-budget-surge-is-a-rooftop-solar-story-not-a-diversified-re-expansion",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src9",
+   "title": "Budget allocates INR 22,000 cr for PM Surya Ghar",
+   "publisher": "Energetica India",
+   "date": "2026-02",
+   "url": "https://energetica-india.net/news/budget-allocates-inr-22000-cr-for-pm-surya-ghar-inr-1000-cr-for-bess-vgf-inr-500-cr-for-ccus",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src10",
+   "title": "Govt targets installing 39 lakh rooftop solar systems under PMSGMBY in FY27",
+   "publisher": "Business Standard",
+   "date": "2026-03",
+   "url": "https://www.business-standard.com/industry/news/govt-targets-installing-39-lakh-rooftop-solar-systems-under-pmsgmby-in-fy27-126031301076_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src11",
+   "title": "HUDCO reports record performance in FY 2025-26",
+   "publisher": "PSU Connect",
+   "date": "2026-05",
+   "url": "https://www.psuconnect.in/financial/hudco-reports-record-performance-in-fy-2025-26",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src12",
+   "title": "HUDCO press release 14 May 2026",
+   "publisher": "HUDCO",
+   "date": "2026-05-14",
+   "url": "https://hudco.org.in/writereaddata/PublicNotice/press-140526.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src13",
+   "title": "NHB milestones",
+   "publisher": "National Housing Bank",
+   "date": "NF",
+   "url": "https://www.nhb.org.in/about-us/milestones/",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src14",
+   "title": "NHB Annual Report 2024-25",
+   "publisher": "National Housing Bank",
+   "date": "2026-01",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2026/01/NHB-Annual-Report-2024-25-English-final.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "money-src15",
+   "title": "India's CSR spending reaches Rs 40,794 crore in FY25 (Sattva State of CSR in India)",
+   "publisher": "ThePrint/ANI",
+   "date": "2026-10-26",
+   "url": "https://theprint.in/ani-press-releases/indias-csr-spending-reaches-rs-40794-crore-in-fy25-funding-remains-unevenly-distributed-against-need-sattva-consulting-report/3081507/",
+   "verify": "fetched"
+  },
+  {
+   "id": "money-src16",
+   "title": "CSR spending details data access",
+   "publisher": "Taxguru",
+   "date": "NF",
+   "url": "https://taxguru.in/company-law/csr-spending-details-data-access.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src17",
+   "title": "India's CSR spending soars: report",
+   "publisher": "Deccan Herald",
+   "date": "NF",
+   "url": "https://www.deccanherald.com/business/indias-csr-spending-soars-report-3599758",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src18",
+   "title": "CSR spending shows headroom for better distribution",
+   "publisher": "CRISIL",
+   "date": "2025-01",
+   "url": "https://crisil.com/content/crisilcom/en/home/newsroom/press-releases/2025/01/csr-spending-shows-headroom-for-better-distribution.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src19",
+   "title": "India's CSR hits record in FY 2024-25",
+   "publisher": "India CSR",
+   "date": "NF",
+   "url": "https://indiacsr.in/indias-csr-hits-record-crore-in-fy-2024-25/",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src20",
+   "title": "Lok Sabha Q 2501: CSR on slum area development (annexure)",
+   "publisher": "PIB",
+   "date": "2025-08-04",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244948",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src21",
+   "title": "CSR spend in built-environment-relevant development sectors, by state and year (MCA CDM via India Data Portal)",
+   "publisher": "MCA / India Data Portal (ISB Bharti Institute)",
+   "date": "2026-12-24",
+   "url": "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+   "verify": "fetched"
+  },
+  {
+   "id": "money-src22",
+   "title": "India Philanthropy Report 2026",
+   "publisher": "Bain and Company, Dasra",
+   "date": "2026-02-26",
+   "url": "https://www.bain.com/insights/india-philanthropy-report-2026/",
+   "verify": "fetched"
+  },
+  {
+   "id": "money-src23",
+   "title": "India's philanthropic power leads global climate action",
+   "publisher": "World Economic Forum",
+   "date": "2024-11",
+   "url": "https://weforum.org/stories/2024/11/india-philanthropic-power-leads-global-climate-action",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src24",
+   "title": "ICC Trends in Climate Philanthropy 2024 (coverage)",
+   "publisher": "IDR",
+   "date": "2024",
+   "url": "https://idronline.org/?p=60688",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src25",
+   "title": "Trends in Climate Philanthropy Assessment 2024",
+   "publisher": "India Climate Collaborative",
+   "date": "2024",
+   "url": "https://www.indiaclimatecollaborative.org/public/frontend-assets/static/downloadables/India-Climate%20Collaborative_Trends-in-Climate-Philanthropy-Assessment%202024.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src26",
+   "title": "World Bank projects to increase access to affordable housing in Tamil Nadu",
+   "publisher": "World Bank",
+   "date": "2020-05-18",
+   "url": "https://www.worldbank.org/en/news/press-release/2020/05/18/world-bank-projects-india-increase-access-affordable-housing-tamil-nadu",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src27",
+   "title": "World Bank approves USD 190 million for affordable housing in Tamil Nadu",
+   "publisher": "World Bank",
+   "date": "2022-06-30",
+   "url": "https://www.worldbank.org/en/news/press-release/2022/06/30/world-bank-approves-190-million-to-support-affordable-housing-for-the-poor-and-vulnerable-in-the-indian-state-of-tamil-n",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src28",
+   "title": "World Bank Kerala state partnership brief",
+   "publisher": "World Bank",
+   "date": "2024-01-22",
+   "url": "https://www.worldbank.org/en/brief/2024/01/22/world-bank-kerala-state-partnership-breaks-new-ground-in-sub-national-strategic-engagement",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src29",
+   "title": "France announces EUR 100 m loan for India's CITIIS 2.0 programme",
+   "publisher": "AFD",
+   "date": "2023-11",
+   "url": "https://afd.fr/en/actualites/communique-de-presse/france-announces-100-m-euros-loan-indias-citiis-20-program",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src30",
+   "title": "SDC Low Carbon Cement Phase 3",
+   "publisher": "Swiss SDC",
+   "date": "NF",
+   "url": "https://www.eda.admin.ch/dezaprojects/SDC/en/2013/7F08527/phase3.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src31",
+   "title": "RBI Bulletin: household saving table (FY24)",
+   "publisher": "Reserve Bank of India",
+   "date": "NF",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24098",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src32",
+   "title": "RBI Bulletin: household financial saving (FY25)",
+   "publisher": "Reserve Bank of India",
+   "date": "NF",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24233",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src33",
+   "title": "Zerodha's Nithin Kamath launches Rainmatter Foundation climate fund",
+   "publisher": "YourStory",
+   "date": "2021-01",
+   "url": "https://yourstory.com/2021/01/zerodha-nithin-kamath-rainmatter-foundation-climate-change-fund",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src34",
+   "title": "CarbonStrong raises Rs 12.5 crore to scale low-carbon cement tech",
+   "publisher": "Indian Cement Review",
+   "date": "2026-08",
+   "url": "https://indiancementreview.com/2026/08/carbonstrong-raises-rs-125-million-to-scale-low-carbon-cement-tech/",
+   "verify": "snippet"
+  },
+  {
+   "id": "money-src35",
+   "title": "PMAY-U progress (CLSS cumulative)",
+   "publisher": "PMAY-U (MoHUA)",
+   "date": "2025-01",
+   "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/67908fedd5783-WEB.pdf",
+   "verify": "snippet"
+  }
+ ],
+ "interest_disclosure": "Interest disclosure: Rainmatter (the dashboard author's organisation) co-invested in CarbonStrong's Rs 12.5 crore seed round (Aug 2026), a low-carbon cement binder startup.",
+ "interest_disclosure_source_ids": [
+  "money-src34"
+ ]
+}

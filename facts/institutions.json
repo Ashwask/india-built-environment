@@ -1,0 +1,912 @@
+{
+  "lens": "institutions",
+  "title": "Who holds what",
+  "takeaways": [
+    "The Constitution does not list housing or town planning as separate subjects.",
+    "Land, local government and water are State subjects; electricity and labour are Concurrent.",
+    "The 74th Amendment lists 18 municipal functions, but a CAG audit found only 4 fully devolved.",
+    "Discoms control meters, connections and rooftop solar approval under state regulators.",
+    "Affordable housing has at least five different price definitions across agencies."
+  ],
+  "headline_stats": [
+    {
+      "id": "institutions-s1",
+      "label": "Municipal functions in Twelfth Schedule",
+      "value": "18",
+      "unit": "functions",
+      "as_of": "1992",
+      "source_ids": [
+        "institutions-src2"
+      ],
+      "verify": "fetched",
+      "note": "Includes urban planning, regulation of land use and construction of buildings, slum improvement, fire services."
+    },
+    {
+      "id": "institutions-s2",
+      "label": "Municipal functions fully devolved (CAG audit)",
+      "value": "4 of 18",
+      "unit": "functions (22.2%)",
+      "as_of": "2022",
+      "source_ids": [
+        "institutions-src4"
+      ],
+      "verify": "snippet",
+      "note": "Devolution depends on state law."
+    },
+    {
+      "id": "institutions-s3",
+      "label": "Panchayat subjects in Eleventh Schedule",
+      "value": "29",
+      "unit": "subjects",
+      "as_of": "1992",
+      "source_ids": [
+        "institutions-src3"
+      ],
+      "verify": "fetched",
+      "note": "Item 10 is rural housing."
+    },
+    {
+      "id": "institutions-s4",
+      "label": "Union bodies in institution map",
+      "value": "27",
+      "unit": "of 59 nodes",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "institutions-src15"
+      ],
+      "verify": "fetched",
+      "note": "51 mapped relationships across constitutional, union, state, local, market and civil-society levels."
+    },
+    {
+      "id": "institutions-s5",
+      "label": "Smart meters sanctioned under RDSS",
+      "value": "20.33",
+      "unit": "crore meters",
+      "as_of": "2026-06-30",
+      "source_ids": [
+        "institutions-src9"
+      ],
+      "verify": "snippet",
+      "note": "19.79 crore consumer, 52.53 lakh DT, 2.05 lakh feeder. RDSS sunset 31 Mar 2028."
+    },
+    {
+      "id": "institutions-s6",
+      "label": "Smart meters installed under RDSS",
+      "value": "about 6.00",
+      "unit": "crore meters (29.5%)",
+      "as_of": "2026-08",
+      "source_ids": [
+        "institutions-src10"
+      ],
+      "verify": "snippet",
+      "note": "5.73 crore under RDSS and 7.24 crore under all schemes per 30 Jun 2026 reply (see conflicts)."
+    },
+    {
+      "id": "institutions-s7",
+      "label": "Record peak electricity demand",
+      "value": "270.82",
+      "unit": "GW",
+      "as_of": "2026-05-21",
+      "source_ids": [
+        "institutions-src11"
+      ],
+      "verify": "snippet",
+      "note": "During heatwaves. RE incl. hydro 34% of peak."
+    },
+    {
+      "id": "institutions-s8",
+      "label": "Residential rooftop solar capacity, PM Surya Ghar",
+      "value": "14.9",
+      "unit": "GW",
+      "as_of": "2026-07",
+      "source_ids": [
+        "institutions-src14"
+      ],
+      "verify": "snippet",
+      "note": "Discoms are State Implementation Agencies and verify installations before subsidy release."
+    },
+    {
+      "id": "institutions-s9",
+      "label": "States with ECBC in municipal bye-laws",
+      "value": "13",
+      "unit": "states (about 476 ULBs)",
+      "as_of": "2024-12",
+      "source_ids": [
+        "institutions-src18"
+      ],
+      "verify": "snippet",
+      "note": "Notification by 25 states/UTs reported by the same source."
+    },
+    {
+      "id": "institutions-s10",
+      "label": "Built-environment definitions compared",
+      "value": "30",
+      "unit": "definitions",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "institutions-src16"
+      ],
+      "verify": "fetched",
+      "note": "Covers affordable, slum, pucca/kutcha, urban, construction worker, green building."
+    },
+    {
+      "id": "institutions-s11",
+      "label": "Urban settlements without a master plan",
+      "value": "65% of 7,933",
+      "unit": "settlements",
+      "as_of": "2021",
+      "source_ids": [
+        "institutions-src17"
+      ],
+      "verify": "snippet",
+      "note": "42% of 3,945 sanctioned town-planner posts vacant."
+    }
+  ],
+  "charts": [
+    {
+      "id": "institutions-c1",
+      "title": "Institution map nodes by level",
+      "type": "donut",
+      "unit": "nodes",
+      "x_label": "Level",
+      "series": [
+        {
+          "name": "Nodes",
+          "points": [
+            {
+              "x": "constitutional",
+              "y": 3
+            },
+            {
+              "x": "union",
+              "y": 27
+            },
+            {
+              "x": "state",
+              "y": 13
+            },
+            {
+              "x": "local",
+              "y": 6
+            },
+            {
+              "x": "market",
+              "y": 6
+            },
+            {
+              "x": "civil-society",
+              "y": 4
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "institutions-src15"
+      ],
+      "note": "Mapped nodes, not a census of all bodies."
+    },
+    {
+      "id": "institutions-c2",
+      "title": "Most common relationships in institution map",
+      "type": "hbar",
+      "unit": "edges",
+      "x_label": "Relationship",
+      "series": [
+        {
+          "name": "Edges",
+          "points": [
+            {
+              "x": "regulates",
+              "y": 6
+            },
+            {
+              "x": "converges-with",
+              "y": 5
+            },
+            {
+              "x": "selects-implementing-agency",
+              "y": 4
+            },
+            {
+              "x": "advises",
+              "y": 4
+            },
+            {
+              "x": "designates-cna",
+              "y": 3
+            },
+            {
+              "x": "oversees",
+              "y": 3
+            },
+            {
+              "x": "assigns",
+              "y": 2
+            },
+            {
+              "x": "funds",
+              "y": 2
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "institutions-src15"
+      ],
+      "note": "Top 8 of 51 edges."
+    },
+    {
+      "id": "institutions-c3",
+      "title": "Twelfth Schedule functions vs fully devolved",
+      "type": "bar",
+      "unit": "functions",
+      "x_label": "Measure",
+      "series": [
+        {
+          "name": "Functions",
+          "points": [
+            {
+              "x": "Listed in Twelfth Schedule",
+              "y": 18
+            },
+            {
+              "x": "Fully devolved (CAG)",
+              "y": 4
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "institutions-src2",
+        "institutions-src4"
+      ],
+      "note": ""
+    },
+    {
+      "id": "institutions-c4",
+      "title": "Price ceilings used for 'affordable' housing",
+      "type": "bar",
+      "unit": "Rs lakh",
+      "x_label": "Definer",
+      "series": [
+        {
+          "name": "Ceiling",
+          "points": [
+            {
+              "x": "PMAY-U 2.0 house value",
+              "y": 45
+            },
+            {
+              "x": "GST affordable apartment",
+              "y": 45
+            },
+            {
+              "x": "Income Tax 80-IBA (closed 2022)",
+              "y": 45
+            },
+            {
+              "x": "RBI PSL dwelling cost, 50 lakh+ centres",
+              "y": 63
+            },
+            {
+              "x": "RBI PSL dwelling cost, 10 to 50 lakh",
+              "y": 57
+            },
+            {
+              "x": "RBI PSL dwelling cost, below 10 lakh",
+              "y": 44
+            },
+            {
+              "x": "Anarock market band",
+              "y": 40
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "institutions-src5",
+        "institutions-src23",
+        "institutions-src25",
+        "institutions-src6",
+        "institutions-src24"
+      ],
+      "note": "PMAY-U 2.0, GST and 80-IBA also cap carpet area at 60 sqm (metros) or 90 sqm (elsewhere). Knight Frank uses a below Rs 50 lakh band with no formal label."
+    },
+    {
+      "id": "institutions-c5",
+      "title": "RDSS smart meters",
+      "type": "bar",
+      "unit": "crore meters",
+      "x_label": "Measure",
+      "series": [
+        {
+          "name": "Meters",
+          "points": [
+            {
+              "x": "Sanctioned",
+              "y": 20.33
+            },
+            {
+              "x": "Installed, early Aug 2026",
+              "y": 6.0
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "institutions-src9",
+        "institutions-src10"
+      ],
+      "note": "Installed value is 'about 6.00 crore' per IMPRI citing the RDSS dashboard."
+    }
+  ],
+  "tables": [
+    {
+      "id": "institutions-t1",
+      "title": "Constitutional allocation",
+      "columns": [
+        "Subject",
+        "List and entry",
+        "Who holds it"
+      ],
+      "rows": [
+        [
+          "Local government",
+          "State List 5",
+          "States"
+        ],
+        [
+          "Public health and sanitation",
+          "State List 6",
+          "States"
+        ],
+        [
+          "Water",
+          "State List 17",
+          "States"
+        ],
+        [
+          "Land, tenures, landlord-tenant",
+          "State List 18",
+          "States"
+        ],
+        [
+          "Transfer of property; registration",
+          "Concurrent 6",
+          "Union and states"
+        ],
+        [
+          "Contracts",
+          "Concurrent 7",
+          "Union and states"
+        ],
+        [
+          "Economic and social planning",
+          "Concurrent 20",
+          "Union and states"
+        ],
+        [
+          "Labour welfare and social security",
+          "Concurrent 22 to 24",
+          "Union and states"
+        ],
+        [
+          "Electricity",
+          "Concurrent 38",
+          "Union and states"
+        ],
+        [
+          "Acquisition of property",
+          "Concurrent 42",
+          "Union and states"
+        ],
+        [
+          "House accommodation and rent control",
+          "Union List 3 (cantonments only)",
+          "Union"
+        ],
+        [
+          "Urban planning; land use and building regulation; slum improvement",
+          "Twelfth Schedule items 1, 2, 10",
+          "Municipalities (by state law)"
+        ],
+        [
+          "Rural housing",
+          "Eleventh Schedule item 10",
+          "Panchayats (by state law)"
+        ]
+      ],
+      "source_ids": [
+        "institutions-src1",
+        "institutions-src2",
+        "institutions-src3",
+        "institutions-src19"
+      ]
+    },
+    {
+      "id": "institutions-t2",
+      "title": "Union ministry map summary",
+      "columns": [
+        "Ministry or body",
+        "Main lever",
+        "Building touchpoint"
+      ],
+      "rows": [
+        [
+          "MoHUA",
+          "PMAY-U 2.0, AMRUT, BMTPC",
+          "Funds urban houses via CSMC, SLSMC, SLNA, ULBs"
+        ],
+        [
+          "MoRD",
+          "PMAY-G",
+          "Funds rural houses; converges with MGNREGS and SBM-G"
+        ],
+        [
+          "Ministry of Power / BEE",
+          "EC Act, ECBC/ECSBC, CCTS",
+          "Codes bind only after state notification"
+        ],
+        [
+          "MNRE",
+          "PM Surya Ghar",
+          "Rooftop solar via REC and discoms"
+        ],
+        [
+          "MoEFCC",
+          "Fly ash, C&D rules, CCTS targets",
+          "Materials and waste"
+        ],
+        [
+          "MoLE",
+          "Labour codes, e-Shram",
+          "Construction workforce; BOCW funds allowed into PMAY-U houses"
+        ],
+        [
+          "MHA / NDMA",
+          "DM Act, SDRF norms",
+          "Cash for damaged houses; UDMAs"
+        ],
+        [
+          "RBI",
+          "Priority sector lending",
+          "Defines housing loan limits by city size"
+        ],
+        [
+          "MoF / GST Council",
+          "1% GST on affordable apartments",
+          "Tax definition of affordable"
+        ],
+        [
+          "MoPR",
+          "SVAMITVA",
+          "Rural property cards"
+        ]
+      ],
+      "source_ids": [
+        "institutions-src15",
+        "institutions-src5",
+        "institutions-src6",
+        "institutions-src7",
+        "institutions-src20",
+        "institutions-src21"
+      ]
+    },
+    {
+      "id": "institutions-t3",
+      "title": "Discom role in buildings",
+      "columns": [
+        "Function",
+        "Rule or programme",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Time-of-day tariff",
+          "Electricity (Rights of Consumers) Amendment Rules 2023",
+          "C&I above 10 kW from 1 Apr 2024; others except agriculture from 1 Apr 2025"
+        ],
+        [
+          "Smart meters",
+          "RDSS",
+          "about 6.00 crore of 20.33 crore installed (Aug 2026)"
+        ],
+        [
+          "Rooftop solar",
+          "PM Surya Ghar (State Implementation Agency)",
+          "Net meter, inspection, commissioning, subsidy verification"
+        ],
+        [
+          "Net metering economics",
+          "SERC regulations",
+          "Net metering leaves discom worse off than net billing (CSEP); KSEB loss about Rs 500 crore FY2024-25 (CSE)"
+        ],
+        [
+          "Fixed charges",
+          "CEA report and draft MoP rules",
+          "Separate category for net-metering consumers; draft rules from 1 Apr 2027"
+        ]
+      ],
+      "source_ids": [
+        "institutions-src8",
+        "institutions-src10",
+        "institutions-src7",
+        "institutions-src28",
+        "institutions-src12",
+        "institutions-src13",
+        "institutions-src29"
+      ]
+    },
+    {
+      "id": "institutions-t4",
+      "title": "Definitions that differ",
+      "columns": [
+        "Term",
+        "Definer",
+        "Definition"
+      ],
+      "rows": [
+        [
+          "Affordable house",
+          "PMAY-U 2.0",
+          "Carpet up to 60 sqm metros / 90 sqm elsewhere, value up to Rs 45 lakh"
+        ],
+        [
+          "Affordable housing loan",
+          "RBI PSL",
+          "Loan up to Rs 50/45/35 lakh by centre population"
+        ],
+        [
+          "Affordable",
+          "Anarock",
+          "Below Rs 40 lakh"
+        ],
+        [
+          "Slum (identified)",
+          "Census 2011, PMAY-U 2.0",
+          "Compact area of at least 300 people or 60 to 70 households"
+        ],
+        [
+          "Slum area",
+          "CSR Schedule VII",
+          "Area declared a slum under any law"
+        ],
+        [
+          "Pucca",
+          "NSS",
+          "Walls and roof of pucca materials; floor not considered"
+        ],
+        [
+          "Pucca",
+          "PMAY-U 2.0",
+          "An all-weather dwelling unit"
+        ],
+        [
+          "Construction worker",
+          "BOCW Act / e-Shram",
+          "Registered beneficiary vs unorganised registrant aged 16 to 59"
+        ]
+      ],
+      "source_ids": [
+        "institutions-src16",
+        "institutions-src5",
+        "institutions-src6",
+        "institutions-src24",
+        "institutions-src26",
+        "institutions-src27"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "States that notified ECBC",
+      "values": [
+        "25 states/UTs by Dec 2024 (IMPRI)",
+        "24 states (SEEI 2024, PIB 29 Aug 2025)"
+      ],
+      "source_ids": [
+        "institutions-src18",
+        "institutions-src22"
+      ]
+    },
+    {
+      "topic": "Smart meters installed",
+      "values": [
+        "5.73 crore under RDSS (30 Jun 2026)",
+        "7.24 crore under all schemes (30 Jun 2026)",
+        "about 6.00 crore, 29.5% (early Aug 2026)"
+      ],
+      "source_ids": [
+        "institutions-src9",
+        "institutions-src10"
+      ]
+    },
+    {
+      "topic": "Where the BOCW Welfare Cess Act maps under labour codes",
+      "values": [
+        "Listed as repealed; sources differ on which Code it maps to"
+      ],
+      "source_ids": [
+        "institutions-src20"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: Text of RERA, Electricity Act and EC Act sections on buildings.",
+    "NF: State Town and Country Planning Acts and Rent Control Acts.",
+    "NF: DM Amendment Act 2025 commencement date.",
+    "NF: State housing boards, slum acts and BOCW boards outside Delhi.",
+    "NF: Discom demand-side management programmes for buildings; new-connection day counts after 2024 rules.",
+    "NF: SEBI/REIT affordable definition; NSS katcha wording; PLFS construction definition.",
+    "NF: CREDAI and NAREDCO formal consultation roles."
+  ],
+  "actors_mentioned": [
+    "MoHUA",
+    "MoRD",
+    "Ministry of Power",
+    "BEE",
+    "MNRE",
+    "REC Ltd",
+    "MoEFCC",
+    "MoLE",
+    "MHA",
+    "NDMA",
+    "RBI",
+    "NHB",
+    "HUDCO",
+    "SBI",
+    "GST Council",
+    "MoPR",
+    "CAG",
+    "SERCs",
+    "Discoms",
+    "CEA",
+    "CSEP",
+    "CSE",
+    "Ember",
+    "Greater Bengaluru Authority",
+    "BDA",
+    "Janaagraha",
+    "WRI India",
+    "Saath",
+    "IIHS",
+    "IGBC",
+    "GRIHA Council",
+    "Anarock",
+    "Knight Frank"
+  ],
+  "sources": [
+    {
+      "id": "institutions-src1",
+      "title": "Seventh Schedule to the Constitution of India",
+      "publisher": "Wikipedia",
+      "date": "",
+      "url": "https://en.wikipedia.org/wiki/Seventh_Schedule_to_the_Constitution_of_India",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src2",
+      "title": "Twelfth Schedule (Article 243W)",
+      "publisher": "constitutionofindia.net",
+      "date": "",
+      "url": "https://www.constitutionofindia.net/schedules/twelfth-schedule/",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src3",
+      "title": "Eleventh Schedule (Article 243G)",
+      "publisher": "constitutionofindia.net",
+      "date": "",
+      "url": "https://www.constitutionofindia.net/schedules/eleventh-schedule/",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src4",
+      "title": "CAG performance audit chapter on 74th CAA devolution",
+      "publisher": "CAG",
+      "date": "2022",
+      "url": "https://cag.gov.in/uploads/download_audit_report/2022/Chapter-IV-06239c581d1cd26.54306180.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src5",
+      "title": "PMAY-U 2.0 Operational Guidelines",
+      "publisher": "MoHUA",
+      "date": "2024-09",
+      "url": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src6",
+      "title": "Master Directions on Priority Sector Lending 2025 (updated to 11 Sep 2026)",
+      "publisher": "RBI",
+      "date": "2025-03-24",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12799",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src7",
+      "title": "Lok Sabha AU4376 on PM Surya Ghar implementation",
+      "publisher": "Lok Sabha",
+      "date": "",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2996122/1/AU4376_QBsTnl.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src8",
+      "title": "Electricity (Rights of Consumers) Amendment Rules 2023",
+      "publisher": "PIB (Ministry of Power)",
+      "date": "2023-06",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1934673",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src9",
+      "title": "India's smart meter population at 7.24 crore",
+      "publisher": "T&D India",
+      "date": "2026-06-30",
+      "url": "https://www.tndindia.com/indias-smart-meter-population-at-7-24-crore-parliament/",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src10",
+      "title": "Revamped distribution sector scheme funding push",
+      "publisher": "IMPRI",
+      "date": "2026-08",
+      "url": "https://www.impriindia.com/insights/policy-update/revamped-sector-scheme-funding-push/",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src11",
+      "title": "Peak power demand release",
+      "publisher": "PIB",
+      "date": "2026-05",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2256313",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src12",
+      "title": "When the sun meets the meter",
+      "publisher": "CSEP",
+      "date": "",
+      "url": "https://csep.org/blog/when-the-sun-meets-the-meter-striking-the-rooftop-balance/",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src13",
+      "title": "Kerala rooftop solar and KSEB finances",
+      "publisher": "CSE",
+      "date": "",
+      "url": "https://www.cseindia.org/content/downloadreports/12985",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src14",
+      "title": "Plugging storage into India's rooftop solar revolution",
+      "publisher": "Ember",
+      "date": "2026",
+      "url": "https://ember-energy.org/latest-insights/plugging-storage-into-indias-rooftop-solar-revolution",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src15",
+      "title": "Institutional architecture network (data/institutions.json)",
+      "publisher": "India Built Environment dashboard (compiled from cited sources)",
+      "date": "2026-12-24",
+      "url": "data/institutions.json",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src16",
+      "title": "Definitions that differ (data/definitions.json)",
+      "publisher": "India Built Environment dashboard (compiled from cited sources)",
+      "date": "2026-12-24",
+      "url": "data/definitions.json",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src17",
+      "title": "Reforms in Urban Planning Capacity in India",
+      "publisher": "NITI Aayog",
+      "date": "2021-09",
+      "url": "https://niti.gov.in/sites/default/files/2023-02/UrbanPlanningCapacity-in-India-16092021.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src18",
+      "title": "Energy policy update (ECBC in bye-laws)",
+      "publisher": "IMPRI",
+      "date": "2024-12",
+      "url": "https://www.impriindia.com/insights/policy-update/energy/",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src19",
+      "title": "Lok Sabha Starred Q 278 (MoHUA)",
+      "publisher": "Lok Sabha",
+      "date": "2025-08-07",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/2993494/1/AS278_TVE9yy.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src20",
+      "title": "Labour codes in force",
+      "publisher": "PIB (Ministry of Labour)",
+      "date": "2025-11-21",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src21",
+      "title": "Disaster Management (Amendment) Act 2025",
+      "publisher": "PIB (MHA)",
+      "date": "2025",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226438",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src22",
+      "title": "State Energy Efficiency Index 2024 release",
+      "publisher": "PIB (Ministry of Power)",
+      "date": "2025-08-29",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2161803",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src23",
+      "title": "GST notification 03/2019 on affordable housing",
+      "publisher": "PIB",
+      "date": "2019-03-29",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1569106",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src24",
+      "title": "Luxury houses up, affordable decline (Anarock)",
+      "publisher": "Tribune",
+      "date": "",
+      "url": "https://www.tribuneindia.com/news/business/luxury-houses-over-rs-1-5-crore-buying-up-by-24-as-affordable-homes-decline-anarock",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src25",
+      "title": "Section 80-IBA",
+      "publisher": "Income Tax Department",
+      "date": "",
+      "url": "https://www.incometaxindia.gov.in/w/section-80-iba-6",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src26",
+      "title": "Slums (concept)",
+      "publisher": "Arthapedia (Indian Economic Service)",
+      "date": "",
+      "url": "https://ies.gov.in/arthapedia/concept/slums",
+      "verify": "fetched"
+    },
+    {
+      "id": "institutions-src27",
+      "title": "CEDA: how many Indians live in a pucca house",
+      "publisher": "CEDA Ashoka",
+      "date": "",
+      "url": "https://ceda.ashoka.edu.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities/",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src28",
+      "title": "MNRE incentives to DISCOMs guidelines",
+      "publisher": "MNRE",
+      "date": "",
+      "url": "https://mnre.gov.in/?p=23784",
+      "verify": "snippet"
+    },
+    {
+      "id": "institutions-src29",
+      "title": "CEA report on rationalising fixed charges",
+      "publisher": "CEA",
+      "date": "2026-08",
+      "url": "https://cea.nic.in/wp-content/uploads/f___ca/2026/08/Report_on_rationalising_Fixed_Charge.pdf",
+      "verify": "snippet"
+    }
+  ]
+}

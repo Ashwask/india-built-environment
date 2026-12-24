@@ -1,0 +1,842 @@
+{
+ "lens": "climate",
+ "title": "Climate and resilience",
+ "takeaways": [
+  "Disasters damaged 3.70 lakh houses in 2024-25, about three times the 2023-24 count.",
+  "The 2025-26 printed total of 2.02 lakh houses does not match its state rows (1.56 lakh).",
+  "Mitigation funds pay for urban flood and wetland projects, not for house retrofits.",
+  "The recovery window released Rs 818.74 crore of Rs 20,539 crore by July 2025.",
+  "Insurance covers little: over 90% of losses in large events had no insurance."
+ ],
+ "headline_stats": [
+  {
+   "id": "climate-s1",
+   "label": "Houses damaged by disasters, 2024-25",
+   "value": "3,69,992",
+   "unit": "houses/huts",
+   "as_of": "FY 2024-25",
+   "source_ids": [
+    "climate-src1"
+   ],
+   "verify": "fetched",
+   "note": "State-reported to MHA. 2023-24 was 1,24,293."
+  },
+  {
+   "id": "climate-s2",
+   "label": "Houses damaged, 2025-26 (provisional, printed total)",
+   "value": "2,02,364",
+   "unit": "houses/huts",
+   "as_of": "FY 2025-26",
+   "source_ids": [
+    "climate-src1"
+   ],
+   "verify": "fetched",
+   "note": "Inconsistent: state rows sum to 1,56,364. MHA says it does not centrally maintain these data."
+  },
+  {
+   "id": "climate-s3",
+   "label": "Lives lost in disasters, 2025-26 (provisional)",
+   "value": "6,631",
+   "unit": "lives",
+   "as_of": "FY 2025-26",
+   "source_ids": [
+    "climate-src1"
+   ],
+   "verify": "fetched",
+   "note": "State rows sum to 6,683, not the printed total."
+  },
+  {
+   "id": "climate-s4",
+   "label": "National disaster funds, 2026-31",
+   "value": "79,406",
+   "unit": "Rs crore (NDRF+NDMF)",
+   "as_of": "2026-27 to 2030-31",
+   "source_ids": [
+    "climate-src2"
+   ],
+   "verify": "fetched",
+   "note": "15th FC period (2021-26) was Rs 68,463 crore."
+  },
+  {
+   "id": "climate-s5",
+   "label": "State disaster funds, 2026-31",
+   "value": "2,04,401",
+   "unit": "Rs crore (SDRF+SDMF)",
+   "as_of": "2026-27 to 2030-31",
+   "source_ids": [
+    "climate-src2"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "climate-s6",
+   "label": "NDRF recovery window released",
+   "value": "818.74 of 20,539",
+   "unit": "Rs crore",
+   "as_of": "2025-07-31",
+   "source_ids": [
+    "climate-src2"
+   ],
+   "verify": "snippet",
+   "note": "Taken from 16th FC Table 11.1 via the india-loss-damage repo."
+  },
+  {
+   "id": "climate-s13",
+   "label": "NDRF recovery window released, share of allocation",
+   "value": "4.0",
+   "unit": "%",
+   "as_of": "2025-07-31",
+   "source_ids": [
+    "climate-src2"
+   ],
+   "verify": "snippet",
+   "note": "Computed from Rs 818.74 crore released and Rs 20,539 crore allocated (to 31 Jul 2025).",
+   "computed": true,
+   "derived_from": [
+    "climate-s6"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "climate-s7",
+   "label": "NDMF approvals, 1 Oct 2025",
+   "value": "4,645.60",
+   "unit": "Rs crore, 9 states",
+   "as_of": "2025-10-01",
+   "source_ids": [
+    "climate-src3"
+   ],
+   "verify": "fetched",
+   "note": "Rs 2,444.42 crore urban flood (11 cities); Rs 692.05 crore Assam wetlands; no housing retrofit item."
+  },
+  {
+   "id": "climate-s8",
+   "label": "Losses uninsured in five large events",
+   "value": ">90",
+   "unit": "%",
+   "as_of": "2018 to 2023 events",
+   "source_ids": [
+    "climate-src5"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "climate-s9",
+   "label": "Home insurance penetration",
+   "value": "about 1",
+   "unit": "%",
+   "as_of": "2025-08",
+   "source_ids": [
+    "climate-src6"
+   ],
+   "verify": "snippet",
+   "note": "Insurer executive quote; no official household rate found."
+  },
+  {
+   "id": "climate-s10",
+   "label": "Relief for fully damaged house (plains)",
+   "value": "1,60,000",
+   "unit": "Rs per house",
+   "as_of": "from 2026-27",
+   "source_ids": [
+    "climate-src4"
+   ],
+   "verify": "snippet",
+   "note": "Was Rs 1,20,000. Hills: Rs 1,70,000 (was Rs 1,30,000)."
+  },
+  {
+   "id": "climate-s11",
+   "label": "States/UTs with revised SAPCC 2.0",
+   "value": "23",
+   "unit": "states/UTs",
+   "as_of": "2026",
+   "source_ids": [
+    "climate-src7"
+   ],
+   "verify": "fetched",
+   "note": "34 states/UTs have SAPCC 1.0."
+  },
+  {
+   "id": "climate-s12",
+   "label": "Latest BMTPC Vulnerability Atlas edition",
+   "value": "3rd (2019)",
+   "unit": "",
+   "as_of": "2019-03-02",
+   "source_ids": [
+    "climate-src11"
+   ],
+   "verify": "snippet",
+   "note": "Built on Census 2011 housing data; no 4th edition found."
+  }
+ ],
+ "charts": [
+  {
+   "id": "climate-c1",
+   "title": "Houses and huts damaged by disasters, by financial year",
+   "type": "bar",
+   "unit": "houses/huts",
+   "x_label": "Financial year",
+   "series": [
+    {
+     "name": "Printed national total",
+     "points": [
+      {
+       "x": "2023-24",
+       "y": 124293
+      },
+      {
+       "x": "2024-25",
+       "y": 369992
+      },
+      {
+       "x": "2025-26 (provisional)",
+       "y": 202364
+      }
+     ]
+    },
+    {
+     "name": "Sum of state rows",
+     "points": [
+      {
+       "x": "2025-26 (provisional)",
+       "y": 156364
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "climate-src1"
+   ],
+   "note": "2025-26 printed total (2,02,364) does not match the sum of state rows (1,56,364). Three years is too short to call a trend."
+  },
+  {
+   "id": "climate-c2",
+   "title": "Lives lost in disasters, by financial year",
+   "type": "bar",
+   "unit": "lives",
+   "x_label": "Financial year",
+   "series": [
+    {
+     "name": "Printed national total",
+     "points": [
+      {
+       "x": "2023-24",
+       "y": 2849
+      },
+      {
+       "x": "2024-25",
+       "y": 2979
+      },
+      {
+       "x": "2025-26 (provisional)",
+       "y": 6631
+      }
+     ]
+    },
+    {
+     "name": "Sum of state rows",
+     "points": [
+      {
+       "x": "2025-26 (provisional)",
+       "y": 6683
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "climate-src1"
+   ],
+   "note": "2025-26 figures are provisional and internally inconsistent."
+  },
+  {
+   "id": "climate-c3",
+   "title": "Disaster fund allocations by Finance Commission period",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "Fund and period",
+   "series": [
+    {
+     "name": "Allocation",
+     "points": [
+      {
+       "x": "NDRF+NDMF 2021-26 (15th FC)",
+       "y": 68463
+      },
+      {
+       "x": "NDRF+NDMF 2026-31 (16th FC)",
+       "y": 79406
+      },
+      {
+       "x": "SDRF+SDMF 2026-31 (16th FC)",
+       "y": 204401
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "climate-src2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "climate-c4",
+   "title": "NDRF recovery and reconstruction window: allocated vs released",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Rs crore",
+     "points": [
+      {
+       "x": "Allocated",
+       "y": 20539
+      },
+      {
+       "x": "Released (to 31 Jul 2025)",
+       "y": 818.74
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "climate-src2",
+    "climate-src17"
+   ],
+   "note": "Central recovery money is limited to public infrastructure and rebuilding houses (Oct 2026 corrigendum)."
+  },
+  {
+   "id": "climate-c5",
+   "title": "NDMF approvals of 1 Oct 2025: where the money goes",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Approved",
+     "points": [
+      {
+       "x": "Total, 9 states",
+       "y": 4645.6
+      },
+      {
+       "x": "Urban Flood Risk Management Phase 2, 11 cities",
+       "y": 2444.42
+      },
+      {
+       "x": "Assam wetlands",
+       "y": 692.05
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "climate-src3"
+   ],
+   "note": "No housing retrofit item in the approvals."
+  },
+  {
+   "id": "climate-c6",
+   "title": "Relief per fully damaged house",
+   "type": "bar",
+   "unit": "Rs per house",
+   "x_label": "Norm period",
+   "series": [
+    {
+     "name": "Plains",
+     "points": [
+      {
+       "x": "2022-23 to 2025-26",
+       "y": 120000
+      },
+      {
+       "x": "2026-27 to 2030-31",
+       "y": 160000
+      }
+     ]
+    },
+    {
+     "name": "Hills",
+     "points": [
+      {
+       "x": "2022-23 to 2025-26",
+       "y": 130000
+      },
+      {
+       "x": "2026-27 to 2030-31",
+       "y": 170000
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "climate-src4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "climate-c7",
+   "title": "Chennai climate plan: building targets by year",
+   "type": "hbar",
+   "unit": "% (target)",
+   "x_label": "",
+   "series": [
+    {
+     "name": "2030",
+     "points": [
+      {
+       "x": "Residential and commercial buildings with solar PV",
+       "y": 2.0
+      },
+      {
+       "x": "LED lighting",
+       "y": 10.0
+      },
+      {
+       "x": "High-efficiency appliances in commercial buildings",
+       "y": 40.0
+      },
+      {
+       "x": "High-efficiency chillers",
+       "y": 40.0
+      },
+      {
+       "x": "New eligible buildings ECBC-compliant",
+       "y": 100.0
+      },
+      {
+       "x": "New residential with solar water heating",
+       "y": 30.0
+      }
+     ]
+    },
+    {
+     "name": "2040",
+     "points": [
+      {
+       "x": "Residential and commercial buildings with solar PV",
+       "y": 5.0
+      },
+      {
+       "x": "LED lighting",
+       "y": 50.0
+      },
+      {
+       "x": "High-efficiency appliances in commercial buildings",
+       "y": 60.0
+      },
+      {
+       "x": "High-efficiency chillers",
+       "y": 80.0
+      },
+      {
+       "x": "New eligible buildings ECBC-compliant",
+       "y": 100.0
+      },
+      {
+       "x": "New residential with solar water heating",
+       "y": 50.0
+      }
+     ]
+    },
+    {
+     "name": "2050",
+     "points": [
+      {
+       "x": "Residential and commercial buildings with solar PV",
+       "y": 10.0
+      },
+      {
+       "x": "LED lighting",
+       "y": 80.0
+      },
+      {
+       "x": "High-efficiency appliances in commercial buildings",
+       "y": 100.0
+      },
+      {
+       "x": "High-efficiency chillers",
+       "y": 80.0
+      },
+      {
+       "x": "New eligible buildings ECBC-compliant",
+       "y": 100.0
+      },
+      {
+       "x": "New residential with solar water heating",
+       "y": 70.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "climate-src13"
+   ],
+   "note": "Only the KPIs given in % are plotted. Count targets stay in the table.",
+   "auto": "viz1",
+   "derived_from": [
+    "climate-t2"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "climate-t1",
+   "title": "Resilience plans and what they say about buildings",
+   "columns": [
+    "Plan or tool",
+    "Status",
+    "Building content"
+   ],
+   "rows": [
+    [
+     "NMSH 2021-2030 (MoHUA)",
+     "Revised; no dedicated budget",
+     "Energy and Green Buildings is one of five themes; dashboard tracks 7 indicators, none on buildings"
+    ],
+    [
+     "SAPCC",
+     "34 states/UTs SAPCC 1.0; 23 SAPCC 2.0",
+     "Habitat chapters not read (NF)"
+    ],
+    [
+     "LT-LEDS (2022)",
+     "Submitted",
+     "Buildings over 40% of energy use, rising 8% a year; promotes climate-responsive design"
+    ],
+    [
+     "CSCAF 2.0 (2021)",
+     "126 cities rated; 9 at 4 stars, none at 5",
+     "Energy and green buildings is one theme"
+    ],
+    [
+     "Heat action plans",
+     "NDMA count 250 for cities (May 2025)",
+     "See heat lens for count conflicts"
+    ],
+    [
+     "BMTPC Vulnerability Atlas",
+     "3rd edition, 2019",
+     "Uses Census 2011 housing data"
+    ],
+    [
+     "PMAY-G resilient typologies",
+     "About 3 lakh masons trained (Nov 2024)",
+     "Share of houses built to resilient design: NF"
+    ],
+    [
+     "CDRI and DEA report on infrastructure resilience",
+     "Apr 2026",
+     "Infrastructure focus; resilience cost-benefit pilots showed returns up to 12:1; CDRI housing or school projects in India: NF"
+    ]
+   ],
+   "source_ids": [
+    "climate-src8",
+    "climate-src7",
+    "climate-src9",
+    "climate-src14",
+    "climate-src10",
+    "climate-src11",
+    "climate-src12",
+    "climate-src16"
+   ]
+  },
+  {
+   "id": "climate-t2",
+   "title": "Chennai Climate Action Plan: Buildings and Energy KPIs",
+   "columns": [
+    "KPI",
+    "2030",
+    "2040",
+    "2050"
+   ],
+   "rows": [
+    [
+     "Residential and commercial buildings with solar PV",
+     "2%",
+     "5%",
+     "10%"
+    ],
+    [
+     "LED lighting",
+     "10%",
+     "50%",
+     "80%"
+    ],
+    [
+     "High-efficiency appliances in commercial buildings",
+     "40%",
+     "60%",
+     "100%"
+    ],
+    [
+     "High-efficiency chillers",
+     "40%",
+     "80%",
+     "80%"
+    ],
+    [
+     "Households given credit to upgrade appliances",
+     "1,000",
+     "5,000",
+     "25,000"
+    ],
+    [
+     "New eligible buildings ECBC-compliant",
+     "100%",
+     "100%",
+     "100%"
+    ],
+    [
+     "New residential with solar water heating",
+     "30%",
+     "50%",
+     "70%"
+    ],
+    [
+     "Slums in high-flood-risk areas",
+     "150",
+     "100",
+     "0"
+    ]
+   ],
+   "source_ids": [
+    "climate-src13"
+   ]
+  },
+  {
+   "id": "climate-t3",
+   "title": "Fani 2019: housing damage and cost",
+   "columns": [
+    "Item",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Houses damaged",
+     "3,61,743 (2.96 lakh rural, 66,040 urban)"
+    ],
+    [
+     "Housing recovery need",
+     "Rs 8,996 crore"
+    ],
+    [
+     "Strategy",
+     "Owner-driven reconstruction, 99 housing facilitation centres"
+    ]
+   ],
+   "source_ids": [
+    "climate-src15"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Houses damaged 2025-26 (provisional)",
+   "values": [
+    "2,02,364 printed national total (Lok Sabha USQ 2757)",
+    "1,56,364 sum of state rows (same annexure)"
+   ],
+   "source_ids": [
+    "climate-src1"
+   ]
+  },
+  {
+   "topic": "Lives lost 2025-26 (provisional)",
+   "values": [
+    "6,631 printed total (Lok Sabha USQ 2757)",
+    "6,683 sum of state rows (same annexure)"
+   ],
+   "source_ids": [
+    "climate-src1"
+   ]
+  },
+  {
+   "topic": "Heat action plan counts (do not plot as a series)",
+   "values": [
+    "250 for cities (NDMA via Business Standard, May 2025)",
+    "23 states and over 100 cities and districts (NRDC, undated)"
+   ],
+   "source_ids": [
+    "climate-src10",
+    "climate-src18"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: NDMP 2019 housing chapter text and NDMA hazard guideline building provisions (earthquake, cyclone, flood, landslide, urban flooding, Himalaya).",
+  "NF: CSCAF 3.0 city ratings.",
+  "NF: SAPCC 2.0 habitat and building sections.",
+  "NF: any NDMF or SDMF project that funds retrofits of private houses.",
+  "NF: share of PMAY-G houses built or audited to a disaster-resilient typology.",
+  "NF: multi-year (2010 onward) national houses-damaged series in one source.",
+  "NF: housing-sector share of PDNA loss totals.",
+  "NF: sea-level-rise exposure of buildings (number of structures).",
+  "NF: official household home-insurance rate.",
+  "NF: school safety retrofit programme counts."
+ ],
+ "actors_mentioned": [
+  "Ministry of Home Affairs (MHA)",
+  "NDMA",
+  "MoHUA",
+  "MoEFCC",
+  "Ministry of Rural Development",
+  "BMTPC",
+  "Sixteenth Finance Commission",
+  "World Bank",
+  "CDRI",
+  "Department of Economic Affairs",
+  "OSDMA",
+  "Greater Chennai Corporation",
+  "TN Green Climate Company",
+  "NRDC"
+ ],
+ "sources": [
+  {
+   "id": "climate-src1",
+   "title": "Lok Sabha Unstarred Question 2757, Annexure I (loss of lives, cattle, houses by state)",
+   "publisher": "Lok Sabha / Ministry of Home Affairs",
+   "date": "2026-08-04",
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2757_TVcMZD.pdf?source=lsapps",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src2",
+   "title": "Report of the Sixteenth Finance Commission, Volume 1",
+   "publisher": "Sixteenth Finance Commission",
+   "date": "2026",
+   "url": "https://www.indiabudget.gov.in/doc/16fcvol1.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src3",
+   "title": "High Level Committee approves NDMF projects worth Rs 4,645.60 crore",
+   "publisher": "PIB, Ministry of Home Affairs",
+   "date": "2025-10-01",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2173811",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src4",
+   "title": "MHA letter on SDRF/NDRF assistance norms 2026-31",
+   "publisher": "Ministry of Home Affairs",
+   "date": "2026-10-26",
+   "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3142",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src5",
+   "title": "Extreme Weather Events and Their Economic Impact (study for 16th FC)",
+   "publisher": "World Bank for Sixteenth Finance Commission",
+   "date": "",
+   "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/studies/commission/Extreme%20Weather%20Events%20and%20Their%20Economic%20Impact%20by%20WB.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src6",
+   "title": "Rs 500 a year could save your home: Uttarkashi disaster shows under 1% are insured",
+   "publisher": "Business Today",
+   "date": "2025-08-08",
+   "url": "https://www.businesstoday.in/personal-finance/insurance/story/rs-500-a-year-could-save-your-home-uttarkashi-disaster-shows-under-1-are-insured-488503-2025-08-08",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src7",
+   "title": "NAPCC Dashboard: SAPCC status",
+   "publisher": "MoEFCC NAPCC Dashboard",
+   "date": "2026",
+   "url": "https://napccindia.moef.gov.in/sapcc",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src8",
+   "title": "NAPCC Dashboard: National Mission on Sustainable Habitat",
+   "publisher": "MoEFCC NAPCC Dashboard",
+   "date": "2026-09-11",
+   "url": "https://napccindia.moef.gov.in/napcc/mission/nmsh",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src9",
+   "title": "India's Long-Term Low-Carbon Development Strategy",
+   "publisher": "MoEFCC",
+   "date": "2022",
+   "url": "https://moef.gov.in/uploads/2024/01/India_LTLEDS.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src10",
+   "title": "Govt working on financial mechanism for heat action plans: NDMA",
+   "publisher": "Business Standard",
+   "date": "2025-05-27",
+   "url": "https://www.business-standard.com/india-news/govt-financial-mechanism-heat-action-plans-ndma-125052701378_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src11",
+   "title": "Vulnerability Atlas of India, Third Edition 2019",
+   "publisher": "DST / BMTPC",
+   "date": "2019-03-02",
+   "url": "https://dst.gov.in/document/reports/vulnerability-atlas-india-third-edition-2019",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src12",
+   "title": "PMAY-G: disaster resilient house typologies and mason training",
+   "publisher": "PIB, Ministry of Rural Development",
+   "date": "2024-11",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2074713",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src13",
+   "title": "Chennai Climate Action Plan",
+   "publisher": "Greater Chennai Corporation (TN Green Climate Company)",
+   "date": "2025-10",
+   "url": "https://tngcc.tn.gov.in/wp-content/uploads/2025/10/Chennai_Climate_Action_Plan_ENG_5d827c7dec_compressed.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src14",
+   "title": "Vijayawada gets 4 stars at national level (CSCAF 2.0)",
+   "publisher": "Deccan Chronicle",
+   "date": "2021-06-26",
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/260621/vijayawada-gets-4-stars-at-national-level.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src15",
+   "title": "Cyclone Fani 2019 Odisha Damage, Loss and Needs Assessment",
+   "publisher": "OSDMA, Govt of Odisha with UN, World Bank, ADB",
+   "date": "2019-07-15",
+   "url": "https://www.osdma.org/wp-content/uploads/2019/08/Cyclone-Fani-2019-Odisha-DLNA-Report.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "climate-src16",
+   "title": "India plans contract overhaul to embed disaster resilience (CDRI and DEA report)",
+   "publisher": "Down To Earth",
+   "date": "2026-04",
+   "url": "https://www.downtoearth.org.in/climate-change/india-plans-contract-overhaul-to-embed-disaster-resilience-as-report-flags-rs-181-lakh-crore-infrastructure-exposure",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src17",
+   "title": "MHA corrigendum on NDRF recovery and reconstruction window",
+   "publisher": "Ministry of Home Affairs",
+   "date": "2026-10",
+   "url": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW3141",
+   "verify": "snippet"
+  },
+  {
+   "id": "climate-src18",
+   "title": "Expanding resilience to fight brutal heat across India",
+   "publisher": "NRDC",
+   "date": "",
+   "url": "https://www.nrdc.org/bio/anjali-jaiswal/expanding-resilience-fight-brutal-heat-across-india",
+   "verify": "snippet"
+  }
+ ]
+}

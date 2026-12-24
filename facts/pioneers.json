@@ -1,0 +1,1423 @@
+{
+ "lens": "pioneers",
+ "title": "Pioneers",
+ "takeaways": [
+  "Baker, Doshi, Correa and Didi Contractor laid the base for low-cost, local building in India.",
+  "Earth and bamboo practices such as Biome and Hunnarshala have built thousands of homes.",
+  "Community groups like SPARC, Mahila Milan and MHT have shaped housing since the 1980s.",
+  "Green material startups raise small rounds; most disclosed rounds are under USD 1 million.",
+  "Smiljan Radic won the 2026 Pritzker, not Bijoy Jain; HempStreet makes cannabis medicine, not buildings."
+ ],
+ "headline_stats": [
+  {
+   "id": "pioneers-s1",
+   "label": "Indian Pritzker laureates",
+   "value": "1",
+   "unit": "laureate",
+   "as_of": "Mar 2026",
+   "source_ids": [
+    "pioneers-src2",
+    "pioneers-src58"
+   ],
+   "verify": "snippet",
+   "note": "B.V. Doshi (2018). The 2026 prize went to Smiljan Radic Clarke of Chile, not Bijoy Jain."
+  },
+  {
+   "id": "pioneers-s2",
+   "label": "People living in Doshi's Aranya housing",
+   "value": "about 80,000",
+   "unit": "people",
+   "as_of": "NF",
+   "source_ids": [
+    "pioneers-src2"
+   ],
+   "verify": "snippet",
+   "note": "Completed 1989; Aga Khan Award 1995 cycle."
+  },
+  {
+   "id": "pioneers-s3",
+   "label": "Mud homes designed by Biome",
+   "value": "over 700",
+   "unit": "homes",
+   "as_of": "NF",
+   "source_ids": [
+    "pioneers-src15"
+   ],
+   "verify": "snippet",
+   "note": "India and Nigeria."
+  },
+  {
+   "id": "pioneers-s4",
+   "label": "Rammed earth houses built by Hunnarshala",
+   "value": "over 2,000",
+   "unit": "houses",
+   "as_of": "NF",
+   "source_ids": [
+    "pioneers-src17"
+   ],
+   "verify": "snippet",
+   "note": "In and around Kutch; also helped about 500 families in Bhuj."
+  },
+  {
+   "id": "pioneers-s5",
+   "label": "Mahila Milan member households",
+   "value": "over 300,000",
+   "unit": "households",
+   "as_of": "NF",
+   "source_ids": [
+    "pioneers-src20"
+   ],
+   "verify": "snippet",
+   "note": "Self-reported via Wikipedia."
+  },
+  {
+   "id": "pioneers-s6",
+   "label": "Homes facilitated by Shelter Associates",
+   "value": "26,330+",
+   "unit": "homes",
+   "as_of": "2021",
+   "source_ids": [
+    "pioneers-src21"
+   ],
+   "verify": "snippet",
+   "note": "Self-reported."
+  },
+  {
+   "id": "pioneers-s7",
+   "label": "COSTFORD sub-centres",
+   "value": "15",
+   "unit": "centres",
+   "as_of": "NF",
+   "source_ids": [
+    "pioneers-src1"
+   ],
+   "verify": "snippet",
+   "note": "14 in Kerala, 1 in Gurgaon."
+  },
+  {
+   "id": "pioneers-s8",
+   "label": "Indian startups supported by Habitat's Terwilliger Center",
+   "value": "16",
+   "unit": "startups",
+   "as_of": "NF",
+   "source_ids": [
+    "pioneers-src36"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "pioneers-s9",
+   "label": "Light House Project cities",
+   "value": "6",
+   "unit": "cities",
+   "as_of": "Mar 2024",
+   "source_ids": [
+    "pioneers-src32",
+    "pioneers-src33"
+   ],
+   "verify": "snippet",
+   "note": "About 1,000 houses each; five completed by Mar 2024; Agartala status NF."
+  },
+  {
+   "id": "pioneers-s10",
+   "label": "Rainmatter Foundation partner organisations",
+   "value": "86",
+   "unit": "organisations",
+   "as_of": "Dec 2026",
+   "source_ids": [
+    "pioneers-src40"
+   ],
+   "verify": "snippet",
+   "note": "No dedicated natural building or housing grant."
+  },
+  {
+   "id": "pioneers-s11",
+   "label": "Largest disclosed 2026 materials startup round",
+   "value": "12.5",
+   "unit": "Rs crore",
+   "as_of": "Aug 2026",
+   "source_ids": [
+    "pioneers-src53"
+   ],
+   "verify": "snippet",
+   "note": "CarbonStrong seed. Most disclosed rounds are under USD 1 million."
+  },
+  {
+   "id": "pioneers-s12",
+   "label": "Indian Aga Khan Award winners in 2025",
+   "value": "0",
+   "unit": "projects",
+   "as_of": "Sep 2025",
+   "source_ids": [
+    "pioneers-src42"
+   ],
+   "verify": "snippet",
+   "note": "None of the seven 2025 winners was Indian."
+  }
+ ],
+ "charts": [
+  {
+   "id": "pioneers-c1",
+   "title": "Disclosed seed funding for building startups",
+   "type": "hbar",
+   "unit": "USD",
+   "x_label": "Startup",
+   "series": [
+    {
+     "name": "Disclosed round",
+     "points": [
+      {
+       "x": "Strawcture Eco (2022)",
+       "y": 375000
+      },
+      {
+       "x": "Tvasta (Shelter Venture Fund)",
+       "y": 411000
+      },
+      {
+       "x": "CarbonStrong (Aug 2026)",
+       "y": 1320000
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "pioneers-src35",
+    "pioneers-src36",
+    "pioneers-src53"
+   ],
+   "note": "Tvasta Rs 3 crore and CarbonStrong Rs 12.5 crore use USD conversions given in the sources. Carbon Craft omitted: USD 30K vs 110K conflict."
+  },
+  {
+   "id": "pioneers-c2",
+   "title": "Aga Khan Awards for Indian projects by year",
+   "type": "bar",
+   "unit": "projects",
+   "x_label": "Award year",
+   "series": [
+    {
+     "name": "Indian winners",
+     "points": [
+      {
+       "x": "1980",
+       "y": 1
+      },
+      {
+       "x": "1992",
+       "y": 1
+      },
+      {
+       "x": "1995",
+       "y": 1
+      },
+      {
+       "x": "1998",
+       "y": 3
+      },
+      {
+       "x": "2025",
+       "y": 0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "pioneers-src41",
+    "pioneers-src42"
+   ],
+   "note": "Barefoot Architects, Tilonia also won; year NF, so it is not shown."
+  }
+ ],
+ "tables": [
+  {
+   "id": "pioneers-t1",
+   "title": "Pioneers, practitioners, institutions, startups and funders",
+   "columns": [
+    "Name",
+    "Type",
+    "Place",
+    "Year",
+    "What",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Laurie Baker",
+     "Historic pioneer",
+     "Kerala",
+     "NF",
+     "Low-cost brick architecture: rat-trap bond, filler slabs, jalis; Director of COSTFORD",
+     "pioneers-src1; pioneers-src59"
+    ],
+    [
+     "COSTFORD",
+     "Institution",
+     "Thrissur, Kerala",
+     "1985",
+     "Carries Baker's techniques; 15 sub-centres (14 in Kerala, 1 in Gurgaon)",
+     "pioneers-src1"
+    ],
+    [
+     "B.V. Doshi",
+     "Historic pioneer",
+     "Ahmedabad, Gujarat",
+     "2018 (Pritzker)",
+     "First Indian Pritzker laureate; Aranya low-cost housing, Indore (about 80,000 people)",
+     "pioneers-src2"
+    ],
+    [
+     "CEPT University",
+     "Institution",
+     "Ahmedabad, Gujarat",
+     "1962",
+     "Founded by Ahmedabad Education Society; Doshi founding director 1962 to 1972",
+     "pioneers-src3"
+    ],
+    [
+     "Charles Correa",
+     "Historic pioneer",
+     "Navi Mumbai, Maharashtra",
+     "1983 to 1986",
+     "Belapur Incremental Housing: own plots, no party walls, courtyard clusters; Vidhan Bhavan Aga Khan Award 1998",
+     "pioneers-src4; pioneers-src5"
+    ],
+    [
+     "Didi Contractor",
+     "Historic pioneer",
+     "Sidhbari, Himachal Pradesh",
+     "2019 (award); died 2021",
+     "Self-taught builder in mud, bamboo and stone; Nari Shakti Puraskar 2018",
+     "pioneers-src6; pioneers-src7"
+    ],
+    [
+     "Revathi Kamath",
+     "Historic pioneer",
+     "Delhi",
+     "died 2020",
+     "Mud architecture pioneer; practice continues as Kamath Design Studio",
+     "pioneers-src8"
+    ],
+    [
+     "Joseph Allen Stein",
+     "Historic pioneer",
+     "New Delhi",
+     "1952 to 2001",
+     "India Habitat Centre with HUDCO",
+     "pioneers-src9"
+    ],
+    [
+     "Anil Agarwal / CSE",
+     "Historic pioneer",
+     "New Delhi",
+     "1980",
+     "Founded Centre for Science and Environment; CSE runs a Sustainable Habitat programme",
+     "pioneers-src10"
+    ],
+    [
+     "Auroville Earth Institute (Satprem Maini)",
+     "Practitioner",
+     "Auroville, Tamil Nadu",
+     "1989",
+     "CSEB; Visitors Centre called India's oldest CSEB building; Hassan Fathy Award 1992",
+     "pioneers-src14; pioneers-src11"
+    ],
+    [
+     "Biome Environmental Solutions (Chitra Vishwanath)",
+     "Practitioner",
+     "Bengaluru, Karnataka",
+     "1990, 1991 or 1996; merged 2008",
+     "Over 700 mud homes in India and Nigeria",
+     "pioneers-src15; pioneers-src16"
+    ],
+    [
+     "Hunnarshala Foundation",
+     "Practitioner",
+     "Bhuj, Gujarat",
+     "2003 (cited ambiguously)",
+     "Owner-driven reconstruction after 2001 quake; over 2,000 rammed earth houses",
+     "pioneers-src17; pioneers-src18"
+    ],
+    [
+     "Mahila Housing SEWA Trust",
+     "Community housing",
+     "Ahmedabad, Gujarat",
+     "1994",
+     "Organises poor women to improve habitat; trains women masons",
+     "pioneers-src19"
+    ],
+    [
+     "SPARC / Mahila Milan / NSDF",
+     "Community housing",
+     "Mumbai, Maharashtra",
+     "1984 (SPARC)",
+     "Alliance behind Slum Dwellers International; Mahila Milan reports over 300,000 member households",
+     "pioneers-src20"
+    ],
+    [
+     "Shelter Associates",
+     "Community housing",
+     "Pune, Maharashtra",
+     "1993 or 1994",
+     "First GIS slum survey in India; 26,330+ homes facilitated (self-reported, 2021)",
+     "pioneers-src21; pioneers-src22"
+    ],
+    [
+     "Anupama Kundoo",
+     "Practitioner",
+     "Auroville, Tamil Nadu",
+     "2000 (Wall House)",
+     "Full Fill Home ferrocement prefab; RIBA Charles Jencks Award 2021",
+     "pioneers-src23; pioneers-src64"
+    ],
+    [
+     "Wallmakers (Vinu Daniel)",
+     "Practitioner",
+     "Kerala",
+     "2007",
+     "Mud and reuse architecture; RA Dorfman Award 2022; TIME100 Next 2023",
+     "pioneers-src24; pioneers-src62; pioneers-src63"
+    ],
+    [
+     "Manasaram Architects (Neelam Manjunath)",
+     "Practitioner",
+     "Bengaluru, Karnataka",
+     "1991",
+     "Bamboo architecture",
+     "pioneers-src25"
+    ],
+    [
+     "Thannal",
+     "Practitioner",
+     "Tiruvannamalai, Tamil Nadu",
+     "2011",
+     "Cob, earthbag, wattle-and-daub; training",
+     "pioneers-src26"
+    ],
+    [
+     "sP+a (Sameep Padora)",
+     "Practitioner",
+     "Mumbai, Maharashtra",
+     "2018 (award)",
+     "HUDCO National Award for Affordable Urban Housing",
+     "pioneers-src27"
+    ],
+    [
+     "Ashok B. Lall",
+     "Practitioner",
+     "New Delhi",
+     "NF",
+     "Development Alternatives HQ: 30% less embodied energy, 90% local materials (CSE)",
+     "pioneers-src28"
+    ],
+    [
+     "Studio Mumbai (Bijoy Jain)",
+     "Practitioner",
+     "Mumbai, Maharashtra",
+     "1995",
+     "Founded after Jain returned to India. Did NOT win the 2026 Pritzker",
+     "pioneers-src60; pioneers-src12"
+    ],
+    [
+     "SECMOL school",
+     "Practitioner",
+     "Phey, Ladakh",
+     "1994 to 1998 or 1999",
+     "Rammed earth passive solar campus; TERRA Award",
+     "pioneers-src55"
+    ],
+    [
+     "Architecture Discipline (Timber Residence)",
+     "Practitioner",
+     "Vagator, Goa",
+     "2024",
+     "Glulam house, self-described first mass timber home in India",
+     "pioneers-src54"
+    ],
+    [
+     "IIHS",
+     "Institution",
+     "Bengaluru, Karnataka",
+     "2008",
+     "Urban Practitioners' Programme; founding director Aromar Revi",
+     "pioneers-src29"
+    ],
+    [
+     "GRIHA Council (TERI and MNRE)",
+     "Institution",
+     "New Delhi",
+     "2007",
+     "National green building rating system",
+     "pioneers-src30"
+    ],
+    [
+     "LC3 consortium (IIT Delhi, IIT Madras, EPFL, Swiss SDC)",
+     "Institution",
+     "Delhi and Chennai",
+     "2014 (SDC funding)",
+     "Limestone calcined clay cement; CHF 4 million SDC funding",
+     "pioneers-src31"
+    ],
+    [
+     "Light House Projects (BMTPC/MoHUA)",
+     "Institution",
+     "Six cities",
+     "2019 (54 technologies shortlisted)",
+     "About 1,000 houses each in Agartala, Ranchi, Lucknow, Indore, Rajkot, Chennai",
+     "pioneers-src32; pioneers-src33"
+    ],
+    [
+     "Development Alternatives / TARA Nirman Kendra",
+     "Institution",
+     "New Delhi",
+     "NF",
+     "Promotes sustainable construction practices",
+     "pioneers-src61"
+    ],
+    [
+     "Pahal compendium (MoRD and UNDP)",
+     "Institution",
+     "National",
+     "2016",
+     "Rural housing typologies for PMAY-G",
+     "pioneers-src56"
+    ],
+    [
+     "Tvasta",
+     "Startup",
+     "Chennai, Tamil Nadu",
+     "2016",
+     "3D construction printing; India's first 3D-printed house at IITM (27 Apr 2021); Rs 3 crore from Habitat's Shelter Venture Fund",
+     "pioneers-src34; pioneers-src36"
+    ],
+    [
+     "Strawcture Eco",
+     "Startup",
+     "New Delhi",
+     "2018",
+     "Agro-residue panels; USD 375,000 seed (2022)",
+     "pioneers-src35"
+    ],
+    [
+     "Carbon Craft Design",
+     "Startup",
+     "Mumbai, Goa or Bengaluru (conflict)",
+     "about 2016",
+     "Carbon black tiles; DST TDB support Feb 2026",
+     "pioneers-src37"
+    ],
+    [
+     "CarbonStrong",
+     "Startup",
+     "Bengaluru, Karnataka",
+     "2026 (seed)",
+     "Low-carbon binders; Rs 12.5 crore seed led by IAN with Rainmatter",
+     "pioneers-src53"
+    ],
+    [
+     "Gohemp Agroventures",
+     "Startup",
+     "NF",
+     "NF",
+     "Hempcrete; 1 patent; no funding disclosed",
+     "pioneers-src39"
+    ],
+    [
+     "Habitat for Humanity Terwilliger Center",
+     "Funder",
+     "India programme",
+     "2018 (ShelterTech cohort)",
+     "Supported 16 Indian startups; Shelter Venture Fund invested USD 3M in 11 startups globally, incl. ECOSTP (Rs 1.9 crore, 2020)",
+     "pioneers-src36; pioneers-src65"
+    ],
+    [
+     "Rainmatter Foundation",
+     "Funder",
+     "Bengaluru, Karnataka",
+     "NF",
+     "86 partners; built-environment-adjacent: Ethos Foundation, IIHS, Saath, IndusTree, WRI India, Punarchith",
+     "pioneers-src40"
+    ],
+    [
+     "Godrej Properties and Xynteo (Habitat Matters)",
+     "Funder",
+     "National",
+     "2026",
+     "Grants up to Rs 25 lakh per low-carbon materials pilot",
+     "pioneers-src57"
+    ]
+   ],
+   "source_ids": [
+    "pioneers-src1",
+    "pioneers-src2",
+    "pioneers-src3",
+    "pioneers-src4",
+    "pioneers-src5",
+    "pioneers-src6",
+    "pioneers-src7",
+    "pioneers-src8",
+    "pioneers-src9",
+    "pioneers-src10",
+    "pioneers-src11",
+    "pioneers-src12",
+    "pioneers-src14",
+    "pioneers-src15",
+    "pioneers-src16",
+    "pioneers-src17",
+    "pioneers-src18",
+    "pioneers-src19",
+    "pioneers-src20",
+    "pioneers-src21",
+    "pioneers-src22",
+    "pioneers-src23",
+    "pioneers-src24",
+    "pioneers-src25",
+    "pioneers-src26",
+    "pioneers-src27",
+    "pioneers-src28",
+    "pioneers-src29",
+    "pioneers-src30",
+    "pioneers-src31",
+    "pioneers-src32",
+    "pioneers-src33",
+    "pioneers-src34",
+    "pioneers-src35",
+    "pioneers-src36",
+    "pioneers-src37",
+    "pioneers-src39",
+    "pioneers-src40",
+    "pioneers-src53",
+    "pioneers-src54",
+    "pioneers-src55",
+    "pioneers-src56",
+    "pioneers-src57",
+    "pioneers-src59",
+    "pioneers-src60",
+    "pioneers-src61",
+    "pioneers-src62",
+    "pioneers-src63",
+    "pioneers-src64",
+    "pioneers-src65"
+   ]
+  },
+  {
+   "id": "pioneers-t2",
+   "title": "Corrections to common claims",
+   "columns": [
+    "Claim",
+    "Correction",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Bijoy Jain won the 2026 Pritzker Prize",
+     "Wrong. Smiljan Radic Clarke of Chile won, announced 12 Mar 2026. Jain appeared only in an ArchDaily reader poll.",
+     "pioneers-src12; pioneers-src13"
+    ],
+    [
+     "HempStreet is a hemp construction company",
+     "Wrong. HempStreet is an Ayurvedic cannabis healthtech firm (USD 1M pre-Series A, 2023).",
+     "pioneers-src38"
+    ],
+    [
+     "Belapur housing won an Aga Khan Award",
+     "Not found in any winners list. Correa's Aga Khan Award was for Vidhan Bhavan, Bhopal (1998).",
+     "pioneers-src4; pioneers-src5; pioneers-src41"
+    ]
+   ],
+   "source_ids": [
+    "pioneers-src12",
+    "pioneers-src13",
+    "pioneers-src38",
+    "pioneers-src4",
+    "pioneers-src5",
+    "pioneers-src41"
+   ]
+  },
+  {
+   "id": "pioneers-t3",
+   "title": "Awards to Indian built environment work",
+   "columns": [
+    "Award",
+    "Recipient",
+    "Year",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Pritzker Prize",
+     "B.V. Doshi",
+     "2018",
+     "pioneers-src2"
+    ],
+    [
+     "Aga Khan Award",
+     "Aranya Community Housing, Indore",
+     "1995",
+     "pioneers-src41"
+    ],
+    [
+     "Aga Khan Award",
+     "Vidhan Bhavan, Bhopal; Slum Networking of Indore; Lepers Hospital, Chopda",
+     "1998",
+     "pioneers-src41"
+    ],
+    [
+     "Hassan Fathy Award",
+     "Auroville Visitors Centre",
+     "1992",
+     "pioneers-src11"
+    ],
+    [
+     "LafargeHolcim Asia Pacific Gold",
+     "White Rabbit, Thane (atArchitecture)",
+     "2017",
+     "pioneers-src43"
+    ],
+    [
+     "RA Dorfman Award",
+     "Wallmakers",
+     "2022",
+     "pioneers-src62"
+    ],
+    [
+     "RIBA Charles Jencks Award",
+     "Anupama Kundoo",
+     "2021",
+     "pioneers-src64"
+    ],
+    [
+     "Nari Shakti Puraskar",
+     "Didi Contractor",
+     "2018 (given 8 Mar 2019)",
+     "pioneers-src7"
+    ]
+   ],
+   "source_ids": [
+    "pioneers-src2",
+    "pioneers-src41",
+    "pioneers-src11",
+    "pioneers-src43",
+    "pioneers-src62",
+    "pioneers-src64",
+    "pioneers-src7"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "COSTFORD co-founders",
+   "values": [
+    "C. Achutha Menon, K. N. Raj and others named differently across sources; Wikipedia text garbled"
+   ],
+   "source_ids": [
+    "pioneers-src1"
+   ]
+  },
+  {
+   "topic": "Biome / Chitra Vishwanath practice start year",
+   "values": [
+    "1990 (SlideShare)",
+    "1991 (Wikipedia)",
+    "1996 (Greenply)"
+   ],
+   "source_ids": [
+    "pioneers-src49",
+    "pioneers-src15",
+    "pioneers-src16"
+   ]
+  },
+  {
+   "topic": "Mahila Milan founding year",
+   "values": [
+    "1984 (Wikipedia)",
+    "1986 (Reall)"
+   ],
+   "source_ids": [
+    "pioneers-src20",
+    "pioneers-src51"
+   ]
+  },
+  {
+   "topic": "Shelter Associates founding year",
+   "values": [
+    "1993 (UCL DPU)",
+    "1994 (YourStory)"
+   ],
+   "source_ids": [
+    "pioneers-src22",
+    "pioneers-src50"
+   ]
+  },
+  {
+   "topic": "Hunnarshala incorporation year",
+   "values": [
+    "2003, from Abhiyan's Building and Innovation Cell (The Better India)",
+    "exact year NF (Wharton, ambiguous)"
+   ],
+   "source_ids": [
+    "pioneers-src18",
+    "pioneers-src17"
+   ]
+  },
+  {
+   "topic": "Didi Contractor nationality",
+   "values": [
+    "American (most sources)",
+    "German-American (one source)"
+   ],
+   "source_ids": [
+    "pioneers-src6"
+   ]
+  },
+  {
+   "topic": "Carbon Craft funding",
+   "values": [
+    "USD 30K over 2 rounds (CB Insights)",
+    "USD 110K (PitchBook)"
+   ],
+   "source_ids": [
+    "pioneers-src44",
+    "pioneers-src45"
+   ]
+  },
+  {
+   "topic": "Strawcture Eco total funding",
+   "values": [
+    "USD 645K (Caplight)",
+    "about USD 370K (CB Insights)"
+   ],
+   "source_ids": [
+    "pioneers-src46",
+    "pioneers-src47"
+   ]
+  },
+  {
+   "topic": "Tvasta house build time",
+   "values": [
+    "5 days vs 21 days (reported)"
+   ],
+   "source_ids": [
+    "pioneers-src48"
+   ]
+  },
+  {
+   "topic": "LC3 CO2 saving vs OPC",
+   "values": [
+    "30% (Wikipedia)",
+    "nearly 40% (IIT Madras)"
+   ],
+   "source_ids": [
+    "pioneers-src31",
+    "pioneers-src52"
+   ]
+  },
+  {
+   "topic": "SECMOL campus build years",
+   "values": [
+    "1994 to 1998",
+    "1994 to 1999"
+   ],
+   "source_ids": [
+    "pioneers-src55"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: Nari Gandhi (no verifiable source).",
+  "NF: Didi Contractor's number of buildings; COSTFORD houses built to date.",
+  "NF: Laurie Baker's birth and death dates and Padma Shri (not retrieved).",
+  "NF: Hassan Fathy-influenced Indian practices beyond the Auroville award.",
+  "NF: Sanjay Prakash, mHS City Lab, INHAF, YUVA, Nivasa, CURE, aAWAS.",
+  "NF: IGBC founding year; CPR Sustainable Futures Collaborative; WRI India buildings work; AEEE; Greentech Knowledge Solutions.",
+  "NF: Light House Project Agartala status and total homes handed over.",
+  "NF: Kosha Designs, Thinking Bamboo, Ruutz, Earthen Finishes, Mud Bricks India, Micro Housing Finance.",
+  "NF: Green material startup rounds 2023 to 2026 beyond those listed; Mission 2070 portfolio.",
+  "NF: ClimateWorks, IKEA Foundation, Rockefeller, Bloomberg Philanthropies, Climate Collective activity in Indian buildings.",
+  "NF: Habitat for Humanity India homes served; year of Barefoot Architects (Tilonia) Aga Khan Award; names of 2020 Holcim Indian winners.",
+  "NF: Studio Mumbai's recent recognition (not checked)."
+ ],
+ "actors_mentioned": [
+  "Aavas Financiers",
+  "Anil Agarwal / CSE",
+  "Anupama Kundoo",
+  "Aptus Value Housing Finance",
+  "Architecture Discipline (Timber Residence)",
+  "Ashok B. Lall",
+  "Auroville Earth Institute (Satprem Maini)",
+  "B.V. Doshi",
+  "Bamboo House India",
+  "Bamboooz",
+  "Bamboostan",
+  "Benny Kuriakose",
+  "Biome Environmental Solutions (Chitra Vishwanath)",
+  "Brigade REAP",
+  "CEPT University",
+  "COSTFORD",
+  "Carbon Craft Design",
+  "CarbonStrong",
+  "Charles Correa",
+  "Development Alternatives / TARA Nirman Kendra",
+  "Dharmesh Jadeja",
+  "Didi Contractor",
+  "Ethos Foundation",
+  "GRIHA Council (TERI and MNRE)",
+  "Godrej Properties and Xynteo (Habitat Matters)",
+  "Gohemp Agroventures",
+  "Habitat for Humanity Terwilliger Center",
+  "HempStreet",
+  "Hunnarshala Foundation",
+  "IIHS",
+  "IndusTree",
+  "Janaagraha",
+  "Joseph Allen Stein",
+  "LC3 consortium (IIT Delhi, IIT Madras, EPFL, Swiss SDC)",
+  "Laurie Baker",
+  "Light House Projects (BMTPC/MoHUA)",
+  "Mahila Housing SEWA Trust",
+  "Manasaram Architects (Neelam Manjunath)",
+  "Pahal compendium (MoRD and UNDP)",
+  "Punarchith",
+  "Rainmatter Foundation",
+  "Revathi Kamath",
+  "SECMOL school",
+  "SPARC / Mahila Milan / NSDF",
+  "Saath Charitable Trust",
+  "Shakti Sustainable Energy Foundation",
+  "Shelter Associates",
+  "Smiljan Radic Clarke",
+  "Social Alpha",
+  "Strawcture Eco",
+  "Studio Mumbai (Bijoy Jain)",
+  "TERI SHEETAL",
+  "Thannal",
+  "Tvasta",
+  "Villgro",
+  "WRI India",
+  "Wallmakers (Vinu Daniel)",
+  "atArchitecture",
+  "sP+a (Sameep Padora)"
+ ],
+ "sources": [
+  {
+   "id": "pioneers-src1",
+   "title": "Centre of Science and Technology for Rural Development",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Centre_of_Science_and_Technology_for_Rural_Development",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src2",
+   "title": "Balkrishna Doshi named 2018 Pritzker Prize laureate",
+   "publisher": "ArchDaily",
+   "date": "7 Mar 2018",
+   "url": "https://www.archdaily.com/890126/balkrishna-doshi-named-2018-pritzker-prize-laureate",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src3",
+   "title": "Legacy of the university",
+   "publisher": "CEPT University",
+   "date": "NF",
+   "url": "https://cept.ac.in/legacy-of-the-university",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src4",
+   "title": "Incremental housing, Belapur",
+   "publisher": "Charles Correa Foundation",
+   "date": "13 Mar 2022",
+   "url": "https://charlescorreafoundation.org/2022/03/13/incremental-housing/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src5",
+   "title": "Vidhan Bhavan (Aga Khan Award)",
+   "publisher": "AKDN",
+   "date": "NF",
+   "url": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/vidhan-bhavan",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src6",
+   "title": "Didi Contractor",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Didi_Contractor",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src7",
+   "title": "Didi Contractor receives Nari Shakti Puraskar",
+   "publisher": "EVI",
+   "date": "2019",
+   "url": "https://evi.squarespace.com/articles/stories/2019/didi-contractor-receives-nari-shakti-puraskar-award",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src8",
+   "title": "Obituary: mud architecture pioneer Revathi Kamath",
+   "publisher": "World Architecture",
+   "date": "Jul 2020",
+   "url": "https://worldarchitecture.org/architecture-news/efvpm/an-obituary-mud-architecture-pioneer-revathi-kamath-passed-away-at-65-.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src9",
+   "title": "Joseph Allen Stein",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://wikipedia.com/wiki/Joseph_Allen_Stein",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src10",
+   "title": "Anil Agarwal",
+   "publisher": "CSE",
+   "date": "NF",
+   "url": "https://www.cseindia.org/anil-agarwal-216",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src11",
+   "title": "Earth in Auroville: introduction",
+   "publisher": "Auroville Earth Institute",
+   "date": "NF",
+   "url": "https://www.earth-auroville.com/earth_in_auroville_introduction_en.php",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src12",
+   "title": "Smiljan Radic Clarke wins Pritzker Prize",
+   "publisher": "NPR",
+   "date": "12 Mar 2026",
+   "url": "https://www.npr.org/2026/03/12/nx-s1-5743590/smiljan-radic-clarke-pritzker-prize-architect",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src13",
+   "title": "Smiljan Radic Clarke awarded 2026 Pritzker Prize",
+   "publisher": "Artforum",
+   "date": "Mar 2026",
+   "url": "https://www.artforum.com/news/smiljan-radic-clarke-awarded-2026-pritzker-prize-1234745346/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src14",
+   "title": "Let's play with mud",
+   "publisher": "Down To Earth",
+   "date": "NF",
+   "url": "https://www.downtoearth.org.in/coverage/lets-play-with-mud-40456",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src15",
+   "title": "Chitra Vishwanath",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Chitra_Vishwanath",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src16",
+   "title": "Ar. Chitra Vishwanath",
+   "publisher": "Greenply",
+   "date": "NF",
+   "url": "https://access.greenply.com/news-details/ar-chitra-vishwanath",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src17",
+   "title": "In a quake's wake, Hunnarshala builds homes and entrepreneurs",
+   "publisher": "Knowledge at Wharton",
+   "date": "NF",
+   "url": "https://knowledge.wharton.upenn.edu/article/in-a-quakes-wake-hunnarshala-builds-homes-and-entrepreneurs/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src18",
+   "title": "Bhuj earthquake: low-cost sustainable homes (Hunnarshala)",
+   "publisher": "The Better India",
+   "date": "NF",
+   "url": "https://www.thebetterindia.com/179625/bhuj-earthquake-low-cost-sustainable-homes-hunnarshala-gujarat",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src19",
+   "title": "Mahila Housing Trust",
+   "publisher": "Devex",
+   "date": "NF",
+   "url": "https://www.devex.com/organizations/mahila-housing-trust-115833",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src20",
+   "title": "Mahila Milan",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Mahila_Milan",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src21",
+   "title": "City-wide multi-stakeholder approach to community-led housing (Shelter Associates)",
+   "publisher": "UN-Habitat",
+   "date": "2021",
+   "url": "https://unhabitat.org/knowledge/housing-platform/city-wide-multi-stakeholder-approach-to-community-led-housing",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src22",
+   "title": "DPU Working Paper 100 (Shelter Associates)",
+   "publisher": "UCL DPU",
+   "date": "Apr 1999",
+   "url": "https://www.ucl.ac.uk/bartlett/publications/1999/apr/dpu-working-paper-no-100",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src23",
+   "title": "Anupama Kundoo architecture projects",
+   "publisher": "Dezeen",
+   "date": "20 Nov 2020",
+   "url": "https://www.dezeen.com/2020/11/20/anupama-kundoo-architecture-projects/amp/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src24",
+   "title": "Vinu Daniel wins Dorfman Prize",
+   "publisher": "Architectural Record",
+   "date": "2022",
+   "url": "https://www.architecturalrecord.com/articles/15865-vagabond-architect-vinu-daniel-wins-uks-dorfman-prize-for-emerging-architecture",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src25",
+   "title": "Neelam Manjunath",
+   "publisher": "Archnet",
+   "date": "NF",
+   "url": "https://archnet.org/authorities/2442",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src26",
+   "title": "Looking at the past, present and future of natural building in India",
+   "publisher": "Mongabay India",
+   "date": "Dec 2020",
+   "url": "https://india.mongabay.com/2020/12/looking-at-the-past-present-and-future-of-natural-building-in-india/amp/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src27",
+   "title": "Sameep Padora: doing more with less",
+   "publisher": "Entrepreneur India",
+   "date": "NF",
+   "url": "https://india.entrepreneur.com/entrepreneurs/doing-more-with-less-while-building-masterpieces/390627",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src28",
+   "title": "Ashok B. Lall Architects and Development Alternatives",
+   "publisher": "CSE",
+   "date": "NF",
+   "url": "https://www.cseindia.org/ashok-b-lall-architects-and-development-alternatives-group-3970",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src29",
+   "title": "Indian Institute for Human Settlements",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Indian_Institute_for_Human_Settlements",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src30",
+   "title": "About GRIHA",
+   "publisher": "GRIHA Council",
+   "date": "NF",
+   "url": "https://www.grihaindia.org/node/1151",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src31",
+   "title": "Limestone Calcined Clay Cement",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Limestone_Calcined_Clay_Cement",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src32",
+   "title": "Light House Projects",
+   "publisher": "MyGov",
+   "date": "NF",
+   "url": "https://www.mygov.in/campaigns/light-house-projects",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src33",
+   "title": "PMAY-Urban e-Newsletter (LHP completions)",
+   "publisher": "MoHUA",
+   "date": "10 Mar 2024",
+   "url": "https://www.pmay-urban.gov.in/uploads/newsletters/65f297461eb12-PMAY-Urban_E%20Newsletter_10.03.24.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src34",
+   "title": "Finance Minister inaugurates India's first 3D-printed house",
+   "publisher": "IIT Madras",
+   "date": "27 Apr 2021",
+   "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/finance-minister-inaugurates-indias-first-3d-printed-house",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src35",
+   "title": "Strawcture Eco seed round",
+   "publisher": "Business Standard",
+   "date": "3 Mar 2022",
+   "url": "https://business-standard.com/article/companies/social-alpha-villgro-brigade-reap-invest-seed-375-000-in-strawcture-eco-122030301005_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src36",
+   "title": "Investing in innovation in India",
+   "publisher": "Habitat for Humanity",
+   "date": "NF",
+   "url": "https://www.habitat.org/stories/investing-innovation-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src37",
+   "title": "TDB backs Carbon Craft",
+   "publisher": "Technology Development Board",
+   "date": "Feb 2026",
+   "url": "https://www.tdb.gov.in/node/2249",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src38",
+   "title": "HempStreet raises USD 1 Mn to promote cannabis medicines",
+   "publisher": "Inc42",
+   "date": "2023",
+   "url": "https://inc42.com/buzz/hempstreet-raises-1-mn-to-promote-cannabis-medicines",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src39",
+   "title": "Gohemp Agroventures",
+   "publisher": "India Science and Technology portal",
+   "date": "NF",
+   "url": "https://www.indiascienceandtechnology.gov.in/node/197293",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src40",
+   "title": "Rainmatter partners",
+   "publisher": "Rainmatter Foundation",
+   "date": "accessed Dec 2026",
+   "url": "https://rainmatter.org/partners",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src41",
+   "title": "Aga Khan arrives in New Delhi (list of Indian winners)",
+   "publisher": "AKDN",
+   "date": "NF",
+   "url": "https://the.akdn/en/resources-media/whats-new/news-release/aga-khan-arrives-new-delhi",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src42",
+   "title": "Aga Khan Award for Architecture 2025 winners",
+   "publisher": "AKDN",
+   "date": "Sep 2025",
+   "url": "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/aga-khan-award-for-architecture/aga-khan-award-for-architecture-2023-2025-cycle/aga-khan-award-for-architecture-2025-winners",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src43",
+   "title": "India bags LafargeHolcim Awards Gold Asia Pacific 2017",
+   "publisher": "EdgeProp",
+   "date": "2017",
+   "url": "https://www.edgeprop.my/content/1240207/india-bags-lafargeholcim-awards-gold-asia-pacific-2017",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src44",
+   "title": "Carbon Craft financials",
+   "publisher": "CB Insights",
+   "date": "NF",
+   "url": "https://www.cbinsights.com/company/carbon-craft/financials",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src45",
+   "title": "Carbon Craft profile",
+   "publisher": "PitchBook",
+   "date": "NF",
+   "url": "https://pitchbook.com/profiles/company/483413-50",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src46",
+   "title": "Strawcture total funding",
+   "publisher": "Caplight",
+   "date": "NF",
+   "url": "https://www.caplight.com/company/strawcture",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src47",
+   "title": "Strawcture Eco financials",
+   "publisher": "CB Insights",
+   "date": "NF",
+   "url": "https://www.cbinsights.com/company/strawcture-eco/financials",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src48",
+   "title": "Indian startup 3D-printed house in 21 days",
+   "publisher": "The Daily Star",
+   "date": "NF",
+   "url": "https://www.thedailystar.net/tech-startup/news/did-you-know-indian-startup-3d-printed-house-21-days-3536801",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src49",
+   "title": "Chitra Vishwanath slides",
+   "publisher": "SlideShare",
+   "date": "NF",
+   "url": "https://www.slideshare.net/slideshow/chitra-vishwanath/143479798",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src50",
+   "title": "Pratima Joshi profile",
+   "publisher": "YourStory",
+   "date": "Feb 2015",
+   "url": "https://yourstory.com/2015/02/pratima-joshi",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src51",
+   "title": "Reall: how Laxmi went from social stigma to community leader",
+   "publisher": "Reall",
+   "date": "2020",
+   "url": "https://reall.net/wp-content/uploads/2020/03/Laxmi-How-Laxmi-went-from-a-life-of-social-stigma-to-becoming-a-community-leader.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src52",
+   "title": "New cement potential to realise low carbon goals",
+   "publisher": "IIT Madras",
+   "date": "NF",
+   "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/new-cement-potential-realize-low-carbon-goals-construction",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src53",
+   "title": "CarbonStrong raises Rs 12.5 crore",
+   "publisher": "Indian Cement Review",
+   "date": "Aug 2026",
+   "url": "https://indiancementreview.com/2026/08/carbonstrong-raises-rs-125-million-to-scale-low-carbon-cement-tech/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src54",
+   "title": "India's first mass timber home, Goa",
+   "publisher": "Dezeen",
+   "date": "24 Dec 2024",
+   "url": "https://www.dezeen.com/2024/12/24/india-first-mass-timber-home-goa/amp/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src55",
+   "title": "SECMOL school in Ladakh heats and cools itself",
+   "publisher": "Natural Building Blog",
+   "date": "NF",
+   "url": "https://naturalbuildingblog.com/school-in-ladakh-heats-and-cools-itself/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src56",
+   "title": "Pahal: compendium of rural housing typologies",
+   "publisher": "UNDP",
+   "date": "Nov 2016",
+   "url": "https://www.undp.org/india/publications/pahal-prakriti-hunar-lokvidya-compendium-rural-housing-typologies",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src57",
+   "title": "Habitat Matters",
+   "publisher": "Xynteo",
+   "date": "27 Aug 2026",
+   "url": "https://xynteo.com/habitat-matters/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src58",
+   "title": "Who has won the Pritzker Prize",
+   "publisher": "ArchDaily",
+   "date": "NF",
+   "url": "https://www.archdaily.com/889628/who-has-won-the-pritzker-prize",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src59",
+   "title": "Laurie Baker",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Laurie_Baker",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src60",
+   "title": "Bijoy Jain",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Bijoy_Jain",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src61",
+   "title": "Development Alternatives: about us",
+   "publisher": "Development Alternatives",
+   "date": "NF",
+   "url": "https://www.devalt.org/about-us",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src62",
+   "title": "Wallmakers wins Royal Academy Dorfman Award 2022",
+   "publisher": "Wallpaper",
+   "date": "2022",
+   "url": "https://wallpaper.com/architecture/royal-academy-dorfman-award-2022-winner-wallmakers-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src63",
+   "title": "TIME100 Next 2023: Vinu Daniel",
+   "publisher": "TIME",
+   "date": "2023",
+   "url": "https://time.com/collection/time100-next-2023/6308503/vinu-daniel",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src64",
+   "title": "Anupama Kundoo wins RIBA Charles Jencks Award 2021",
+   "publisher": "Dezeen",
+   "date": "18 Aug 2021",
+   "url": "https://www.dezeen.com/2021/08/18/anupama-kundoo-riba-charles-jencks-award-2021-news/amp/",
+   "verify": "snippet"
+  },
+  {
+   "id": "pioneers-src65",
+   "title": "Shelter Venture Fund invests in ECOSTP",
+   "publisher": "ReliefWeb",
+   "date": "2020",
+   "url": "https://reliefweb.int/report/india/ecostp-secures-funding-habitat-humanity-s-shelter-venture-fund-improve-access",
+   "verify": "snippet"
+  }
+ ]
+}

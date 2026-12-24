@@ -1,0 +1,1075 @@
+{
+  "lens": "windows",
+  "title": "Windows and evidence",
+  "takeaways": [
+    "The 16th Finance Commission gives cities Rs 3,56,257 crore for 2026 to 2031.",
+    "Its grants set no housing, building or energy code condition.",
+    "The Urban Challenge Fund includes in-situ slum redevelopment and needs 75% non-central money.",
+    "National codes moved toward deregulation in 2026; NDC 3.0 sets no building target.",
+    "Property cards and co-ownership show gains; distant relocation shows harm."
+  ],
+  "headline_stats": [
+    {
+      "id": "windows-s1",
+      "label": "16th FC grants to urban local bodies",
+      "value": "3,56,257",
+      "unit": "Rs crore (2026 to 2031)",
+      "as_of": "2026-02-01",
+      "source_ids": [
+        "windows-src1",
+        "windows-src2"
+      ],
+      "verify": "fetched",
+      "note": "Basic Rs 2,32,125 cr; performance Rs 58,032 cr; Special Infrastructure Rs 56,100 cr; Urbanisation Premium Rs 10,000 cr. ULB share of local body grants rises to 45% from 36% (snippet)."
+    },
+    {
+      "id": "windows-s2",
+      "label": "Urban Challenge Fund central support",
+      "value": "1",
+      "unit": "Rs lakh crore",
+      "as_of": "2026-02-14",
+      "source_ids": [
+        "windows-src3"
+      ],
+      "verify": "snippet",
+      "note": "FY2025-26 to FY2030-31, extendable to FY2033-34. Central share capped at 25% of project cost."
+    },
+    {
+      "id": "windows-s3",
+      "label": "UCF projects approved, cumulative value",
+      "value": "about 57,000",
+      "unit": "Rs crore (18 states/UTs)",
+      "as_of": "2026-12-02",
+      "source_ids": [
+        "windows-src7"
+      ],
+      "verify": "snippet",
+      "note": "Secondary. 6th NAC approved over Rs 6,100 crore (fetched). See conflicts."
+    },
+    {
+      "id": "windows-s4",
+      "label": "Urbanisation Premium for peri-urban mergers",
+      "value": "10,000",
+      "unit": "Rs crore (one-time)",
+      "as_of": "2026-02-01",
+      "source_ids": [
+        "windows-src1"
+      ],
+      "verify": "fetched",
+      "note": "For merging peri-urban villages into ULBs and a Rural to Urban Transition Policy."
+    },
+    {
+      "id": "windows-s5",
+      "label": "SDRF plus SDMF corpus, 2026 to 2031",
+      "value": "2,04,401",
+      "unit": "Rs crore",
+      "as_of": "2026-02-01",
+      "source_ids": [
+        "windows-src1"
+      ],
+      "verify": "fetched",
+      "note": "Centre share Rs 1,55,916 crore."
+    },
+    {
+      "id": "windows-s6",
+      "label": "Quantified building target in NDC 3.0",
+      "value": "None",
+      "unit": "",
+      "as_of": "2026-04-24",
+      "source_ids": [
+        "windows-src12"
+      ],
+      "verify": "fetched",
+      "note": "Building content is qualitative only; buildings is one Inter-Ministerial Working Group for the Net Zero roadmap."
+    },
+    {
+      "id": "windows-s7",
+      "label": "States with rules under all four labour codes",
+      "value": "6 of 37",
+      "unit": "states/UTs",
+      "as_of": "2026-10",
+      "source_ids": [
+        "windows-src14"
+      ],
+      "verify": "snippet",
+      "note": "Indian Staffing Federation count. Central rules notified 8 May 2026; BOCW cess set at 1%."
+    },
+    {
+      "id": "windows-s11",
+      "label": "States/UTs with rules under all four labour codes, share",
+      "value": "16.2",
+      "unit": "%",
+      "as_of": "2026-10",
+      "source_ids": [
+        "windows-src14"
+      ],
+      "verify": "snippet",
+      "note": "Computed from 6 states/UTs and 37 states/UTs (Oct 2026).",
+      "computed": true,
+      "derived_from": [
+        "windows-s7"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "windows-s8",
+      "label": "Census 2027 population enumeration",
+      "value": "Feb 2027",
+      "unit": "date",
+      "as_of": "2026-01-08",
+      "source_ids": [
+        "windows-src16"
+      ],
+      "verify": "snippet",
+      "note": "Houselisting ran 1 Apr to 30 Sep 2026. Housing table release dates: NF."
+    },
+    {
+      "id": "windows-s9",
+      "label": "CSR to slum area development, FY2023-24",
+      "value": "38.82",
+      "unit": "Rs crore",
+      "as_of": "FY2023-24",
+      "source_ids": [
+        "windows-src41"
+      ],
+      "verify": "snippet",
+      "note": "Down from Rs 94.22 crore in FY2022-23."
+    },
+    {
+      "id": "windows-s10",
+      "label": "IFC anchor in HDFC Capital H-DREAM fund",
+      "value": "up to 150",
+      "unit": "USD million",
+      "as_of": "2025",
+      "source_ids": [
+        "windows-src42"
+      ],
+      "verify": "snippet",
+      "note": "Fund target USD 1 billion; at least 25,000 green housing units."
+    }
+  ],
+  "charts": [
+    {
+      "id": "windows-c1",
+      "title": "16th FC grants to urban local bodies, by component",
+      "type": "donut",
+      "unit": "Rs crore",
+      "x_label": "Component",
+      "series": [
+        {
+          "name": "2026 to 2031",
+          "points": [
+            {
+              "x": "Basic",
+              "y": 232125
+            },
+            {
+              "x": "Performance",
+              "y": 58032
+            },
+            {
+              "x": "Special Infrastructure Component",
+              "y": 56100
+            },
+            {
+              "x": "Urbanisation Premium",
+              "y": 10000
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "windows-src1"
+      ],
+      "note": "Half of basic grant is untied; half tied to sanitation, solid waste and/or water."
+    },
+    {
+      "id": "windows-c2",
+      "title": "Urban Challenge Fund split",
+      "type": "bar",
+      "unit": "Rs crore",
+      "x_label": "Component",
+      "series": [
+        {
+          "name": "Central support",
+          "points": [
+            {
+              "x": "Projects",
+              "y": 90000
+            },
+            {
+              "x": "Project preparation",
+              "y": 5000
+            },
+            {
+              "x": "Capacity building",
+              "y": 5000
+            },
+            {
+              "x": "Credit repayment guarantee",
+              "y": 5000
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "windows-src4"
+      ],
+      "note": "Target about Rs 4 lakh crore total investment."
+    },
+    {
+      "id": "windows-c3",
+      "title": "CSR spend on slum area development",
+      "type": "bar",
+      "unit": "Rs crore",
+      "x_label": "Financial year",
+      "series": [
+        {
+          "name": "CSR spend",
+          "points": [
+            {
+              "x": "FY2021-22",
+              "y": 58.38
+            },
+            {
+              "x": "FY2022-23",
+              "y": 94.22
+            },
+            {
+              "x": "FY2023-24",
+              "y": 38.82
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "windows-src41"
+      ],
+      "note": "Total CSR FY2023-24 was Rs 34,908.75 crore."
+    },
+    {
+      "id": "windows-c4",
+      "title": "C&D rules: producer recycling targets",
+      "type": "line",
+      "unit": "% of previous year's waste",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "EPR recycling target",
+          "points": [
+            {
+              "x": "2025-26",
+              "y": 25
+            },
+            {
+              "x": "2026-27",
+              "y": 50
+            },
+            {
+              "x": "2027-28",
+              "y": 75
+            },
+            {
+              "x": "2028-29",
+              "y": 100
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "windows-src15"
+      ],
+      "note": "Recycled content in building projects: 5% in 2026-27 rising to 25% in 2030-31."
+    }
+  ],
+  "tables": [
+    {
+      "id": "windows-t1",
+      "title": "Policy windows timeline, 2026 to 2028",
+      "columns": [
+        "Item",
+        "Date",
+        "Status (Dec 2026)",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "Labour codes in force",
+          "2025-11-21",
+          "Central rules notified 8 May 2026; 6 of 37 states with all rules (Oct 2026)",
+          "snippet"
+        ],
+        [
+          "16th Finance Commission report tabled",
+          "2026-02-01",
+          "Award period 2026 to 2031 under way",
+          "fetched"
+        ],
+        [
+          "Urban Challenge Fund approved",
+          "2026-02-14",
+          "Guidelines 15 Apr 2026; 33 projects approved by Jul 2026; 6th NAC on 2 Dec 2026",
+          "snippet"
+        ],
+        [
+          "IS 1893:2025 seismic code withdrawn",
+          "2026-03-03",
+          "2016 code back in effect",
+          "fetched"
+        ],
+        [
+          "Census 2027 houselisting",
+          "2026-04-01 to 2026-09-30",
+          "Completed; population count Feb 2027",
+          "snippet"
+        ],
+        [
+          "C&D Waste Rules 2025 in force",
+          "2026-04-01",
+          "5% recycled content in 2026-27; EPR 50%",
+          "snippet"
+        ],
+        [
+          "Delhi TOD Regulations 2026",
+          "2026-04-06",
+          "Notified",
+          "fetched"
+        ],
+        [
+          "NDC 3.0 submitted",
+          "2026-04-24",
+          "No quantified building target",
+          "fetched"
+        ],
+        [
+          "NITI city government framework",
+          "2026-04-25",
+          "Released",
+          "snippet"
+        ],
+        [
+          "NBCS 2026 replaces NBC 2016",
+          "2026-04-30",
+          "Established; reported voluntary",
+          "fetched"
+        ],
+        [
+          "Western Ghats ESA seventh draft",
+          "2026-07-27",
+          "60 days for objections; not final",
+          "snippet"
+        ],
+        [
+          "DILRMP 3.0 launched",
+          "2026-09-10",
+          "Rs 565.50 crore, 2026 to 2031",
+          "fetched"
+        ],
+        [
+          "PMAY-U 1.0 completion deadline",
+          "2026-09-30",
+          "Status after deadline NF",
+          "fetched"
+        ],
+        [
+          "NAKSHA roadmap to 1,000 ULBs",
+          "2026-12-17",
+          "Symposium held; outcomes NF",
+          "fetched"
+        ],
+        [
+          "ECSBC/ENS adoption talks, Odisha",
+          "2026-12",
+          "No adoption reported",
+          "snippet"
+        ],
+        [
+          "Accessibility non-negotiable rules",
+          "Draft 2025 to 2026",
+          "Final notification NF",
+          "snippet"
+        ],
+        [
+          "PM Surya Ghar target (1 crore homes)",
+          "2027-03-31",
+          "75.13 lakh households (Dec 2026)",
+          "snippet"
+        ],
+        [
+          "Draft MoP distribution rules (net metering)",
+          "2027-04-01",
+          "Draft",
+          "snippet"
+        ],
+        [
+          "Chennai Third Master Plan",
+          "2027",
+          "Expected",
+          "fetched"
+        ],
+        [
+          "Bengaluru RMP 2041",
+          "Two-year deadline from 2026 budget",
+          "Agency selection began Apr 2026",
+          "fetched"
+        ],
+        [
+          "RDSS smart meter scheme sunset",
+          "2028-03-31",
+          "About 29.5% installed (Aug 2026)",
+          "snippet"
+        ],
+        [
+          "PMAY-U 2.0 and PMAY-G 2.0 end",
+          "2029",
+          "In progress",
+          "fetched"
+        ]
+      ],
+      "source_ids": [
+        "windows-src13",
+        "windows-src14",
+        "windows-src1",
+        "windows-src3",
+        "windows-src4",
+        "windows-src5",
+        "windows-src6",
+        "windows-src47",
+        "windows-src11",
+        "windows-src16",
+        "windows-src15",
+        "windows-src12",
+        "windows-src17",
+        "windows-src10",
+        "windows-src9",
+        "windows-src25",
+        "windows-src23",
+        "windows-src18",
+        "windows-src24",
+        "windows-src29",
+        "windows-src28",
+        "windows-src20",
+        "windows-src22",
+        "windows-src26",
+        "windows-src27",
+        "windows-src21",
+        "windows-src19"
+      ]
+    },
+    {
+      "id": "windows-t2",
+      "title": "Evidence on what works and what harms",
+      "columns": [
+        "Intervention",
+        "Finding",
+        "Direction",
+        "Evidence type",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "SVAMITVA property cards",
+          "Formal credit deepened, incl. women and lower-income households",
+          "Works",
+          "Difference-in-differences (EAC-PM, Apr 2026)",
+          "snippet"
+        ],
+        [
+          "SVAMITVA property cards",
+          "Credit uptake up about 6.5%; 10,900+ loans worth Rs 1,679 crore",
+          "Works",
+          "Study (IIM-A / World Bank, Apr 2026)",
+          "snippet"
+        ],
+        [
+          "Women's co-ownership (Ghar Dogaanche, Pune)",
+          "Paper co-ownership 15% to 85%; accurate knowledge 40.2% to 99.7%",
+          "Works",
+          "Household RCT",
+          "fetched"
+        ],
+        [
+          "Cool roofs, Ahmedabad",
+          "Lower indoor temperatures vs conventional roofs",
+          "Works (temperature); health pending",
+          "Observational; RCT results not posted",
+          "snippet"
+        ],
+        [
+          "Owner-driven reconstruction, Gujarat 2001",
+          "Highest satisfaction, fastest, most cost-effective",
+          "Works",
+          "Qualitative comparison",
+          "snippet"
+        ],
+        [
+          "Distant relocation, Kannagi Nagar",
+          "About 80% lost employment; 35% of 413 children dropped out",
+          "Harms",
+          "NGO survey",
+          "snippet"
+        ],
+        [
+          "Relocation, Mahul (Mumbai)",
+          "NGT termed it 'unfit for human habitation'",
+          "Harms",
+          "Tribunal finding",
+          "snippet"
+        ],
+        [
+          "SRA rehab buildings, Mumbai",
+          "8 to 10% of households in one SRA colony had TB",
+          "Harms",
+          "Health study",
+          "snippet"
+        ],
+        [
+          "Housing microfinance",
+          "Major improvement probability 0.038 to 0.070 after first loan",
+          "Mixed (not an RCT)",
+          "Retrospective panel",
+          "snippet"
+        ],
+        [
+          "ECBC notification",
+          "6 of 10 cities in adopting states; none enforce",
+          "Not working",
+          "WRI study (secondary)",
+          "snippet"
+        ],
+        [
+          "Telangana cool roof mandate",
+          "Adoption 'dismal' a year on",
+          "Not working",
+          "Press report",
+          "snippet"
+        ],
+        [
+          "PMAY-G completion reporting",
+          "2,178 houses verified; some 'completed' houses incomplete",
+          "Harms (quality)",
+          "CAG audit",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "windows-src30",
+        "windows-src31",
+        "windows-src34",
+        "windows-src32",
+        "windows-src33",
+        "windows-src35",
+        "windows-src36",
+        "windows-src37",
+        "windows-src44",
+        "windows-src38",
+        "windows-src39",
+        "windows-src40",
+        "windows-src45"
+      ]
+    },
+    {
+      "id": "windows-t3",
+      "title": "Funding signals",
+      "columns": [
+        "Signal",
+        "Figure",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "CSR to slum area development",
+          "Rs 38.82 crore FY2023-24 (Rs 94.22 crore FY2022-23)",
+          "snippet"
+        ],
+        [
+          "IFC H-DREAM (HDFC Capital)",
+          "Up to USD 150 million anchor; USD 1 billion target",
+          "snippet"
+        ],
+        [
+          "Heat funding",
+          "Much comes from international philanthropies; mobilised after heatwaves, then tapers",
+          "fetched"
+        ],
+        [
+          "Thane Municipal Corporation",
+          "Rs 1 crore of FY2025-26 budget for cool roofs, cooling shelters, cool pavements",
+          "fetched"
+        ]
+      ],
+      "source_ids": [
+        "windows-src41",
+        "windows-src42",
+        "windows-src43"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Urban Challenge Fund approvals",
+      "values": [
+        "about Rs 57,000 crore across 18 states/UTs after 6th NAC (Swarajya)",
+        "nearly Rs 15,000 crore across six states in initial phase (Deccan Chronicle)"
+      ],
+      "source_ids": [
+        "windows-src7",
+        "windows-src8"
+      ]
+    },
+    {
+      "topic": "Date of IS 1893:2025 withdrawal",
+      "values": [
+        "26 Feb 2026 (reports)",
+        "3 Mar 2026 (BIS gazette)"
+      ],
+      "source_ids": [
+        "windows-src11",
+        "windows-src47"
+      ]
+    },
+    {
+      "topic": "States with rules under all four labour codes",
+      "values": [
+        "6 of 37 (Indian Staffing Federation, Oct 2026)",
+        "7 listed as complete (Business Today, 20 Nov 2026)",
+        "Centre hoped for all states by 31 Oct 2026 (Business Standard)"
+      ],
+      "source_ids": [
+        "windows-src14",
+        "windows-src46"
+      ]
+    },
+    {
+      "topic": "Kannagi Nagar dropout age group",
+      "values": [
+        "35% of 413 children aged 5 to 18",
+        "another summary says 15 to 18 age group"
+      ],
+      "source_ids": [
+        "windows-src36",
+        "windows-src48"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: UCF city-wise sanction list and number of slum/EWS redevelopment projects.",
+    "NF: NBCS 2026 full contents (seismic, accessibility, sustainability parts).",
+    "NF: Census 2027 housing table release schedule.",
+    "NF: Revised NDMA heat guidelines after May 2025.",
+    "NF: Independent PMAY-U or PMAY-G impact study with published effect sizes.",
+    "NF: Odisha JAGA independent impact evaluation.",
+    "NF: Total philanthropic or CSR money to housing and cooling as one figure.",
+    "NF: National data on building stock, construction worker count and construction deaths."
+  ],
+  "actors_mentioned": [
+    "16th Finance Commission",
+    "MoHUA",
+    "BIS",
+    "BEE",
+    "TERI",
+    "NITI Aayog",
+    "EAC-PM",
+    "IIM Ahmedabad",
+    "World Bank",
+    "Mahila Housing Trust",
+    "IIPH",
+    "HLRN",
+    "IRCDUC",
+    "NGT",
+    "CAG",
+    "WRI India",
+    "IFC",
+    "HDFC Capital",
+    "India Climate Collaborative",
+    "CEEW",
+    "Ministry of Labour",
+    "RGI (Census)"
+  ],
+  "sources": [
+    {
+      "id": "windows-src1",
+      "title": "Report of the 16th Finance Commission for 2026-31 (summary)",
+      "publisher": "PRS Legislative Research",
+      "date": "2026-02",
+      "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src2",
+      "title": "Urban local governments see a 230% rise in grant allocations",
+      "publisher": "Business Standard",
+      "date": "2026-02-15",
+      "url": "https://www.business-standard.com/politics/tracking-the-shift-urban-local-govts-see-a-230-rise-in-grant-allocations-126021500812_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src3",
+      "title": "Cabinet approves Rs 1 lakh crore Urban Challenge Fund",
+      "publisher": "PM India",
+      "date": "2026-02-14",
+      "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-one-lakh-crore-urban-challenge-fund-to-drive-market-led-urban-transformation/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src4",
+      "title": "Guidelines for Urban Challenge Fund released",
+      "publisher": "ThePrint",
+      "date": "2026-04-15",
+      "url": "https://theprint.in/economy/guidelines-for-urban-challenge-fund-released-rs-5000-cr-credit-repayment-guarantee-scheme-launched/2905958/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src5",
+      "title": "33 projects approved under Urban Challenge Fund",
+      "publisher": "ThePrint",
+      "date": "2026-07-30",
+      "url": "https://theprint.in/india/33-projects-approved-under-urban-challenge-fund-lok-sabha-told/3001146/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src6",
+      "title": "NAC approves UCF project proposals worth over Rs 6,100 crore",
+      "publisher": "News On AIR",
+      "date": "2026-12-02",
+      "url": "https://newsonair.gov.in/nac-approves-ucf-project-proposals-worth-over-%E2%82%B96100-crore/",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src7",
+      "title": "Centre clears urban projects worth over Rs 6,100 crore under UCF",
+      "publisher": "Swarajya",
+      "date": "2026-12",
+      "url": "https://swarajyamag.com/infrastructure/centre-clears-urban-infrastructure-projects-worth-over-rs-6100-crore-across-six-states-under-urban-challenge-fund",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src8",
+      "title": "Telangana gets Rs 5,681 crore central funding for urban projects",
+      "publisher": "Deccan Chronicle",
+      "date": "2026",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-gets-rs-5681-crore-central-funding-for-urban-projects-1958284",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src9",
+      "title": "National Building Construction Standards 2026",
+      "publisher": "Drishti IAS (secondary)",
+      "date": "2026-05-01",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-building-construction-standards-2026",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src10",
+      "title": "Gazette No. 299: SP 7:2026 established",
+      "publisher": "BIS / eGazette",
+      "date": "2026-04-30",
+      "url": "https://egazette.gov.in/WriteReadData/2026/272177.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src11",
+      "title": "Rollback of seismic code of 2025",
+      "publisher": "Drishti IAS",
+      "date": "2026-03-13",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rollback-of-seismic-code-of-2025",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src12",
+      "title": "India NDC 2031-35",
+      "publisher": "UNFCCC",
+      "date": "2026-04",
+      "url": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src13",
+      "title": "Central rules under labour codes notified",
+      "publisher": "Business Standard",
+      "date": "2026-05-08",
+      "url": "https://www.business-standard.com/india-news/centre-notifies-final-ir-wage-code-rules-issues-model-standing-orders-126050801633_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src14",
+      "title": "One year of labour codes implementation",
+      "publisher": "Business Today",
+      "date": "2026-11-20",
+      "url": "https://www.businesstoday.in/jobs/story/one-year-of-labour-codes-implementation-some-progress-made-but-still-a-long-way-to-go-568765-2026-11-20",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src15",
+      "title": "Can C&D waste rules 2025 clean India's construction waste",
+      "publisher": "CEEW",
+      "date": "",
+      "url": "https://www.ceew.in/blogs/can-c%26d-waste-rules-2025-clean-india-construction-waste",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src16",
+      "title": "Census 2027 houselisting to begin on April 1",
+      "publisher": "Business Today",
+      "date": "2026-01-08",
+      "url": "https://www.businesstoday.in/amp/india/story/initial-phase-of-census-2027-to-begin-on-april-1-houselisting-to-be-done-within-30-day-period-509920-2026-01-08",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src17",
+      "title": "Moving Towards Effective City Government",
+      "publisher": "NITI Aayog",
+      "date": "2026-04-25",
+      "url": "https://www.niti.gov.in/sites/default/files/2026-04/Moving-Towards-Effective-City-Government-a-Framework-for-Million-Plus-Cities.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src18",
+      "title": "PMAY-U backgrounder",
+      "publisher": "PIB Research",
+      "date": "2026-09-16",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9883_20260916_13045001.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src19",
+      "title": "Lok Sabha AU1336 on PMAY-G continuation",
+      "publisher": "Lok Sabha",
+      "date": "",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/3006401/1/AU1336_CA4fLm.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src20",
+      "title": "PM Surya Ghar target by Dec 2026",
+      "publisher": "Energetica India",
+      "date": "2026",
+      "url": "https://www.energetica-india.net/news/75-lakh-households-targeted-for-rooftop-solar-installations-under-pm-surya-ghar-by-dec-2026-joshi",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src21",
+      "title": "RDSS sanction and sunset",
+      "publisher": "PIB",
+      "date": "",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246897",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src22",
+      "title": "MoP draft distribution rules",
+      "publisher": "Powerline",
+      "date": "2026",
+      "url": "https://powerline.net.in/specials/reforming-distribution-mops-draft-rules-seek-to-improve-discom-cost-recovery-and-grid-flexibility-12866528",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src23",
+      "title": "DILRMP 3.0 Operational Guidelines launched",
+      "publisher": "PIB",
+      "date": "2026-09-10",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2308966",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src24",
+      "title": "National Symposium on NAKSHA",
+      "publisher": "PIB",
+      "date": "2026-12-15",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350043",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src25",
+      "title": "Centre notifies seventh draft of Western Ghats ESA",
+      "publisher": "GKToday",
+      "date": "2026-07",
+      "url": "https://www.gktoday.in/centre-notifies-seventh-draft-of-western-ghats-esa/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src26",
+      "title": "Chennai's Third Master Plan likely to be out in 2027",
+      "publisher": "DT Next",
+      "date": "2026-10-28",
+      "url": "https://www.dtnext.in/news/chennai/chennais-third-master-plan-likely-to-be-out-in-2027",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src27",
+      "title": "BDA takes steps to prepare long-delayed master plan",
+      "publisher": "Deccan Herald",
+      "date": "2026-04-15",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bda-takes-steps-to-prepare-long-delayed-master-plan-3968039",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src28",
+      "title": "Draft rules for non-negotiable accessibility standards",
+      "publisher": "DEPwD",
+      "date": "2025 to 2026",
+      "url": "https://depwd.gov.in/gazette-notification-on-draft-rules-for-non-negotiable-accessibility-standards-for-buildings-and-built-environment/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src29",
+      "title": "Odisha government and BEE talk energy-efficient buildings",
+      "publisher": "Odisha Plus",
+      "date": "2026-12",
+      "url": "https://odisha.plus/2026/12/odisha-govt-bee-talks-energy-efficient-buildings/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src30",
+      "title": "EAC-PM: Unlocking rural property rights through SVAMITVA",
+      "publisher": "EAC-PM",
+      "date": "2026-04",
+      "url": "https://eacpm.gov.in/reports/unlocking-rural-property-rights-social-inclusion-and-credit-expansion-through-svamitva/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src31",
+      "title": "SVAMITVA study showcased at World Bank meet",
+      "publisher": "ThePrint",
+      "date": "2026-04",
+      "url": "https://theprint.in/india/svamitva-maps-3-3l-villages-unlocks-rs-135l-cr-in-rural-land-value-study-showcased-at-wb-meet/2919054/",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src32",
+      "title": "Cool roofs and indoor temperatures in Ahmedabad",
+      "publisher": "PMC (peer-reviewed)",
+      "date": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src33",
+      "title": "Assessing the effects of cool roofs on indoor environments and health (NCT06579950)",
+      "publisher": "ClinicalTrials.gov",
+      "date": "",
+      "url": "https://clinicaltrials.gov/study/NCT06579950",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src34",
+      "title": "Ghar Dogaanche co-ownership RCT slides",
+      "publisher": "NBER Summer Institute",
+      "date": "2023-07-25",
+      "url": "https://conference.nber.org/conf_papers/f190288/f190288.slides.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src35",
+      "title": "Owner-driven reconstruction, Gujarat vs Tamil Nadu (i-Rec 2008)",
+      "publisher": "CIB / IRBnet",
+      "date": "2008",
+      "url": "https://www.irbnet.de/daten/iconda/CIB11511.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src36",
+      "title": "Kannagi Nagar report",
+      "publisher": "HLRN",
+      "date": "",
+      "url": "https://hlrn.org.in/documents/Kannagi_Nagar_Report_2.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src37",
+      "title": "Mahul: rehabilitation gone wrong",
+      "publisher": "The Wire",
+      "date": "",
+      "url": "https://thewire.in/politics/mumbais-mahul-classic-case-rehabilitation-gone-horribly-wrong",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src38",
+      "title": "Housing microfinance and home improvement (McIntosh et al.)",
+      "publisher": "CORE",
+      "date": "",
+      "url": "https://core.ac.uk/download/216978815.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src39",
+      "title": "Building codes and EV policies keys to urban clean energy transition (WRI study)",
+      "publisher": "SolarQuarter",
+      "date": "2025-09-06",
+      "url": "https://solarquarter.com/2025/09/06/building-codes-and-ev-policies-keys-to-indias-urban-clean-energy-transition",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src40",
+      "title": "Adoption of cool roof policy remains dismal",
+      "publisher": "Deccan Chronicle",
+      "date": "",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/adoption-of-ambitiously-carved-cool-roof-policy-remains-dismal-894896",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src41",
+      "title": "CSR slum area development spend",
+      "publisher": "PIB",
+      "date": "",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244948",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src42",
+      "title": "IFC and HDFC Capital partner on green affordable housing",
+      "publisher": "IFC",
+      "date": "2025",
+      "url": "https://www.ifc.org/en/pressroom/2025/ifc-and-hdfc-capital-partner-to-boost-green-affordable-housing-finance-in-india-wi",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src43",
+      "title": "The giving gap on extreme heat",
+      "publisher": "India Climate Collaborative",
+      "date": "",
+      "url": "https://indiaclimatecollaborative.org/blog/the-giving-gap-on-extreme-heat",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src44",
+      "title": "Mumbai's designed-for-death buildings and TB",
+      "publisher": "The Wire",
+      "date": "",
+      "url": "https://thewire.in/health/how-mumbais-designed-for-death-buildings-are-manufacturing-tb-hotspots",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src45",
+      "title": "CAG Report No. 8 of 2025, performance audit of PMAY-G",
+      "publisher": "CAG",
+      "date": "2025-05",
+      "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2025/Full_PA_PMAY-ReportNo-8_English_05-15-2025-signed-0694bb6ecc93c28.69875526.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src46",
+      "title": "All states may notify labour code rules by Oct 31",
+      "publisher": "Business Standard",
+      "date": "2026-09-24",
+      "url": "https://www.business-standard.com/india-news/all-states-uts-may-notify-labour-code-rules-by-oct-31-labour-secretary-126092401119_1.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "windows-src47",
+      "title": "BIS notification HQ-PUB-BIS (1452)",
+      "publisher": "BIS / eGazette",
+      "date": "2026-03-03",
+      "url": "https://egazette.gov.in/WriteReadData/2026/270643.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "windows-src48",
+      "title": "CAG Chennai education report (Kannagi Nagar)",
+      "publisher": "Citizen consumer and civic Action Group",
+      "date": "",
+      "url": "https://www.cag.org.in/sites/default/files/database/Report%20on%20education_english_0.pdf",
+      "verify": "snippet"
+    }
+  ]
+}

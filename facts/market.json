@@ -1,0 +1,1192 @@
+{
+ "lens": "market",
+ "title": "Market",
+ "takeaways": [
+  "28 listed developers sold about Rs 1.95 lakh crore of homes in FY26.",
+  "Top 7 city sales fell 14% in 2025, but sales value rose 6%.",
+  "Unsold stock rose 12% to about 6.31 lakh homes by September 2026.",
+  "Only 95 of 553 real estate insolvency cases ended in resolution by September 2025.",
+  "Affordable homes fell to 16% of new supply in 2024, from 40% in 2019."
+ ],
+ "headline_stats": [
+  {
+   "id": "market-s1",
+   "label": "Pre-sales, 28 listed developers, FY26",
+   "value": 195000,
+   "unit": "Rs crore",
+   "as_of": "FY2025-26",
+   "source_ids": [
+    "market-src1"
+   ],
+   "verify": "fetched",
+   "note": "About Rs 1.95 lakh crore, from about Rs 1.66 lakh crore in FY25."
+  },
+  {
+   "id": "market-s2",
+   "label": "Listed developer bookings, Q1 FY27",
+   "value": 39964,
+   "unit": "Rs crore",
+   "as_of": "Apr to Jun 2026",
+   "source_ids": [
+    "market-src2"
+   ],
+   "verify": "fetched",
+   "note": "Down 21% from Rs 50,900 crore in Q1 FY26."
+  },
+  {
+   "id": "market-s3",
+   "label": "Top 7 city housing sales, 2025",
+   "value": 395625,
+   "unit": "units",
+   "as_of": "CY2025",
+   "source_ids": [
+    "market-src3"
+   ],
+   "verify": "snippet",
+   "note": "Down 14%. Value up about 6% to over Rs 6 lakh crore (Anarock)."
+  },
+  {
+   "id": "market-s4",
+   "label": "Top 7 city housing sales, Q3 2026",
+   "value": 100220,
+   "unit": "units",
+   "as_of": "Jul to Sep 2026",
+   "source_ids": [
+    "market-src7"
+   ],
+   "verify": "snippet",
+   "note": "Up 3% (Anarock). PropEquity says down 6% (see conflicts)."
+  },
+  {
+   "id": "market-s5",
+   "label": "Unsold homes, top 7 cities",
+   "value": 630590,
+   "unit": "units",
+   "as_of": "2026-09-30",
+   "source_ids": [
+    "market-src8"
+   ],
+   "verify": "snippet",
+   "note": "About figure, up 12% year on year (Anarock)."
+  },
+  {
+   "id": "market-s6",
+   "label": "Affordable share of new supply, 2024",
+   "value": 16,
+   "unit": "%",
+   "as_of": "CY2024",
+   "source_ids": [
+    "market-src12"
+   ],
+   "verify": "snippet",
+   "note": "Down from 40% in 2019 (Anarock chairman). Below Rs 40 lakh."
+  },
+  {
+   "id": "market-s7",
+   "label": "Real estate insolvency cases admitted",
+   "value": 553,
+   "unit": "CIRPs",
+   "as_of": "2025-09-30",
+   "source_ids": [
+    "market-src13"
+   ],
+   "verify": "fetched",
+   "note": "Only 95 resolved; 221 ongoing."
+  },
+  {
+   "id": "market-s8",
+   "label": "Homebuyers in real estate insolvency",
+   "value": 249087,
+   "unit": "homebuyers",
+   "as_of": "2025-09-30",
+   "source_ids": [
+    "market-src13"
+   ],
+   "verify": "fetched",
+   "note": "About figure. About 1,08,887 still in ongoing cases."
+  },
+  {
+   "id": "market-s9",
+   "label": "Electoral bonds, top 25 developers",
+   "value": 630,
+   "unit": "Rs crore",
+   "as_of": "2024-04-06",
+   "source_ids": [
+    "market-src16"
+   ],
+   "verify": "fetched",
+   "note": "About figure, 2019 to 2024 purchases. Co-occurrence only, not proof of quid pro quo."
+  },
+  {
+   "id": "market-s10",
+   "label": "L&T consolidated order book",
+   "value": 740327,
+   "unit": "Rs crore",
+   "as_of": "2026-03-31",
+   "source_ids": [
+    "market-src21"
+   ],
+   "verify": "snippet",
+   "note": "Up 28%; Buildings and Factories share NF."
+  },
+  {
+   "id": "market-s11",
+   "label": "Private equity into real estate, FY25",
+   "value": 3.7,
+   "unit": "USD bn",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "market-src22"
+   ],
+   "verify": "snippet",
+   "note": "Down 43% from USD 6.7 bn in FY21 (Anarock). Residential about 14% in H1 FY27."
+  },
+  {
+   "id": "market-s12",
+   "label": "Office gross leasing, 9M 2026",
+   "value": 61.06,
+   "unit": "mn sq ft",
+   "as_of": "Jan to Sep 2026",
+   "source_ids": [
+    "market-src45"
+   ],
+   "verify": "snippet",
+   "note": "Record (JLL)."
+  }
+ ],
+ "charts": [
+  {
+   "id": "market-c1",
+   "title": "Pre-sales of top listed developers, FY25 vs FY26",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "Developer",
+   "series": [
+    {
+     "name": "FY25",
+     "points": [
+      {
+       "x": "Godrej Properties",
+       "y": 29444
+      },
+      {
+       "x": "Prestige",
+       "y": 17023
+      },
+      {
+       "x": "Lodha",
+       "y": 17630
+      },
+      {
+       "x": "DLF",
+       "y": 21223
+      },
+      {
+       "x": "Signature Global",
+       "y": 10290
+      }
+     ]
+    },
+    {
+     "name": "FY26",
+     "points": [
+      {
+       "x": "Godrej Properties",
+       "y": 34171
+      },
+      {
+       "x": "Prestige",
+       "y": 30024
+      },
+      {
+       "x": "Lodha",
+       "y": 20530
+      },
+      {
+       "x": "DLF",
+       "y": 20143
+      },
+      {
+       "x": "Signature Global",
+       "y": 8250
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "market-src1"
+   ],
+   "note": "Booking value from investor presentations compiled by PTI."
+  },
+  {
+   "id": "market-c2",
+   "title": "Top 7 city housing: sales and launches",
+   "type": "bar",
+   "unit": "units",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Sales",
+     "points": [
+      {
+       "x": "2024",
+       "y": 459645
+      },
+      {
+       "x": "2025",
+       "y": 395625
+      }
+     ]
+    },
+    {
+     "name": "Launches",
+     "points": [
+      {
+       "x": "2025",
+       "y": 419170
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "market-src3",
+    "market-src5"
+   ],
+   "note": "Anarock. 2024 launches not given in notes."
+  },
+  {
+   "id": "market-c3",
+   "title": "Unsold housing stock, top 7 cities",
+   "type": "line",
+   "unit": "units",
+   "x_label": "As on",
+   "series": [
+    {
+     "name": "Unsold",
+     "points": [
+      {
+       "x": "Dec 2024",
+       "y": 553073
+      },
+      {
+       "x": "Sep 2025",
+       "y": 561760
+      },
+      {
+       "x": "Dec 2025",
+       "y": 576617
+      },
+      {
+       "x": "Sep 2026",
+       "y": 630590
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "market-src6",
+    "market-src8"
+   ],
+   "note": "Anarock. Sep values are about figures."
+  },
+  {
+   "id": "market-c4",
+   "title": "New supply by price band, 2025",
+   "type": "stacked",
+   "unit": "% of new supply",
+   "x_label": "Quarter",
+   "series": [
+    {
+     "name": "Above Rs 1.5 crore",
+     "points": [
+      {
+       "x": "Q1 2025",
+       "y": 42
+      },
+      {
+       "x": "Q3 2025",
+       "y": 38
+      }
+     ]
+    },
+    {
+     "name": "Rs 80 lakh to 1.5 crore (Q3: 'premium')",
+     "points": [
+      {
+       "x": "Q1 2025",
+       "y": 27
+      },
+      {
+       "x": "Q3 2025",
+       "y": 24
+      }
+     ]
+    },
+    {
+     "name": "Rs 40 to 80 lakh (Q3: 'mid')",
+     "points": [
+      {
+       "x": "Q1 2025",
+       "y": 18
+      },
+      {
+       "x": "Q3 2025",
+       "y": 23
+      }
+     ]
+    },
+    {
+     "name": "Below Rs 40 lakh (affordable)",
+     "points": [
+      {
+       "x": "Q1 2025",
+       "y": 12
+      },
+      {
+       "x": "Q3 2025",
+       "y": 16
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "market-src10",
+    "market-src11"
+   ],
+   "note": "Anarock top 7 cities. Q3 band labels are Anarock's ('premium', 'mid'); mapping to Q1 bands assumed from order. Q1 sums to 99."
+  },
+  {
+   "id": "market-c5",
+   "title": "Real estate insolvency outcomes (553 CIRPs)",
+   "type": "donut",
+   "unit": "CIRPs",
+   "x_label": "Outcome",
+   "series": [
+    {
+     "name": "CIRPs",
+     "points": [
+      {
+       "x": "Resolved",
+       "y": 95
+      },
+      {
+       "x": "Liquidated",
+       "y": 43
+      },
+      {
+       "x": "Withdrawn or closed",
+       "y": 194
+      },
+      {
+       "x": "Ongoing",
+       "y": 221
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "market-src13"
+   ],
+   "note": "As of 30 Sep 2025. Resolution rate about 17% (computed in notes)."
+  },
+  {
+   "id": "market-c6",
+   "title": "Electoral bonds by built-environment firms, 2019 to 2024",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "Donor",
+   "series": [
+    {
+     "name": "Amount",
+     "points": [
+      {
+       "x": "Megha Engineering",
+       "y": 966
+      },
+      {
+       "x": "DLF group",
+       "y": 170
+      },
+      {
+       "x": "Rashmi Cement",
+       "y": 63.5
+      },
+      {
+       "x": "NCC Ltd",
+       "y": 60
+      },
+      {
+       "x": "Navayuga Engineering",
+       "y": 55
+      },
+      {
+       "x": "Prestige group",
+       "y": 45
+      },
+      {
+       "x": "K Raheja Corp",
+       "y": 21
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "market-src18",
+    "market-src16",
+    "market-src19",
+    "market-src20"
+   ],
+   "note": "Megha about 966 (group incl. associates 1,232). DLF shown at lower bound of 170 to 180. Prestige 'over 45'. Cement sector combined at least 233. Co-occurrence only."
+  },
+  {
+   "id": "market-c7",
+   "title": "Developer emissions FY26: Scope 1 and 2",
+   "type": "bar",
+   "unit": "tCO2e",
+   "x_label": "",
+   "series": [
+    {
+     "name": "DLF",
+     "points": [
+      {
+       "x": "Scope 1",
+       "y": 27728.57
+      },
+      {
+       "x": "Scope 2",
+       "y": 163181.34
+      }
+     ]
+    },
+    {
+     "name": "Lodha (Macrotech)",
+     "points": [
+      {
+       "x": "Scope 1",
+       "y": 2071.86
+      },
+      {
+       "x": "Scope 2",
+       "y": 0.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "market-src28",
+    "market-src29"
+   ],
+   "note": "Scope 3: Lodha 13,18,845 tCO2e; DLF does not report. Lodha reports zero Scope 2.",
+   "auto": "viz1",
+   "derived_from": [
+    "market-t1"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "market-t1",
+   "title": "Developer BRSR FY26: DLF vs Lodha",
+   "columns": [
+    "Metric",
+    "DLF",
+    "Lodha (Macrotech)"
+   ],
+   "rows": [
+    [
+     "Scope 1 (tCO2e)",
+     "27,728.57",
+     "2,071.86"
+    ],
+    [
+     "Scope 2 (tCO2e)",
+     "1,63,181.34",
+     "0.00"
+    ],
+    [
+     "Scope 3 (tCO2e)",
+     "Not reported",
+     "13,18,845"
+    ],
+    [
+     "Workers incl. contract",
+     "Says it has no 'workers'",
+     "20,150"
+    ],
+    [
+     "Worker fatalities FY26",
+     "Not applicable",
+     "2 (FY25: 0)"
+    ],
+    [
+     "Targets",
+     "90% of rental portfolio green certified by 2030",
+     "51.6% Scope 3 intensity cut by FY30; net zero FY50"
+    ]
+   ],
+   "source_ids": [
+    "market-src28",
+    "market-src29"
+   ]
+  },
+  {
+   "id": "market-t2",
+   "title": "Cement and steel CO2 intensity and safety, FY26",
+   "columns": [
+    "Company",
+    "CO2 intensity",
+    "Metric",
+    "Contract worker fatalities FY26"
+   ],
+   "rows": [
+    [
+     "UltraTech",
+     "578 kg/t cementitious",
+     "Gross Scope 1",
+     "NF"
+    ],
+    [
+     "Dalmia Bharat",
+     "539.5 kg/t cementitious",
+     "Scope 1+2",
+     "5 (FY25: 3)"
+    ],
+    [
+     "Ambuja Cements",
+     "613 kg/t cementitious",
+     "Scope 1+2 (FY25: 555)",
+     "3 (FY25: 2)"
+    ],
+    [
+     "Tata Steel",
+     "2.22 tCO2/tcs consolidated",
+     "worldsteel method",
+     "NF"
+    ]
+   ],
+   "source_ids": [
+    "market-src30",
+    "market-src31",
+    "market-src32",
+    "market-src33"
+   ]
+  },
+  {
+   "id": "market-t3",
+   "title": "Accountability stories, 2024 to 2026",
+   "columns": [
+    "Topic",
+    "Finding",
+    "Date"
+   ],
+   "rows": [
+    [
+     "NCR builder-bank nexus",
+     "CBI registered 22 FIRs on Supreme Court direction; searched 47 locations",
+     "Jul 2025"
+    ],
+    [
+     "NCR builder-bank nexus",
+     "Supreme Court criticised 'mechanical' CBI probe of junior bank staff",
+     "Dec 2025"
+    ],
+    [
+     "Supertech",
+     "Supreme Court upheld NBCC takeover of 16 stalled projects (over 50,000 homebuyers)",
+     "Feb 2026"
+    ],
+    [
+     "Amrapali",
+     "NBCC auctioned 111 units for Rs 416.53 crore",
+     "Aug 2026"
+    ],
+    [
+     "BOCW cess, Gujarat",
+     "About Rs 2,243 crore (47%) of Rs 4,787.6 crore cess unused (CAG)",
+     "Sep 2025"
+    ],
+    [
+     "BOCW cess, Chhattisgarh",
+     "Rs 631.58 crore unutilised; funds diverted (CAG)",
+     "2025"
+    ],
+    [
+     "PMAY-G, Bihar",
+     "CAG found houses sanctioned to ineligible beneficiaries",
+     "Feb 2026"
+    ],
+    [
+     "RERA",
+     "Supreme Court bench said RERA appears to benefit defaulting builders",
+     "Feb 2026"
+    ],
+    [
+     "Sand mining",
+     "Supreme Court censured MP and Rajasthan after constable killed in Morena",
+     "Apr 2026"
+    ],
+    [
+     "Delhi collapses",
+     "Satya Niketan collapse, at least 7 dead; no sanctioned plan",
+     "2026"
+    ]
+   ],
+   "source_ids": [
+    "market-src34",
+    "market-src35",
+    "market-src36",
+    "market-src37",
+    "market-src38",
+    "market-src39",
+    "market-src40",
+    "market-src41",
+    "market-src42",
+    "market-src43"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Q3 2026 housing sales direction",
+   "values": [
+    "+3% to about 1,00,220 units (Anarock)",
+    "-6% to about 1,03,000 units (PropEquity)"
+   ],
+   "source_ids": [
+    "market-src7",
+    "market-src8"
+   ]
+  },
+  {
+   "topic": "Real estate share of all insolvency cases",
+   "values": [
+    "about 7% (553 RE CIRPs to Sep 2025 vs 8,308 total to Mar 2025, computed in notes, mixed dates)",
+    "about 21% (JGU citing IBBI, year unclear)"
+   ],
+   "source_ids": [
+    "market-src13",
+    "market-src14",
+    "market-src15"
+   ]
+  },
+  {
+   "topic": "Real estate electoral bond total",
+   "values": [
+    "about Rs 630 crore, top 25 developers (PropertyWala, fetched)",
+    "40+ companies over Rs 1,000 crore (PropertyWala, unverified)"
+   ],
+   "source_ids": [
+    "market-src16",
+    "market-src17"
+   ]
+  },
+  {
+   "topic": "Private equity into real estate",
+   "values": [
+    "USD 3.7 bn FY25 (Anarock)",
+    "USD 6.7 bn CY2025, +59% (Savills-based)",
+    "USD 2.7 bn H1 FY27, +23% (Anarock)"
+   ],
+   "source_ids": [
+    "market-src22",
+    "market-src23",
+    "market-src24"
+   ]
+  },
+  {
+   "topic": "Listed REIT market cap",
+   "values": [
+    "Rs 1.64 lakh crore, Mar 2026 (Cushman and Wakefield via IBEF)",
+    "over Rs 2.17 lakh crore, Aug 2026, six REITs (Business Today)",
+    "INR 1,726 bn, 9M FY26 (CBRE)"
+   ],
+   "source_ids": [
+    "market-src25",
+    "market-src26",
+    "market-src27"
+   ]
+  },
+  {
+   "topic": "Listed developer H1 FY27 bookings",
+   "values": [
+    "about Rs 98,400 crore for 29 firms, +5% (single low-reliability source, unconfirmed)"
+   ],
+   "source_ids": [
+    "market-src48"
+   ]
+  },
+  {
+   "topic": "Office absorption Q3 2026",
+   "values": [
+    "23.17 mn sq ft gross leasing (JLL)",
+    "about 21.0 mn sq ft absorption, +6% (CBRE)",
+    "14.1 mn sq ft net absorption, -18% (Cushman and Wakefield)"
+   ],
+   "source_ids": [
+    "market-src45",
+    "market-src46",
+    "market-src47"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: FY26 BRSR (Scope 1/2/3, contractor safety, CSR) for Godrej, Prestige, Oberoi, Sobha, Brigade and other listed developers.",
+  "NF: company-level CSR prescribed vs spent for FY26; land bank and net debt for most developers.",
+  "NF: affordable vs luxury mix by company; full-year 2025 and 2026 affordable launch share.",
+  "NF: L&T Buildings and Factories order book; contract worker safety data for EPC majors.",
+  "NF: FY26 CSR for cement and steel firms; Shree Cement FY26 BRSR; ACC FY26 intensity.",
+  "NF: company-wise CSR in housing or slum development (csr.gov.in needs interactive query).",
+  "NF: a 2025-26 stalled housing unit count; national RERA complaints filed.",
+  "NF: paywalled investigations (The Ken, The Morning Context); Unitech 2026 status; national collapse and sand-mining death counts.",
+  "NF: Anarock and PropEquity full-year 2026; Knight Frank H2 2026."
+ ],
+ "actors_mentioned": [
+  "Godrej Properties",
+  "Prestige Estates",
+  "Macrotech/Lodha",
+  "DLF",
+  "Signature Global",
+  "Sobha",
+  "Brigade",
+  "Puravankara",
+  "Oberoi Realty",
+  "Mahindra Lifespace",
+  "Sunteck",
+  "Kolte-Patil",
+  "Arvind SmartSpaces",
+  "L&T",
+  "NCC",
+  "Ahluwalia Contracts",
+  "PSP Projects",
+  "UltraTech",
+  "Dalmia Bharat",
+  "Ambuja Cements",
+  "ACC",
+  "Tata Steel",
+  "JSW Steel",
+  "IBBI",
+  "Jaypee Infratech",
+  "Supertech",
+  "Amrapali",
+  "NBCC",
+  "Megha Engineering",
+  "K Raheja Corp",
+  "Navayuga Engineering",
+  "Rashmi Cement",
+  "CBI",
+  "Supreme Court",
+  "CAG",
+  "ED",
+  "Anarock",
+  "PropEquity",
+  "Knight Frank",
+  "JLL",
+  "CBRE",
+  "Cushman and Wakefield",
+  "CREDAI",
+  "Property Share",
+  "RERA authorities"
+ ],
+ "sources": [
+  {
+   "id": "market-src1",
+   "title": "India's top realtors sell Rs 1.95 lakh cr homes in FY26 (PTI)",
+   "publisher": "HDFC Sky / PTI",
+   "date": "2026-06-24",
+   "url": "https://hdfcsky.com/news/indias-top-realtors-sell-rs-1-95-lakh-cr-homes-in-fy26",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src2",
+   "title": "Realty firms' sales bookings fall 21% to Rs 40,000 crore",
+   "publisher": "Free Press Journal / PTI",
+   "date": "2026-08-23",
+   "url": "https://www.freepressjournal.in/business/realty-firms-sales-bookings-fall-21-to-40000-crore-godrej-properties-tops-june-quarter-chart",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src3",
+   "title": "Housing sales fall 14% in 2025 (Anarock)",
+   "publisher": "Business Today",
+   "date": "2025-12-26",
+   "url": "https://www.businesstoday.in/real-estate/story/housing-sales-fall-14-in-2025-amid-sky-high-prices-it-layoffs-anarock-research-508242-2025-12-26",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src4",
+   "title": "India housing sales dip 14% in 2025 but value jumps 6% to Rs 6L cr",
+   "publisher": "Asianet Newsable",
+   "date": "2025-12",
+   "url": "https://newsable.asianetnews.com/amp/business/india-housing-sales-dip-14-in-2025-but-value-jumps-6-to-rs-6l-cr-articleshow-xp3ddn0",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src5",
+   "title": "Unsold homes up 4% in 2025 across top 7 cities (Anarock)",
+   "publisher": "Outlook Business",
+   "date": "2025-12",
+   "url": "https://www.outlookbusiness.com/markets/unsold-homes-up-4-in-2025-across-top-7-cities-as-new-supply-outstrips-demand-anarock",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src6",
+   "title": "Unsold homes up 4 pc in 2025 (Anarock)",
+   "publisher": "Tribune",
+   "date": "2025-12",
+   "url": "https://www.tribuneindia.com/news/business/unsold-homes-up-4-pc-in-2025-across-top-7-cities-as-new-supply-outstrips-demand-anarock/",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src7",
+   "title": "Housing sales in top seven cities rise 3% in Q3 (Anarock)",
+   "publisher": "Business Today",
+   "date": "2026-09-29",
+   "url": "https://www.businesstoday.in/real-estate/story/housing-sales-in-top-seven-cities-rise-3-percent-on-year-in-q3-mumbai-records-highest-sales-558274-2026-09-29",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src8",
+   "title": "Housing market sees modest sales growth in Q3 as launches jump 18%",
+   "publisher": "Outlook Money",
+   "date": "2026-09",
+   "url": "https://www.outlookmoney.com/invest/housing-market-sees-modest-sales-growth-in-q3-as-launches-jump-18-per-cent",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src9",
+   "title": "Q3 2026 housing sales rise 3% in top 7 cities, launches up 18%",
+   "publisher": "The Realty Today",
+   "date": "2026-09",
+   "url": "https://therealtytoday.com/news/news/q3-2026-housing-sales-rise-3-y-o-y-in-top-7-cities-new-launches-up-18/",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src10",
+   "title": "Anarock Q1 2025 Pan India Residential Market Viewpoints",
+   "publisher": "Anarock",
+   "date": "2025",
+   "url": "https://websitemedia.anarock.com/media/Q1_2025_Pan_India_Residential_Market_Viewpoints_d53ed5e813.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src11",
+   "title": "Anarock Q3 2025 Pan India Residential Market Viewpoints",
+   "publisher": "Anarock",
+   "date": "2025",
+   "url": "https://websitemedia.anarock.com/media/Q3_2025_PAN_India_Residential_Market_Viewpoints_5aec3baa0f.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src12",
+   "title": "Is housing for all slipping out of reach?",
+   "publisher": "Upstox",
+   "date": "NF",
+   "url": "https://upstox.com/news/upstox-originals/economy/is-housing-for-all-slipping-out-of-reach/article-183298",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src13",
+   "title": "Report of the Committee on Framing Guidelines for Insolvency Proceedings in Real Estate Sector",
+   "publisher": "IBBI",
+   "date": "2026-04-07",
+   "url": "https://ibbi.gov.in/uploads/whatsnew/e3843d2d5ab054f330e159b28b7dc3a4.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src14",
+   "title": "Insolvency and Bankruptcy News, Jan to Mar 2025",
+   "publisher": "IBBI",
+   "date": "2025",
+   "url": "https://www.ibbi.gov.in/uploads/whatsnew/912e97d4d9f96651386541fb7059203b.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src15",
+   "title": "Preserving value, or destroying it (paper)",
+   "publisher": "O.P. Jindal Global University",
+   "date": "NF",
+   "url": "https://pure.jgu.edu.in/id/eprint/11789/1/Preserving%20value%2C%20or%20destroying%20it.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src16",
+   "title": "Top real estate developers give political parties over Rs 630 crore in electoral bonds",
+   "publisher": "PropertyWala",
+   "date": "2024-04-06",
+   "url": "https://propertywala.com/news/industry/top-real-estate-developers-give-political-parties-over-rs-630-crore-in-electoral-bonds",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src17",
+   "title": "Real estate companies that donated more than Rs 1,000 crore through electoral bonds",
+   "publisher": "PropertyWala",
+   "date": "NF",
+   "url": "https://propertywala.com/news/industry/among-real-estate-companies-that-donated-more-than-rs-1000-crore-through-electoral-bonds-dlf-and-chennai-green-woods-private-ltd-were-at-the-top",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src18",
+   "title": "Electoral bonds: Megha Engineering donates Rs 1,200 cr",
+   "publisher": "Business Standard",
+   "date": "2024-03-15",
+   "url": "https://www.business-standard.com/amp/india-news/electoral-bonds-megha-engineering-donates-rs-1-200-cr-2nd-highest-overall-124031500327_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src19",
+   "title": "Electoral bonds: infra, power, pharma cos among top corporate donors",
+   "publisher": "Deccan Herald",
+   "date": "2024-03",
+   "url": "https://www.deccanherald.com/business/electoral-bonds-infra-power-pharma-cos-among-top-corporate-donors-2939004",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src20",
+   "title": "India's electoral bonds laundry",
+   "publisher": "Al Jazeera",
+   "date": "2024-04-04",
+   "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src21",
+   "title": "L&T Q4 revenue; FY26 order inflows hit record Rs 4.36 lakh crore",
+   "publisher": "Free Press Journal",
+   "date": "2026-05",
+   "url": "https://www.freepressjournal.in/amp/business/larsen-toubro-q4-revenue-rises-to-82762-crore-fy26-order-inflows-hit-record-436-lakh-crore",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src22",
+   "title": "PE investments in India drop 43% in 5 years (Anarock)",
+   "publisher": "Business Standard",
+   "date": "2025-04-07",
+   "url": "https://www.business-standard.com/amp/finance/personal-finance/pe-investments-in-india-drop-43-in-5-yrs-84-of-fy25-funding-from-foreign-125040700420_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src23",
+   "title": "India real estate PE inflows 2025 (Savills-based)",
+   "publisher": "Kotak Neo",
+   "date": "2026",
+   "url": "https://www.kotakneo.com/news/market-news/india-real-estate-pe-inflows-2025-office-data-centres/",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src24",
+   "title": "PE investments into Indian real estate rise 23% to USD 2.7 bn in H1 FY27",
+   "publisher": "Construction World",
+   "date": "2026",
+   "url": "https://www.constructionworld.in/amp/latest-construction-news/real-estate-news/pe-investments-into-indian-real-estate-rise-23-to-2.7-bn-in-h1-fy27/98565",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src25",
+   "title": "India overtakes Hong Kong to become Asia's fourth largest REIT market",
+   "publisher": "IBEF",
+   "date": "2026-03",
+   "url": "https://www.ibef.org/news/india-overtakes-hong-kong-to-become-asia-s-fourth-largest-reit-market",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src26",
+   "title": "6 listed REITs, Rs 3.17 lakh crore assets: how big is India's REIT market",
+   "publisher": "Business Today",
+   "date": "2026-08-18",
+   "url": "https://www.businesstoday.in/personal-finance/story/6-listed-reits-rs3-17-lakh-crore-assets-how-big-is-indias-reit-market-now-549671-2026-08-18",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src27",
+   "title": "India's listed REIT market",
+   "publisher": "CBRE",
+   "date": "NF",
+   "url": "https://www.cbre.co.in/press-releases/indias-listed-reit-market",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src28",
+   "title": "DLF BRSR FY2025-26",
+   "publisher": "DLF Ltd (NSE filing)",
+   "date": "2026-07-11",
+   "url": "https://nsearchives.nseindia.com/corporate/DLF_11072026155356_Letter.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src29",
+   "title": "Macrotech Developers BRSR FY2025-26",
+   "publisher": "Macrotech Developers (NSE filing)",
+   "date": "2026-07-10",
+   "url": "https://nsearchives.nseindia.com/corporate/BRSR_543287_10072026181134.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src30",
+   "title": "UltraTech SLB/SLL FY26 performance report",
+   "publisher": "UltraTech Cement",
+   "date": "2026",
+   "url": "https://www.ultratechcement.com/content/dam/ultratechcementwebsite/pdf/sustainability-reports/ultratech-slb-sll-fy26-performance-report.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src31",
+   "title": "Dalmia Bharat BRSR FY2025-26",
+   "publisher": "Dalmia Bharat (NSE filing)",
+   "date": "2026-06-04",
+   "url": "https://nsearchives.nseindia.com/corporate/BRSR_542216_04062026222401.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src32",
+   "title": "Ambuja Cements BRSR FY2025-26",
+   "publisher": "Ambuja Cements (NSE filing)",
+   "date": "2026-05-30",
+   "url": "https://nsearchives.nseindia.com/corporate/AMBUJACEM_30052026183805_ACL_BRSR_30052026.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "market-src33",
+   "title": "Tata Steel ESG Factsheet FY26",
+   "publisher": "Tata Steel",
+   "date": "2026",
+   "url": "https://www.tatasteel.com/investors/integrated-report-2025-26/pdf/ESG%20Factsheet.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src34",
+   "title": "CBI books builders, bank officials in 22 FIRs over NCR homebuyer fraud",
+   "publisher": "Business Standard",
+   "date": "2025-07-30",
+   "url": "https://www.business-standard.com/india-news/cbi-books-builders-bank-officials-22-firs-ncr-homebuyer-fraud-125073001365_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src35",
+   "title": "Builder-bank nexus: SC questions why bank top brass is untouched",
+   "publisher": "Moneylife",
+   "date": "2025-12",
+   "url": "https://www.moneylife.in/article/builderbank-nexus-supreme-court-questions-why-bank-top-brass-is-untouched-slams-cbi-for-mechanical-probe/82451.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src36",
+   "title": "SC clears NBCC takeover of 16 stalled Supertech housing projects",
+   "publisher": "Lokmat Times / ANI",
+   "date": "2026-02",
+   "url": "https://www.lokmattimes.com/national/sc-clears-nbcc-takeover-of-16-stalled-supertech-housing-projects-grants-relief-to-over-50000-homebuyers",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src37",
+   "title": "NBCC sells 111 Amrapali-linked flats in Noida for Rs 416.53 crore",
+   "publisher": "Business Today",
+   "date": "2026-08-25",
+   "url": "https://www.businesstoday.in/amp/real-estate/story/nbcc-sells-111-amrapali-linked-flats-in-noida-for-rs416-53-crore-551262-2026-08-25",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src38",
+   "title": "CAG finds Gujarat's worker welfare board defunct since 2017",
+   "publisher": "The Wire",
+   "date": "2025-09",
+   "url": "https://m.thewire.in/article/government/cag-finds-gujarats-worker-welfare-board-defunct-since-2017-72-of-posts-vacant",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src39",
+   "title": "CAG Report 02 of 2025, Chhattisgarh, Chapter 3",
+   "publisher": "CAG",
+   "date": "2025",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2025/07_Chapter-3-06890a341537a79.10190414.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src40",
+   "title": "CAG flags irregularities in PMAY-G implementation in Bihar",
+   "publisher": "ThePrint",
+   "date": "2026-02-26",
+   "url": "https://theprint.in/india/cag-flags-irregularities-in-pmay-g-implementation-in-bihar/2864923",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src41",
+   "title": "Supreme Court questions RERA",
+   "publisher": "Kotak Neo",
+   "date": "2026-02-12",
+   "url": "https://www.kotakneo.com/news/market-news/supreme-court-questions-rera-abolish-remark/",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src42",
+   "title": "SC raps states over illegal sand mining, flags risk to Chambal bridge",
+   "publisher": "Business Standard",
+   "date": "2026-04",
+   "url": "https://www.business-standard.com/india-news/sc-raps-states-over-illegal-sand-mining-flags-risk-to-chambal-bridge-126041300906_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src43",
+   "title": "Satya Niketan building collapse puts illegal construction under spotlight",
+   "publisher": "ThePrint",
+   "date": "2026",
+   "url": "https://theprint.in/india/satya-niketan-building-collapse-puts-illegal-construction-building-safety-survey-under-spotlight/3036173/",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src44",
+   "title": "India Real Estate: Office and Residential Market H1 2026",
+   "publisher": "Knight Frank",
+   "date": "2026-07",
+   "url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src45",
+   "title": "India's office gross leasing hits a record",
+   "publisher": "JLL",
+   "date": "2026-10",
+   "url": "https://www.jll.com/en-in/newsroom/indias-office-gross-leasing-hits-a-record",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src46",
+   "title": "India office figures Q3 2026",
+   "publisher": "CBRE",
+   "date": "2026-10",
+   "url": "https://www.cbre.co.uk/insights/figures/india-office-figures-q3-2026",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src47",
+   "title": "India office market growth in Q3 2026",
+   "publisher": "Cushman and Wakefield",
+   "date": "2026-10",
+   "url": "https://www.cushmanwakefield.com/en/india/news/2026/10/india-office-market-growth-in-q3-2026",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src48",
+   "title": "29 listed Indian realty firms record Rs 98,400 crore H1 sales",
+   "publisher": "Lapaas Voice",
+   "date": "2026",
+   "url": "https://lapaasvoice.com/29-listed-indian-realty-firms-record-%E2%82%B998400-crore-h1-sales/",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src49",
+   "title": "5th Central Advisory Council meeting on RERA",
+   "publisher": "PIB",
+   "date": "2025-09-04",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2163844",
+   "verify": "snippet"
+  },
+  {
+   "id": "market-src50",
+   "title": "CREDAI-CRE Matrix Developer Sentiment Survey 2026",
+   "publisher": "CREDAI",
+   "date": "2026",
+   "url": "https://credai.org/knowledge-center/credai-reports/reports/57_FINAL_CREDAI_CREMatrix_Developer_Sentiment_Survey_2026.pdf",
+   "verify": "snippet"
+  }
+ ]
+}

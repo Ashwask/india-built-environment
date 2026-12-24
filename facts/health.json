@@ -1,0 +1,827 @@
+{
+ "lens": "health",
+ "title": "Health and indoor environment",
+ "takeaways": [
+  "The last national clean cooking figure is 58.6% from 2019-21; NFHS-6 dropped it.",
+  "Ujjwala homes buy under five LPG refills a year, so many still burn solid fuel.",
+  "In 2023, 90% of 51 tested home paints broke the 90 ppm lead limit.",
+  "India still imports chrysotile asbestos, mainly for roofs, and has no national ban.",
+  "Building access rules are still in draft two years after the Supreme Court order."
+ ],
+ "headline_stats": [
+  {
+   "id": "health-s1",
+   "label": "Households using clean cooking fuel",
+   "value": "58.6",
+   "unit": "%",
+   "as_of": "NFHS-5 (2019-21)",
+   "source_ids": [
+    "health-src1",
+    "health-src3"
+   ],
+   "verify": "snippet",
+   "note": "Latest national figure: NFHS-6 fact sheets (May 2026) dropped this indicator."
+  },
+  {
+   "id": "health-s2",
+   "label": "PMUY LPG refills per beneficiary a year",
+   "value": "4.71",
+   "unit": "14.2 kg cylinders",
+   "as_of": "FY 2025-26",
+   "source_ids": [
+    "health-src5"
+   ],
+   "verify": "snippet",
+   "note": "4.47 in FY 2024-25. Low refills point to mixed use of solid fuels."
+  },
+  {
+   "id": "health-s3",
+   "label": "Air pollution deaths in India, 2021",
+   "value": "about 2.1 million",
+   "unit": "deaths (ambient plus household)",
+   "as_of": "2021",
+   "source_ids": [
+    "health-src7"
+   ],
+   "verify": "snippet",
+   "note": "India-only household air pollution deaths: NF."
+  },
+  {
+   "id": "health-s4",
+   "label": "Population exposed to household air pollution",
+   "value": "42",
+   "unit": "%",
+   "as_of": "2023",
+   "source_ids": [
+    "health-src8"
+   ],
+   "verify": "snippet",
+   "note": "Down from 63% in 2013."
+  },
+  {
+   "id": "health-s5",
+   "label": "Home-use paints above 90 ppm lead",
+   "value": "90",
+   "unit": "% of 51 tested (46 of 51)",
+   "as_of": "2023",
+   "source_ids": [
+    "health-src12"
+   ],
+   "verify": "fetched",
+   "note": "Legal limit 90 ppm since 1 Nov 2017; 76% at 10,000 ppm or more."
+  },
+  {
+   "id": "health-s6",
+   "label": "Chrysotile asbestos imports",
+   "value": "3,61,164",
+   "unit": "tonnes",
+   "as_of": "2019-20",
+   "source_ids": [
+    "health-src13"
+   ],
+   "verify": "fetched",
+   "note": "About 85% from Russia; used mainly in roofing. No national ban on import or use."
+  },
+  {
+   "id": "health-s7",
+   "label": "Central buildings retrofitted for access",
+   "value": "1,030 of 1,100",
+   "unit": "buildings",
+   "as_of": "2024-12",
+   "source_ids": [
+    "health-src16"
+   ],
+   "verify": "snippet",
+   "note": "Accessible India Campaign; private housing figure: NF."
+  },
+  {
+   "id": "health-s13",
+   "label": "Central buildings retrofitted for access, share",
+   "value": "93.6",
+   "unit": "%",
+   "as_of": "2024-12",
+   "source_ids": [
+    "health-src16"
+   ],
+   "verify": "snippet",
+   "note": "Computed from 1,030 buildings retrofitted and 1,100 buildings (Dec 2024).",
+   "computed": true,
+   "derived_from": [
+    "health-s7"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "health-s8",
+   "label": "Schools with ramps and handrails",
+   "value": "54.9",
+   "unit": "%",
+   "as_of": "2024-25",
+   "source_ids": [
+    "health-src21"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "health-s9",
+   "label": "Schools with disabled-accessible (CWSN) toilets",
+   "value": "36.8",
+   "unit": "% (5,23,143 schools)",
+   "as_of": "2024-25",
+   "source_ids": [
+    "health-src22"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "health-s10",
+   "label": "Deaths in major hospital fires",
+   "value": "122",
+   "unit": "deaths in 29 fires",
+   "as_of": "20 months from Aug 2020",
+   "source_ids": [
+    "health-src23"
+   ],
+   "verify": "snippet",
+   "note": "Media compilation; no official national count found."
+  },
+  {
+   "id": "health-s11",
+   "label": "Institutions never fire-audited",
+   "value": "more than 80",
+   "unit": "% of institutions studied",
+   "as_of": "2023",
+   "source_ids": [
+    "health-src26"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "health-s12",
+   "label": "Households with a separate kitchen",
+   "value": "about 59",
+   "unit": "%",
+   "as_of": "NSS 78th round (2020-21)",
+   "source_ids": [
+    "health-src11"
+   ],
+   "verify": "snippet",
+   "note": "Half of rural and 22% of urban households lacked one."
+  }
+ ],
+ "charts": [
+  {
+   "id": "health-c1",
+   "title": "PMUY LPG refills per beneficiary per year",
+   "type": "line",
+   "unit": "14.2 kg cylinders",
+   "x_label": "Fiscal year",
+   "series": [
+    {
+     "name": "Refills",
+     "points": [
+      {
+       "x": "FY 2019-20",
+       "y": 3.01
+      },
+      {
+       "x": "FY 2021-22",
+       "y": 3.68
+      },
+      {
+       "x": "FY 2023-24",
+       "y": 3.95
+      },
+      {
+       "x": "FY 2024-25",
+       "y": 4.47
+      },
+      {
+       "x": "FY 2025-26",
+       "y": 4.71
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "health-src4",
+    "health-src5"
+   ],
+   "note": "FY 2025-26 from a different reply (Jul 2026). A pro-rated 4.85 is also reported."
+  },
+  {
+   "id": "health-c2",
+   "title": "Mean indoor temperature by roof type, Ahmedabad slum homes (Oct 2017)",
+   "type": "bar",
+   "unit": "deg C",
+   "x_label": "Roof type",
+   "series": [
+    {
+     "name": "Paint comparison set",
+     "points": [
+      {
+       "x": "Tin",
+       "y": 34.6
+      },
+      {
+       "x": "Asbestos-cement",
+       "y": 32.5
+      },
+      {
+       "x": "Concrete (RCC)",
+       "y": 31.6
+      }
+     ]
+    },
+    {
+     "name": "Modroof comparison set",
+     "points": [
+      {
+       "x": "Tin",
+       "y": 35.8
+      },
+      {
+       "x": "Asbestos-cement",
+       "y": 36.83
+      },
+      {
+       "x": "Concrete (RCC)",
+       "y": 33.75
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "health-src27"
+   ],
+   "note": "16 households, 4 to 10 Oct 2017. Tin vs asbestos ranking flips between sets; both hotter than RCC."
+  },
+  {
+   "id": "health-c3",
+   "title": "Lead in home-use enamel paints, 2023 (51 cans)",
+   "type": "hbar",
+   "unit": "%",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Share",
+     "points": [
+      {
+       "x": "Paints above 90 ppm",
+       "y": 90
+      },
+      {
+       "x": "Paints at 10,000 ppm or more",
+       "y": 76
+      },
+      {
+       "x": "Brands selling at least one lead paint",
+       "y": 88
+      },
+      {
+       "x": "Paints with no added lead",
+       "y": 10
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "health-src12"
+   ],
+   "note": ""
+  },
+  {
+   "id": "health-c4",
+   "title": "Households using clean cooking fuel",
+   "type": "bar",
+   "unit": "%",
+   "x_label": "Survey",
+   "series": [
+    {
+     "name": "All India",
+     "points": [
+      {
+       "x": "NFHS-4 (2015-16)",
+       "y": 43.8
+      },
+      {
+       "x": "NFHS-5 (2019-21)",
+       "y": 58.6
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "health-src1"
+   ],
+   "note": "NFHS-6 dropped the indicator."
+  },
+  {
+   "id": "health-c5",
+   "title": "Lowest clean cooking fuel use, NFHS-5 phase 1 states",
+   "type": "hbar",
+   "unit": "% of households",
+   "x_label": "",
+   "series": [
+    {
+     "name": "2019-20",
+     "points": [
+      {
+       "x": "Meghalaya",
+       "y": 33.7
+      },
+      {
+       "x": "Bihar",
+       "y": 37.8
+      },
+      {
+       "x": "West Bengal",
+       "y": 40.2
+      },
+      {
+       "x": "Assam",
+       "y": 42.1
+      },
+      {
+       "x": "Nagaland",
+       "y": 43
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "health-src2"
+   ],
+   "note": ""
+  },
+  {
+   "id": "health-c6",
+   "title": "Share of population exposed to household air pollution",
+   "type": "bar",
+   "unit": "%",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "India",
+     "points": [
+      {
+       "x": "2013",
+       "y": 63
+      },
+      {
+       "x": "2023",
+       "y": 42
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "health-src8"
+   ],
+   "note": ""
+  }
+ ],
+ "tables": [
+  {
+   "id": "health-t1",
+   "title": "Accessibility of buildings: legal status",
+   "columns": [
+    "Step",
+    "Date",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Supreme Court strikes down Rule 15(1) as only recommendatory",
+     "2024-11-08",
+     "Mandatory rules ordered within three months"
+    ],
+    [
+     "Draft RPwD rules on non-negotiable building standards",
+     "2025",
+     "Draft"
+    ],
+    [
+     "Draft RPwD (Amendment) Rules 2026, revising Rule 15(1)(c)",
+     "2026",
+     "Draft"
+    ],
+    [
+     "Final Gazette notification",
+     "NF",
+     "Not confirmed as of Dec 2026"
+    ],
+    [
+     "State/UT buildings access-audited",
+     "2025-03",
+     "1,671 buildings"
+    ]
+   ],
+   "source_ids": [
+    "health-src15",
+    "health-src18",
+    "health-src19",
+    "health-src17"
+   ]
+  },
+  {
+   "id": "health-t2",
+   "title": "Hospital fires",
+   "columns": [
+    "Event or measure",
+    "Figure"
+   ],
+   "rows": [
+    [
+     "Major hospital fires, Aug 2020 to c.Apr 2022",
+     "122 deaths in 29 fires; 12 in government hospitals"
+    ],
+    [
+     "Jhansi medical college NICU fire, Nov 2024",
+     "10 newborns killed"
+    ],
+    [
+     "Major hospital fires, last decade",
+     "104 deaths in 10 fires; zero convictions"
+    ],
+    [
+     "Institutions never fire-audited (study)",
+     "more than 80%"
+    ]
+   ],
+   "source_ids": [
+    "health-src23",
+    "health-src25",
+    "health-src24",
+    "health-src26"
+   ]
+  },
+  {
+   "id": "health-t3",
+   "title": "Healthy building ratings",
+   "columns": [
+    "Rating",
+    "Figure"
+   ],
+   "rows": [
+    [
+     "WELL (IWBI), India",
+     "over 895 assets enrolled; 140 projects (undated)"
+    ],
+    [
+     "IGBC Health and Well-being",
+     "Pilot; certified count NF"
+    ]
+   ],
+   "source_ids": [
+    "health-src29"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Asbestos imports",
+   "values": [
+    "3,61,164 tonnes in 2019-20 (Al Jazeera citing govt report)",
+    "nearly 5 lakh tonnes in 2023 (Scroll citing WITS)"
+   ],
+   "source_ids": [
+    "health-src13",
+    "health-src14"
+   ]
+  },
+  {
+   "topic": "Cool roof indoor cooling",
+   "values": [
+    "about 1 to 2 C lower means (peer-reviewed, 16 homes)",
+    "4 to 6 C reported (Down To Earth, not peer-reviewed)"
+   ],
+   "source_ids": [
+    "health-src27",
+    "health-src28"
+   ]
+  },
+  {
+   "topic": "Global household air pollution deaths year",
+   "values": [
+    "2.31 million in 2019 (SoGA HAP page)",
+    "about 2.31 million in 2021 (Health Policy Watch)"
+   ],
+   "source_ids": [
+    "health-src9",
+    "health-src10"
+   ]
+  },
+  {
+   "topic": "PMUY refills FY 2025-26",
+   "values": [
+    "4.71 (Lok Sabha reply via Kashmir Life)",
+    "about 4.85 pro-rated (Free Press Journal)"
+   ],
+   "source_ids": [
+    "health-src5",
+    "health-src6"
+   ]
+  },
+  {
+   "topic": "Building accessibility rules in force?",
+   "values": [
+    "Draft only, Gazette not confirmed (DEPwD drafts 2025, 2026)",
+    "Described as in force (law firm blog)"
+   ],
+   "source_ids": [
+    "health-src18",
+    "health-src20"
+   ]
+  },
+  {
+   "topic": "Ujjwala primary fuel",
+   "values": [
+    "86.6% use LPG as primary fuel (Government via ThePrint)",
+    "average 4.47 to 4.71 refills a year (Parliament replies)"
+   ],
+   "source_ids": [
+    "health-src30",
+    "health-src4",
+    "health-src5"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: India-only household air pollution deaths (GBD 2021).",
+  "NF: post-2021 national clean cooking fuel figure (NFHS-6 dropped it).",
+  "NF: national weighted share with separate kitchen (NSS 76th) and kitchen ventilation.",
+  "NF: share of homes with tin or asbestos roofs; asbestos disease registry.",
+  "NF: official 2024 to 2026 asbestos import tonnage.",
+  "NF: lead paint compliance after 2023 and enforcement actions.",
+  "NF: damp and mould prevalence; overcrowding and TB evidence.",
+  "NF: official national count of hospital fires 2020 to 2024 and audit results.",
+  "NF: final Gazette notification of mandatory building accessibility rules.",
+  "NF: elderly and age-friendly housing data.",
+  "NF: IGBC Health and Well-being certified count; dated WELL totals."
+ ],
+ "actors_mentioned": [
+  "MoHFW",
+  "Ministry of Petroleum and Natural Gas (PMUY)",
+  "MoSJE / DEPwD",
+  "Supreme Court of India",
+  "NALSAR-CDS",
+  "CPWD",
+  "Toxics Link",
+  "IPEN",
+  "Ban Asbestos Network of India",
+  "NIOH",
+  "Mahila Housing Trust",
+  "IIPH Gandhinagar",
+  "Health Effects Institute (State of Global Air)",
+  "IWBI",
+  "IGBC",
+  "CRY",
+  "Ministry of Education"
+ ],
+ "sources": [
+  {
+   "id": "health-src1",
+   "title": "Economic Survey 2021-22, p.410",
+   "publisher": "Ministry of Finance",
+   "date": "2022",
+   "url": "https://www.indiabudget.gov.in/economicsurvey/ebook_es2022/files/basic-html/page410.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src2",
+   "title": "Less than 45% of households in five states use clean fuel for cooking",
+   "publisher": "Deccan Herald",
+   "date": "2020-12",
+   "url": "https://www.deccanherald.com/india/less-than-45-of-households-in-five-states-use-clean-fuel-for-cooking-govt-survey-927579.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src3",
+   "title": "Data on access to clean cooking fuel missing from NFHS-6 report",
+   "publisher": "Down To Earth",
+   "date": "2026",
+   "url": "https://www.downtoearth.org.in/energy/data-on-access-to-clean-cooking-fuel-missing-from-nfhs-6-report",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src4",
+   "title": "Rajya Sabha Unstarred Q.2677 on PMUY consumption",
+   "publisher": "Rajya Sabha",
+   "date": "2025-03-24",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/755606/1/PQ_267_24032025_U2677_p313_p314.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src5",
+   "title": "Centre says all 10.58 crore PMUY connections active",
+   "publisher": "Kashmir Life",
+   "date": "2026-07",
+   "url": "https://kashmirlife.net/centre-says-all-10-58-crore-pmuy-connections-active-jammu-kashmir-beneficiaries-rise-to-12-81-lakh-444516/",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src6",
+   "title": "PMUY beneficiaries reach 10.35 crore in 2025",
+   "publisher": "Free Press Journal",
+   "date": "2025",
+   "url": "https://www.freepressjournal.in/business/pmuy-beneficiaries-reach-1035-crore-in-2025-lpg-consumption-safety-clean-energy-drive-surge",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src7",
+   "title": "Air pollution claimed 8.1 million lives in 2021 globally, 2.1 million in India",
+   "publisher": "Tribune India",
+   "date": "2024-06",
+   "url": "https://tribuneindia.com/news/air-pollution-claimed-8-1-million-lives-in-2021-globally-2-1-million-in-india-report-632296",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src8",
+   "title": "State of Global Air: Asia report",
+   "publisher": "Health Effects Institute (State of Global Air)",
+   "date": "2025-08",
+   "url": "https://www.stateofglobalair.org/sites/default/files/documents/2025-08/soga-asia-report.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src9",
+   "title": "State of Global Air: household air pollution",
+   "publisher": "State of Global Air",
+   "date": "",
+   "url": "https://www.stateofglobalair.org/health/hap",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src10",
+   "title": "Vehicles, household air pollution pose fatal threat in 23 Asian countries",
+   "publisher": "Health Policy Watch",
+   "date": "2025",
+   "url": "https://healthpolicy-watch.news/vehicles-household-air-pollution-pose-fatal-threat-in-23-asian-countries/",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src11",
+   "title": "How many Indians live in a pucca house with basic amenities",
+   "publisher": "CEDA, Ashoka University",
+   "date": "",
+   "url": "https://ceda.ashoka.edu.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities/",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src12",
+   "title": "India Lead Paint Report Summary",
+   "publisher": "Toxics Link / IPEN",
+   "date": "2023-10",
+   "url": "https://toxicslink.org/wp-content/uploads/2023/08/India%20Lead%20Paint%20Report%20Summary%20(October%202023).pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "health-src13",
+   "title": "Why does India continue trading asbestos?",
+   "publisher": "Al Jazeera",
+   "date": "2022-12-12",
+   "url": "https://www.aljazeera.com/news/2022/12/12/why-does-india-continue-trading-asbestos",
+   "verify": "fetched"
+  },
+  {
+   "id": "health-src14",
+   "title": "Asbestos imports into India (WITS data)",
+   "publisher": "Scroll",
+   "date": "",
+   "url": "https://scroll.in/article/1084739/scroll_in",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src15",
+   "title": "Rajive Raturi v Union of India, judgment",
+   "publisher": "Supreme Court of India",
+   "date": "2024-11-08",
+   "url": "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "health-src16",
+   "title": "Rajya Sabha reply on Accessible India Campaign retrofits",
+   "publisher": "Rajya Sabha",
+   "date": "2024-12-04",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/754557/1/PQ_266_04122024_U1085_p486_p490.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src17",
+   "title": "Rajya Sabha Unstarred Q.2206 on access audits",
+   "publisher": "Rajya Sabha",
+   "date": "2025-03-19",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/757581/1/PQ_267_19032025_U2206_p389_p397.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src18",
+   "title": "Draft RPwD (Amendment) Rules on Non-Negotiable Accessibility Standards in Buildings, 2025",
+   "publisher": "DEPwD, MoSJE",
+   "date": "2025-09",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/09/20250930960097846.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src19",
+   "title": "RPwD Amendment Rules 2026 (draft)",
+   "publisher": "IndiaLaw",
+   "date": "2026",
+   "url": "https://www.indialaw.in/blog/regulatory/rpwd-amendment-rules-2026/",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src20",
+   "title": "Understanding India's new RPwD amendment rules on non-negotiable accessibility standards",
+   "publisher": "Advocate Gandhi (law firm blog)",
+   "date": "",
+   "url": "https://advocategandhi.com/when-accessibility-is-no-longer-optional-understanding-indias-new-rights-of-persons-with-disabilities-amendment-rules-on-non-negotiable-accessibility-standards-for-buildings-and-public-spa/",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src21",
+   "title": "UDISE+ 2024-25 school infrastructure",
+   "publisher": "PIB, Ministry of Education",
+   "date": "2025-08-28",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2161543",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src22",
+   "title": "UDISE+ 2024-25 analysis",
+   "publisher": "CRY",
+   "date": "2025",
+   "url": "https://www.cry.org/downloads/education/udise-analysis-of-year-2024-25-nep-existing-structure.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "health-src23",
+   "title": "India's hospital fires (29 major fires in 20 months)",
+   "publisher": "Scroll",
+   "date": "2022",
+   "url": "https://amp.scroll.in/article/1021669/scroll_in",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src24",
+   "title": "104 died in 10 major hospital fires in last decade, 0 convictions",
+   "publisher": "ThePrint",
+   "date": "2026",
+   "url": "https://theprint.in/india/104-died-in-10-major-hospital-fires-in-last-decade-none-got-justice-0-convictions-all-accused-on-bail/3025288/",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src25",
+   "title": "India hospital fire kills 10 newborn babies",
+   "publisher": "NPR",
+   "date": "2024-11-16",
+   "url": "https://www.npr.org/2024/11/16/nx-s1-5193814/india-hospital-fire-kills-10-newborn-babies",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src26",
+   "title": "Fire safety audit study of health institutions",
+   "publisher": "Journal of Failure Analysis and Prevention (Springer)",
+   "date": "2023",
+   "url": "https://link.springer.com/article/10.1007/s11668-023-01668-x",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src27",
+   "title": "Vellingiri et al. 2020: cool roof interventions in Ahmedabad slums",
+   "publisher": "Indian J Occup Environ Med (PMC)",
+   "date": "2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734",
+   "verify": "fetched"
+  },
+  {
+   "id": "health-src28",
+   "title": "Why innovative cool roofing is becoming popular among Ahmedabad's urban poor",
+   "publisher": "Down To Earth",
+   "date": "",
+   "url": "https://www.downtoearth.org.in/news/urbanisation/why-innovative-cool-roofing-is-becoming-popular-among-ahmedabad-s-urban-poor-82523",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src29",
+   "title": "Bringing WELL to Bengaluru",
+   "publisher": "IWBI",
+   "date": "",
+   "url": "https://resources.wellcertified.com/articles/bringing-well-to-bengaluru",
+   "verify": "snippet"
+  },
+  {
+   "id": "health-src30",
+   "title": "Govt says 86.6% Ujjwala households now use LPG as primary fuel",
+   "publisher": "ThePrint",
+   "date": "2026",
+   "url": "https://theprint.in/economy/govt-says-86-6-ujjwala-households-now-use-lpg-as-primary-fuel-defends-9-to-4-refills-subsidy-cut/2995543/",
+   "verify": "snippet"
+  }
+ ]
+}

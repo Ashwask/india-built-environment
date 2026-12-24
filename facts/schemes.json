@@ -1,0 +1,1142 @@
+{
+  "lens": "schemes",
+  "title": "Schemes and money",
+  "takeaways": [
+    "PMAY-U sanctioned 129.21 lakh urban houses and completed 100.87 lakh by 14 Dec 2026.",
+    "PMAY-U 2.0 reached 22.72 lakh sanctions against a 1 crore target for 2024 to 2029.",
+    "Most PMAY-U 2.0 houses are self-built: BLC had 14.40 of 18.38 lakh sanctions.",
+    "PMAY-G completed 3.12 crore of 3.91 crore sanctioned rural houses by August 2026.",
+    "PMAY-U budget fell from Rs 30,170 crore to Rs 18,625 crore in two years."
+  ],
+  "headline_stats": [
+    {
+      "id": "schemes-s1",
+      "label": "PMAY-U houses sanctioned (1.0 plus 2.0)",
+      "value": "129.21",
+      "unit": "lakh houses",
+      "as_of": "2026-12-14",
+      "source_ids": [
+        "schemes-src3"
+      ],
+      "verify": "fetched",
+      "note": "Combined PMAY-U 1.0 (106.48 lakh) and 2.0 (22.72 lakh). No state-wise 1.0-only table."
+    },
+    {
+      "id": "schemes-s2",
+      "label": "PMAY-U houses completed (1.0 plus 2.0)",
+      "value": "100.87",
+      "unit": "lakh houses",
+      "as_of": "2026-12-14",
+      "source_ids": [
+        "schemes-src3"
+      ],
+      "verify": "fetched",
+      "note": "Grand total includes 3.42 lakh JnNURM houses not assigned to states. Column 'Completed', not 'Occupied'."
+    },
+    {
+      "id": "schemes-s13",
+      "label": "PMAY-U houses completed, share of sanctioned",
+      "value": "78.1",
+      "unit": "%",
+      "as_of": "2026-12-14",
+      "source_ids": [
+        "schemes-src3"
+      ],
+      "verify": "fetched",
+      "note": "Computed from 100.87 lakh completed and 129.21 lakh sanctioned (14 Dec 2026).",
+      "computed": true,
+      "derived_from": [
+        "schemes-s2",
+        "schemes-s1"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "schemes-s3",
+      "label": "PMAY-U 2.0 houses sanctioned",
+      "value": "22.72",
+      "unit": "lakh houses",
+      "as_of": "2026-12-14",
+      "source_ids": [
+        "schemes-src3",
+        "schemes-src1"
+      ],
+      "verify": "fetched",
+      "note": "Target: 1 crore urban families, 2024 to 2029, up to Rs 2.50 lakh per unit."
+    },
+    {
+      "id": "schemes-s4",
+      "label": "PMAY-G houses sanctioned",
+      "value": "3,91,78,533",
+      "unit": "houses",
+      "as_of": "2026-07-16",
+      "source_ids": [
+        "schemes-src4"
+      ],
+      "verify": "fetched",
+      "note": "Cumulative since 2016-17. Cumulative goal 4.95 crore by 2029 (PIB, Mar 2026)."
+    },
+    {
+      "id": "schemes-s5",
+      "label": "PMAY-G houses completed",
+      "value": "3,10,33,500",
+      "unit": "houses",
+      "as_of": "2026-07-16",
+      "source_ids": [
+        "schemes-src4"
+      ],
+      "verify": "fetched",
+      "note": "State rows sum exactly to the India total."
+    },
+    {
+      "id": "schemes-s14",
+      "label": "PMAY-G houses completed, share of sanctioned",
+      "value": "79.2",
+      "unit": "%",
+      "as_of": "2026-07-16",
+      "source_ids": [
+        "schemes-src4"
+      ],
+      "verify": "fetched",
+      "note": "Computed from 3,10,33,500 completed and 3,91,78,533 sanctioned (16 Jul 2026).",
+      "computed": true,
+      "derived_from": [
+        "schemes-s5",
+        "schemes-s4"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "schemes-s6",
+      "label": "PMAY-G cumulative fund transfer",
+      "value": "4,03,886.12",
+      "unit": "Rs crore",
+      "as_of": "2026-03-26",
+      "source_ids": [
+        "schemes-src2"
+      ],
+      "verify": "fetched",
+      "note": ""
+    },
+    {
+      "id": "schemes-s7",
+      "label": "PMAY-U budget estimate 2026-27",
+      "value": "18,625.05",
+      "unit": "Rs crore",
+      "as_of": "2026-02",
+      "source_ids": [
+        "schemes-src16"
+      ],
+      "verify": "snippet",
+      "note": "Phase I Rs 6,000 crore plus Phase II Rs 12,625.05 crore. Resgov gives Rs 21,625 crore (see conflicts)."
+    },
+    {
+      "id": "schemes-s8",
+      "label": "ARHC new rental units completed",
+      "value": "36,450",
+      "unit": "units",
+      "as_of": "2026-02",
+      "source_ids": [
+        "schemes-src7"
+      ],
+      "verify": "snippet",
+      "note": "Of 83,298 new units sanctioned; 5,783 vacant government houses converted (Model-1)."
+    },
+    {
+      "id": "schemes-s9",
+      "label": "Total cost of six Light House Projects",
+      "value": "843.59",
+      "unit": "Rs crore",
+      "as_of": "2025-07",
+      "source_ids": [
+        "schemes-src9",
+        "schemes-src10"
+      ],
+      "verify": "snippet",
+      "note": "Secondary source attributing the figure to MoHUA. Five of six dedicated; Agartala nearing completion."
+    },
+    {
+      "id": "schemes-s10",
+      "label": "Smart Cities projects completed",
+      "value": "7,790 of 8,064",
+      "unit": "projects",
+      "as_of": "2026-03-31",
+      "source_ids": [
+        "schemes-src13",
+        "schemes-src12"
+      ],
+      "verify": "snippet",
+      "note": "Mission closed financially 31 Mar 2025. Only 18 of 100 cities completed all projects by the deadline."
+    },
+    {
+      "id": "schemes-s15",
+      "label": "Smart Cities projects completed, share",
+      "value": "96.6",
+      "unit": "%",
+      "as_of": "2026-03-31",
+      "source_ids": [
+        "schemes-src13",
+        "schemes-src12"
+      ],
+      "verify": "snippet",
+      "note": "Computed from 7,790 projects completed and 8,064 projects (31 Mar 2026).",
+      "computed": true,
+      "derived_from": [
+        "schemes-s10"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "schemes-s11",
+      "label": "C&D rules recycled content, first year",
+      "value": "5",
+      "unit": "% of construction material, 2026-27",
+      "as_of": "2026-04-01",
+      "source_ids": [
+        "schemes-src15",
+        "schemes-src14"
+      ],
+      "verify": "snippet",
+      "note": "Rises to 25% from 2030-31. Applies to projects of 20,000 sqm or more built-up area."
+    },
+    {
+      "id": "schemes-s12",
+      "label": "Built-environment schemes in national register",
+      "value": "478",
+      "unit": "schemes (of 10,493 rows)",
+      "as_of": "2026-12-04",
+      "source_ids": [
+        "schemes-src20"
+      ],
+      "verify": "fetched",
+      "note": "Keyword-matched; 416 State/UT, 45 Central, 17 Unspecified (CAG). Counts are floors."
+    }
+  ],
+  "charts": [
+    {
+      "id": "schemes-c1",
+      "title": "PMAY-U (1.0 plus 2.0) cumulative houses",
+      "type": "line",
+      "unit": "lakh houses",
+      "x_label": "As of",
+      "series": [
+        {
+          "name": "Sanctioned",
+          "points": [
+            {
+              "x": "2026-01",
+              "y": 122.28
+            },
+            {
+              "x": "2026-08-09",
+              "y": 125
+            },
+            {
+              "x": "2026-11-19",
+              "y": 129
+            },
+            {
+              "x": "2026-12-14",
+              "y": 129.21
+            }
+          ]
+        },
+        {
+          "name": "Completed",
+          "points": [
+            {
+              "x": "2026-01",
+              "y": 97.02
+            },
+            {
+              "x": "2026-06-01",
+              "y": 98.46
+            },
+            {
+              "x": "2026-11-19",
+              "y": 101
+            },
+            {
+              "x": "2026-12-14",
+              "y": 100.87
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src21",
+        "schemes-src1",
+        "schemes-src22",
+        "schemes-src5",
+        "schemes-src3"
+      ],
+      "note": "Aug 2026 sanctioned is '1.25 crore'; Nov 2026 values are '1.29 crore' and '1.01 crore' (snippet). Dec 2026 completed includes 3.42 lakh JnNURM."
+    },
+    {
+      "id": "schemes-c2",
+      "title": "PMAY-U 2.0 sanctions by vertical",
+      "type": "bar",
+      "unit": "lakh houses",
+      "x_label": "Vertical",
+      "series": [
+        {
+          "name": "Sanctioned, 9 Aug 2026",
+          "points": [
+            {
+              "x": "BLC",
+              "y": 14.4
+            },
+            {
+              "x": "AHP",
+              "y": 2.48
+            },
+            {
+              "x": "ISS",
+              "y": 1.36
+            },
+            {
+              "x": "ARH",
+              "y": 0.13046
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src1"
+      ],
+      "note": "Total 18.38 lakh. ARH is 13,046 units. BLC = beneficiary-led construction on own land."
+    },
+    {
+      "id": "schemes-c3",
+      "title": "PMAY-U Union budget allocation",
+      "type": "bar",
+      "unit": "Rs crore",
+      "x_label": "Financial year",
+      "series": [
+        {
+          "name": "PMAY-U allocation",
+          "points": [
+            {
+              "x": "2024-25",
+              "y": 30170
+            },
+            {
+              "x": "2025-26",
+              "y": 19794
+            },
+            {
+              "x": "2026-27 BE",
+              "y": 18625.05
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src16"
+      ],
+      "note": "Secondary sources. Resgov gives Rs 21,625 crore for 2026-27 (see conflicts)."
+    },
+    {
+      "id": "schemes-c4",
+      "title": "PMAY-U (1.0 plus 2.0) top six states",
+      "type": "bar",
+      "unit": "houses",
+      "x_label": "State",
+      "series": [
+        {
+          "name": "Sanctioned",
+          "points": [
+            {
+              "x": "Uttar Pradesh",
+              "y": 2358283
+            },
+            {
+              "x": "Andhra Pradesh",
+              "y": 1614302
+            },
+            {
+              "x": "Maharashtra",
+              "y": 1430387
+            },
+            {
+              "x": "Gujarat",
+              "y": 1199938
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 1062622
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 714986
+            }
+          ]
+        },
+        {
+          "name": "Completed",
+          "points": [
+            {
+              "x": "Uttar Pradesh",
+              "y": 1732978
+            },
+            {
+              "x": "Andhra Pradesh",
+              "y": 1146053
+            },
+            {
+              "x": "Maharashtra",
+              "y": 1111219
+            },
+            {
+              "x": "Gujarat",
+              "y": 1024717
+            },
+            {
+              "x": "Madhya Pradesh",
+              "y": 923987
+            },
+            {
+              "x": "Tamil Nadu",
+              "y": 635572
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src3"
+      ],
+      "note": "As on 14 Dec 2026. Andhra Pradesh value is the current state."
+    },
+    {
+      "id": "schemes-c5",
+      "title": "Built-environment schemes in register, by primary category",
+      "type": "hbar",
+      "unit": "schemes",
+      "x_label": "Category",
+      "series": [
+        {
+          "name": "Schemes",
+          "points": [
+            {
+              "x": "Housing",
+              "y": 253
+            },
+            {
+              "x": "Construction workers",
+              "y": 68
+            },
+            {
+              "x": "Sanitation and water in buildings",
+              "y": 47
+            },
+            {
+              "x": "Slum and urban poor",
+              "y": 35
+            },
+            {
+              "x": "Urban development",
+              "y": 31
+            },
+            {
+              "x": "Building materials and construction",
+              "y": 25
+            },
+            {
+              "x": "Energy efficiency and cooling",
+              "y": 19
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src20"
+      ],
+      "note": "Keyword-assigned categories, not hand-checked. State-budget coverage is uneven (16 states read)."
+    },
+    {
+      "id": "schemes-c6",
+      "title": "Built-environment schemes in register, by level",
+      "type": "donut",
+      "unit": "schemes",
+      "x_label": "Level",
+      "series": [
+        {
+          "name": "Schemes",
+          "points": [
+            {
+              "x": "State/UT",
+              "y": 416
+            },
+            {
+              "x": "Unspecified (CAG audit report)",
+              "y": 17
+            },
+            {
+              "x": "Central",
+              "y": 45
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src20"
+      ],
+      "note": "Budget 2026-27 is published for 244 rows only; central and state rows must not be summed."
+    },
+    {
+      "id": "schemes-c7",
+      "title": "PMAY: share of sanctioned houses completed",
+      "type": "hbar",
+      "unit": "% of sanctioned",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Completed",
+          "points": [
+            {
+              "x": "PMAY-U 1.0 + 2.0 (14 Dec 2026)",
+              "y": 78.1
+            },
+            {
+              "x": "PMAY-G (16 Jul 2026)",
+              "y": 79.2
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src3",
+        "schemes-src4"
+      ],
+      "note": "Computed from sanctioned and completed counts for each scheme on its own date. Dates differ between schemes.",
+      "auto": "viz1",
+      "derived_from": [
+        "schemes-s1",
+        "schemes-s2",
+        "schemes-s4",
+        "schemes-s5"
+      ],
+      "computed": true
+    },
+    {
+      "id": "schemes-c8",
+      "title": "PMAY-U 2.0 houses sanctioned through 2026",
+      "type": "line",
+      "unit": "lakh houses",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Sanctioned",
+          "points": [
+            {
+              "x": "2026-08-09",
+              "y": 18.38
+            },
+            {
+              "x": "2026-09-12",
+              "y": 18.77
+            },
+            {
+              "x": "2026-10",
+              "y": 20.8
+            },
+            {
+              "x": "2026-12-14",
+              "y": 22.72
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "schemes-src1",
+        "schemes-src24",
+        "schemes-src25",
+        "schemes-src5",
+        "schemes-src3"
+      ],
+      "note": "The 19 Nov 2026 value ('more than 24.15', may include in-principle approvals) is not plotted. Some points are from search summaries.",
+      "auto": "viz1",
+      "derived_from": [
+        "schemes-t5"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "schemes-t1",
+      "title": "PMAY-G progress",
+      "columns": [
+        "As of",
+        "Allocated (crore)",
+        "Sanctioned",
+        "Completed",
+        "Source tag"
+      ],
+      "rows": [
+        [
+          "2026-03-26",
+          "4.15",
+          "3.90 crore",
+          "2.99 crore",
+          "fetched"
+        ],
+        [
+          "2026-07-16",
+          "NF",
+          "3,91,78,533",
+          "3,10,33,500",
+          "fetched"
+        ],
+        [
+          "2026-08-03",
+          "4.18",
+          "3.91 crore",
+          "3.12 crore",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "schemes-src2",
+        "schemes-src4",
+        "schemes-src6"
+      ]
+    },
+    {
+      "id": "schemes-t2",
+      "title": "Light House Projects: sites, technologies, cost",
+      "columns": [
+        "Site",
+        "Technology",
+        "Project cost"
+      ],
+      "rows": [
+        [
+          "Chennai",
+          "Precast concrete",
+          "about Rs 116.27 cr"
+        ],
+        [
+          "Rajkot",
+          "Monolithic concrete",
+          "Rs 118.90 cr"
+        ],
+        [
+          "Indore",
+          "Prefab sandwich panels",
+          "Rs 128.00 cr"
+        ],
+        [
+          "Lucknow",
+          "Stay-in-place PVC formwork",
+          "Rs 130.90 cr"
+        ],
+        [
+          "Ranchi",
+          "Precast 3D volumetric",
+          "Rs 134.00 cr"
+        ],
+        [
+          "Agartala",
+          "Light-gauge steel framing",
+          "Rs 162.50 cr"
+        ]
+      ],
+      "source_ids": [
+        "schemes-src8"
+      ]
+    },
+    {
+      "id": "schemes-t3",
+      "title": "C&D Waste Management Rules 2025 schedule (in force 1 Apr 2026)",
+      "columns": [
+        "Year",
+        "EPR recycling target (% of previous year's waste)",
+        "Recycled content in building projects"
+      ],
+      "rows": [
+        [
+          "2025-26",
+          "25%",
+          ""
+        ],
+        [
+          "2026-27",
+          "50%",
+          "5%"
+        ],
+        [
+          "2027-28",
+          "75%",
+          ""
+        ],
+        [
+          "2028-29",
+          "100%",
+          ""
+        ],
+        [
+          "2030-31",
+          "",
+          "25%"
+        ]
+      ],
+      "source_ids": [
+        "schemes-src15",
+        "schemes-src14"
+      ]
+    },
+    {
+      "id": "schemes-t4",
+      "title": "Other building-linked scheme status",
+      "columns": [
+        "Scheme",
+        "Figure",
+        "As of",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "ARHC",
+          "83,298 units sanctioned, 36,450 completed",
+          "2026-02",
+          "snippet"
+        ],
+        [
+          "ARH under PMAY-U 2.0",
+          "13,046 units sanctioned",
+          "2026-08-09",
+          "fetched"
+        ],
+        [
+          "Smart Cities Mission",
+          "7,741 of 8,064 projects completed (Rs 1,55,386 crore)",
+          "2025-12-01",
+          "snippet"
+        ],
+        [
+          "PM Surya Ghar",
+          "75.13 lakh households, about 22 GW; target 1 crore by 31 Mar 2027",
+          "2026-12-22",
+          "snippet"
+        ],
+        [
+          "AMRUT 2.0",
+          "18.9 million tap connections vs 13.9 million target",
+          "2025-07",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "schemes-src7",
+        "schemes-src1",
+        "schemes-src11",
+        "schemes-src23",
+        "schemes-src28"
+      ]
+    },
+    {
+      "id": "schemes-t5",
+      "title": "PMAY-U 2.0 sanctions through 2026",
+      "columns": [
+        "As of",
+        "Sanctioned (lakh)",
+        "Note",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "2026-08-09",
+          "18.38",
+          "BLC 14.40, AHP 2.48, ISS 1.36, ARH 13,046 units",
+          "fetched"
+        ],
+        [
+          "2026-09-12",
+          "18.77",
+          "",
+          "snippet"
+        ],
+        [
+          "2026-10",
+          "20.80",
+          "After a 1.93 lakh batch; 97% in women's or joint names",
+          "snippet"
+        ],
+        [
+          "2026-11-19",
+          "more than 24.15",
+          "May include 1.5 lakh in-principle approvals",
+          "snippet"
+        ],
+        [
+          "2026-12-14",
+          "22.72",
+          "State-wise portal table",
+          "fetched"
+        ]
+      ],
+      "source_ids": [
+        "schemes-src1",
+        "schemes-src24",
+        "schemes-src25",
+        "schemes-src5",
+        "schemes-src3"
+      ]
+    },
+    {
+      "id": "schemes-t6",
+      "title": "Audit findings on PMAY delivery",
+      "columns": [
+        "Audit",
+        "Finding",
+        "Reported",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "CAG, PMAY-U Chhattisgarh",
+          "99 beneficiaries got both PMAY-G and PMAY-U; 35 IHSDP holders got PMAY-U houses",
+          "2025-12",
+          "snippet"
+        ],
+        [
+          "CAG, PMAY-G Uttar Pradesh",
+          "Ineligible beneficiaries; delays of 29 to 49 months; gaps in toilet, power, water",
+          "2025-12",
+          "snippet"
+        ]
+      ],
+      "source_ids": [
+        "schemes-src26"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "PMAY-U 2.0 total sanctions, late 2026",
+      "values": [
+        "more than 24.15 lakh, may include 1.5 lakh in-principle approvals (PIB 11th CSMC, 20 Nov 2026)",
+        "22.72 lakh (PMAY-U state-wise table, 14 Dec 2026)"
+      ],
+      "source_ids": [
+        "schemes-src5",
+        "schemes-src3"
+      ]
+    },
+    {
+      "topic": "PMAY-U cumulative completions",
+      "values": [
+        "1.01 crore (PIB, 20 Nov 2026, snippet)",
+        "100.87 lakh incl. 3.42 lakh JnNURM (PMAY-U portal, 14 Dec 2026)"
+      ],
+      "source_ids": [
+        "schemes-src5",
+        "schemes-src3"
+      ]
+    },
+    {
+      "topic": "PMAY-U budget 2026-27",
+      "values": [
+        "Rs 18,625.05 crore (RP Realty Plus)",
+        "Rs 21,625 crore (Resgov MoHUA brief)"
+      ],
+      "source_ids": [
+        "schemes-src16",
+        "schemes-src17"
+      ]
+    },
+    {
+      "topic": "PMAY-G budget 2026-27",
+      "values": [
+        "Rs 54,917 crore, up from Rs 32,500 crore (NBMCW)",
+        "Rs 32,500 crore (AngelOne)"
+      ],
+      "source_ids": [
+        "schemes-src18",
+        "schemes-src19"
+      ]
+    },
+    {
+      "topic": "ARH units under PMAY-U 2.0",
+      "values": [
+        "13,046 (PIB backgrounder, 9 Aug 2026)",
+        "12,846 of 16.13 lakh (MoHUA document, Jun 2026)"
+      ],
+      "source_ids": [
+        "schemes-src1",
+        "schemes-src22"
+      ]
+    },
+    {
+      "topic": "LHP cost per dwelling unit",
+      "values": [
+        "about Rs 8 lakh (GHTC FAQ)",
+        "Rs 10.39 lakh (Rajkot compendium)"
+      ],
+      "source_ids": [
+        "schemes-src27",
+        "schemes-src8"
+      ]
+    },
+    {
+      "topic": "AMRUT 2.0 indicative outlay",
+      "values": [
+        "Rs 2,99,000 crore (one source)",
+        "Rs 2.77 lakh crore (others)"
+      ],
+      "source_ids": [
+        "schemes-src28"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: PMAY-U central assistance committed or released, cumulative.",
+    "NF: Status of PMAY-U 1.0 after its 30 Sep 2026 deadline.",
+    "NF: Grounded count for PMAY-U 2.0 alone.",
+    "NF: Progress on the 2 crore PMAY-G 2.0 houses, separate from earlier phases.",
+    "NF: PMAY-G unit assistance in the primary documents read (aggregators cite Rs 1.20 lakh plains, Rs 1.30 lakh hilly).",
+    "NF: National CAG performance audit of PMAY-U; only state audits found.",
+    "NF: LHP occupancy rates and post-occupancy evaluations.",
+    "NF: SBM-U 2.0 C&D waste processing capacity.",
+    "NF: Primary Union Budget Demand for Grants figures for MoHUA and MoRD 2026-27."
+  ],
+  "actors_mentioned": [
+    "MoHUA",
+    "MoRD",
+    "CSMC",
+    "BMTPC",
+    "GHTC-India",
+    "CSIR-CBRI",
+    "CAG",
+    "MoEFCC",
+    "CPCB",
+    "MNRE",
+    "urbanmorph/schemes"
+  ],
+  "sources": [
+    {
+      "id": "schemes-src1",
+      "title": "PMAY-U backgrounder",
+      "publisher": "PIB Research",
+      "date": "2026-09-16",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9883_20260916_13045001.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "schemes-src2",
+      "title": "PMAY-G backgrounder",
+      "publisher": "PIB Research",
+      "date": "2026-03-31",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026331836801.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "schemes-src3",
+      "title": "States/UTs wise progress under PMAY-U and PMAY-U 2.0",
+      "publisher": "MoHUA PMAY-U portal",
+      "date": "2026-12-14",
+      "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/68ac532590ee9-State_wise_for_web.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "schemes-src4",
+      "title": "Achievement of target under PMAY-G (Lok Sabha USQ 447, Annexure II)",
+      "publisher": "PIB / MoRD",
+      "date": "2026-07-21",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309",
+      "verify": "fetched"
+    },
+    {
+      "id": "schemes-src5",
+      "title": "11th CSMC, PMAY-U 2.0 sanctions",
+      "publisher": "PIB (MoHUA)",
+      "date": "2026-11-20",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2339014&lang=2&reg=48",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src6",
+      "title": "PMAY-G progress release",
+      "publisher": "PIB (MoRD)",
+      "date": "2026-08-07",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296027&reg=22&lang=1",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src7",
+      "title": "Why India's rental housing market is struggling to attract private developers",
+      "publisher": "BW Businessworld",
+      "date": "2026-02",
+      "url": "https://www.businessworld.in/article/why-india-s-rental-housing-market-is-struggling-to-attract-private-developers-638058",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src8",
+      "title": "LHP Rajkot Compendium",
+      "publisher": "GHTC-India (MoHUA)",
+      "date": "",
+      "url": "https://ghtc-india.gov.in/IUHC/Content/pdf/Rajkot_Compendium.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src9",
+      "title": "GHTC-India Light House Projects explainer",
+      "publisher": "Civique (secondary)",
+      "date": "2025-07",
+      "url": "https://www.civique.io/blog/ghtc-india-light-house-projects-prefab-housing-upsc-2026",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src10",
+      "title": "LHP e-Newsletter 40",
+      "publisher": "MoHUA / GHTC-India",
+      "date": "",
+      "url": "https://ghtc-india.gov.in/Content/pdf/newsletter/e_Newsletter_LHP_40.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src11",
+      "title": "Smart Cities Mission nears completion (Rajya Sabha reply, as reported)",
+      "publisher": "Construction Mirror",
+      "date": "2025-12",
+      "url": "https://constructionmirror.com/smart-cities-mission-nears-completion-as-over-7700-projects-worth-%E2%82%B91-55-lakh-crore-conclude/",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src12",
+      "title": "Only 18 out of 100 cities have completed Smart Cities Mission projects",
+      "publisher": "Down To Earth",
+      "date": "",
+      "url": "https://www.downtoearth.org.in/governance/after-a-decade-of-its-launch-only-18-out-of-100-cities-have-completed-smart-cities-mission-projects-but-there-are-some-positive-takeaways",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src13",
+      "title": "India's smart cities: how smart are they really",
+      "publisher": "The Week",
+      "date": "2026-10-12",
+      "url": "https://www.theweek.in/news/biz-tech/2026/10/12/indias-smart-cities-how-smart-are-they-really.amp.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src14",
+      "title": "New construction waste rules push for producers' accountability and recycling",
+      "publisher": "Mongabay India",
+      "date": "2025-05",
+      "url": "https://india.mongabay.com/2025/05/new-construction-waste-rules-push-for-producers-accountability-and-recycling/",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src15",
+      "title": "Environment (Construction and Demolition) Waste Management Rules, 2025",
+      "publisher": "Corporate Professionals",
+      "date": "",
+      "url": "https://www.corporateprofessionals.com/regulatoryupdate/environment-construction-and-demolition-waste-management-rules-2025/",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src16",
+      "title": "Budget 2026 cuts affordable housing funds",
+      "publisher": "RP Realty Plus (secondary)",
+      "date": "2026-02",
+      "url": "https://www.rprealtyplus.com/news-views/budget-2026-cuts-affordable-housing-funds-weakening-urban-housing-push-123934.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src17",
+      "title": "MoHUA budget brief 2026-27",
+      "publisher": "Resgov",
+      "date": "2026",
+      "url": "https://www.resgov.org/contents/reports/140_MoHUA.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src18",
+      "title": "Union Budget 2026: continued thrust on infra development",
+      "publisher": "NBMCW",
+      "date": "2026-02",
+      "url": "https://www.nbmcw.com/news/union-budget-2026-continued-thrust-on-infra-development-technology-adoption-and-domestic-manufacturing.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src19",
+      "title": "Union Budget 2026: PM Awas rural outlay",
+      "publisher": "AngelOne",
+      "date": "2026-02",
+      "url": "https://www.angelone.in/news/government-schemes/union-budget-2026-pm-awas-rural-outlay-reduces-by-over-3-300-crore-while-fy27-allocation-remains-strong",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src20",
+      "title": "The Schemes Register, release schemes-register-2026.12 (built-environment extract, data/schemes_built_env.json)",
+      "publisher": "urbanmorph/schemes",
+      "date": "2026-12-04",
+      "url": "https://india-schemes.pages.dev/releases#schemes-register-2026.12",
+      "verify": "fetched"
+    },
+    {
+      "id": "schemes-src21",
+      "title": "PMAY-U progress, parliamentary answer (post on X)",
+      "publisher": "PIB India",
+      "date": "2026-01",
+      "url": "https://x.com/PIB_India/status/2016880928862478716",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src22",
+      "title": "PMAY-U 2.0 rental units and PMAY-U completions (MoHUA document)",
+      "publisher": "MoHUA",
+      "date": "2026-06",
+      "url": "https://mohua.gov.in/static/uploads/2026/06/685ed2202befb43ae28a022922889eea.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src23",
+      "title": "PM Surya Ghar crosses 75 lakh beneficiary households",
+      "publisher": "PSU Watch",
+      "date": "2026-12-22",
+      "url": "https://psuwatch.com/newsupdates/pm-surya-ghar-scheme-crosses-75-lakh-beneficiary-households-installs-22-gw-rooftop-solar-capacity",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src24",
+      "title": "Government approves 18.77 lakh houses under PMAY-U 2.0",
+      "publisher": "News On AIR",
+      "date": "2026-09-12",
+      "url": "https://newsonair.gov.in/government-approves-18-77-lakh-houses-under-pmay-u-2-0/",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src25",
+      "title": "PMAY-U 2.0 clears 1.93 lakh more houses",
+      "publisher": "Public and Policy (secondary)",
+      "date": "2026-10",
+      "url": "https://publicandpolicy.com/pradhan-mantri-awas-yojana-urban-2-0-clears-1-93-lakh-more-houses-for-poor-families/",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src26",
+      "title": "CAG reports on UP and Chhattisgarh PMAY delivery",
+      "publisher": "The AIDEM",
+      "date": "2025-12",
+      "url": "https://theaidem.com/en-cag-reports-on-up-and-chhattisgarh-failed-pmay-scheme-delivery-promise/",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src27",
+      "title": "GHTC-India FAQ",
+      "publisher": "GHTC-India (MoHUA)",
+      "date": "",
+      "url": "https://www.ghtc-india.gov.in/Content/FAQ.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "schemes-src28",
+      "title": "Marking a decade: 10 years of AMRUT",
+      "publisher": "Indian Infrastructure",
+      "date": "2025-10-12",
+      "url": "https://indianinfrastructure.com/2025/10/12/marking-a-decade-mapping-10-years-of-progress-and-achievements-under-amrut/",
+      "verify": "snippet"
+    }
+  ]
+}

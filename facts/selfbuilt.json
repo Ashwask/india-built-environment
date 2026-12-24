@@ -1,0 +1,944 @@
+{
+  "lens": "selfbuilt",
+  "title": "Informal and self-built housing",
+  "takeaways": [
+    "No current official statistic counts self-built homes; older estimates put it above 62% of urban stock.",
+    "In 2018, 84.8% of households that built or bought a house paid mainly from their own funds.",
+    "PMAY now funds self-construction at scale: about 78% of PMAY-U 2.0 sanctions go to beneficiary-led building.",
+    "Regularisation schemes get lakhs of applications but finish few; Nagpur regularised about 1,000 of 1.5 lakh.",
+    "Loans of Rs 1 to 10 lakh are scarce; 93% of housing loan value sits above Rs 10 lakh."
+  ],
+  "headline_stats": [
+    {
+      "id": "selfbuilt-s1",
+      "label": "Urban housing stock that is self-built",
+      "value": "more than 62",
+      "unit": "%",
+      "as_of": "2013 (cited 2022)",
+      "source_ids": [
+        "selfbuilt-src1"
+      ],
+      "verify": "fetched",
+      "note": "HUDCO Shelter citing GoI 2013; higher in small towns."
+    },
+    {
+      "id": "selfbuilt-s2",
+      "label": "Building households using own funds",
+      "value": "84.8",
+      "unit": "% of building households",
+      "as_of": "2018",
+      "source_ids": [
+        "selfbuilt-src4"
+      ],
+      "verify": "fetched",
+      "note": "NSS 76; multiple responses allowed."
+    },
+    {
+      "id": "selfbuilt-s3",
+      "label": "Building households using bank loans",
+      "value": "8.5",
+      "unit": "% of building households",
+      "as_of": "2018",
+      "source_ids": [
+        "selfbuilt-src4"
+      ],
+      "verify": "fetched",
+      "note": "Urban 14.3%, rural 6.7%."
+    },
+    {
+      "id": "selfbuilt-s4",
+      "label": "PMAY self-constructed houses (combined target)",
+      "value": "about 3.2",
+      "unit": "crore",
+      "as_of": "Jan 2025",
+      "source_ids": [
+        "selfbuilt-src5"
+      ],
+      "verify": "fetched",
+      "note": "50.77 lakh BLC and 2.65 crore PMAY-G completed."
+    },
+    {
+      "id": "selfbuilt-s5",
+      "label": "BLC share of PMAY-U 2.0 sanctions",
+      "value": "about 78",
+      "unit": "%",
+      "as_of": "9 Aug 2026",
+      "source_ids": [
+        "selfbuilt-src6"
+      ],
+      "verify": "fetched",
+      "note": "14.40 lakh of 18.38 lakh sanctions."
+    },
+    {
+      "id": "selfbuilt-s6",
+      "label": "Housing loan value above Rs 10 lakh tickets",
+      "value": "93",
+      "unit": "% of amount outstanding",
+      "as_of": "Mar 2024",
+      "source_ids": [
+        "selfbuilt-src5"
+      ],
+      "verify": "fetched",
+      "note": "68% of loan units."
+    },
+    {
+      "id": "selfbuilt-s7",
+      "label": "Finance needed for self-built houses",
+      "value": "Rs 5.79 lakh crore",
+      "unit": "",
+      "as_of": "Nov 2025",
+      "source_ids": [
+        "selfbuilt-src5"
+      ],
+      "verify": "fetched",
+      "note": "For 1.6 crore houses needing loans (Habitat/Sa-Dhan)."
+    },
+    {
+      "id": "selfbuilt-s8",
+      "label": "Delhi PM-UDAY ownership documents issued",
+      "value": "around 40,000",
+      "unit": "documents",
+      "as_of": "31 Mar 2026",
+      "source_ids": [
+        "selfbuilt-src7"
+      ],
+      "verify": "snippet",
+      "note": "For 1,731 unauthorised colonies notified 2019."
+    },
+    {
+      "id": "selfbuilt-s9",
+      "label": "Telangana LRS applications",
+      "value": "25.67",
+      "unit": "lakh",
+      "as_of": "30 Apr 2025",
+      "source_ids": [
+        "selfbuilt-src11"
+      ],
+      "verify": "fetched",
+      "note": "Rs 1,720 crore collected."
+    },
+    {
+      "id": "selfbuilt-s13",
+      "label": "Telangana LRS applicants who paid fees, share",
+      "value": "20.0",
+      "unit": "%",
+      "as_of": "30 Apr 2025",
+      "source_ids": [
+        "selfbuilt-src11"
+      ],
+      "verify": "fetched",
+      "note": "Computed from 5.14 lakh paid and 25.67 lakh applications (30 Apr 2025). Applications include about 5.67 lakh rejected.",
+      "computed": true,
+      "derived_from": [
+        "selfbuilt-s9",
+        "selfbuilt-t1"
+      ],
+      "auto": "viz1"
+    },
+    {
+      "id": "selfbuilt-s10",
+      "label": "Nagpur Gunthewari plots regularised",
+      "value": "about 1,000",
+      "unit": "of about 1.5 lakh applicants",
+      "as_of": "9 Feb 2026",
+      "source_ids": [
+        "selfbuilt-src13"
+      ],
+      "verify": "fetched",
+      "note": "About 0.7% completion."
+    },
+    {
+      "id": "selfbuilt-s11",
+      "label": "Delhi house collapses (Delhi Fire Services)",
+      "value": "247",
+      "unit": "collapses",
+      "as_of": "FY2024-25",
+      "source_ids": [
+        "selfbuilt-src16"
+      ],
+      "verify": "snippet",
+      "note": "Up over 55%; Mustafabad Apr 2025 killed 11."
+    },
+    {
+      "id": "selfbuilt-s12",
+      "label": "Kerala LIFE Mission houses completed",
+      "value": "5,00,364",
+      "unit": "houses",
+      "as_of": "24 Feb 2026",
+      "source_ids": [
+        "selfbuilt-src14"
+      ],
+      "verify": "snippet",
+      "note": "Of 6,04,046 sanctioned; largely beneficiary-built."
+    }
+  ],
+  "charts": [
+    {
+      "id": "selfbuilt-c1",
+      "title": "How households finance building or buying a house, 2018",
+      "type": "hbar",
+      "unit": "% of building households",
+      "x_label": "Source",
+      "series": [
+        {
+          "name": "Rural",
+          "points": [
+            {
+              "x": "Own source",
+              "y": 83.9
+            },
+            {
+              "x": "Government",
+              "y": 25.9
+            },
+            {
+              "x": "Friends/relatives",
+              "y": 16.2
+            },
+            {
+              "x": "Bank",
+              "y": 6.7
+            },
+            {
+              "x": "Moneylender",
+              "y": 7.9
+            },
+            {
+              "x": "SHG",
+              "y": 2.8
+            }
+          ]
+        },
+        {
+          "name": "Urban",
+          "points": [
+            {
+              "x": "Own source",
+              "y": 87.8
+            },
+            {
+              "x": "Government",
+              "y": 10.0
+            },
+            {
+              "x": "Friends/relatives",
+              "y": 17.0
+            },
+            {
+              "x": "Bank",
+              "y": 14.3
+            },
+            {
+              "x": "Moneylender",
+              "y": 5.4
+            },
+            {
+              "x": "SHG",
+              "y": 3.5
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "selfbuilt-src4"
+      ],
+      "note": "NSS 76, Statement 26; multiple responses allowed."
+    },
+    {
+      "id": "selfbuilt-c2",
+      "title": "Telangana LRS: applications vs fees paid, Apr 2025",
+      "type": "bar",
+      "unit": "lakh",
+      "x_label": "Area",
+      "series": [
+        {
+          "name": "Applications",
+          "points": [
+            {
+              "x": "Statewide",
+              "y": 25.67
+            },
+            {
+              "x": "CDMA (156 ULBs)",
+              "y": 15.37
+            },
+            {
+              "x": "HMDA",
+              "y": 3.44
+            }
+          ]
+        },
+        {
+          "name": "Paid",
+          "points": [
+            {
+              "x": "Statewide",
+              "y": 5.14
+            },
+            {
+              "x": "CDMA (156 ULBs)",
+              "y": 3.24
+            },
+            {
+              "x": "HMDA",
+              "y": 0.64
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "selfbuilt-src11"
+      ],
+      "note": "CDMA issued 87,153 proceedings."
+    },
+    {
+      "id": "selfbuilt-c3",
+      "title": "Age of owned dwellings, 2018",
+      "type": "donut",
+      "unit": "% of owned dwellings",
+      "x_label": "Age",
+      "series": [
+        {
+          "name": "All-India",
+          "points": [
+            {
+              "x": "Less than 1 year",
+              "y": 1.6
+            },
+            {
+              "x": "1 to 5 years",
+              "y": 8.1
+            },
+            {
+              "x": "5 to 40 years",
+              "y": 76.8
+            },
+            {
+              "x": "40 years or more",
+              "y": 12.7
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "selfbuilt-src4"
+      ],
+      "note": "NSS 76."
+    },
+    {
+      "id": "selfbuilt-c4",
+      "title": "Delhi PM-UDAY ownership documents issued",
+      "type": "bar",
+      "unit": "documents",
+      "x_label": "Date",
+      "series": [
+        {
+          "name": "Conveyance deeds and authorisation slips",
+          "points": [
+            {
+              "x": "26 Feb 2021",
+              "y": 4731
+            },
+            {
+              "x": "31 Mar 2026",
+              "y": 40000
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "selfbuilt-src8",
+        "selfbuilt-src7"
+      ],
+      "note": "2026 value is 'around 40,000'; 61,184 applications by Feb 2021."
+    },
+    {
+      "id": "selfbuilt-c5",
+      "title": "Regularisation completion rates",
+      "type": "bar",
+      "unit": "% of applications",
+      "x_label": "Scheme",
+      "series": [
+        {
+          "name": "Completed",
+          "points": [
+            {
+              "x": "Nagpur Gunthewari (Feb 2026)",
+              "y": 0.7
+            },
+            {
+              "x": "Telangana LRS CDMA (Apr 2025)",
+              "y": 5.7
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "selfbuilt-src13",
+        "selfbuilt-src11"
+      ],
+      "note": "Percentages are the notes' arithmetic on cited counts."
+    },
+    {
+      "id": "selfbuilt-c6",
+      "title": "Telangana LRS: share of applicants who paid fees, Apr 2025",
+      "type": "hbar",
+      "unit": "% of applications",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Paid",
+          "points": [
+            {
+              "x": "Statewide",
+              "y": 20.0
+            },
+            {
+              "x": "CDMA (156 ULBs)",
+              "y": 21.1
+            },
+            {
+              "x": "HMDA",
+              "y": 18.6
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "selfbuilt-src11"
+      ],
+      "note": "Computed from applications and paid counts in the same table. Statewide applications include about 5.67 lakh rejected.",
+      "auto": "viz1",
+      "derived_from": [
+        "selfbuilt-t1"
+      ],
+      "computed": true
+    }
+  ],
+  "tables": [
+    {
+      "id": "selfbuilt-t1",
+      "title": "Telangana Layout Regularisation Scheme, 30 Apr 2025",
+      "columns": [
+        "Area",
+        "Applications",
+        "Paid",
+        "Proceedings issued",
+        "Revenue"
+      ],
+      "rows": [
+        [
+          "Statewide",
+          "25.67 lakh (about 5.67 lakh rejected)",
+          "5.14 lakh",
+          "NF",
+          "Rs 1,720 crore"
+        ],
+        [
+          "CDMA (156 ULBs)",
+          "15.37 lakh",
+          "3.24 lakh",
+          "87,153",
+          "Rs 1,169 crore"
+        ],
+        [
+          "HMDA",
+          "3.44 lakh",
+          "64,000",
+          "NF",
+          "Rs 189 crore"
+        ]
+      ],
+      "source_ids": [
+        "selfbuilt-src11"
+      ]
+    },
+    {
+      "id": "selfbuilt-t2",
+      "title": "Regularisation and tenure schemes",
+      "columns": [
+        "Scheme",
+        "Scale",
+        "Output",
+        "As of"
+      ],
+      "rows": [
+        [
+          "Delhi PM-UDAY",
+          "1,731 colonies (revamp covers 1,511)",
+          "around 40,000 documents",
+          "31 Mar 2026"
+        ],
+        [
+          "Karnataka B-khata",
+          "about 30 lakh unauthorised properties",
+          "about 2 lakh issued of about 10 lakh applications",
+          "undated (2025)"
+        ],
+        [
+          "Karnataka B-to-A khata",
+          "properties up to 1,000 sq m",
+          "1,169 applications in first week",
+          "Nov 2025"
+        ],
+        [
+          "Nagpur Gunthewari",
+          "about 1.5 lakh applicants",
+          "about 1,000 letters",
+          "9 Feb 2026"
+        ],
+        [
+          "Odisha JAGA",
+          "slum dwellers",
+          "2,54,672 land rights",
+          "Jul 2024"
+        ]
+      ],
+      "source_ids": [
+        "selfbuilt-src7",
+        "selfbuilt-src10",
+        "selfbuilt-src27",
+        "selfbuilt-src13",
+        "selfbuilt-src15"
+      ]
+    },
+    {
+      "id": "selfbuilt-t3",
+      "title": "Building permission easing for small plots",
+      "columns": [
+        "State",
+        "Rule"
+      ],
+      "rows": [
+        [
+          "Tamil Nadu",
+          "Self-certification for plots up to 2,500 sq ft, built-up up to 3,500 sq ft; later stilt plus two floors up to 10 m"
+        ],
+        [
+          "Kerala (Nov 2025)",
+          "Self-certification up to 300 sq m; setback 2 m to 1 m for small houses"
+        ],
+        [
+          "Delhi lal dora",
+          "Exempt from building regulations since 1957/1963"
+        ]
+      ],
+      "source_ids": [
+        "selfbuilt-src24",
+        "selfbuilt-src25",
+        "selfbuilt-src9"
+      ]
+    },
+    {
+      "id": "selfbuilt-t4",
+      "title": "Support actors for self-builders",
+      "columns": [
+        "Actor",
+        "Reach"
+      ],
+      "rows": [
+        [
+          "Mahila Housing Trust",
+          "4,97,983 households in 1,217 settlements (Jan 2026 brochure)"
+        ],
+        [
+          "Habitat for Humanity India",
+          "24,010 individuals via incremental building, FY22"
+        ],
+        [
+          "mHS City Lab",
+          "Pilot only; scale not reported"
+        ]
+      ],
+      "source_ids": [
+        "selfbuilt-src21",
+        "selfbuilt-src23",
+        "selfbuilt-src2"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Self-built share of housing",
+      "values": [
+        "more than 62% of urban stock (HUDCO citing GoI 2013)",
+        "about 67% of all stock (mHS, unsourced)",
+        "over 60% of Delhi housing (mHS paper)"
+      ],
+      "source_ids": [
+        "selfbuilt-src1",
+        "selfbuilt-src2",
+        "selfbuilt-src29"
+      ]
+    },
+    {
+      "topic": "BLC share of PMAY-U",
+      "values": [
+        "more than 60% of PMAY-U sanctions (HUDCO, 2022)",
+        "nearly 60% of new urban PMAY houses (CSE, 2022)",
+        "about 78% of PMAY-U 2.0 sanctions (PIB, Aug 2026)"
+      ],
+      "source_ids": [
+        "selfbuilt-src1",
+        "selfbuilt-src3",
+        "selfbuilt-src6"
+      ]
+    },
+    {
+      "topic": "Telangana LRS target and collections",
+      "values": [
+        "Rs 1,720 crore collected (30 Apr 2025)",
+        "Rs 1,863 crore vs Rs 20,000 crore target (early May 2025)",
+        "about Rs 2,000 crore vs Rs 10,000 crore expected",
+        "Rs 15,000 crore target (Telangana Today headline)"
+      ],
+      "source_ids": [
+        "selfbuilt-src11",
+        "selfbuilt-src12"
+      ]
+    },
+    {
+      "topic": "Mumbai C1 very dangerous buildings, 2025",
+      "values": [
+        "134 (pre-monsoon survey)",
+        "174 (Commissioner, Apr 2025)"
+      ],
+      "source_ids": [
+        "selfbuilt-src18",
+        "selfbuilt-src19"
+      ]
+    },
+    {
+      "topic": "Mahila Housing Trust reach",
+      "values": [
+        "4,97,983 households, 1,217 settlements (Jan 2026 brochure)",
+        "9,01,146 households, 1,392 settlements (website)"
+      ],
+      "source_ids": [
+        "selfbuilt-src21",
+        "selfbuilt-src22"
+      ]
+    },
+    {
+      "topic": "Dharavi tenement ineligibility",
+      "values": [
+        "2% ineligible (FPJ)",
+        "96% ineligible claim, refuted by NMDPL (FPJ)"
+      ],
+      "source_ids": [
+        "selfbuilt-src30"
+      ]
+    },
+    {
+      "topic": "Tamil Nadu unapproved layout deadline",
+      "values": [
+        "30 Jun 2027 (portal, Aug 2026)",
+        "extended indefinitely (earlier GO, DT Next)"
+      ],
+      "source_ids": [
+        "selfbuilt-src31"
+      ]
+    },
+    {
+      "topic": "Delhi collapses, Apr to Sep 2025",
+      "values": [
+        "384 collapses (Patriot, unverified)",
+        "not confirmed by second search"
+      ],
+      "source_ids": [
+        "selfbuilt-src16"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: Official or Census-based count of self-built vs developer-built stock.",
+    "NF: Share of new urban housing built informally, 2024-26.",
+    "NF: Population of Delhi's 1,731 unauthorised colonies.",
+    "NF: National count of informal settlements, 2025-26.",
+    "NF: Typical years to complete an incremental house.",
+    "NF: Thekedar market size, hardware-dealer counts, gold-loan share of housing finance.",
+    "NF: National count of non-engineered houses by seismic zone (primary source).",
+    "NF: Official cause report for Mustafabad collapse.",
+    "NF: Any state or national technical assistance programme for self-builders at scale.",
+    "NF: Census 2027 houselisting questions on self-built stock."
+  ],
+  "actors_mentioned": [
+    "HUDCO-HSMI",
+    "micro Home Solutions (mHS City Lab)",
+    "BASIX",
+    "CSE (Centre for Science and Environment)",
+    "Habitat for Humanity (Terwilliger Center, India)",
+    "Sa-Dhan",
+    "Mahila Housing Trust",
+    "Hunnarshala",
+    "Urbz",
+    "IIHS",
+    "NDMA",
+    "BMTPC",
+    "BIS",
+    "HLRN",
+    "Infra.Market",
+    "DDA",
+    "MCD",
+    "Delhi Fire Services",
+    "BMC",
+    "NMRDA",
+    "Telangana CDMA",
+    "HMDA",
+    "Kerala LIFE Mission",
+    "Odisha JAGA Mission",
+    "MoHUA",
+    "MoRD",
+    "MoSPI"
+  ],
+  "sources": [
+    {
+      "id": "selfbuilt-src1",
+      "title": "HUDCO Shelter Oct 2022, theme paper (p.20)",
+      "publisher": "HUDCO-HSMI",
+      "date": "Oct 2022",
+      "url": "https://hudco.org.in/writereaddata/EB/HUDCO-SHELTER-OCT22/files/basic-html/page20.html",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src2",
+      "title": "Enabling safety in self-construction practices",
+      "publisher": "NextBillion",
+      "date": "NF",
+      "url": "https://nextbillion.net/enabling-safety-in-self-construction-practices/",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src3",
+      "title": "Sustainable Self-Built Housing",
+      "publisher": "CSE",
+      "date": "2022",
+      "url": "https://cseindia.org/content/downloadreports/11427",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src4",
+      "title": "NSS Report 584 (76th round), Statement 26",
+      "publisher": "MoSPI",
+      "date": "23 Nov 2019",
+      "url": "https://mospi.gov.in/sites/default/files/publication_reports/Report_584_final_0.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src5",
+      "title": "A Primer on Deepening Access to Low-Income Housing Finance",
+      "publisher": "Habitat for Humanity Terwilliger Center and Sa-Dhan",
+      "date": "Nov 2025",
+      "url": "https://www.habitat.org/media/37271/view",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src6",
+      "title": "PMAY-U 2.0 sanctions by vertical",
+      "publisher": "PIB",
+      "date": "9 Aug 2026",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src7",
+      "title": "MCD to map 1,511 unauthorised colonies under revamped PM-UDAY framework",
+      "publisher": "ThePrint (PTI)",
+      "date": "Apr 2026",
+      "url": "https://theprint.in/india/mcd-to-map-1511-unauthorised-colonies-under-revamped-pm-uday-framework/2898900",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src8",
+      "title": "PM-UDAY uptake summary (Rajya Sabha)",
+      "publisher": "Housing.com / prithviestates",
+      "date": "Feb 2021",
+      "url": "https://prithviestates.com/?p=68040",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src9",
+      "title": "Delhi lal dora villages and building regulation",
+      "publisher": "The Patriot",
+      "date": "9 Jun 2026",
+      "url": "https://thepatriot.in/?p=86363",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src10",
+      "title": "Karnataka government to issue B-khata to 30 lakh unauthorised properties",
+      "publisher": "ETV Bharat",
+      "date": "Jan 2025",
+      "url": "https://etvbharat.com/en/!state/karnataka-government-to-issue-b-khata-to-30-lakh-unauthorised-properties-in-ulbs-enn25012705469",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src11",
+      "title": "Telangana LRS processing delays and revenue",
+      "publisher": "Hyderabad News Hunt",
+      "date": "30 Apr 2025",
+      "url": "https://hyderabadnewshunt.com/telangana-lrs-processing-delays-revenue",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src12",
+      "title": "Telangana govt targets to collect Rs 15,000 crore from LRS",
+      "publisher": "Telangana Today",
+      "date": "2025",
+      "url": "https://telanganatoday.com/telangana-govt-targets-to-collect-rs-15000-crore-from-lrs",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src13",
+      "title": "Only 1,000 of 1.5 lakh applicants get plots regularised under Gunthewari Act",
+      "publisher": "The Hitavada",
+      "date": "9 Feb 2026",
+      "url": "https://www.thehitavada.com/Encyc/2026/2/9/only-1000-of-15-lakh-applicants-get-plots-regularised-under-gunthewari-act-in-last-3-years.html",
+      "verify": "fetched"
+    },
+    {
+      "id": "selfbuilt-src14",
+      "title": "Kerala LIFE Mission 5 lakh homes",
+      "publisher": "Onmanorama",
+      "date": "23 Feb 2026",
+      "url": "https://www.onmanorama.com/news/kerala/2026/02/23/kerala-life-mission-5-lakh-homes.amp.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src15",
+      "title": "Over 2.54 lakh urban slum dwellers granted land rights under JAGA Mission",
+      "publisher": "OMMCOM",
+      "date": "Jul 2024",
+      "url": "https://ommcomnews.com/odisha-news/odisha-over-2-54-lakh-urban-slum-dwellers-granted-land-right-certificates-under-jaga-mission",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src16",
+      "title": "Delhi Fire Services building collapse data",
+      "publisher": "The Patriot",
+      "date": "2025",
+      "url": "https://thepatriot.in/?p=77115",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src17",
+      "title": "Mustafabad building collapse",
+      "publisher": "Scroll",
+      "date": "Apr 2025",
+      "url": "https://scroll.in/latest/1081499/scroll_in",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src18",
+      "title": "BMC identifies 134 dilapidated buildings in pre-monsoon survey",
+      "publisher": "Free Press Journal",
+      "date": "2025",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-news-bmc-identifies-134-dilapidated-buildings-in-pre-monsoon-survey-57-vacated-77-still-occupied",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src19",
+      "title": "BMC chief flags 174 dangerous buildings",
+      "publisher": "Free Press Journal",
+      "date": "Apr 2025",
+      "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-monsoon-preparedness-bmc-chief-ashwini-bhide-flags-174-dangerous-buildings-in-city-announces-10-per-cent-water-cut-from-may-15",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src20",
+      "title": "Forced Evictions in India: 2022 and 2023",
+      "publisher": "HLRN",
+      "date": "Mar 2024",
+      "url": "https://hlrn.org.in/documents/Forced_Evictions_2022_2023.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src21",
+      "title": "MHT brochure",
+      "publisher": "Mahila Housing Trust",
+      "date": "Jan 2026",
+      "url": "https://www.mahilahousingtrust.org/wp-content/uploads/2026/01/MHT-BROCHURE-FINAL-19-JANUARY-2026small.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src22",
+      "title": "MHT impact page",
+      "publisher": "Mahila Housing Trust",
+      "date": "NF",
+      "url": "https://www.mahilahousingtrust.org/impact/",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src23",
+      "title": "Habitat for Humanity India",
+      "publisher": "Habitat for Humanity",
+      "date": "FY22",
+      "url": "https://www.habitat.org/where-we-build/india",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src24",
+      "title": "Building permission exempted for smaller residences (Tamil Nadu)",
+      "publisher": "DT Next",
+      "date": "NF",
+      "url": "https://www.dtnext.in/amp/story/news/tamilnadu/building-permission-exempted-for-smaller-residences-768906",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src25",
+      "title": "Kerala simplifies building regulations",
+      "publisher": "PropNewsTime",
+      "date": "Nov 2025",
+      "url": "https://propnewstime.com/getdetailsStories/MjI2ODQ=/kerala-simplifies-building-regulations-to-speed-up-approvals-and-boost-transparency",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src26",
+      "title": "Surat building collapse claims 7 lives",
+      "publisher": "News on AIR",
+      "date": "Jul 2024",
+      "url": "https://www.newsonair.gov.in/surat-building-collapse-claims-7-lives-rescue-operations-conclude",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src27",
+      "title": "Karnataka B-khata to A-khata scheme sees poor start",
+      "publisher": "ETV Bharat",
+      "date": "Nov 2025",
+      "url": "https://www.etvbharat.com/en/state/karnataka-b-khata-to-a-khata-scheme-sees-poor-start-enn25111204591",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src28",
+      "title": "Infra.Market files DRHP through confidential route",
+      "publisher": "YourStory",
+      "date": "Oct 2025",
+      "url": "https://yourstory.com/2025/10/inframarket-files-drhp-through-confidential-route",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src29",
+      "title": "Brick by Brick: a model for self-built housing (mHS)",
+      "publisher": "Universitas Forum",
+      "date": "NF",
+      "url": "https://our-global-u.org/oguorg/en/download/Swati-Janu-BRICK_BY_BRICK_A_MODEL_FOR_SELF-BUILT_HO_3.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src30",
+      "title": "Dharavi redevelopment: only 2 per cent tenements declared ineligible",
+      "publisher": "Free Press Journal",
+      "date": "2025",
+      "url": "https://www.freepressjournal.in/mumbai/dharavi-redevelopment-project-only-2-per-cent-tenements-declared-ineligible-majority-eligible-for-new-housing",
+      "verify": "snippet"
+    },
+    {
+      "id": "selfbuilt-src31",
+      "title": "Tamil Nadu extends deadline for unapproved layout regularisation till June 2027",
+      "publisher": "Verified.RealEstate",
+      "date": "Aug 2026",
+      "url": "https://community.verified.realestate/article/tamil-nadu-extends-deadline-for-unapproved-layout-regularisation-till-june-2027-what-landowners-and-developers-should-know/",
+      "verify": "snippet"
+    }
+  ]
+}

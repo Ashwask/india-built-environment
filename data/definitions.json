@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "title": "Built-environment definitions that differ across Indian actors",
+  "as_of": "2026-12-24",
+  "notes": "tag fetched = read on source page; snippet = from search summary. NF items: SEBI/REIT affordable, NSS katcha wording, PLFS/NIC construction, Census dilapidated criteria, state definitions."
+ },
+ "definitions": [
+  {
+   "term": "affordable housing",
+   "definer": "MoHUA PMAY-U 2.0",
+   "definition_text": "Affordable House: A house having carpet area up to 60 sqm in Metros and 90 sqm in non-metro with house value of up to Rs 45 lakh.",
+   "thresholds": {
+    "carpet_sqm_metro": 60,
+    "carpet_sqm_nonmetro": 90,
+    "value_inr_lakh": 45
+   },
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched",
+   "date": "2024-09"
+  },
+  {
+   "term": "EWS / LIG / MIG",
+   "definer": "MoHUA PMAY-U 2.0",
+   "definition_text": "EWS: annual income up to Rs 3 lakh; LIG: Rs 3 lakh up to Rs 6 lakh; MIG: Rs 6 lakh up to Rs 9 lakh. States may redefine EWS with MoHUA concurrence.",
+   "thresholds": {
+    "EWS_max_inr_lakh": 3,
+    "LIG_max_inr_lakh": 6,
+    "MIG_max_inr_lakh": 9
+   },
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched",
+   "date": "2024-09"
+  },
+  {
+   "term": "EWS house",
+   "definer": "MoHUA PMAY-U 2.0",
+   "definition_text": "An all-weather single dwelling unit or a unit in a multi-storied super structure having carpet area of minimum 30 sqm and maximum up to 45 sqm with adequate basic civic services.",
+   "thresholds": {
+    "carpet_sqm_min": 30,
+    "carpet_sqm_max": 45
+   },
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched",
+   "date": "2024-09"
+  },
+  {
+   "term": "ISS eligible loan/house",
+   "definer": "MoHUA PMAY-U 2.0",
+   "definition_text": "Interest Subsidy Scheme: max loan value Rs 25 lakh, max house value Rs 35 lakh, subsidy up to Rs 1.80 lakh.",
+   "thresholds": {
+    "loan_max_inr_lakh": 25,
+    "house_value_max_inr_lakh": 35,
+    "subsidy_max_inr_lakh": 1.8
+   },
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched",
+   "date": "2024-09"
+  },
+  {
+   "term": "affordable residential apartment",
+   "definer": "GST Council / CBIC (Notif. 03/2019-CT(Rate))",
+   "definition_text": "Residential apartment with carpet area up to 60 sqm in metropolitan cities or 90 sqm elsewhere, and gross amount up to Rs 45 lakh; taxed 1% without ITC; metros = Bengaluru, Chennai, Delhi NCR (Delhi, Noida, Greater Noida, Ghaziabad, Gurgaon, Faridabad), Hyderabad, Kolkata, MMR.",
+   "thresholds": {
+    "carpet_sqm_metro": 60,
+    "carpet_sqm_nonmetro": 90,
+    "value_inr_lakh": 45,
+    "gst_rate_pct": 1
+   },
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1569106",
+   "tag": "snippet",
+   "date": "2019-03-29"
+  },
+  {
+   "term": "priority sector housing loan",
+   "definer": "RBI Master Directions PSL 2025 para 13.1",
+   "definition_text": "Housing loans to individuals for purchase/construction of a dwelling unit per family, subject to loan limit and dwelling cost cap by centre population (Census 2011 Table A-04).",
+   "thresholds": {
+    "pop_50lakh_plus": {
+     "loan_inr_lakh": 50,
+     "cost_cap_inr_lakh": 63
+    },
+    "pop_10_to_50lakh": {
+     "loan_inr_lakh": 45,
+     "cost_cap_inr_lakh": 57
+    },
+    "pop_below_10lakh": {
+     "loan_inr_lakh": 35,
+     "cost_cap_inr_lakh": 44
+    }
+   },
+   "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12799",
+   "tag": "fetched",
+   "date": "2025-03-24"
+  },
+  {
+   "term": "priority sector affordable housing project",
+   "definer": "RBI Master Directions PSL 2025 para 13.3-13.4",
+   "definition_text": "Loans to government agencies for dwelling units or slum clearance qualify if each unit is at most 60 sqm carpet; affordable housing project loans qualify if at least 50% of FAR/FSI is for units up to 60 sqm.",
+   "thresholds": {
+    "carpet_sqm_max": 60,
+    "far_share_min_pct": 50
+   },
+   "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12799",
+   "tag": "fetched",
+   "date": "2025-03-24"
+  },
+  {
+   "term": "affordable housing (tax)",
+   "definer": "Income Tax Act s.80-IBA / 80EEA",
+   "definition_text": "Carpet area up to 60 sqm (metros) or 90 sqm (elsewhere), stamp duty value up to Rs 45 lakh; approvals/loans till 31 Mar 2022.",
+   "thresholds": {
+    "carpet_sqm_metro": 60,
+    "carpet_sqm_nonmetro": 90,
+    "value_inr_lakh": 45,
+    "window_end": "2022-03-31"
+   },
+   "source": "https://www.incometaxindia.gov.in/w/section-80-iba-6",
+   "tag": "snippet",
+   "date": "2022-03-31"
+  },
+  {
+   "term": "affordable housing (market)",
+   "definer": "Anarock",
+   "definition_text": "Homes priced below Rs 40 lakh.",
+   "thresholds": {
+    "price_max_inr_lakh": 40
+   },
+   "source": "https://www.tribuneindia.com/news/business/luxury-houses-over-rs-1-5-crore-buying-up-by-24-as-affordable-homes-decline-anarock",
+   "tag": "snippet",
+   "date": "2025"
+  },
+  {
+   "term": "price segments (market)",
+   "definer": "Knight Frank India",
+   "definition_text": "Reports sales in bands below Rs 50 lakh, Rs 50 lakh to 1 crore, above Rs 1 crore; no formal 'affordable' label found.",
+   "thresholds": {
+    "band1_max_inr_lakh": 50,
+    "band2_max_inr_lakh": 100
+   },
+   "source": "https://content.knightfrank.com/research/3070/documents/en/india-real-estate-office-and-residential-market-h2-2025-12597.pdf",
+   "tag": "snippet",
+   "date": "2026-01"
+  },
+  {
+   "term": "carpet area",
+   "definer": "MoHUA PMAY-U 2.0 (RERA wording)",
+   "definition_text": "The net usable floor area of an apartment, excluding the area covered by the external walls, areas under services shafts, exclusive balcony or verandah area and exclusive open terrace area, but includes the area covered by the internal partition walls of the apartment.",
+   "thresholds": {},
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched",
+   "date": "2024-09"
+  },
+  {
+   "term": "pucca house",
+   "definer": "MoHUA PMAY-U 2.0",
+   "definition_text": "an all-weather dwelling unit (beneficiary must not own one anywhere in India)",
+   "thresholds": {},
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched",
+   "date": "2024-09"
+  },
+  {
+   "term": "pucca house",
+   "definer": "NSS (MoSPI)",
+   "definition_text": "House whose walls and roof are made of pucca materials such as burnt bricks, stone, cement, concrete, timber, iron or metal sheets; floor material not considered.",
+   "thresholds": {
+    "pucca_share_2018_pct": 83.3,
+    "semi_pucca_share_2018_pct": 12.5
+   },
+   "source": "https://ceda.ashoka.edu.in/how-many-indians-live-in-a-pucca-house-with-basic-amenities/",
+   "tag": "snippet",
+   "date": "2018"
+  },
+  {
+   "term": "kutcha house (targeting)",
+   "definer": "MoRD PMAY-G",
+   "definition_text": "Households with 0, 1 and 2 room houses with kutcha wall and kutcha roof are segregated and targeted.",
+   "thresholds": {
+    "rooms_max": 2
+   },
+   "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/nov/doc20241119437801.pdf",
+   "tag": "snippet",
+   "date": "2024-11"
+  },
+  {
+   "term": "damaged house (relief)",
+   "definer": "MHA SDRF/NDRF norms 2022-26",
+   "definition_text": "Fully/severely damaged pucca or kutcha house; partially damaged pucca vs kutcha; hut.",
+   "thresholds": {
+    "full_plain_inr": 120000,
+    "full_hilly_inr": 130000,
+    "partial_pucca_inr": 6500,
+    "partial_kutcha_inr": 4000,
+    "hut_inr": 8000
+   },
+   "source": "https://kokrajhar.assam.gov.in/sites/default/files/public_utility/Revised%20SDRF%20Norms%20%26%20Assistance.pdf",
+   "tag": "snippet",
+   "date": "2022-2026"
+  },
+  {
+   "term": "slum (notified)",
+   "definer": "Census of India 2011",
+   "definition_text": "All notified areas in a town or city notified as 'Slum' by State, UT Administration or Local Government under any Act including a 'Slum Act'.",
+   "thresholds": {},
+   "source": "https://ies.gov.in/arthapedia/concept/slums",
+   "tag": "fetched",
+   "date": "2011"
+  },
+  {
+   "term": "slum (recognised)",
+   "definer": "Census of India 2011",
+   "definition_text": "All areas recognised as 'Slum' by State, UT Administration or Local Government, Housing and Slum Boards, which may have not been formally notified as slum under any Act.",
+   "thresholds": {},
+   "source": "https://ies.gov.in/arthapedia/concept/slums",
+   "tag": "fetched",
+   "date": "2011"
+  },
+  {
+   "term": "slum (identified)",
+   "definer": "Census of India 2011; adopted by PMAY-U 2.0",
+   "definition_text": "A compact area of at least 300 population or about 60-70 households of poorly built congested tenements, in unhygienic environment usually with inadequate infrastructure and lacking in proper sanitary and drinking water facilities.",
+   "thresholds": {
+    "population_min": 300,
+    "households_approx": "60-70"
+   },
+   "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+   "tag": "fetched",
+   "date": "2011 / 2024-09"
+  },
+  {
+   "term": "slum area (statutory)",
+   "definer": "Slum Areas (Improvement and Clearance) Act 1956 s.3",
+   "definition_text": "Area may be declared a slum where buildings are unfit for human habitation or detrimental to safety, health or morals due to dilapidation, overcrowding, faulty design, poor ventilation, light or sanitation (as summarised).",
+   "thresholds": {},
+   "source": "https://ies.gov.in/arthapedia/concept/slums",
+   "tag": "fetched",
+   "date": "1956"
+  },
+  {
+   "term": "slum area (CSR)",
+   "definer": "MCA Companies Act Schedule VII item (xi)",
+   "definition_text": "any area declared as such by the Central Government or any State Government or any other competent authority under any law for the time being in force.",
+   "thresholds": {},
+   "source": "https://ca2013.com/schedule/schedule7-3/",
+   "tag": "fetched",
+   "date": "2014-08-06"
+  },
+  {
+   "term": "houseless household",
+   "definer": "Census of India 2011",
+   "definition_text": "Households who do not live in buildings or census houses but live in the open on roadside, pavements, in hume pipes, under flyovers and staircases, or in the open in places of worship.",
+   "thresholds": {},
+   "source": "https://hlrn.org.in/homelessness",
+   "tag": "snippet",
+   "date": "2011"
+  },
+  {
+   "term": "statutory town",
+   "definer": "Census of India",
+   "definition_text": "All places with a municipal corporation, municipality, cantonment board or notified town area committee.",
+   "thresholds": {},
+   "source": "https://ies.gov.in/arthapedia/concept/cities-and-towns",
+   "tag": "snippet",
+   "date": "2011"
+  },
+  {
+   "term": "census town",
+   "definer": "Census of India (RGI)",
+   "definition_text": "Population at least 5,000; at least 75% of male main workers in non-agricultural pursuits; density at least 400 persons per sq km; governed by gram panchayats.",
+   "thresholds": {
+    "population_min": 5000,
+    "male_nonag_share_min_pct": 75,
+    "density_min_per_sqkm": 400
+   },
+   "source": "https://cprindia.org/wp-content/uploads/2022/02/Census0Town0Final0Report.pdf",
+   "tag": "snippet",
+   "date": "2011"
+  },
+  {
+   "term": "dilapidated (house condition)",
+   "definer": "Census of India 2011",
+   "definition_text": "Census houses classified Good / Livable / Dilapidated; criteria not found.",
+   "thresholds": {
+    "good_pct": 53.1,
+    "livable_pct": 41.5,
+    "dilapidated_pct": 5.4
+   },
+   "source": "https://new.census.gov.in/nada/index.php/catalog/42574/download/46198/Census%20of%20India%202011-Houses%2C%20Household%20Amenities%20And%20Assets%20Data%202011%20-%20Visualizing%20Through%20Maps.pdf",
+   "tag": "snippet",
+   "date": "2011"
+  },
+  {
+   "term": "building or other construction work",
+   "definer": "BOCW Act 1996 s.2(1)(d) (now subsumed in OSH Code 2020, in force 21 Nov 2025)",
+   "definition_text": "the construction, alteration, repairs, maintenance or demolition, of or, in relation to, buildings, streets, roads, railways, tramways, airfields, ...",
+   "thresholds": {},
+   "source": "https://www.lawyersclubindia.com/section/-definitions--2830.asp",
+   "tag": "snippet",
+   "date": "1996"
+  },
+  {
+   "term": "building worker",
+   "definer": "BOCW Act 1996 s.2(1)(e)",
+   "definition_text": "any person employed to do any skilled, semi-skilled or unskilled, manual, supervisory, technical or clerical work for hire or reward; beneficiary = registered under s.12; ceases at 60 or after 90 days without such work (secondary).",
+   "thresholds": {
+    "beneficiary_age_cease": 60,
+    "inactive_days_cease": 90
+   },
+   "source": "https://corpbiz.io/learning/meaning-of-building-and-other-construction-workers/",
+   "tag": "snippet",
+   "date": "1996"
+  },
+  {
+   "term": "unorganised worker (e-Shram)",
+   "definer": "MoLE e-Shram",
+   "definition_text": "Worker aged 16-59 in the unorganised sector (home-based, self-employed, wage) or organised-sector worker not in ESIC/EPFO and not a government employee; not an income-tax payer.",
+   "thresholds": {
+    "age_min": 16,
+    "age_max": 59
+   },
+   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086193",
+   "tag": "snippet",
+   "date": "2024-12"
+  },
+  {
+   "term": "green building (rating)",
+   "definer": "IGBC (CII) / GRIHA (TERI)",
+   "definition_text": "Voluntary third-party rating systems; IGBC 33 rating systems, 20,012 registered projects, 16.33 bn sq ft (Aug 2026). GRIHA described as National Rating System for Green Buildings, developed by TERI with MNRE support.",
+   "thresholds": {
+    "igbc_projects": 20012,
+    "igbc_bn_sqft": 16.33
+   },
+   "source": "https://www.constructionworld.in/latest-construction-news/real-estate-news/cii-igbc-green-synergy-focuses-on-climate-resilient-development/96971",
+   "tag": "snippet",
+   "date": "2026-08-31"
+  },
+  {
+   "term": "energy-efficient building (code)",
+   "definer": "BEE (ECBC 2017 / ECSBC 2024)",
+   "definition_text": "Code compliance, mandatory only after state notification and bye-law incorporation; ECBC notified by 25 states/UTs by Dec 2024; ECSBC 2024 reportedly adopted by no state at time of 2026 NITI assessment.",
+   "thresholds": {
+    "states_ecbc_notified_dec2024": 25,
+    "ulbs_bye_laws": 476
+   },
+   "source": "https://www.impriindia.com/insights/policy-update/energy/",
+   "tag": "snippet",
+   "date": "2024-12"
+  },
+  {
+   "term": "green steel",
+   "definer": "Ministry of Steel Green Steel Taxonomy",
+   "definition_text": "Steel below 2.2 tCO2e per tonne finished steel; 5-star below 1.6, 4-star 1.6-2.0, 3-star 2.0-2.2.",
+   "thresholds": {
+    "max_tco2e_per_t": 2.2
+   },
+   "source": "https://steel.gov.in/node/680",
+   "tag": "snippet",
+   "date": "2024-12-12"
+  }
+ ]
+}

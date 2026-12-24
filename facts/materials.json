@@ -1,0 +1,1798 @@
+{
+ "lens": "materials",
+ "title": "Materials",
+ "takeaways": [
+  "India produced about 453 MT of cement in FY25 and used 163.7 MT of steel in FY26.",
+  "Housing and construction use about 43% of India's steel.",
+  "Fly ash is the only alternative material in very wide use: 96% of ash was used in 2024-25.",
+  "New C&D rules require 25% recycled content in large buildings by 2030-31.",
+  "PMAY-G eligibility counts mud, thatch and bamboo walls as kutcha, the deficit to replace."
+ ],
+ "headline_stats": [
+  {
+   "id": "materials-s1",
+   "label": "Cement production, FY25",
+   "value": "453",
+   "unit": "MT",
+   "as_of": "FY2024-25",
+   "source_ids": [
+    "materials-src1"
+   ],
+   "verify": "official",
+   "note": "Capacity about 690 MTPA (about 66% utilisation, arithmetic in notes). FY26 growth about 8.6% (ICRA via Global Cement)."
+  },
+  {
+   "id": "materials-s2",
+   "label": "Cement use per person",
+   "value": "290",
+   "unit": "kg/capita",
+   "as_of": "FY25",
+   "source_ids": [
+    "materials-src1"
+   ],
+   "verify": "official",
+   "note": "World average about 540 kg. UltraTech gives about 324 kg for FY26 (company figure)."
+  },
+  {
+   "id": "materials-s3",
+   "label": "Finished steel consumption, FY26",
+   "value": "163.7",
+   "unit": "MT",
+   "as_of": "FY2025-26",
+   "source_ids": [
+    "materials-src2"
+   ],
+   "verify": "official",
+   "note": "Up 7.6%. Ministry of Steel note gives 164.19 MT."
+  },
+  {
+   "id": "materials-s4",
+   "label": "Steel use per person",
+   "value": "115.7",
+   "unit": "kg/capita",
+   "as_of": "2025-26",
+   "source_ids": [
+    "materials-src4"
+   ],
+   "verify": "official",
+   "note": "World 209 kg, China 562.1 kg (2025). National Steel Policy target 158 kg by 2030-31."
+  },
+  {
+   "id": "materials-s5",
+   "label": "Housing and construction share of steel",
+   "value": "43",
+   "unit": "%",
+   "as_of": "year NF",
+   "source_ids": [
+    "materials-src5"
+   ],
+   "verify": "official",
+   "note": "Infrastructure takes a further 25%."
+  },
+  {
+   "id": "materials-s6",
+   "label": "Blended cement share of production",
+   "value": "76 to 78",
+   "unit": "%",
+   "as_of": "13 Jun 2026",
+   "source_ids": [
+    "materials-src7"
+   ],
+   "verify": "fetched",
+   "note": "CRISIL data. Clinker-to-cement ratio about 67.5% vs global about 75%. Other sources: 68% to 73%."
+  },
+  {
+   "id": "materials-s7",
+   "label": "Fly ash utilised, 2024-25",
+   "value": "96.34",
+   "unit": "%",
+   "as_of": "2024-25",
+   "source_ids": [
+    "materials-src14"
+   ],
+   "verify": "official",
+   "note": "318.8 Mt generated, 307.1 Mt utilised (CEA, 189 plants). PIB gives 340.11 / 332.63 Mt."
+  },
+  {
+   "id": "materials-s8",
+   "label": "Official C&D waste generation estimate",
+   "value": "150",
+   "unit": "Mt/yr",
+   "as_of": "BMTPC (cited 2020)",
+   "source_ids": [
+    "materials-src18"
+   ],
+   "verify": "fetched",
+   "note": "No scientific estimate exists. Unofficial estimates are 3 to 5 times higher."
+  },
+  {
+   "id": "materials-s9",
+   "label": "Recycled content mandate in buildings, 2030-31",
+   "value": "25",
+   "unit": "%",
+   "as_of": "Rules in force 1 Apr 2026",
+   "source_ids": [
+    "materials-src19"
+   ],
+   "verify": "fetched",
+   "note": "5% in 2026-27. Projects of 20,000 m2 or more and all road projects. Gazette text not read."
+  },
+  {
+   "id": "materials-s10",
+   "label": "Delhi-NCR kilns still using coal",
+   "value": "72",
+   "unit": "% of 152 surveyed",
+   "as_of": "2026",
+   "source_ids": [
+    "materials-src26"
+   ],
+   "verify": "fetched",
+   "note": "77% of 128 in 2025, despite a CAQM coal ban."
+  },
+  {
+   "id": "materials-s11",
+   "label": "Households with kutcha walls, 2011",
+   "value": "34",
+   "unit": "% of households",
+   "as_of": "Census 2011",
+   "source_ids": [
+    "materials-src53",
+    "materials-src56"
+   ],
+   "verify": "official",
+   "note": "83.04 million of 246.69 million households: grass, thatch, bamboo, plastic, mud, unburnt brick or wood walls. PMAY-G eligibility targets kutcha walls and roofs."
+  },
+  {
+   "id": "materials-s12",
+   "label": "Commercial LC3 producers in India",
+   "value": "2",
+   "unit": "companies",
+   "as_of": "Feb 2026",
+   "source_ids": [
+    "materials-src37",
+    "materials-src38"
+   ],
+   "verify": "snippet",
+   "note": "JK Cement (Mangrol, 2025) and JK Lakshmi (Jaykaypuram, from 28 Jan 2026). National LC3 capacity: NF."
+  }
+ ],
+ "charts": [
+  {
+   "id": "materials-c1",
+   "title": "Steel use by sector",
+   "type": "donut",
+   "unit": "%",
+   "x_label": "Sector",
+   "series": [
+    {
+     "name": "Share",
+     "points": [
+      {
+       "x": "Housing and construction",
+       "y": 43
+      },
+      {
+       "x": "Infrastructure",
+       "y": 25
+      },
+      {
+       "x": "Engineering and packaging",
+       "y": 22
+      },
+      {
+       "x": "Automotive",
+       "y": 9
+      },
+      {
+       "x": "Defence",
+       "y": 1
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "materials-src5"
+   ],
+   "note": "Lok Sabha Standing Committee. Year of split not stated."
+  },
+  {
+   "id": "materials-c2",
+   "title": "Material use per person: India vs world",
+   "type": "bar",
+   "unit": "kg per capita",
+   "x_label": "Material",
+   "series": [
+    {
+     "name": "India",
+     "points": [
+      {
+       "x": "Cement (FY25)",
+       "y": 290
+      },
+      {
+       "x": "Steel (2025-26)",
+       "y": 115.7
+      }
+     ]
+    },
+    {
+     "name": "World",
+     "points": [
+      {
+       "x": "Cement (FY25)",
+       "y": 540
+      },
+      {
+       "x": "Steel (2025-26)",
+       "y": 209
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "materials-src1",
+    "materials-src4"
+   ],
+   "note": "Cement from Economic Survey; steel from Ministry of Steel (world figure for 2025)."
+  },
+  {
+   "id": "materials-c3",
+   "title": "Fly ash use by mode, 2024-25",
+   "type": "donut",
+   "unit": "% of utilisation",
+   "x_label": "Mode",
+   "series": [
+    {
+     "name": "Share",
+     "points": [
+      {
+       "x": "Roads and flyovers",
+       "y": 32
+      },
+      {
+       "x": "Cement",
+       "y": 27
+      },
+      {
+       "x": "Bricks and tiles",
+       "y": 14
+      },
+      {
+       "x": "Backfilling",
+       "y": 11
+      },
+      {
+       "x": "Mine filling",
+       "y": 10
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "materials-src16",
+    "materials-src15"
+   ],
+   "note": "PIB Aug 2025. Fly ash in bricks and blocks fell from 490 to 405 lakh t (2023-24 to 2024-25, CEA via Power Peak Digest)."
+  },
+  {
+   "id": "materials-c4",
+   "title": "C&D Rules 2025: EPR recycling targets",
+   "type": "line",
+   "unit": "% of waste",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "EPR recycling target",
+     "points": [
+      {
+       "x": "2025-26",
+       "y": 25
+      },
+      {
+       "x": "2026-27",
+       "y": 50
+      },
+      {
+       "x": "2027-28",
+       "y": 75
+      },
+      {
+       "x": "2028-29",
+       "y": 100
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "materials-src20",
+    "materials-src19"
+   ],
+   "note": "Secondary summaries; gazette text not opened."
+  },
+  {
+   "id": "materials-c5",
+   "title": "Cement capacity by region",
+   "type": "hbar",
+   "unit": "MTPA",
+   "x_label": "Region",
+   "series": [
+    {
+     "name": "Capacity",
+     "points": [
+      {
+       "x": "South",
+       "y": 221
+      },
+      {
+       "x": "East",
+       "y": 135
+      },
+      {
+       "x": "North",
+       "y": 127
+      },
+      {
+       "x": "Central",
+       "y": 91
+      },
+      {
+       "x": "West",
+       "y": 89
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "materials-src8"
+   ],
+   "note": "IBEF Feb 2026. Sum about 663 MTPA."
+  },
+  {
+   "id": "materials-c6",
+   "title": "Walling material production, 2020-21",
+   "type": "hbar",
+   "unit": "Mt",
+   "x_label": "Material",
+   "series": [
+    {
+     "name": "Production",
+     "points": [
+      {
+       "x": "Red bricks",
+       "y": 750
+      },
+      {
+       "x": "Fly ash bricks",
+       "y": 20
+      },
+      {
+       "x": "AAC",
+       "y": 4.5
+      },
+      {
+       "x": "Hollow clay",
+       "y": 0.2
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "materials-src6"
+   ],
+   "note": "NITI 2026 Fig. 3.4."
+  },
+  {
+   "id": "materials-c7",
+   "title": "Kutcha materials, Census 2001 vs 2011",
+   "type": "bar",
+   "unit": "% of households",
+   "x_label": "",
+   "series": [
+    {
+     "name": "2001",
+     "points": [
+      {
+       "x": "Roofs of grass, thatch, bamboo, wood, mud",
+       "y": 27.7
+      },
+      {
+       "x": "Walls of mud or unburnt brick",
+       "y": 39.7
+      },
+      {
+       "x": "Mud floors",
+       "y": 72.3
+      }
+     ]
+    },
+    {
+     "name": "2011",
+     "points": [
+      {
+       "x": "Roofs of grass, thatch, bamboo, wood, mud",
+       "y": 20.0
+      },
+      {
+       "x": "Walls of mud or unburnt brick",
+       "y": 30.5
+      },
+      {
+       "x": "Mud floors",
+       "y": 62.6
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "materials-src54"
+   ],
+   "note": "Secondary source; check against Census tables.",
+   "auto": "viz1",
+   "derived_from": [
+    "materials-t4"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "materials-t1",
+   "title": "C&D waste generation estimates by agency",
+   "columns": [
+    "Agency",
+    "Year",
+    "Estimate (Mt/yr)"
+   ],
+   "rows": [
+    [
+     "MoUD",
+     "2000",
+     "10 to 12"
+    ],
+    [
+     "TIFAC",
+     "2001",
+     "12 to 15"
+    ],
+    [
+     "MoEF",
+     "2010",
+     "10 to 12"
+    ],
+    [
+     "CSE",
+     "2013",
+     "530"
+    ],
+    [
+     "MoUD",
+     "2015",
+     "10 to 12"
+    ],
+    [
+     "Development Alternatives and GIZ",
+     "2015",
+     "750"
+    ],
+    [
+     "MoEFCC",
+     "2016",
+     "530"
+    ],
+    [
+     "BMTPC",
+     "2017",
+     "165 to 175"
+    ],
+    [
+     "BMTPC",
+     "2018",
+     "about 100"
+    ],
+    [
+     "MoHUA projection",
+     "2024",
+     "150 to 500"
+    ]
+   ],
+   "source_ids": [
+    "materials-src17",
+    "materials-src19"
+   ]
+  },
+  {
+   "id": "materials-t2",
+   "title": "Standards for alternative and earthen materials",
+   "columns": [
+    "Standard",
+    "Covers",
+    "Status"
+   ],
+   "rows": [
+    [
+     "IS 18189:2023",
+     "LC3 (about 50% clinker)",
+     "Current"
+    ],
+    [
+     "IS 1725:2023",
+     "Stabilised soil blocks",
+     "Current (2013 edition replaced)"
+    ],
+    [
+     "IS 17165:2020",
+     "Manufacture of stabilised soil blocks",
+     "Current"
+    ],
+    [
+     "IS 15912:2018",
+     "Structural design using bamboo",
+     "Draft revision Nov 2024"
+    ],
+    [
+     "IS 383:2016",
+     "Recycled aggregate up to 20% (M25) and 25% (non-structural)",
+     "Current"
+    ],
+    [
+     "IS 13827:1993",
+     "Earthquake resistance of earthen buildings",
+     "Reaffirmed 2023 or 2018 (conflict)"
+    ],
+    [
+     "IS 2110:1980",
+     "In situ soil-cement walls",
+     "Reviewed 2023"
+    ]
+   ],
+   "source_ids": [
+    "materials-src36",
+    "materials-src49",
+    "materials-src50",
+    "materials-src51",
+    "materials-src52"
+   ]
+  },
+  {
+   "id": "materials-t3",
+   "title": "Alternative materials: scale signals",
+   "columns": [
+    "Material",
+    "Scale signal",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Fly ash",
+     "307.1 Mt utilised in 2024-25; about 92 Mt used by cement",
+     "materials-src14; materials-src78"
+    ],
+    [
+     "AAC blocks",
+     "Industry capacity 20 to 25 million m3; 250 to 300 km transport radius",
+     "materials-src46"
+    ],
+    [
+     "Fly ash bricks",
+     "About 2,800 units, 6.65 billion bricks/yr (draft estimate)",
+     "materials-src71"
+    ],
+    [
+     "C&D recycling",
+     "About 14,786 TPD capacity (Feb 2023); about 4% recovery of 150 Mt",
+     "materials-src21; materials-src22"
+    ],
+    [
+     "CSEB",
+     "Embodied energy 572.6 vs 6,122.5 MJ/m3 for fired brick (AVEI, self-reported)",
+     "materials-src66"
+    ],
+    [
+     "3D printing",
+     "L&T post office, 1,021 sq ft in 43 days; Tvasta villa, Pune (Feb 2025)",
+     "materials-src60; materials-src61"
+    ],
+    [
+     "Precast",
+     "Elematic says it supplied about 70 large precast plants",
+     "materials-src65"
+    ],
+    [
+     "BMTPC certification",
+     "69 Performance Appraisal Certificates (2020 handbook)",
+     "materials-src47"
+    ]
+   ],
+   "source_ids": [
+    "materials-src14",
+    "materials-src78",
+    "materials-src46",
+    "materials-src71",
+    "materials-src21",
+    "materials-src22",
+    "materials-src66",
+    "materials-src60",
+    "materials-src61",
+    "materials-src65",
+    "materials-src47"
+   ]
+  },
+  {
+   "id": "materials-t4",
+   "title": "Decline of kutcha materials, Census 2001 vs 2011 (secondary, verify)",
+   "columns": [
+    "Element",
+    "2001 (%)",
+    "2011 (%)"
+   ],
+   "rows": [
+    [
+     "Roofs of grass, thatch, bamboo, wood, mud",
+     "27.7",
+     "20.0"
+    ],
+    [
+     "Walls of mud or unburnt brick",
+     "39.7",
+     "30.5"
+    ],
+    [
+     "Mud floors",
+     "72.3",
+     "62.6"
+    ]
+   ],
+   "source_ids": [
+    "materials-src54"
+   ]
+  },
+  {
+   "id": "materials-t5",
+   "title": "Low-carbon material startups",
+   "columns": [
+    "Startup",
+    "Material",
+    "Latest signal",
+    "Source"
+   ],
+   "rows": [
+    [
+     "CarbonStrong (Bengaluru)",
+     "Binders from coal and steel by-products, up to 50% cement replacement",
+     "Rs 12.5 crore seed, Aug 2026 (Rainmatter among investors)",
+     "materials-src57"
+    ],
+    [
+     "Carbon Craft",
+     "Geopolymer wall claddings, carbon tiles",
+     "DST TDB support, Feb 2026",
+     "materials-src58"
+    ],
+    [
+     "Strawcture Eco (New Delhi)",
+     "Crop residue panels",
+     "USD 375,000 seed, 2022",
+     "materials-src59"
+    ],
+    [
+     "Gohemp",
+     "Hempcrete blocks",
+     "2 building projects, 17 jobs, DST funding",
+     "materials-src62"
+    ],
+    [
+     "Tvasta",
+     "3D concrete printing",
+     "First 3D-printed villa with Godrej, Feb 2025",
+     "materials-src61"
+    ]
+   ],
+   "source_ids": [
+    "materials-src57",
+    "materials-src58",
+    "materials-src59",
+    "materials-src62",
+    "materials-src61"
+   ]
+  },
+  {
+   "id": "materials-t6",
+   "title": "State M-sand policies",
+   "columns": [
+    "State",
+    "Policy",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Maharashtra",
+     "May 2025: M-sand compulsory in government works; Oct 2025: up to 100 units per district, mandatory share from 20%",
+     "materials-src32"
+    ],
+    [
+     "Tamil Nadu",
+     "9 Mar 2023: BIS certification and on-site lab mandatory",
+     "materials-src33"
+    ],
+    [
+     "Rajasthan",
+     "2024: M-sand units get full industry status under RIPS",
+     "materials-src34"
+    ],
+    [
+     "National",
+     "SSMG 2016 plus EMGSM 2020; EMGSM prevails on conflict",
+     "materials-src31"
+    ]
+   ],
+   "source_ids": [
+    "materials-src32",
+    "materials-src33",
+    "materials-src34",
+    "materials-src31"
+   ]
+  },
+  {
+   "id": "materials-t7",
+   "title": "Cement decarbonisation instruments",
+   "columns": [
+    "Instrument",
+    "Status",
+    "Source"
+   ],
+   "rows": [
+    [
+     "CCTS cement targets",
+     "Notified 8 Oct 2025, FY24 baseline; CSE says about 17% weaker than April 2025 draft",
+     "materials-src41"
+    ],
+    [
+     "Green steel taxonomy",
+     "About 90 producers rated, 12.40 MT certified (31 Mar 2026)",
+     "materials-src42"
+    ],
+    [
+     "Thermal substitution rate",
+     "About 6% industry average",
+     "materials-src43"
+    ],
+    [
+     "CCU testbeds",
+     "Five DST testbeds launched 11 May 2025",
+     "materials-src44"
+    ],
+    [
+     "NITI cement roadmap",
+     "Blended share to about 80% by 2030, 85% by 2050",
+     "materials-src45"
+    ],
+    [
+     "UltraTech scale",
+     "145.0 MT sold in FY26; 200.1 MTPA domestic capacity",
+     "materials-src9"
+    ],
+    [
+     "Market concentration",
+     "UltraTech plus Ambuja 51.2% of revenue in FY26",
+     "materials-src10"
+    ],
+    [
+     "LC3 at Jewar airport",
+     "Used for runway and one building complex (Jul 2026)",
+     "materials-src40"
+    ]
+   ],
+   "source_ids": [
+    "materials-src41",
+    "materials-src42",
+    "materials-src43",
+    "materials-src44",
+    "materials-src45",
+    "materials-src9",
+    "materials-src10",
+    "materials-src40"
+   ]
+  },
+  {
+   "id": "materials-t8",
+   "title": "Other cited context figures",
+   "columns": [
+    "Finding",
+    "Value",
+    "As of",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Sand demand vs legal supply",
+     "about 700 Mt/yr vs about 400 Mt (no primary citation)",
+     "NF",
+     "materials-src30"
+    ],
+    [
+     "Zig-zag kilns converted",
+     "6,443 (scope unclear); zig-zag cuts fuel about 20%",
+     "21 Dec 2023",
+     "materials-src28"
+    ],
+    [
+     "LC3 typical mix",
+     "50% clinker, 30% calcined clay, 15% limestone, gypsum; early commercial stage",
+     "NF",
+     "materials-src35"
+    ],
+    [
+     "Light House Projects",
+     "Six LHPs of over 1,000 houses each using GHTC-India technologies",
+     "2025",
+     "materials-src48"
+    ],
+    [
+     "Kath-Kuni decline drivers",
+     "Material scarcity, high cost, few mistris, concrete seen as modern",
+     "2023",
+     "materials-src55"
+    ],
+    [
+     "Green building materials market",
+     "USD 70 to 80 bn by 2030 (McKinsey via Villgro/Habitat)",
+     "4 Aug 2025",
+     "materials-src63"
+    ],
+    [
+     "Green building materials market",
+     "USD 15.5 bn (2025) to 32.2 bn (2032)",
+     "2025",
+     "materials-src72"
+    ],
+    [
+     "Habitat Matters (Godrej Properties and Xynteo)",
+     "Grants up to Rs 25 lakh per pilot",
+     "27 Aug 2026",
+     "materials-src64"
+    ],
+    [
+     "Cement price",
+     "about Rs 345 per bag, July 2026",
+     "Aug 2026",
+     "materials-src67"
+    ],
+    [
+     "Cement volume growth",
+     "8.6% in FY26 (citing ICRA)",
+     "2026",
+     "materials-src68"
+    ],
+    [
+     "AAC players",
+     "Magicrete, Biltech, BigBloc, BirlaNu, UltraTech, JK Lakshmi and others",
+     "NF",
+     "materials-src83"
+    ],
+    [
+     "Bricks and blocks market",
+     "USD 24.8 bn in 2025, AAC fastest growing (market research)",
+     "2025",
+     "materials-src84"
+    ]
+   ],
+   "source_ids": [
+    "materials-src30",
+    "materials-src28",
+    "materials-src35",
+    "materials-src48",
+    "materials-src55",
+    "materials-src63",
+    "materials-src72",
+    "materials-src64",
+    "materials-src67",
+    "materials-src68",
+    "materials-src83",
+    "materials-src84"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Installed cement capacity",
+   "values": [
+    "about 690 MTPA (Economic Survey)",
+    "about 714 MTPA (GEM)",
+    "668 Mt, Mar 2025 (IBEF)",
+    "720 to 730 MT grinding capacity by Mar 2026 (Infomerics)",
+    "about 663 MTPA regional sum (IBEF infographic, Feb 2026)"
+   ],
+   "source_ids": [
+    "materials-src1",
+    "materials-src11",
+    "materials-src69",
+    "materials-src12",
+    "materials-src8"
+   ]
+  },
+  {
+   "topic": "Blended cement share",
+   "values": [
+    "76 to 78% (CRISIL via BigMint)",
+    "about 73% (GCCA India, Nov 2025)",
+    "about 73% in 2020-21 (TERI)",
+    "about 68% (NBMCW)",
+    "70% (Global Cement)"
+   ],
+   "source_ids": [
+    "materials-src7",
+    "materials-src13",
+    "materials-src75",
+    "materials-src73",
+    "materials-src74"
+   ]
+  },
+  {
+   "topic": "Fly ash generated and used, 2024-25",
+   "values": [
+    "318.8 Mt generated, 307.1 Mt used (CEA)",
+    "340.11 Mt generated, 332.63 Mt used (PIB, Aug 2025)"
+   ],
+   "source_ids": [
+    "materials-src14",
+    "materials-src16"
+   ]
+  },
+  {
+   "topic": "C&D recycling capacity",
+   "values": [
+    "about 6,500 TPD, about 1% of generation (CSE 2020)",
+    "about 14,786 TPD (Rajya Sabha, Feb 2023)"
+   ],
+   "source_ids": [
+    "materials-src18",
+    "materials-src21"
+   ]
+  },
+  {
+   "topic": "Number of brick kilns",
+   "values": [
+    "about 44,000 satellite-mapped, partial (EGU25)",
+    "70,000 to 80,000 operational (CSE, 2022)",
+    "over one lakh (BEE)",
+    "about 1.40 lakh (government data cited 2015)",
+    "about 144,000 (World Bank)"
+   ],
+   "source_ids": [
+    "materials-src29",
+    "materials-src27",
+    "materials-src23",
+    "materials-src79",
+    "materials-src25"
+   ]
+  },
+  {
+   "topic": "Annual brick output",
+   "values": [
+    "about 250 billion (BEE)",
+    "about 233 billion (satellite estimate, 2017; Nature Sustainability 2023)",
+    "750 Mt red bricks in 2020-21 (NITI)"
+   ],
+   "source_ids": [
+    "materials-src23",
+    "materials-src24",
+    "materials-src70",
+    "materials-src6"
+   ]
+  },
+  {
+   "topic": "LC3 CO2 saving vs OPC",
+   "values": [
+    "30% (Wikipedia)",
+    "nearly 40% (IIT Madras)",
+    "up to 40% (JK Lakshmi, producer claim)"
+   ],
+   "source_ids": [
+    "materials-src76",
+    "materials-src77",
+    "materials-src38"
+   ]
+  },
+  {
+   "topic": "JK Cement LC3 commercial start",
+   "values": [
+    "June 2025 (LeadIT)",
+    "Aug 2025 (Construction World)"
+   ],
+   "source_ids": [
+    "materials-src39",
+    "materials-src37"
+   ]
+  },
+  {
+   "topic": "Finished steel consumption FY26",
+   "values": [
+    "163.7 MT (PIB, May 2026)",
+    "164.19 MT (Ministry of Steel note)"
+   ],
+   "source_ids": [
+    "materials-src2",
+    "materials-src3"
+   ]
+  },
+  {
+   "topic": "Kutcha roof share, 2011",
+   "values": [
+    "about 16% of households (MoHUPA compendium)",
+    "20.0% (secondary paper, possibly census-house base)"
+   ],
+   "source_ids": [
+    "materials-src53",
+    "materials-src54"
+   ]
+  },
+  {
+   "topic": "India bamboo area",
+   "values": [
+    "13.96 million ha (PIB, Aug 2025)",
+    "about 14.6 Mt/yr production at 1 to 3 t/ha (Meghalaya page)"
+   ],
+   "source_ids": [
+    "materials-src80",
+    "materials-src81"
+   ]
+  },
+  {
+   "topic": "3D-printed post office cost",
+   "values": [
+    "about Rs 23 lakh (3D Printing Industry)",
+    "Rs 23 lakh or Rs 26 lakh (The News Minute)"
+   ],
+   "source_ids": [
+    "materials-src60",
+    "materials-src82"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: CMA FY26 all-India cement capacity and production; DPIIT cement index FY26 full year.",
+  "NF: National LC3 capacity or production volume.",
+  "NF: Official national count of fly ash brick units.",
+  "NF: National zig-zag kiln conversion status after Dec 2023 (6,443 converted per Rajya Sabha, scope unclear).",
+  "NF: Brick production update after 2020-21.",
+  "NF: Ministry of Mines national sand demand estimate; M-sand share of fine aggregate.",
+  "NF: Karnataka and Telangana 2025-26 M-sand policies.",
+  "NF: Aggregates (crushed stone), flat glass and ceramic tile volumes.",
+  "NF: Current national count of C&D recycling plants and TPD capacity.",
+  "NF: Gazette text check of C&D Rules 2025 recycled-content schedule.",
+  "NF: Final CCTS cement plant count and sectoral average target.",
+  "NF: BIS standards for alternative materials published in 2025-26; current BMTPC PAC count.",
+  "NF: Like-for-like cost per sq ft for CSEB, rammed earth or bamboo vs RCC.",
+  "NF: Whether PMAY-G counts CSEB, rammed earth or bamboo houses as pucca.",
+  "NF: Bank, HFC or insurer policies on earthen or bamboo buildings.",
+  "NF: Census data on housing materials after 2011 (Census 2021 not held).",
+  "NF: Indian CLT or glulam manufacturers and capacity; mass timber code status."
+ ],
+ "actors_mentioned": [
+  "BIS",
+  "BMTPC",
+  "MoEFCC",
+  "BEE",
+  "CEA",
+  "CPCB",
+  "CAQM",
+  "NITI Aayog",
+  "Ministry of Steel",
+  "MoHUA",
+  "DST",
+  "Technology Development Board",
+  "NCCBM",
+  "GCCA India",
+  "TERI",
+  "CSE",
+  "CEEW",
+  "RMI",
+  "UltraTech",
+  "Ambuja/ACC (Adani)",
+  "Shree Cement",
+  "Dalmia Bharat",
+  "JK Cement",
+  "JK Lakshmi Cement",
+  "Nuvoco",
+  "JSW Cement",
+  "L&T",
+  "Elematic India",
+  "Magicrete",
+  "Biltech",
+  "BigBloc",
+  "FACT-RCF Building Products",
+  "CarbonStrong",
+  "Carbon Craft",
+  "Strawcture Eco",
+  "Gohemp",
+  "Tvasta",
+  "Simpliforge",
+  "Rainmatter",
+  "Social Alpha",
+  "Villgro",
+  "Habitat for Humanity Terwilliger Center",
+  "Godrej Properties",
+  "Xynteo",
+  "Auroville Earth Institute",
+  "Hunnarshala",
+  "Development Alternatives/TARA",
+  "IIT Madras",
+  "IIT Delhi",
+  "EPFL",
+  "Swiss SDC",
+  "Lodha"
+ ],
+ "sources": [
+  {
+   "id": "materials-src1",
+   "title": "Economic Survey, Industry chapter",
+   "publisher": "Ministry of Finance",
+   "date": "NF (FY25 data)",
+   "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap08.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src2",
+   "title": "Finished steel consumption FY2025-26",
+   "publisher": "PIB",
+   "date": "May 2026",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc202655864101.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src3",
+   "title": "Development of Indian Steel Sector since 2014-15",
+   "publisher": "Ministry of Steel",
+   "date": "Jun 2026",
+   "url": "https://steel.gov.in/sites/default/files/2026-06/Development%20of%20Indian%20Steel%20Sector%20since%202014-15_0.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src4",
+   "title": "Overview of Steel Sector, July 2026",
+   "publisher": "Ministry of Steel",
+   "date": "Jul 2026",
+   "url": "https://steel.gov.in/sites/default/files/2026-08/Overview%20of%20Steel%20Sector%2C%20July%2C%202026.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src5",
+   "title": "Standing Committee on Coal, Mines and Steel report 24",
+   "publisher": "Lok Sabha",
+   "date": "NF",
+   "url": "https://sansad.in/getFile/app/lsscommittee/Coal,%20Mines%20and%20Steel/18_Coal_Mines_and_Steel_24.pdf?source=app",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src6",
+   "title": "Scenarios Towards Viksit Bharat and Net Zero, Vol. 5: Buildings",
+   "publisher": "NITI Aayog",
+   "date": "Feb 2026",
+   "url": "https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src7",
+   "title": "Mapping Indian cement industry's sustainability parameters (CRISIL data)",
+   "publisher": "BigMint",
+   "date": "13 Jun 2026",
+   "url": "https://www.bigmint.co/insights/detail/mapping-indian-cement-industrys-sustainability-parameters-and-the-road-ahead-bigmint-report-759800",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src8",
+   "title": "Cement Infographic February 2026",
+   "publisher": "IBEF",
+   "date": "Feb 2026",
+   "url": "https://www.ibef.org/uploads/industry/Infrographics/large/Cement-Infographic-February-2026.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src9",
+   "title": "UltraTech Cement Q4FY26 results",
+   "publisher": "Aditya Birla Group",
+   "date": "2026",
+   "url": "https://www.adityabirla.com/media/press-releases/ultratech-cement-q4fy26-results-highest-ever-sales-volume-pbidt-and-pat-milestone-200-mtpa-capacity-reached/",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src10",
+   "title": "Cement consolidation (Crisil data)",
+   "publisher": "Business Standard",
+   "date": "2026",
+   "url": "https://www.business-standard.com/s/2gAh3WT",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src11",
+   "title": "Heavy Industry in India",
+   "publisher": "Global Energy Monitor",
+   "date": "NF",
+   "url": "https://www.gem.wiki/Heavy_Industry_in_India",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src12",
+   "title": "Cement Industry Outlook",
+   "publisher": "Infomerics",
+   "date": "NF",
+   "url": "https://infomericstorage.blob.core.windows.net/uploads/cement_industry_outlook_68b6dd0913.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src13",
+   "title": "Cement sector embraces decarbonisation (GCCA India)",
+   "publisher": "S&P Global",
+   "date": "Nov 2025",
+   "url": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/fertilizers/111725-indias-cement-sector-embraces-decarbonization-amid-robust-outlook-policy-push",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src14",
+   "title": "Report on ash generation and utilisation 2024-25 (CEA)",
+   "publisher": "Powerline",
+   "date": "26 Mar 2026",
+   "url": "https://powerline.net.in/2026/03/26/report-on-ash-generation-and-utilization-for-grid-connected-thermal-power-stations-for-the-year-2024-25/",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src15",
+   "title": "Fly ash utilisation reaches 96.34% in 2024-25",
+   "publisher": "Power Peak Digest",
+   "date": "2026",
+   "url": "https://powerpeakdigest.com/indias-fly-ash-utilisation-reaches-96-34-in-2024-25/",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src16",
+   "title": "Railways/NTPC fly ash conference",
+   "publisher": "PIB",
+   "date": "Aug 2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2160714",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src17",
+   "title": "C&D Waste Factsheet",
+   "publisher": "CSE",
+   "date": "Jun 2019",
+   "url": "https://cdn.cseindia.org/attachments/0.49371000_1560337022_Construction-demolition(C&D)-WasteFactsheet.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src18",
+   "title": "India recovers and recycles only about 1% of C&D waste",
+   "publisher": "CSE",
+   "date": "Sep 2020",
+   "url": "https://www.cseindia.org/india-manages-to-recover-and-recycle-only-about-1-per-cent-of-its-construction-and-demolition-10326",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src19",
+   "title": "New construction waste rules push for producers' accountability",
+   "publisher": "Mongabay India",
+   "date": "2 May 2025",
+   "url": "https://india.mongabay.com/2025/05/new-construction-waste-rules-push-for-producers-accountability-and-recycling/",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src20",
+   "title": "Environment (C&D) Waste Management Rules 2025",
+   "publisher": "Corporate Professionals",
+   "date": "14 Apr 2025",
+   "url": "https://www.corporateprofessionals.com/regulatoryupdate/environment-construction-and-demolition-waste-management-rules-2025/",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src21",
+   "title": "C&D waste processing capacity, PQ 259",
+   "publisher": "Rajya Sabha",
+   "date": "6 Feb 2023",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/739470/1/PQ_259_06022023_U395_p210_p210.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src22",
+   "title": "Why India needs to improve reuse of C&D waste",
+   "publisher": "IndiaSpend",
+   "date": "Jan 2026",
+   "url": "https://www.indiaspend.com/pollution/why-india-needs-to-improve-reuse-of-construction-demolition-waste-977492",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src23",
+   "title": "Brick sector energy mapping",
+   "publisher": "BEE",
+   "date": "2022",
+   "url": "https://beeindia.gov.in/sites/default/files/Brick_sector_Energy_Mapping.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src24",
+   "title": "Satellite estimate of brick production (arXiv 2412.04065)",
+   "publisher": "arXiv",
+   "date": "Dec 2024",
+   "url": "https://arxiv.org/pdf/2412.04065",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src25",
+   "title": "Brick kilns document",
+   "publisher": "World Bank",
+   "date": "NF",
+   "url": "https://openknowledge.worldbank.org/bitstreams/30c5bfb4-ea22-5e99-b0af-1eb35347f902/download",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src26",
+   "title": "Rules Without Reach: Delhi-NCR brick kiln survey",
+   "publisher": "CSE",
+   "date": "Jun 2026",
+   "url": "https://www.cseindia.org/despite-caqm-coal-ban-over-70-per-cent-of-brick-kilns-in-delhi-ncr-continued-using-coal-in-2025-26-finds-cse-survey-13153",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src27",
+   "title": "CSE welcomes MoEFCC notification on brick kilns",
+   "publisher": "Down To Earth",
+   "date": "Feb 2022",
+   "url": "https://www.downtoearth.org.in/pollution/cse-welcomes-moefcc-s-new-notification-on-brick-kilns-81663",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src28",
+   "title": "Zig-zag conversion, PQ 262",
+   "publisher": "Rajya Sabha",
+   "date": "21 Dec 2023",
+   "url": "https://rsdebate.nic.in/bitstream/123456789/745654/1/PQ_262_21122023_U2124_p160_p163.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src29",
+   "title": "Kiln mapping (EGU25-11020)",
+   "publisher": "EGU",
+   "date": "2025",
+   "url": "https://meetingorganizer.copernicus.org/EGU25/EGU25-11020.html",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src30",
+   "title": "Illegal sand mining",
+   "publisher": "Vajiram & Ravi",
+   "date": "NF",
+   "url": "https://vajiramandravi.com/current-affairs/illegal-sand-mining/",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src31",
+   "title": "MoEFCC counter affidavit, NGT OA 263/2025 (SSMG 2016 and EMGSM 2020)",
+   "publisher": "National Green Tribunal",
+   "date": "2025",
+   "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/COUNTER%20AFFIDAVIT%20BY%20R-1%20MOEF%20&%20CC%20IN%20OA%20NO.%20263%20of%202025%20Karan%20Singh%20Vs%20Ministry%20of%20Environment%20Forest%20and%20Climate%20Change.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src32",
+   "title": "Maharashtra overhauls M-sand policy",
+   "publisher": "Free Press Journal",
+   "date": "Oct 2025",
+   "url": "https://www.freepressjournal.in/mumbai/maharashtra-overhauls-m-sand-policy-district-collectors-get-more-powers-strict-action-for-quality-violations",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src33",
+   "title": "Tamil Nadu M-sand policy makes BIS certification mandatory",
+   "publisher": "DT Next",
+   "date": "9 Mar 2023",
+   "url": "https://www.dtnext.in/amp/story/news/tamilnadu/stalin-releases-new-m-sand-policy-making-bis-certification-mandatory",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src34",
+   "title": "Evaluating Rajasthan's M-sand policy",
+   "publisher": "IMPRI",
+   "date": "NF",
+   "url": "https://www.impriindia.com/insights/policy-update/sustainable-sand-governance-in-practice-evaluating-rajasthans-m-sand-policy/",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src35",
+   "title": "Unleashing the potential of LC3",
+   "publisher": "RMI",
+   "date": "NF",
+   "url": "https://rmi.org/resources/unleashing-the-potential-of-limestone-calcined-clay-cement/",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src36",
+   "title": "Compendium of Cement Standards",
+   "publisher": "BIS",
+   "date": "May 2025",
+   "url": "https://www.bis.gov.in/wp-content/uploads/2025/05/COMPENDIUM-OF-CEMENT-STANDARDS.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src37",
+   "title": "JK Cement starts LC3 production at Rajasthan plant",
+   "publisher": "Construction World",
+   "date": "Aug 2025",
+   "url": "https://www.constructionworld.in/amp/cement-news/jk-cement-starts-lc-3-production-at-rajasthan-plant/77029",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src38",
+   "title": "JK Lakshmi launches LC3 cement",
+   "publisher": "S&P Global",
+   "date": "11 Feb 2026",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/fertilizers/021126-indias-jk-lakshmi-cement-launches-lc3-product-targets-low-carbon-project-demand",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src39",
+   "title": "JK Cement joins LeadIT",
+   "publisher": "Industry Transition (LeadIT)",
+   "date": "27 Jan 2026",
+   "url": "https://www.industrytransition.org/indian-lc3-green-cement-pioneers-jkcement-joins-leadit/",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src40",
+   "title": "From a Swiss lab to Jewar's runway",
+   "publisher": "Business Today",
+   "date": "23 Jul 2026",
+   "url": "https://www.businesstoday.in/science/story/from-a-swiss-lab-to-jewars-runway-the-16-year-journey-of-a-cement-that-cuts-emissions-by-40-544880-2026-07-23",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src41",
+   "title": "India notifies GHG emission intensity targets for four sectors",
+   "publisher": "Down To Earth",
+   "date": "Oct 2025",
+   "url": "https://www.downtoearth.org.in/climate-change/india-notifies-ghg-emission-intensity-targets-for-four-sectors-delay-derails-ambition-further",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src42",
+   "title": "Green steel rated producers",
+   "publisher": "CEEW",
+   "date": "2026",
+   "url": "https://www.ceew.in/node/5062",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src43",
+   "title": "India's cement sector embraces decarbonisation (TSR)",
+   "publisher": "Global Cement",
+   "date": "Nov 2025",
+   "url": "https://www.globalcement.com/news/20131-india-s-cement-sector-embraces-decarbonisation-amidst-robust-outlook",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src44",
+   "title": "CCU testbeds for cement industry",
+   "publisher": "DST",
+   "date": "11 May 2025",
+   "url": "https://dst.gov.in/india-launches-first-cluster-ccu-testbeds-academia-industry-collaboration-cement-industry",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src45",
+   "title": "NITI Aayog unveils cement decarbonisation road map",
+   "publisher": "S&P Global",
+   "date": "22 Jan 2026",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/012226-indias-niti-aayog-unveils-cement-decarbonization-road-map-as-demand-rises",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src46",
+   "title": "BIGBLOC Q1 FY27 earnings call summary",
+   "publisher": "Investorstack",
+   "date": "2026",
+   "url": "https://www.investorstack.in/earnings-calls/bigbloc",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src47",
+   "title": "Performance Appraisal Certification Scheme Handbook 2020",
+   "publisher": "BMTPC",
+   "date": "2020",
+   "url": "https://www.bmtpc.org/DataFiles/CMS/file/PDF_Files/03_PACS_Handbook_BMTPC_2020.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src48",
+   "title": "Light House Projects",
+   "publisher": "PIB MoHUA",
+   "date": "2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2149389",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src49",
+   "title": "IS 1725 details",
+   "publisher": "BIS",
+   "date": "2023",
+   "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/knowyourstandards/Indian_standards/isdetails/NDQ4",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src50",
+   "title": "NBC revision draft incl. IS 15912:2018 bamboo",
+   "publisher": "BIS",
+   "date": "Nov 2024",
+   "url": "https://services.bis.gov.in/tmp/PCED21426947_20112024_1.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src51",
+   "title": "C&D Rules 2025: codes need an update (IS 383)",
+   "publisher": "Down To Earth",
+   "date": "2025",
+   "url": "https://www.downtoearth.org.in/waste/cd-waste-rules-2025-welcome-move-but-codes-need-an-update-now-more-than-ever",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src52",
+   "title": "BIS programme of work list (IS 13827, IS 2110)",
+   "publisher": "BIS",
+   "date": "2023",
+   "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/63/199",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src53",
+   "title": "State of Housing in India: A Statistical Compendium",
+   "publisher": "MoHUPA/NBO",
+   "date": "2013",
+   "url": "https://mohua.gov.in/upload/uploadfiles/files/Housing_in_India_Compendium_English_Version2.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src54",
+   "title": "Housing materials 2001 vs 2011 (secondary on Census)",
+   "publisher": "Oaji paper",
+   "date": "2015",
+   "url": "https://oaji.net/articles/2015/1115-1443863177.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src55",
+   "title": "Kath-Kuni: built to last",
+   "publisher": "Tribune",
+   "date": "2023",
+   "url": "https://www.tribuneindia.com/news/features/built-to-last-the-devastation-in-himachal-has-brought-the-focus-back-on-traditional-architecture-538618",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src56",
+   "title": "PMAY-G eligibility",
+   "publisher": "PIB",
+   "date": "2025",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2148468",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src57",
+   "title": "CarbonStrong raises Rs 12.5 crore",
+   "publisher": "Indian Cement Review",
+   "date": "Aug 2026",
+   "url": "https://indiancementreview.com/2026/08/carbonstrong-raises-rs-125-million-to-scale-low-carbon-cement-tech/",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src58",
+   "title": "TDB backs Carbon Craft",
+   "publisher": "Technology Development Board",
+   "date": "Feb 2026",
+   "url": "https://www.tdb.gov.in/node/2249",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src59",
+   "title": "Strawcture Eco raises USD 375,000 seed",
+   "publisher": "Entrepreneur",
+   "date": "2022",
+   "url": "https://www.entrepreneur.com/en-in/news-and-trends/strawcture-eco-raises-375000-in-seed-funding-round-led-by/421284",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src60",
+   "title": "L&T and IIT Madras 3D-printed post office",
+   "publisher": "3D Printing Industry",
+   "date": "2023",
+   "url": "https://3dprintingindustry.com/news/lt-and-iit-madras-develop-indias-first-3d-printed-post-office-in-just-43-days-224284/",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src61",
+   "title": "India's first 3D-printed villa (Tvasta, Godrej)",
+   "publisher": "YourStory",
+   "date": "Feb 2025",
+   "url": "https://yourstory.com/2025/02/india-first-3d-printed-villa",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src62",
+   "title": "Gohemp hempcrete",
+   "publisher": "The Wire (PR)",
+   "date": "NF",
+   "url": "https://m.thewire.in/article/ptiprnews/building-sustainable-futures-gohemp-transforms-crop-waste-into-livelihood-and-low-carbon-homes",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src63",
+   "title": "Villgro and Habitat for Humanity green building materials report",
+   "publisher": "Tribune/ANI PR",
+   "date": "4 Aug 2025",
+   "url": "https://www.tribuneindia.com/news/business/india-must-decarbonise-construction-villgro-and-habitat-for-humanitys-groundbreaking-report-maps-usd-70-billion-market-for-green-building-materials",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src64",
+   "title": "Habitat Matters",
+   "publisher": "Xynteo",
+   "date": "27 Aug 2026",
+   "url": "https://xynteo.com/habitat-matters/",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src65",
+   "title": "Elematic bets on India's precast",
+   "publisher": "Business India",
+   "date": "NF",
+   "url": "https://businessindia.co/magazine/corporate-report/elematic-group-bets-on-indias-construction-revolution-with-precast-technology",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src66",
+   "title": "Auroville Earth Institute: CSEB",
+   "publisher": "Auroville Earth Institute",
+   "date": "NF",
+   "url": "https://earth-auroville.com/compressed_stabilised_earth_block_en.php",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src67",
+   "title": "Cement prices and production, July 2026",
+   "publisher": "ICRA",
+   "date": "Aug 2026",
+   "url": "https://www.icra.in/Research/ViewResearchReport/volumes-rose-by-13-1-yoy-in-july-2026/7076",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src68",
+   "title": "ICRA expects continued growth for India into 2027",
+   "publisher": "Global Cement",
+   "date": "2026",
+   "url": "https://www.globalcement.com/news/20945-icra-expects-continued-growth-for-india-into-2027",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src69",
+   "title": "Cement India",
+   "publisher": "IBEF",
+   "date": "2026",
+   "url": "https://ibef.org/industry/cement-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src70",
+   "title": "Reconciliation of energy use disparities in brick production (Nature Sustainability 2023)",
+   "publisher": "IITH publications",
+   "date": "2023",
+   "url": "https://publications.iith.ac.in/pdf/publisher-pdf-fulltext-reconciliation-of-energy-use-disparities-in-brick-production",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src71",
+   "title": "Fly ash brick units (draft case study)",
+   "publisher": "APN-GCR",
+   "date": "c. 2020",
+   "url": "https://www.apn-gcr.org/wp-content/uploads/2020/09/1f1ab94ed4651ca0247734fec8c5245b.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src72",
+   "title": "Green Building Materials India market",
+   "publisher": "P&S Market Research",
+   "date": "2025",
+   "url": "https://www.psmarketresearch.com/market-analysis/india-green-building-materials-market-report",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src73",
+   "title": "From grey to green: decarbonising India's cement industry",
+   "publisher": "NBMCW",
+   "date": "NF",
+   "url": "https://www.nbmcw.com/product-technology/building-materials/from-grey-to-green-the-journey-towards-decarbonizing-indias-cement-industry.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src74",
+   "title": "Indian cement: an overview",
+   "publisher": "Global Cement",
+   "date": "NF",
+   "url": "https://www.globalcement.com/magazine/articles/1323-indian-cement-an-overview",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src75",
+   "title": "Decarbonization Roadmap for the Indian Cement Sector",
+   "publisher": "TERI",
+   "date": "2025",
+   "url": "https://teriin.org/files/Decarbonisation-Roadmap-for-the-Indian-Cement-Sector.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src76",
+   "title": "LC3",
+   "publisher": "Wikipedia",
+   "date": "NF",
+   "url": "https://en.wikipedia.org/wiki/Limestone_Calcined_Clay_Cement",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src77",
+   "title": "New cement potential to realise low carbon goals",
+   "publisher": "IIT Madras",
+   "date": "NF",
+   "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/new-cement-potential-realize-low-carbon-goals-construction",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src78",
+   "title": "India utilises 333Mt of fly ash in FY2025",
+   "publisher": "Global Cement",
+   "date": "2025",
+   "url": "https://globalcement.com/news/19802-india-utilises-333mt-of-fly-ash-in-the-2025-financial-year",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src79",
+   "title": "Brick kiln workers in India underpaid and exploited",
+   "publisher": "Down To Earth",
+   "date": "NF",
+   "url": "https://www.downtoearth.org.in/news/brick-kiln-workers-in-india-underpaid-and-exploited-48958",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src80",
+   "title": "Bamboo area and NBM",
+   "publisher": "PIB",
+   "date": "Aug 2025",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025829623001.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src81",
+   "title": "Meghalaya bamboo scheme page",
+   "publisher": "Government of Meghalaya",
+   "date": "NF",
+   "url": "https://www.meghalaya.gov.in/schemes/content/37891",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src82",
+   "title": "Post office in 45 days",
+   "publisher": "The News Minute",
+   "date": "2023",
+   "url": "https://www.thenewsminute.com/karnataka/post-office-45-days-all-you-need-know-about-bengaluru-s-3d-printed-building-175758",
+   "verify": "fetched"
+  },
+  {
+   "id": "materials-src83",
+   "title": "Infra.Market blog: top AAC block manufacturers",
+   "publisher": "Infra.Market",
+   "date": "NF",
+   "url": "https://infra.market/blog/top-5-aac-block-manufacturers-leading-the-indian-market",
+   "verify": "snippet"
+  },
+  {
+   "id": "materials-src84",
+   "title": "Ken Research India bricks and blocks market",
+   "publisher": "Ken Research",
+   "date": "NF",
+   "url": "https://www.kenresearch.com/india-bricks-and-blocks-market",
+   "verify": "snippet"
+  }
+ ]
+}

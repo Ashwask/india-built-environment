@@ -1,0 +1,203 @@
+{
+  "_about": "State-level indicators for India Built Environment dashboard. Compiled 2026-12-24. Blank CSV cells = not found or not in source. Tags: [fetched] = value read from the source table itself; NF = not found.",
+  "indicators": {
+    "urban_housing_shortage_2012_mn": {
+      "label": "Urban housing shortage (TG-12)",
+      "unit": "million households",
+      "year": "2012",
+      "source": "Report of the Technical Group on Estimation of Urban Housing Shortage (TG-12), NBO/MoHUPA; reproduced in MoHUPA 'State of Housing in India: A Statistical Compendium 2013', Table 27",
+      "url": "https://pmay-urban.gov.in/material/component4/Housing_in_India_Compendium_English_Version2.pdf",
+      "notes": "Andhra Pradesh value is undivided AP (includes Telangana); Telangana left blank. Jammu and Kashmir value includes Ladakh; Ladakh blank. Dadra and Nagar Haveli and Daman and Diu = DNH 0.05 + DD 0.01 (sum of two source rows). A&N printed as 0.00. Source rows sum to 18.78 (India total). Rural housing shortage (MoRD Working Group, 12th Plan) state table: NF.",
+      "tag": "[fetched]"
+    },
+    "pmayg_sanctioned": {
+      "label": "PMAY-G houses sanctioned (cumulative)",
+      "unit": "houses",
+      "year": "as on 16.07.2026",
+      "source": "Lok Sabha USQ 447 (21.07.2026), MoRD, Annexure-II 'State/UT wise progress under PMAY-G', via PIB 'Achievement of target under PMAY-G'",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309",
+      "notes": "Cumulative since 2016-17. PMAY-G not implemented in Delhi, Chandigarh, Puducherry (blank). Telangana printed as 0. India total 3,91,78,533; state rows sum exactly.",
+      "tag": "[fetched]"
+    },
+    "pmayg_completed": {
+      "label": "PMAY-G houses completed (cumulative)",
+      "unit": "houses",
+      "year": "as on 16.07.2026",
+      "source": "As pmayg_sanctioned",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287309",
+      "notes": "India total 3,10,33,500; state rows sum exactly. Telangana printed as 0.",
+      "tag": "[fetched]"
+    },
+    "pmayu_sanctioned": {
+      "label": "PMAY-U houses sanctioned",
+      "unit": "houses",
+      "year": "as on 14.12.2026",
+      "source": "MoHUA PMAY-U portal, 'States/UTs wise Progress under PMAY-U & PMAY-U 2.0'",
+      "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/68ac532590ee9-State_wise_for_web.pdf",
+      "notes": "COMBINED PMAY-U 1.0 + 2.0 (no state-wise 1.0-only table found). National split only: 1.0 = 106.48 lakh sanctioned; 2.0 = 22.72 lakh. Lakshadweep not in table (blank). State rows sum to 1,29,20,569; Grand Total 129.21 lakh.",
+      "tag": "[fetched]"
+    },
+    "pmayu_grounded": {
+      "label": "PMAY-U houses grounded",
+      "unit": "houses",
+      "year": "as on 14.12.2026",
+      "source": "As pmayu_sanctioned (column 'GeoTagged/Grounded')",
+      "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/68ac532590ee9-State_wise_for_web.pdf",
+      "notes": "PMAY-U 1.0 + 2.0 combined. State rows sum 1,17,84,157; Grand Total 121.85 lakh also includes 4.01 lakh JnNURM houses not assigned to states.",
+      "tag": "[fetched]"
+    },
+    "pmayu_completed": {
+      "label": "PMAY-U houses completed",
+      "unit": "houses",
+      "year": "as on 14.12.2026",
+      "source": "As pmayu_sanctioned (column 'Completed', not 'Occupied')",
+      "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/68ac532590ee9-State_wise_for_web.pdf",
+      "notes": "PMAY-U 1.0 + 2.0 combined. State rows sum 97,45,169; Grand Total 100.87 lakh includes 3.42 lakh JnNURM.",
+      "tag": "[fetched]"
+    },
+    "nfhs5_pucca_house_pct": {
+      "label": "Households living in a pucca house",
+      "unit": "% of households",
+      "year": "2019-21",
+      "source": "NFHS-5 (2019-21) India Report, IIPS/MoHFW, Table 2.7 'Housing characteristics by state/union territory'",
+      "url": "https://www.dhsprogram.com/pubs/pdf/FR375/FR375.pdf",
+      "notes": "Kutcha/semi-pucca share = 100 minus this value (not stored separately). Pucca as defined in NFHS-5 Table 2.6. India 60.3%. Covers all 36 States/UTs incl. Ladakh and Telangana.",
+      "tag": "[fetched]"
+    },
+    "census2011_slum_population": {
+      "label": "Slum population",
+      "unit": "persons",
+      "year": "2011",
+      "source": "ORGI, Primary Census Abstract for Slum 2011 (presentation, 30.09.2013), 'Number of statutory and slum reported towns with type wise slum population'",
+      "url": "https://asiaconverge.com/wp-content/uploads/2018/09/2013-09-26_Census-Slums.pdf",
+      "notes": "Official ORGI deck, retrieved from a third-party mirror (asiaconverge.com) because censusindia.gov.in original link was dead. Manipur, Daman and Diu, DNH and Lakshadweep reported no slums (0). AP undivided (incl. Telangana) and J&K incl. Ladakh; Telangana and Ladakh blank. India 6,54,94,604.",
+      "tag": "[fetched]"
+    },
+    "census2011_slum_pct_of_pop": {
+      "label": "Slum population share of total population",
+      "unit": "%",
+      "year": "2011",
+      "source": "Computed: ORGI slum population / Census 2011 A-01 total population (both official)",
+      "url": "https://asiaconverge.com/wp-content/uploads/2018/09/2013-09-26_Census-Slums.pdf",
+      "notes": "Division of two official counts, rounded to 2 dp. Cross-checked against NHSRC 'Analysis: Slum Population, Census 2011' (Oct 2013), which matches within 0.1 pt (Delhi 10.7, Sikkim 5.2 there). AP 12.04 is undivided AP; J&K 5.28 incl. Ladakh. India 5.4%.",
+      "tag": "[fetched]"
+    },
+    "nfhs5_clean_fuel_pct": {
+      "label": "Households using clean fuel for cooking",
+      "unit": "% of households",
+      "year": "2019-21",
+      "source": "NFHS-5 State Fact Sheets, Compendium Phase I and Phase II (IIPS/MoHFW, hosted by DHS Program), indicator 10, Total column",
+      "url": "https://dhsprogram.com/pubs/pdf/OF43/NFHS-5_India_and_State_Factsheet_Compendium_Phase-I.pdf ; https://dhsprogram.com/pubs/pdf/OF43/NFHS-5_India_and_State_Factsheet_Compendium_Phase-II.pdf",
+      "notes": "Clean fuel = electricity, LPG/natural gas, biogas. Phase I states surveyed 2019-20, Phase II 2020-21. Chandigarh has no rural sample (urban = total = 95.8). India 58.6%. NFHS-6 fact sheets reportedly omit this indicator.",
+      "tag": "[fetched]"
+    },
+    "jjm_rural_tap_pct": {
+      "label": "Rural households with tap water connection (JJM)",
+      "unit": "% of rural households",
+      "year": "as on 15.12.2026",
+      "source": "Lok Sabha USQ 860 (24.12.2026), Ministry of Jal Shakti (DDWS), Annexure",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU860_3MrbsS.pdf",
+      "notes": "Delhi and Chandigarh not in table (blank). India 16,01,44,511 of 19,35,26,062 (82.75% per annexure). Household counts in scratchpad jjm_detail.csv.",
+      "tag": "[fetched]"
+    },
+    "ecbc_status": {
+      "label": "ECBC 2017 notified by state",
+      "unit": "categorical",
+      "year": "data as of 15.11.2025",
+      "source": "BEE and AEEE, State Energy Efficiency Index 2025, Table 3-3 'States which have notified ECBC 2017'",
+      "url": "https://beeindia.gov.in/WriteReadData/L45218/1386057920042276.pdf",
+      "notes": "'Notified (ECBC 2017)' for 27 States/UTs named. Blank = not named in the list (not confirmed 'not notified'): Bihar, Gujarat, J&K, Ladakh, Lakshadweep, Manipur, Nagaland, DNH&DD, Uttarakhand. No state found to have notified ECSBC 2024 or Eco Niwas Samhita; SEEI 2025 Table 3-5 lists 21 states with ENS at draft/under-approval stage (not encoded).",
+      "tag": "[fetched]"
+    },
+    "heat_action_plan": {
+      "label": "State named in NDMA/IMD heat action plan list",
+      "unit": "categorical (Yes/blank)",
+      "year": "2023 (list); count reaffirmed to 2026",
+      "source": "Lok Sabha USQ 924 (26.07.2023), MoES, 'Heat Action Plans (HAPs)'",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/1712/AU924.pdf?source=pqals",
+      "notes": "Answer says NDMA and IMD 'are working with 23 states ... to develop heat action plans'; 'Yes' means named among these 23, not proof of a finalised plan. Blank = not named. Later answers (2025, Feb 2026) keep '23 states' without naming them. CPR 2023 HAP database not used.",
+      "tag": "[fetched]"
+    },
+    "csr_slum_area_dev_cr": {
+      "label": "CSR spend: Slum Area Development",
+      "unit": "Rs crore",
+      "year": "",
+      "source": "MCA National CSR Portal (csr.gov.in)",
+      "url": "https://www.csr.gov.in/",
+      "notes": "NF for all states: portal blocks automated access (HTTP 403) and no state x sector table found in Parliament answers. National only (LS USQ 2501, 04.08.2025, Annexure-II): Slum Area Development Rs 38.82 cr in FY 2023-24 (Rs 94.22 cr FY 2022-23). No housing-specific sector exists on the portal.",
+      "tag": "NF"
+    },
+    "bocw_workers_registered": {
+      "label": "Construction workers registered with BOCW welfare boards (cumulative)",
+      "unit": "workers",
+      "year": "as on 31.03.2024",
+      "source": "Rajya Sabha USQ 411 (25.07.2024), MoLE, Annexure-I",
+      "url": "https://sansad.in/getFile/annex/265/AU411_2gQqdt.pdf?source=pqars",
+      "notes": "Cumulative since boards set up. West Bengal as of Jan 2024; Sikkim as on 31.03.2022. Ladakh not in table (J&K row 'excluding Ladakh'). DNH&DD = source row 'Dadra & Nagar Haveli' (Daman and Diu row empty in source). Delhi 91,987 conflicts sharply with RS USQ 1539 (12.02.2026): 14,96,933 registered as on 31.01.2026; use with care. India 5,65,16,292. No newer state-wise table found; BOCW Act subsumed into Labour Codes from 21.11.2025.",
+      "tag": "[fetched]"
+    },
+    "bocw_cess_collected_cr": {
+      "label": "BOCW cess collected (cumulative)",
+      "unit": "Rs crore",
+      "year": "as on 31.03.2024",
+      "source": "As bocw_workers_registered",
+      "url": "https://sansad.in/getFile/annex/265/AU411_2gQqdt.pdf?source=pqars",
+      "notes": "India Rs 1,12,331.09 cr. Same state caveats as registrations.",
+      "tag": "[fetched]"
+    },
+    "bocw_cess_spent_cr": {
+      "label": "BOCW cess spent (cumulative)",
+      "unit": "Rs crore",
+      "year": "as on 31.03.2024",
+      "source": "As bocw_workers_registered",
+      "url": "https://sansad.in/getFile/annex/265/AU411_2gQqdt.pdf?source=pqars",
+      "notes": "India Rs 64,193.90 cr. Kerala spent = collected as printed. West Bengal Rs 110.5 cr as printed.",
+      "tag": "[fetched]"
+    },
+    "structure_collapse_deaths": {
+      "label": "Deaths due to collapse of structure",
+      "unit": "deaths",
+      "year": "2023",
+      "source": "NCRB, Accidental Deaths and Suicides in India 2023, Table 1.10 (Contd.) 'Collapse of Structure (Total)'",
+      "url": "https://www.ncrb.gov.in/uploads/files/1ADSIPublication-2023.pdf",
+      "notes": "India 1,644 deaths (1,587 cases); houses/residential 1,125. Zeros are reported zeros. Breakdown by structure type in scratchpad ncrb_collapse_breakdown_2023.csv. ADSI 2024 not verified.",
+      "tag": "[fetched]"
+    },
+    "surya_ghar_installations": {
+      "label": "PM Surya Ghar rooftop solar installations",
+      "unit": "installations",
+      "year": "as on 31.07.2026",
+      "source": "Lok Sabha USQ 2806 (05.08.2026), MNRE, 'Response of States to Rooftop Solar Installations'",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2806_bFn9By.pdf",
+      "notes": "Installations, not households (one installation can cover several households). India 41,19,791 installations; state sum matches. Newer national total (LS AU516, 23.12.2026): 62,90,432 installations as on 18.12.2026, no state table.",
+      "tag": "[fetched]"
+    },
+    "seismic_zone_v_cities": {
+      "label": "Cities in seismic Zone V",
+      "unit": "categorical",
+      "year": "2021 (BIS IS 1893 Part 1: 2002 zoning)",
+      "source": "PIB, Ministry of Earth Sciences, 'Earthquake Early Warning System' (15.03.2021, Parliament reply)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1704836",
+      "notes": "'All cities' = AN, AR, AS, ML, MN, MZ, NL, TR; 'Some cities' = BR, GJ, HP, JK (Srinagar), UK, WB (Cooch Behar); 'None listed' = not named. City list, not area share; no state-wise Zone V area share found. Based on 2002 zoning map; any revised BIS map not checked.",
+      "tag": "[fetched]"
+    },
+    "census2011_urban_pct": {
+      "label": "Urban population share",
+      "unit": "% of population",
+      "year": "2011",
+      "source": "Census of India 2011, Table A-01 'Number of villages, towns, households, population and area'",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "notes": "Urban/total population. Telangana = sum of its 10 districts (2011 codes 532-541) and Andhra Pradesh = remaining 13 districts of undivided AP; Ladakh = Leh + Kargil districts, J&K = remaining 20. These use 2011 district boundaries (e.g. Khammam mandals later moved to AP), so TS 38.67% differs slightly from Telangana's published 38.88%. DNH&DD = sum of two UTs. India 31.14%.",
+      "tag": "[fetched]"
+    },
+    "census2011_population": {
+      "label": "Total population",
+      "unit": "persons",
+      "year": "2011",
+      "source": "As census2011_urban_pct",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/42526",
+      "notes": "Reference/denominator column. Same district-aggregation note for AP/TS and J&K/LA.",
+      "tag": "[fetched]"
+    }
+  }
+}

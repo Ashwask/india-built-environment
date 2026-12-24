@@ -1,0 +1,2178 @@
+{
+ "lens": "wash",
+ "title": "Water and sanitation",
+ "takeaways": [
+  "Rural tap coverage reached 82.73% by December 2026, but only 76% of taps fully work.",
+  "Cities split between sewers (3.45 crore homes) and septic systems (2.85 crore homes).",
+  "Only 32% of surveyed septic tanks have lined walls and bottoms.",
+  "Sewer and septic tank cleaning killed 332 workers from 2021 to June 2026.",
+  "JJM money returns in 2026-27, but the urban sanitation budget halves to Rs 2,500 crore."
+ ],
+ "headline_stats": [
+  {
+   "id": "wash-s1",
+   "label": "Rural households with tap connection",
+   "value": "82.73",
+   "unit": "% (16.01 crore of 19.35 crore)",
+   "as_of": "2026-12-15",
+   "source_ids": [
+    "wash-src3"
+   ],
+   "verify": "fetched",
+   "note": "State-reported on JJM-IMIS; counts connections, not working supply. Baseline Aug 2019: 16.7%."
+  },
+  {
+   "id": "wash-s2",
+   "label": "Tap connections fully functional (FA 2024)",
+   "value": "76",
+   "unit": "%",
+   "as_of": "Functionality Assessment 2024",
+   "source_ids": [
+    "wash-src1"
+   ],
+   "verify": "fetched",
+   "note": "98.1% of households in surveyed villages had a tap."
+  },
+  {
+   "id": "wash-s3",
+   "label": "Urban households on sewer vs septage",
+   "value": "3.45 crore vs 2.85 crore",
+   "unit": "households (AMRUT towns)",
+   "as_of": "City Water Balance Plans 2025",
+   "source_ids": [
+    "wash-src6"
+   ],
+   "verify": "fetched",
+   "note": "Of about 11.32 crore urban households. Ministry says 58% sewer, 42% septic in 500 cities."
+  },
+  {
+   "id": "wash-s4",
+   "label": "Septic tanks lined on walls and bottom",
+   "value": "32",
+   "unit": "% of surveyed tanks",
+   "as_of": "2026 (ASCI survey, 147 cities)",
+   "source_ids": [
+    "wash-src6"
+   ],
+   "verify": "fetched",
+   "note": "60% of urban households rely on untrained masons; about 43% of tanks lack an access chamber."
+  },
+  {
+   "id": "wash-s5",
+   "label": "Sewer and septic tank cleaning deaths",
+   "value": "332",
+   "unit": "deaths in 18 states/UTs",
+   "as_of": "2021-01-01 to 2026-06-30",
+   "source_ids": [
+    "wash-src14"
+   ],
+   "verify": "fetched",
+   "note": "193 FIRs in five years; no separate evaluation of mechanised cleaning."
+  },
+  {
+   "id": "wash-s6",
+   "label": "Treated wastewater capacity reused",
+   "value": "26",
+   "unit": "% (6,013 of 22,891 MLD)",
+   "as_of": "2026-08",
+   "source_ids": [
+    "wash-src5"
+   ],
+   "verify": "fetched",
+   "note": ""
+  },
+  {
+   "id": "wash-s7",
+   "label": "AMRUT 2.0 STP capacity operational",
+   "value": "658 of 6,815",
+   "unit": "MLD",
+   "as_of": "2026-08",
+   "source_ids": [
+    "wash-src5"
+   ],
+   "verify": "fetched",
+   "note": "AMRUT (first phase): 5,396 of 6,299 MLD operational."
+  },
+  {
+   "id": "wash-s13",
+   "label": "AMRUT 2.0 STP capacity operational, share",
+   "value": "9.7",
+   "unit": "%",
+   "as_of": "2026-08",
+   "source_ids": [
+    "wash-src5"
+   ],
+   "verify": "fetched",
+   "note": "Computed from 658 MLD operational and 6,815 MLD (Aug 2026).",
+   "computed": true,
+   "derived_from": [
+    "wash-s7"
+   ],
+   "auto": "viz1"
+  },
+  {
+   "id": "wash-s8",
+   "label": "JJM budget, 2026-27 BE",
+   "value": "67,670",
+   "unit": "Rs crore",
+   "as_of": "2026-27 BE",
+   "source_ids": [
+    "wash-src4"
+   ],
+   "verify": "fetched",
+   "note": "Up from Rs 17,000 crore (2025-26 RE). JJM extended to Dec 2028."
+  },
+  {
+   "id": "wash-s9",
+   "label": "SBM-Urban budget, 2026-27 BE",
+   "value": "2,500",
+   "unit": "Rs crore",
+   "as_of": "2026-27 BE",
+   "source_ids": [
+    "wash-src18"
+   ],
+   "verify": "snippet",
+   "note": "Half of 2025-26 BE (Rs 5,000 crore)."
+  },
+  {
+   "id": "wash-s10",
+   "label": "Schools with tap water",
+   "value": "89.62",
+   "unit": "% (9.23 lakh)",
+   "as_of": "2025",
+   "source_ids": [
+    "wash-src10"
+   ],
+   "verify": "fetched",
+   "note": "Anganwadis: 85.60% (9.66 lakh)."
+  },
+  {
+   "id": "wash-s11",
+   "label": "Chennai premises with functional RWH",
+   "value": "about 6 lakh of 10 lakh",
+   "unit": "premises",
+   "as_of": "survey 2025",
+   "source_ids": [
+    "wash-src23"
+   ],
+   "verify": "snippet",
+   "note": ""
+  },
+  {
+   "id": "wash-s12",
+   "label": "Hyderabad RWH compliance",
+   "value": "33",
+   "unit": "% of 23,239 permits requiring RWH",
+   "as_of": "2020 to 2025",
+   "source_ids": [
+    "wash-src24"
+   ],
+   "verify": "snippet",
+   "note": ""
+  }
+ ],
+ "charts": [
+  {
+   "id": "wash-c1",
+   "title": "Rural households with a reported tap connection (JJM)",
+   "type": "line",
+   "unit": "% of rural households",
+   "x_label": "Date",
+   "series": [
+    {
+     "name": "Coverage",
+     "points": [
+      {
+       "x": "2019-08-15",
+       "y": 16.7
+      },
+      {
+       "x": "2026-01-24",
+       "y": 81.56
+      },
+      {
+       "x": "2026-03-03",
+       "y": 81.71
+      },
+      {
+       "x": "2026-12-15",
+       "y": 82.73
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src1",
+    "wash-src2",
+    "wash-src3"
+   ],
+   "note": "Year-end values 2020 to 2025 not retrieved (NF). Counts connections, not functionality."
+  },
+  {
+   "id": "wash-c2",
+   "title": "JJM Functionality Assessment 2024: national results",
+   "type": "hbar",
+   "unit": "% of households",
+   "x_label": "",
+   "series": [
+    {
+     "name": "FA 2024",
+     "points": [
+      {
+       "x": "Tap in surveyed villages",
+       "y": 98.1
+      },
+      {
+       "x": "Water in past week",
+       "y": 87
+      },
+      {
+       "x": "Supply as per schedule",
+       "y": 84
+      },
+      {
+       "x": "At least 55 lpcd",
+       "y": 80
+      },
+      {
+       "x": "Free of bacteriological contamination",
+       "y": 76
+      },
+      {
+       "x": "Source free of chemical contamination",
+       "y": 81
+      },
+      {
+       "x": "Fully functional",
+       "y": 76
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src1"
+   ],
+   "note": "Main failure causes: pumps, damaged pipelines, electricity (PRS)."
+  },
+  {
+   "id": "wash-c3",
+   "title": "Urban households on sewer vs septage, by state (AMRUT towns)",
+   "type": "stacked",
+   "unit": "households",
+   "x_label": "State",
+   "series": [
+    {
+     "name": "Sewer",
+     "points": [
+      {
+       "x": "Andaman And Nicobar Islands",
+       "y": 0
+      },
+      {
+       "x": "Andhra Pradesh",
+       "y": 860598
+      },
+      {
+       "x": "Arunachal Pradesh",
+       "y": 0
+      },
+      {
+       "x": "Assam",
+       "y": 458
+      },
+      {
+       "x": "Bihar",
+       "y": 113180
+      },
+      {
+       "x": "Chandigarh",
+       "y": 313580
+      },
+      {
+       "x": "Chhattisgarh",
+       "y": 172640
+      },
+      {
+       "x": "Dadra & Nagar Haveli & Daman & Diu",
+       "y": 10121
+      },
+      {
+       "x": "Delhi",
+       "y": 2044571
+      },
+      {
+       "x": "Goa",
+       "y": 38013
+      },
+      {
+       "x": "Gujarat",
+       "y": 6043369
+      },
+      {
+       "x": "Haryana",
+       "y": 1923789
+      },
+      {
+       "x": "Himachal Pradesh",
+       "y": 82449
+      },
+      {
+       "x": "Jammu And Kashmir",
+       "y": 120073
+      },
+      {
+       "x": "Jharkhand",
+       "y": 66818
+      },
+      {
+       "x": "Karnataka",
+       "y": 3716788
+      },
+      {
+       "x": "Kerala",
+       "y": 55447
+      },
+      {
+       "x": "Ladakh",
+       "y": 4938
+      },
+      {
+       "x": "Lakshadweep",
+       "y": 0
+      },
+      {
+       "x": "Madhya Pradesh",
+       "y": 1050940
+      },
+      {
+       "x": "Maharashtra",
+       "y": 7500730
+      },
+      {
+       "x": "Manipur",
+       "y": 5814
+      },
+      {
+       "x": "Meghalaya",
+       "y": 0
+      },
+      {
+       "x": "Mizoram",
+       "y": 4158
+      },
+      {
+       "x": "Nagaland",
+       "y": 0
+      },
+      {
+       "x": "Odisha",
+       "y": 65609
+      },
+      {
+       "x": "Puducherry",
+       "y": 82872
+      },
+      {
+       "x": "Punjab",
+       "y": 2166759
+      },
+      {
+       "x": "Rajasthan",
+       "y": 1600595
+      },
+      {
+       "x": "Sikkim",
+       "y": 22909
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 1833189
+      },
+      {
+       "x": "Telangana",
+       "y": 1084908
+      },
+      {
+       "x": "Tripura",
+       "y": 3828
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 2112730
+      },
+      {
+       "x": "Uttarakhand",
+       "y": 141367
+      },
+      {
+       "x": "West Bengal",
+       "y": 1208601
+      }
+     ]
+    },
+    {
+     "name": "Septage",
+     "points": [
+      {
+       "x": "Andaman And Nicobar Islands",
+       "y": 48154
+      },
+      {
+       "x": "Andhra Pradesh",
+       "y": 1777495
+      },
+      {
+       "x": "Arunachal Pradesh",
+       "y": 23883
+      },
+      {
+       "x": "Assam",
+       "y": 384068
+      },
+      {
+       "x": "Bihar",
+       "y": 540895
+      },
+      {
+       "x": "Chandigarh",
+       "y": 1
+      },
+      {
+       "x": "Chhattisgarh",
+       "y": 1232456
+      },
+      {
+       "x": "Dadra & Nagar Haveli & Daman & Diu",
+       "y": 22030
+      },
+      {
+       "x": "Delhi",
+       "y": 77000
+      },
+      {
+       "x": "Goa",
+       "y": 38852
+      },
+      {
+       "x": "Gujarat",
+       "y": 1103177
+      },
+      {
+       "x": "Haryana",
+       "y": 407675
+      },
+      {
+       "x": "Himachal Pradesh",
+       "y": 53816
+      },
+      {
+       "x": "Jammu And Kashmir",
+       "y": 213352
+      },
+      {
+       "x": "Jharkhand",
+       "y": 686533
+      },
+      {
+       "x": "Karnataka",
+       "y": 1048151
+      },
+      {
+       "x": "Kerala",
+       "y": 375868
+      },
+      {
+       "x": "Ladakh",
+       "y": 0
+      },
+      {
+       "x": "Lakshadweep",
+       "y": 2246
+      },
+      {
+       "x": "Madhya Pradesh",
+       "y": 2991225
+      },
+      {
+       "x": "Maharashtra",
+       "y": 4159037
+      },
+      {
+       "x": "Manipur",
+       "y": 10626
+      },
+      {
+       "x": "Meghalaya",
+       "y": 31025
+      },
+      {
+       "x": "Mizoram",
+       "y": 6712
+      },
+      {
+       "x": "Nagaland",
+       "y": 911
+      },
+      {
+       "x": "Odisha",
+       "y": 520093
+      },
+      {
+       "x": "Puducherry",
+       "y": 165184
+      },
+      {
+       "x": "Punjab",
+       "y": 579823
+      },
+      {
+       "x": "Rajasthan",
+       "y": 1364242
+      },
+      {
+       "x": "Sikkim",
+       "y": 7053
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 2657711
+      },
+      {
+       "x": "Telangana",
+       "y": 616907
+      },
+      {
+       "x": "Tripura",
+       "y": 45556
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 3691689
+      },
+      {
+       "x": "Uttarakhand",
+       "y": 38020
+      },
+      {
+       "x": "West Bengal",
+       "y": 3570926
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src6"
+   ],
+   "note": "City Water Balance Plans 2025. Totals: sewer 3,44,51,841; septage 2,84,92,392."
+  },
+  {
+   "id": "wash-c4",
+   "title": "Sewer and septic tank deaths by year: two official vintages",
+   "type": "bar",
+   "unit": "deaths",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Lok Sabha reply, Dec 2022",
+     "points": [
+      {
+       "x": "2017",
+       "y": 100
+      },
+      {
+       "x": "2018",
+       "y": 67
+      },
+      {
+       "x": "2019",
+       "y": 117
+      },
+      {
+       "x": "2020",
+       "y": 19
+      },
+      {
+       "x": "2021",
+       "y": 49
+      },
+      {
+       "x": "2022",
+       "y": 48
+      }
+     ]
+    },
+    {
+     "name": "Lok Sabha data reported Aug 2026",
+     "points": [
+      {
+       "x": "2019",
+       "y": 132
+      },
+      {
+       "x": "2020",
+       "y": 34
+      },
+      {
+       "x": "2021",
+       "y": 62
+      },
+      {
+       "x": "2022",
+       "y": 88
+      },
+      {
+       "x": "2023",
+       "y": 65
+      },
+      {
+       "x": "2024",
+       "y": 54
+      },
+      {
+       "x": "2025",
+       "y": 47
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src11",
+    "wash-src12"
+   ],
+   "note": "Values for the same year rise between replies (late reporting). Counts are a lower bound."
+  },
+  {
+   "id": "wash-c5",
+   "title": "Union budget for rural water and sanitation",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "Scheme",
+   "series": [
+    {
+     "name": "2024-25 actual",
+     "points": [
+      {
+       "x": "JJM",
+       "y": 22615
+      },
+      {
+       "x": "SBM-G",
+       "y": 3613
+      },
+      {
+       "x": "DDWS total",
+       "y": 25853
+      }
+     ]
+    },
+    {
+     "name": "2025-26 RE",
+     "points": [
+      {
+       "x": "JJM",
+       "y": 17000
+      },
+      {
+       "x": "SBM-G",
+       "y": 6000
+      },
+      {
+       "x": "DDWS total",
+       "y": 23031
+      }
+     ]
+    },
+    {
+     "name": "2026-27 BE",
+     "points": [
+      {
+       "x": "JJM",
+       "y": 67670
+      },
+      {
+       "x": "SBM-G",
+       "y": 7192
+      },
+      {
+       "x": "DDWS total",
+       "y": 74895
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src4"
+   ],
+   "note": ""
+  },
+  {
+   "id": "wash-c6",
+   "title": "JJM spending by year",
+   "type": "line",
+   "unit": "Rs crore",
+   "x_label": "Fiscal year",
+   "series": [
+    {
+     "name": "Central funds utilised",
+     "points": [
+      {
+       "x": "2019-20",
+       "y": 10000.44
+      },
+      {
+       "x": "2020-21",
+       "y": 10999.94
+      },
+      {
+       "x": "2021-22",
+       "y": 40125.64
+      },
+      {
+       "x": "2022-23",
+       "y": 54839.79
+      },
+      {
+       "x": "2023-24",
+       "y": 69992.37
+      },
+      {
+       "x": "2024-25",
+       "y": 22638.44
+      },
+      {
+       "x": "2025-26 (to 24 Jan)",
+       "y": 31.14
+      }
+     ]
+    },
+    {
+     "name": "Total centre plus state",
+     "points": [
+      {
+       "x": "2019-20",
+       "y": 10074.28
+      },
+      {
+       "x": "2020-21",
+       "y": 20449.96
+      },
+      {
+       "x": "2021-22",
+       "y": 43551.85
+      },
+      {
+       "x": "2022-23",
+       "y": 90815.55
+      },
+      {
+       "x": "2023-24",
+       "y": 151518.65
+      },
+      {
+       "x": "2024-25",
+       "y": 90009
+      },
+      {
+       "x": "2025-26 (to 24 Jan)",
+       "y": 13051.32
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src2"
+   ],
+   "note": "2025-26 is a partial year."
+  },
+  {
+   "id": "wash-c7",
+   "title": "Rural households with a tap connection (FHTC), by state",
+   "type": "hbar",
+   "unit": "% of rural households",
+   "x_label": "",
+   "series": [
+    {
+     "name": "% with FHTC",
+     "points": [
+      {
+       "x": "A & N Islands",
+       "y": 100.0
+      },
+      {
+       "x": "Arunachal Pradesh",
+       "y": 100.0
+      },
+      {
+       "x": "D&NH and D&D",
+       "y": 100.0
+      },
+      {
+       "x": "Goa",
+       "y": 100.0
+      },
+      {
+       "x": "Gujarat",
+       "y": 100.0
+      },
+      {
+       "x": "Haryana",
+       "y": 100.0
+      },
+      {
+       "x": "Himachal Pradesh",
+       "y": 100.0
+      },
+      {
+       "x": "Mizoram",
+       "y": 100.0
+      },
+      {
+       "x": "Puducherry",
+       "y": 100.0
+      },
+      {
+       "x": "Punjab",
+       "y": 100.0
+      },
+      {
+       "x": "Telangana",
+       "y": 100.0
+      },
+      {
+       "x": "Ladakh",
+       "y": 98.0
+      },
+      {
+       "x": "Uttarakhand",
+       "y": 98.0
+      },
+      {
+       "x": "Bihar",
+       "y": 96.0
+      },
+      {
+       "x": "Nagaland",
+       "y": 94.0
+      },
+      {
+       "x": "Sikkim",
+       "y": 92.0
+      },
+      {
+       "x": "Lakshadweep",
+       "y": 91.0
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 91.0
+      },
+      {
+       "x": "Maharashtra",
+       "y": 90.0
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 89.0
+      },
+      {
+       "x": "Karnataka",
+       "y": 86.0
+      },
+      {
+       "x": "Tripura",
+       "y": 86.0
+      },
+      {
+       "x": "Meghalaya",
+       "y": 83.0
+      },
+      {
+       "x": "Assam",
+       "y": 82.0
+      },
+      {
+       "x": "Chhattisgarh",
+       "y": 82.0
+      },
+      {
+       "x": "Jammu & Kashmir",
+       "y": 81.0
+      },
+      {
+       "x": "Manipur",
+       "y": 80.0
+      },
+      {
+       "x": "Odisha",
+       "y": 77.0
+      },
+      {
+       "x": "Andhra Pradesh",
+       "y": 75.0
+      },
+      {
+       "x": "Madhya Pradesh",
+       "y": 73.0
+      },
+      {
+       "x": "Rajasthan",
+       "y": 58.0
+      },
+      {
+       "x": "West Bengal",
+       "y": 56.0
+      },
+      {
+       "x": "Jharkhand",
+       "y": 55.0
+      },
+      {
+       "x": "Kerala",
+       "y": 55.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src4"
+   ],
+   "note": "JJM dashboard column of the table.",
+   "auto": "viz1",
+   "derived_from": [
+    "wash-t1"
+   ]
+  },
+  {
+   "id": "wash-c8",
+   "title": "Households getting potable water, by state (FA 2024)",
+   "type": "hbar",
+   "unit": "% of households",
+   "x_label": "",
+   "series": [
+    {
+     "name": "% potable",
+     "points": [
+      {
+       "x": "Ladakh",
+       "y": 99.0
+      },
+      {
+       "x": "Himachal Pradesh",
+       "y": 93.0
+      },
+      {
+       "x": "Puducherry",
+       "y": 92.0
+      },
+      {
+       "x": "Andhra Pradesh",
+       "y": 91.0
+      },
+      {
+       "x": "Uttarakhand",
+       "y": 89.0
+      },
+      {
+       "x": "A & N Islands",
+       "y": 88.0
+      },
+      {
+       "x": "Chhattisgarh",
+       "y": 88.0
+      },
+      {
+       "x": "West Bengal",
+       "y": 88.0
+      },
+      {
+       "x": "Jammu & Kashmir",
+       "y": 86.0
+      },
+      {
+       "x": "Bihar",
+       "y": 85.0
+      },
+      {
+       "x": "Telangana",
+       "y": 85.0
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 84.0
+      },
+      {
+       "x": "Nagaland",
+       "y": 83.0
+      },
+      {
+       "x": "Rajasthan",
+       "y": 83.0
+      },
+      {
+       "x": "Manipur",
+       "y": 81.0
+      },
+      {
+       "x": "Mizoram",
+       "y": 81.0
+      },
+      {
+       "x": "Odisha",
+       "y": 81.0
+      },
+      {
+       "x": "Karnataka",
+       "y": 80.0
+      },
+      {
+       "x": "Maharashtra",
+       "y": 80.0
+      },
+      {
+       "x": "Punjab",
+       "y": 79.0
+      },
+      {
+       "x": "Jharkhand",
+       "y": 78.0
+      },
+      {
+       "x": "Haryana",
+       "y": 76.0
+      },
+      {
+       "x": "Assam",
+       "y": 70.0
+      },
+      {
+       "x": "Goa",
+       "y": 70.0
+      },
+      {
+       "x": "Arunachal Pradesh",
+       "y": 69.0
+      },
+      {
+       "x": "Meghalaya",
+       "y": 68.0
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 66.0
+      },
+      {
+       "x": "Madhya Pradesh",
+       "y": 63.0
+      },
+      {
+       "x": "Sikkim",
+       "y": 62.0
+      },
+      {
+       "x": "Kerala",
+       "y": 56.0
+      },
+      {
+       "x": "Gujarat",
+       "y": 47.0
+      },
+      {
+       "x": "Lakshadweep",
+       "y": 41.0
+      },
+      {
+       "x": "Tripura",
+       "y": 31.0
+      },
+      {
+       "x": "D&NH and D&D",
+       "y": 14.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src4"
+   ],
+   "note": "Functionality Assessment 2024 column of the table.",
+   "auto": "viz1",
+   "derived_from": [
+    "wash-t1"
+   ]
+  },
+  {
+   "id": "wash-c9",
+   "title": "Sewer and septic tank deaths by state, Jan 2021 to Jun 2026",
+   "type": "hbar",
+   "unit": "deaths",
+   "x_label": "",
+   "series": [
+    {
+     "name": "Deaths",
+     "points": [
+      {
+       "x": "Maharashtra",
+       "y": 58.0
+      },
+      {
+       "x": "Haryana",
+       "y": 47.0
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 38.0
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 37.0
+      },
+      {
+       "x": "Delhi",
+       "y": 29.0
+      },
+      {
+       "x": "Gujarat",
+       "y": 27.0
+      },
+      {
+       "x": "Rajasthan",
+       "y": 23.0
+      },
+      {
+       "x": "Madhya Pradesh",
+       "y": 13.0
+      },
+      {
+       "x": "West Bengal",
+       "y": 13.0
+      },
+      {
+       "x": "Karnataka",
+       "y": 12.0
+      },
+      {
+       "x": "Punjab",
+       "y": 12.0
+      },
+      {
+       "x": "Telangana",
+       "y": 9.0
+      },
+      {
+       "x": "Andhra Pradesh",
+       "y": 5.0
+      },
+      {
+       "x": "Dadra and Nagar Haveli",
+       "y": 3.0
+      },
+      {
+       "x": "Bihar",
+       "y": 2.0
+      },
+      {
+       "x": "Odisha",
+       "y": 2.0
+      },
+      {
+       "x": "Goa",
+       "y": 1.0
+      },
+      {
+       "x": "Jharkhand",
+       "y": 1.0
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src15"
+   ],
+   "note": "",
+   "auto": "viz1",
+   "derived_from": [
+    "wash-t2"
+   ]
+  },
+  {
+   "id": "wash-c10",
+   "title": "Corporate CSR on water and sanitation",
+   "type": "bar",
+   "unit": "Rs crore",
+   "x_label": "",
+   "series": [
+    {
+     "name": "FY22",
+     "points": [
+      {
+       "x": "Safe drinking water",
+       "y": 192.34
+      },
+      {
+       "x": "Sanitation",
+       "y": 314.53
+      },
+      {
+       "x": "Swachh Bharat Kosh",
+       "y": 35.05
+      }
+     ]
+    },
+    {
+     "name": "FY23",
+     "points": [
+      {
+       "x": "Safe drinking water",
+       "y": 252.78
+      },
+      {
+       "x": "Sanitation",
+       "y": 438.81
+      },
+      {
+       "x": "Swachh Bharat Kosh",
+       "y": 56.69
+      }
+     ]
+    },
+    {
+     "name": "FY24",
+     "points": [
+      {
+       "x": "Safe drinking water",
+       "y": 327.45
+      },
+      {
+       "x": "Sanitation",
+       "y": 375.23
+      },
+      {
+       "x": "Swachh Bharat Kosh",
+       "y": 140.12
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "wash-src21"
+   ],
+   "note": "Total CSR (all sectors) is left out of the chart; it is 27,141 to 34,909 Rs crore. See the table.",
+   "auto": "viz1",
+   "derived_from": [
+    "wash-t5"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "wash-t1",
+   "title": "JJM functionality by state (FA 2024 and JJM dashboard)",
+   "columns": [
+    "State/UT",
+    "% with FHTC",
+    "% adequate (55 lpcd)",
+    "% regular",
+    "% potable"
+   ],
+   "rows": [
+    [
+     "A & N Islands",
+     100,
+     71,
+     90,
+     88
+    ],
+    [
+     "Andhra Pradesh",
+     75,
+     87,
+     98,
+     91
+    ],
+    [
+     "Arunachal Pradesh",
+     100,
+     97,
+     84,
+     69
+    ],
+    [
+     "Assam",
+     82,
+     89,
+     69,
+     70
+    ],
+    [
+     "Bihar",
+     96,
+     95,
+     59,
+     85
+    ],
+    [
+     "Chhattisgarh",
+     82,
+     85,
+     87,
+     88
+    ],
+    [
+     "D&NH and D&D",
+     100,
+     77,
+     98,
+     14
+    ],
+    [
+     "Goa",
+     100,
+     99,
+     99,
+     70
+    ],
+    [
+     "Gujarat",
+     100,
+     59,
+     97,
+     47
+    ],
+    [
+     "Haryana",
+     100,
+     87,
+     96,
+     76
+    ],
+    [
+     "Himachal Pradesh",
+     100,
+     97,
+     89,
+     93
+    ],
+    [
+     "Jammu & Kashmir",
+     81,
+     90,
+     94,
+     86
+    ],
+    [
+     "Jharkhand",
+     55,
+     72,
+     80,
+     78
+    ],
+    [
+     "Karnataka",
+     86,
+     73,
+     91,
+     80
+    ],
+    [
+     "Kerala",
+     55,
+     88,
+     74,
+     56
+    ],
+    [
+     "Ladakh",
+     98,
+     96,
+     100,
+     99
+    ],
+    [
+     "Lakshadweep",
+     91,
+     46,
+     58,
+     41
+    ],
+    [
+     "Madhya Pradesh",
+     73,
+     67,
+     77,
+     63
+    ],
+    [
+     "Maharashtra",
+     90,
+     83,
+     88,
+     80
+    ],
+    [
+     "Manipur",
+     80,
+     87,
+     85,
+     81
+    ],
+    [
+     "Meghalaya",
+     83,
+     90,
+     72,
+     68
+    ],
+    [
+     "Mizoram",
+     100,
+     60,
+     95,
+     81
+    ],
+    [
+     "Nagaland",
+     94,
+     82,
+     74,
+     83
+    ],
+    [
+     "Odisha",
+     77,
+     91,
+     82,
+     81
+    ],
+    [
+     "Puducherry",
+     100,
+     99,
+     100,
+     92
+    ],
+    [
+     "Punjab",
+     100,
+     97,
+     93,
+     79
+    ],
+    [
+     "Rajasthan",
+     58,
+     60,
+     81,
+     83
+    ],
+    [
+     "Sikkim",
+     92,
+     25,
+     94,
+     62
+    ],
+    [
+     "Tamil Nadu",
+     89,
+     92,
+     99,
+     84
+    ],
+    [
+     "Telangana",
+     100,
+     83,
+     99,
+     85
+    ],
+    [
+     "Tripura",
+     86,
+     97,
+     79,
+     31
+    ],
+    [
+     "Uttar Pradesh",
+     91,
+     94,
+     72,
+     66
+    ],
+    [
+     "Uttarakhand",
+     98,
+     90,
+     78,
+     89
+    ],
+    [
+     "West Bengal",
+     56,
+     94,
+     74,
+     88
+    ]
+   ],
+   "source_ids": [
+    "wash-src4"
+   ]
+  },
+  {
+   "id": "wash-t2",
+   "title": "Sewer and septic tank deaths by state, Jan 2021 to Jun 2026",
+   "columns": [
+    "State/UT",
+    "Deaths"
+   ],
+   "rows": [
+    [
+     "Maharashtra",
+     58
+    ],
+    [
+     "Haryana",
+     47
+    ],
+    [
+     "Tamil Nadu",
+     38
+    ],
+    [
+     "Uttar Pradesh",
+     37
+    ],
+    [
+     "Delhi",
+     29
+    ],
+    [
+     "Gujarat",
+     27
+    ],
+    [
+     "Rajasthan",
+     23
+    ],
+    [
+     "Madhya Pradesh",
+     13
+    ],
+    [
+     "West Bengal",
+     13
+    ],
+    [
+     "Karnataka",
+     12
+    ],
+    [
+     "Punjab",
+     12
+    ],
+    [
+     "Telangana",
+     9
+    ],
+    [
+     "Andhra Pradesh",
+     5
+    ],
+    [
+     "Dadra and Nagar Haveli",
+     3
+    ],
+    [
+     "Bihar",
+     2
+    ],
+    [
+     "Odisha",
+     2
+    ],
+    [
+     "Goa",
+     1
+    ],
+    [
+     "Jharkhand",
+     1
+    ]
+   ],
+   "source_ids": [
+    "wash-src15"
+   ]
+  },
+  {
+   "id": "wash-t3",
+   "title": "Rainwater harvesting in buildings: city rules and compliance",
+   "columns": [
+    "City",
+    "Rule",
+    "Compliance"
+   ],
+   "rows": [
+    [
+     "Bengaluru",
+     "New houses on 30x40 ft sites; older 60x40 ft+ after 2021",
+     "1,96,591 with RWH, 39,213 without (Mar 2024)"
+    ],
+    [
+     "Chennai",
+     "Mandatory for all buildings since 2003",
+     "About 6 lakh of about 10 lakh premises functional (2025 survey); 307 of 347 high-rise structures functional"
+    ],
+    [
+     "Hyderabad",
+     "Pits mandatory for properties of 300 sq yd (Jul 2025)",
+     "33% of 23,239 requiring RWH complied (2020 to 2025)"
+    ],
+    [
+     "Delhi",
+     "DJB penalty 50% of water bill, plots over 100 sq m",
+     "NF"
+    ]
+   ],
+   "source_ids": [
+    "wash-src22",
+    "wash-src23",
+    "wash-src24",
+    "wash-src25"
+   ]
+  },
+  {
+   "id": "wash-t4",
+   "title": "Building water norms (NBC 2016 via CGWA 2020)",
+   "columns": [
+    "Settlement",
+    "Litres per head per day"
+   ],
+   "rows": [
+    [
+     "Up to 20,000, stand post",
+     "40 (min)"
+    ],
+    [
+     "Up to 20,000, house connection",
+     "70 to 100"
+    ],
+    [
+     "20,000 to 1,00,000 with full flushing",
+     "100 to 135"
+    ],
+    [
+     "Above 1,00,000 with full flushing",
+     "150 to 200 (may be 135 for MIG/LIG/EWS)"
+    ],
+    [
+     "JJM rural service norm",
+     "55"
+    ]
+   ],
+   "source_ids": [
+    "wash-src26",
+    "wash-src1"
+   ]
+  },
+  {
+   "id": "wash-t5",
+   "title": "Corporate CSR on water and sanitation",
+   "columns": [
+    "Sector",
+    "FY22 (Rs crore)",
+    "FY23 (Rs crore)",
+    "FY24 (Rs crore)"
+   ],
+   "rows": [
+    [
+     "Safe drinking water",
+     192.34,
+     252.78,
+     327.45
+    ],
+    [
+     "Sanitation",
+     314.53,
+     438.81,
+     375.23
+    ],
+    [
+     "Swachh Bharat Kosh",
+     35.05,
+     56.69,
+     140.12
+    ],
+    [
+     "Total CSR, all sectors",
+     27141.45,
+     30932.08,
+     34908.75
+    ]
+   ],
+   "source_ids": [
+    "wash-src21"
+   ]
+  },
+  {
+   "id": "wash-t6",
+   "title": "Sanitation programmes at a glance",
+   "columns": [
+    "Programme",
+    "Figure",
+    "As of"
+   ],
+   "rows": [
+    [
+     "SBM-G household toilets",
+     "12 crore+",
+     "2025-12-16"
+    ],
+    [
+     "SBM-G villages ODF Plus (Model)",
+     "4.93 lakh (84%)",
+     "2026"
+    ],
+    [
+     "SBM-U household toilets",
+     "63.83 lakh (108.2% of target)",
+     "2026-01-29"
+    ],
+    [
+     "NAMASTE sewer/septic workers validated",
+     "89,915",
+     "2026-07-21"
+    ],
+    [
+     "NFHS-6 improved drinking water (population)",
+     "96.5%",
+     "2023-24"
+    ],
+    [
+     "NSS MIS handwashing with soap in premises",
+     "81.9%",
+     "2020-21"
+    ],
+    [
+     "Mumbai average water supply",
+     "5.37 hours/day",
+     "2024 data"
+    ],
+    [
+     "AMRUT 2.0 household tap connections",
+     "70.62 lakh",
+     "2026-07-09"
+    ],
+    [
+     "AMRUT 2.0 household sewer connections",
+     "13.22 lakh",
+     "2026-07-09"
+    ]
+   ],
+   "source_ids": [
+    "wash-src8",
+    "wash-src9",
+    "wash-src7",
+    "wash-src15",
+    "wash-src16",
+    "wash-src17",
+    "wash-src28",
+    "wash-src27"
+   ]
+  },
+  {
+   "id": "wash-t7",
+   "title": "Urban budget lines",
+   "columns": [
+    "Scheme",
+    "2025-26",
+    "2026-27 BE"
+   ],
+   "rows": [
+    [
+     "AMRUT",
+     "Rs 7,500 crore (RE)",
+     "Rs 8,000 crore"
+    ],
+    [
+     "SBM-U",
+     "Rs 5,000 crore (BE)",
+     "Rs 2,500 crore"
+    ]
+   ],
+   "source_ids": [
+    "wash-src19",
+    "wash-src18"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "JJM baseline, Aug 2019",
+   "values": [
+    "3.23 crore (16.7%) (PIB)",
+    "3.24 crore (16.72%) (ANI)"
+   ],
+   "source_ids": [
+    "wash-src1",
+    "wash-src3"
+   ]
+  },
+  {
+   "topic": "JJM coverage, Jan 2026",
+   "values": [
+    "15.79 crore, 81.56% (PIB, 24 Jan 2026)",
+    "15.78 crore, 81.53% (DDWS JJM note)"
+   ],
+   "source_ids": [
+    "wash-src2",
+    "wash-src10"
+   ]
+  },
+  {
+   "topic": "JJM budget 2026-27",
+   "values": [
+    "Rs 67,670 crore BE (PRS)",
+    "Rs 67,300 crore (Minister via ThePrint)"
+   ],
+   "source_ids": [
+    "wash-src4",
+    "wash-src20"
+   ]
+  },
+  {
+   "topic": "Sewer deaths by year (revised between replies)",
+   "values": [
+    "2019: 117 (Dec 2022 reply) vs 132 (Aug 2026 data)",
+    "2022: 48 (Dec 2022 reply) vs 88 (Aug 2026 data)",
+    "2025: 47 (Brut) vs 46 (Newsclick)"
+   ],
+   "source_ids": [
+    "wash-src11",
+    "wash-src12",
+    "wash-src13"
+   ]
+  },
+  {
+   "topic": "Share of urban wastewater treated",
+   "values": [
+    "28% (NITI 2022, via PRS)",
+    "43% (Ministry, via PRS)"
+   ],
+   "source_ids": [
+    "wash-src5"
+   ]
+  },
+  {
+   "topic": "Urban sewer coverage",
+   "values": [
+    "3.45 crore sewer vs 2.85 crore septage households in AMRUT towns (Committee table)",
+    "58% sewer, 42% septic across 500 cities (Ministry to Committee)"
+   ],
+   "source_ids": [
+    "wash-src6"
+   ]
+  },
+  {
+   "topic": "AMRUT sewer connections",
+   "values": [
+    "149 lakh incl. FSSM households (AMRUT and convergence, PIB)",
+    "13.22 lakh household sewer connections (AMRUT 2.0 only, Kashmir Life)"
+   ],
+   "source_ids": [
+    "wash-src7",
+    "wash-src27"
+   ]
+  },
+  {
+   "topic": "Long-run sewer death total",
+   "values": [
+    "1,313 deaths 1993 to Jun 2025 (NCSK dataset via Outlook)",
+    "Safai Karamchari Andolan disputes official counts"
+   ],
+   "source_ids": [
+    "wash-src29"
+   ]
+  },
+  {
+   "topic": "JJM functionality",
+   "values": [
+    "76% fully functional (official FA 2024)",
+    "'CAG 2024: 40-55% functional' in Ashwask/india-water-canvas repo: no CAG source found, do not reuse"
+   ],
+   "source_ids": [
+    "wash-src1"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: JJM year-end coverage values 2020 to 2025.",
+  "NF: independent national JJM functionality audit.",
+  "NF: NFHS-6 sanitation access (indicator dropped) and piped-into-dwelling share.",
+  "NF: national share of homes with overhead tanks or sumps, and national tanker dependence.",
+  "NF: official count of operational FSTPs nationally.",
+  "NF: official primary reply for 2023 to 2025 year-wise sewer deaths (press only).",
+  "NF: state dual plumbing mandates and compliance; urban domestic water metering coverage.",
+  "NF: Delhi RWH compliance count.",
+  "NF: building-level greywater reuse data.",
+  "NF: flood damage to building water and sanitation systems, 2024 to 2026.",
+  "NF: CSR water and sanitation split for FY 2024-25."
+ ],
+ "actors_mentioned": [
+  "Ministry of Jal Shakti (DDWS)",
+  "MoHUA",
+  "MoSJE",
+  "NCSK",
+  "CGWA",
+  "MCA",
+  "PRS Legislative Research",
+  "Standing Committee on Housing and Urban Affairs",
+  "ASCI",
+  "NITI Aayog",
+  "CMWSSB (Chennai Metro Water)",
+  "HMWSSB",
+  "GHMC",
+  "BBMP",
+  "Delhi Jal Board",
+  "DPCC",
+  "Praja Foundation",
+  "CSE",
+  "Safai Karamchari Andolan",
+  "Gates Foundation",
+  "Ion Exchange India",
+  "IIT Palakkad"
+ ],
+ "sources": [
+  {
+   "id": "wash-src1",
+   "title": "Jal Jeevan Mission: coverage and Functionality Assessment 2024",
+   "publisher": "PIB, Ministry of Jal Shakti",
+   "date": "2026-03-30",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246883",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src2",
+   "title": "Jal Jeevan Mission progress and finance",
+   "publisher": "PIB, Ministry of Jal Shakti",
+   "date": "2026-01-29",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2220143",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src3",
+   "title": "Jal Jeevan Mission extends reach to over 16 crore rural households",
+   "publisher": "Asianet Newsable / ANI",
+   "date": "2026-12-22",
+   "url": "https://newsable.asianetnews.com/india/jal-jeevan-mission-extends-reach-to-over-16-crore-rural-households-articleshow-8kb0wpl",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src4",
+   "title": "Demand for Grants 2026-27 Analysis: Jal Shakti",
+   "publisher": "PRS Legislative Research",
+   "date": "2026-02-03",
+   "url": "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Jal_Shakti.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src5",
+   "title": "Review of sewerage and septage coverage in cities under AMRUT and AMRUT 2.0 (report summary)",
+   "publisher": "PRS Legislative Research",
+   "date": "2026-08",
+   "url": "https://prsindia.org/policy/report-summaries/review-of-sewerage-and-septage-coverage-in-cities-under-amrut-amrut-2-0",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src6",
+   "title": "Standing Committee on Housing and Urban Affairs, 10th Report",
+   "publisher": "Lok Sabha",
+   "date": "2026-08-04",
+   "url": "https://sansad.in/getFile/app/lsscommittee/Housing%20and%20Urban%20Affairs/18_Housing_and_Urban_Affairs_10.pdf?source=app",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src7",
+   "title": "SBM-U and AMRUT progress",
+   "publisher": "PIB, MoHUA",
+   "date": "2026-01-29",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2220345",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src8",
+   "title": "Year-end review: Department of Drinking Water and Sanitation",
+   "publisher": "PIB, Ministry of Jal Shakti",
+   "date": "2026-01-01",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2210554",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src9",
+   "title": "Note on Swachh Bharat Mission (Grameen), India Water Conference 2026",
+   "publisher": "DDWS",
+   "date": "2026",
+   "url": "https://ejalshakti.gov.in/iwc_2026/images/Note_SBM.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src10",
+   "title": "Note on Jal Jeevan Mission, India Water Conference 2026",
+   "publisher": "DDWS",
+   "date": "2026",
+   "url": "https://ejalshakti.gov.in/iwc_2026/images/Note_JJM.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src11",
+   "title": "Deaths during hazardous cleaning of sewers and septic tanks (Lok Sabha)",
+   "publisher": "PIB, MoSJE",
+   "date": "2022-12-13",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1883118",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src12",
+   "title": "Nearly 500 sewer deaths since 2019: why sanitation workers are still dying",
+   "publisher": "Brut",
+   "date": "2026-08-13",
+   "url": "https://www.brut.media/in/articles/india/society/nearly-500-sewer-deaths-since-2019-why-sanitation-workers-are-still-dying",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src13",
+   "title": "One sanitation worker dies every few days, zero accountability",
+   "publisher": "Newsclick",
+   "date": "2026",
+   "url": "https://www.newsclick.in/one-sanitation-worker-dies-every-few-days-zero-accountability",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src14",
+   "title": "Deaths of sanitation workers, 2021 to 2026 (Lok Sabha reply)",
+   "publisher": "PIB, MoSJE",
+   "date": "2026-07-21",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2287317",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src15",
+   "title": "332 sanitation worker deaths since 2021, no plan for mechanised sewer cleaning",
+   "publisher": "ThePrint",
+   "date": "2026-07-21",
+   "url": "https://theprint.in/india/governance/332-sanitation-worker-deaths-since-2021-no-plan-for-mechanised-sewer-cleaning-govt-tells-lok-sabha/2992294/",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src16",
+   "title": "NFHS-6 2023-24 India fact sheet (copy)",
+   "publisher": "IIPS / MoHFW (hosted by Oneindia)",
+   "date": "2026-05",
+   "url": "https://telugu.oneindia.com/downloads/2026/5/nationalfamilyhealthsurveynfhs-62023-2024factsheets.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src17",
+   "title": "Multiple Indicator Survey, NSS 78th round 2020-21",
+   "publisher": "PIB, MoSPI",
+   "date": "2023-03-07",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1904907",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src18",
+   "title": "Budget at a Glance 2026-27 (copy)",
+   "publisher": "Ministry of Finance (hosted by taxindiaonline)",
+   "date": "2026-02",
+   "url": "https://taxindiaonline.com/RC2/union_budget/ub2026-27/doc/Budget_at_Glance/bag7.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src19",
+   "title": "Budget 2026: what it signals for water, sanitation, river conservation",
+   "publisher": "Down To Earth",
+   "date": "2026-02",
+   "url": "https://www.downtoearth.org.in/water/budget-2026-what-it-signals-for-water-sanitation-river-conservation",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src20",
+   "title": "Govt allocates Rs 67,300 cr for Jal Jeevan Mission in budget",
+   "publisher": "ThePrint",
+   "date": "2026-02",
+   "url": "https://theprint.in/india/govt-allocates-rs-67300-cr-for-jal-jeevan-mission-in-budget-for-next-fiscal/2843590",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src21",
+   "title": "CSR spending by sector",
+   "publisher": "PIB, MCA",
+   "date": "2026-03-25",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244948",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src22",
+   "title": "Bengaluru rainwater harvesting compliance (The Hindu)",
+   "publisher": "The Hindu via PressReader",
+   "date": "2024-03-21",
+   "url": "https://www.pressreader.com/india/the-hindu-bangalore-9WW1/20240321/281556590815663",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src23",
+   "title": "Chennai races to harvest rainwater, may fine violators",
+   "publisher": "DT Next",
+   "date": "2026-11",
+   "url": "https://www.dtnext.in/news/chennai/chennai-races-to-harvest-rainwater-may-fine-violators",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src24",
+   "title": "The pits: rainwater rule is a runoff",
+   "publisher": "New Indian Express via Magzter",
+   "date": "2025",
+   "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Hyderabad/THE-PITS-RAINWATER-RULE-IS-A-RUNOFF",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src25",
+   "title": "DPCC recommends penalties for buildings without rainwater harvesting in Delhi",
+   "publisher": "India Water Portal",
+   "date": "",
+   "url": "https://www.indiawaterportal.org/health-and-sanitation/health/dpcc-recommends-penalties-buildings-without-rainwater-harvesting-systems-delhi",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src26",
+   "title": "CGWA Guidelines to regulate groundwater extraction, S.O. 3289(E) (MPCB copy)",
+   "publisher": "CGWA / MPCB",
+   "date": "2020-09-24",
+   "url": "https://www.mpcb.gov.in/sites/default/files/water-quality/standards-protocols/Ground_Water_NewGuidelinesNotifiedeng24092021102020.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "wash-src27",
+   "title": "J&K gets Rs 250 crore under AMRUT 2.0 as Centre reviews urban water mission",
+   "publisher": "Kashmir Life",
+   "date": "2026-07",
+   "url": "https://kashmirlife.net/jammu-kashmir-gets-rs-250-crore-under-amrut-2-0-as-centre-reviews-urban-water-mission-446898/",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src28",
+   "title": "Only 1 of Mumbai's 24 wards gets round-the-clock water supply: Praja",
+   "publisher": "ThePrint",
+   "date": "2025",
+   "url": "https://theprint.in/india/governance/only-1-of-mumbais-24-wards-gets-round-the-clock-water-supply-praja-foundation-report/2632552",
+   "verify": "snippet"
+  },
+  {
+   "id": "wash-src29",
+   "title": "India's sewer death crisis: why fatalities don't count as manual scavenging",
+   "publisher": "Outlook",
+   "date": "2025",
+   "url": "https://www.outlookindia.com/national/indias-sewer-death-crisis-why-fatalities-dont-count-as-manual-scavenging",
+   "verify": "snippet"
+  }
+ ]
+}

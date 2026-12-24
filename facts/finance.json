@@ -1,0 +1,1031 @@
+{
+ "lens": "finance",
+ "title": "Housing finance",
+ "takeaways": [
+  "Individual home loans reached Rs 40.42 lakh crore in August 2026, per NHB.",
+  "Banks hold about 81% of home loans; housing finance companies hold about 19%.",
+  "Loans above Rs 50 lakh now make up 44.7% of housing credit value.",
+  "Affordable HFCs grew 17% to Rs 1,66,716 crore of loans in FY26.",
+  "The PMAY-U 2.0 interest subsidy reached only 70,638 families by February 2026."
+ ],
+ "headline_stats": [
+  {
+   "id": "finance-s1",
+   "label": "Individual housing loans outstanding",
+   "value": 4041692,
+   "unit": "Rs crore",
+   "as_of": "2026-08-31",
+   "source_ids": [
+    "finance-src5"
+   ],
+   "verify": "fetched",
+   "note": "Rs 40.42 lakh crore. NHB repository, provisional. Covers onboarded lenders."
+  },
+  {
+   "id": "finance-s2",
+   "label": "Bank share of individual housing loans",
+   "value": 81,
+   "unit": "%",
+   "as_of": "2026-08-31",
+   "source_ids": [
+    "finance-src5"
+   ],
+   "verify": "fetched",
+   "note": "PSBs 46%, private banks 34%, RRBs 1% (NHB rounding). HFCs 19%."
+  },
+  {
+   "id": "finance-s3",
+   "label": "Bank housing loans (RBI series)",
+   "value": 3428453,
+   "unit": "Rs crore",
+   "as_of": "2026-07-31",
+   "source_ids": [
+    "finance-src6"
+   ],
+   "verify": "fetched",
+   "note": "Up 11.3% year on year."
+  },
+  {
+   "id": "finance-s4",
+   "label": "Housing loan gross NPA",
+   "value": 0.5,
+   "unit": "%",
+   "as_of": "2026-06",
+   "source_ids": [
+    "finance-src7"
+   ],
+   "verify": "snippet",
+   "note": "About figure, RBI FSR Jun 2026 via secondary coverage."
+  },
+  {
+   "id": "finance-s5",
+   "label": "Credit value share, loans above Rs 50 lakh",
+   "value": 44.7,
+   "unit": "%",
+   "as_of": "2026-06",
+   "source_ids": [
+    "finance-src7"
+   ],
+   "verify": "snippet",
+   "note": "Of outstanding value. Rs 5 to 35 lakh loans are 52.6% of new loans by count (CRIF, Q1 FY27)."
+  },
+  {
+   "id": "finance-s6",
+   "label": "HFC sector AUM",
+   "value": 1100000,
+   "unit": "Rs crore",
+   "as_of": "2026-06-30",
+   "source_ids": [
+    "finance-src9"
+   ],
+   "verify": "snippet",
+   "note": "About Rs 11 lakh crore, up 15% year on year."
+  },
+  {
+   "id": "finance-s7",
+   "label": "Affordable HFC AUM",
+   "value": 166716,
+   "unit": "Rs crore",
+   "as_of": "2026-03-31",
+   "source_ids": [
+    "finance-src10"
+   ],
+   "verify": "snippet",
+   "note": "Up 17% in FY26; 19 to 21% growth expected in FY27."
+  },
+  {
+   "id": "finance-s8",
+   "label": "NHB refinance outstanding",
+   "value": 107913,
+   "unit": "Rs crore",
+   "as_of": "2025-06-30",
+   "source_ids": [
+    "finance-src12"
+   ],
+   "verify": "fetched",
+   "note": "FY25 disbursement Rs 32,308 crore, 85% to HFCs."
+  },
+  {
+   "id": "finance-s9",
+   "label": "PMAY-U 2.0 interest subsidy released",
+   "value": 312.38,
+   "unit": "Rs crore",
+   "as_of": "2026-02-09",
+   "source_ids": [
+    "finance-src13"
+   ],
+   "verify": "fetched",
+   "note": "To 70,638 beneficiaries."
+  },
+  {
+   "id": "finance-s10",
+   "label": "Low-income loan guarantees under CRGFTLIH",
+   "value": 614.76,
+   "unit": "Rs crore",
+   "as_of": "2026-01-31",
+   "source_ids": [
+    "finance-src13"
+   ],
+   "verify": "fetched",
+   "note": "6,205 loans since relaunch on 15 Jan 2025."
+  },
+  {
+   "id": "finance-s11",
+   "label": "IMGC cumulative mortgage guarantees",
+   "value": 50000,
+   "unit": "Rs crore",
+   "as_of": "2026-08",
+   "source_ids": [
+    "finance-src15"
+   ],
+   "verify": "snippet",
+   "note": "About 2 lakh homebuyers."
+  },
+  {
+   "id": "finance-s12",
+   "label": "Mortgage to GDP",
+   "value": 11,
+   "unit": "%",
+   "as_of": "2025-11",
+   "source_ids": [
+    "finance-src16",
+    "finance-src17"
+   ],
+   "verify": "snippet",
+   "note": "About figure. Other estimates 11.23% and 12.18% (see conflicts)."
+  }
+ ],
+ "charts": [
+  {
+   "id": "finance-c1",
+   "title": "Individual housing loans outstanding by lender",
+   "type": "stacked",
+   "unit": "Rs crore",
+   "x_label": "As on",
+   "series": [
+    {
+     "name": "HFCs",
+     "points": [
+      {
+       "x": "Jun 2025",
+       "y": 664096
+      },
+      {
+       "x": "Feb 2026",
+       "y": 705123
+      },
+      {
+       "x": "Jun 2026",
+       "y": 734538
+      },
+      {
+       "x": "Jul 2026",
+       "y": 743634
+      },
+      {
+       "x": "Aug 2026",
+       "y": 751044
+      }
+     ]
+    },
+    {
+     "name": "PSBs",
+     "points": [
+      {
+       "x": "Jun 2025",
+       "y": 1623185
+      },
+      {
+       "x": "Feb 2026",
+       "y": 1752428
+      },
+      {
+       "x": "Jun 2026",
+       "y": 1815497
+      },
+      {
+       "x": "Jul 2026",
+       "y": 1828179
+      },
+      {
+       "x": "Aug 2026",
+       "y": 1847799
+      }
+     ]
+    },
+    {
+     "name": "Private banks",
+     "points": [
+      {
+       "x": "Jun 2025",
+       "y": 1304114
+      },
+      {
+       "x": "Feb 2026",
+       "y": 1347188
+      },
+      {
+       "x": "Jun 2026",
+       "y": 1376055
+      },
+      {
+       "x": "Jul 2026",
+       "y": 1381365
+      },
+      {
+       "x": "Aug 2026",
+       "y": 1388317
+      }
+     ]
+    },
+    {
+     "name": "RRBs",
+     "points": [
+      {
+       "x": "Jun 2025",
+       "y": 45209
+      },
+      {
+       "x": "Feb 2026",
+       "y": 51285
+      },
+      {
+       "x": "Jun 2026",
+       "y": 53146
+      },
+      {
+       "x": "Jul 2026",
+       "y": 53881
+      },
+      {
+       "x": "Aug 2026",
+       "y": 54532
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "finance-src1",
+    "finance-src2",
+    "finance-src3",
+    "finance-src4",
+    "finance-src5"
+   ],
+   "note": "NHB repository, provisional. Sep and Oct 2026 files not found."
+  },
+  {
+   "id": "finance-c2",
+   "title": "Bank housing credit (RBI)",
+   "type": "line",
+   "unit": "Rs crore",
+   "x_label": "As on",
+   "series": [
+    {
+     "name": "Personal loans: housing",
+     "points": [
+      {
+       "x": "25 Jul 2025",
+       "y": 3081152
+      },
+      {
+       "x": "31 Mar 2026",
+       "y": 3355963
+      },
+      {
+       "x": "30 Jun 2026",
+       "y": 3403806
+      },
+      {
+       "x": "31 Jul 2026",
+       "y": 3428453
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "finance-src6"
+   ],
+   "note": "Bank only. Differs from NHB bank rows by about Rs 1.6 lakh crore (see conflicts)."
+  },
+  {
+   "id": "finance-c3",
+   "title": "Affordable HFC share of HFC AUM",
+   "type": "line",
+   "unit": "%",
+   "x_label": "As on",
+   "series": [
+    {
+     "name": "AHFC share",
+     "points": [
+      {
+       "x": "Mar 2021",
+       "y": 10
+      },
+      {
+       "x": "Mar 2022",
+       "y": 12
+      },
+      {
+       "x": "Mar 2023",
+       "y": 13
+      },
+      {
+       "x": "Mar 2024",
+       "y": 15
+      },
+      {
+       "x": "Mar 2025",
+       "y": 18
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "finance-src11"
+   ],
+   "note": "CareEdge sample of 8 to 14 companies. ICRA gives 15% at Mar 2026 on an on-book basis."
+  },
+  {
+   "id": "finance-c4",
+   "title": "Affordable and housing finance company AUM, Q2 FY27",
+   "type": "hbar",
+   "unit": "Rs crore",
+   "x_label": "Lender",
+   "series": [
+    {
+     "name": "AUM or loan book",
+     "points": [
+      {
+       "x": "Aadhar Housing",
+       "y": 32643
+      },
+      {
+       "x": "Aavas",
+       "y": 24800
+      },
+      {
+       "x": "Home First",
+       "y": 18010
+      },
+      {
+       "x": "Aptus",
+       "y": 14177
+      },
+      {
+       "x": "India Shelter",
+       "y": 11997
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "finance-src24",
+    "finance-src21",
+    "finance-src20",
+    "finance-src22",
+    "finance-src23"
+   ],
+   "note": "30 Sep 2026. Aavas is an about figure. India Shelter is gross AUM."
+  },
+  {
+   "id": "finance-c5",
+   "title": "Affordable HFC funding mix, H1 FY26",
+   "type": "donut",
+   "unit": "% of borrowings",
+   "x_label": "Source",
+   "series": [
+    {
+     "name": "Share",
+     "points": [
+      {
+       "x": "Banks",
+       "y": 63
+      },
+      {
+       "x": "NHB",
+       "y": 17
+      },
+      {
+       "x": "NCDs",
+       "y": 16
+      },
+      {
+       "x": "ECB",
+       "y": 5
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "finance-src11"
+   ],
+   "note": "As reported; shares sum to 101 due to rounding."
+  },
+  {
+   "id": "finance-c6",
+   "title": "NHB refinance disbursed by recipient, FY25",
+   "type": "donut",
+   "unit": "% of Rs 32,308 crore",
+   "x_label": "Recipient",
+   "series": [
+    {
+     "name": "Share",
+     "points": [
+      {
+       "x": "HFCs",
+       "y": 85
+      },
+      {
+       "x": "Scheduled commercial banks",
+       "y": 12
+      },
+      {
+       "x": "RRBs and SFBs",
+       "y": 3
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "finance-src12"
+   ],
+   "note": "NHB year runs July to June."
+  }
+ ],
+ "tables": [
+  {
+   "id": "finance-t1",
+   "title": "Government credit levers",
+   "columns": [
+    "Scheme",
+    "Reach",
+    "Money",
+    "As of",
+    "Verify"
+   ],
+   "rows": [
+    [
+     "CLSS EWS/LIG (NHB channel)",
+     "16.45 lakh households",
+     "Rs 39,744.85 crore subsidy",
+     "30 Jun 2025",
+     "fetched"
+    ],
+    [
+     "CLSS MIG (NHB channel)",
+     "4.62 lakh households",
+     "Rs 9,717.05 crore subsidy",
+     "30 Jun 2025",
+     "fetched"
+    ],
+    [
+     "PMAY-U 2.0 ISS",
+     "70,638 beneficiaries",
+     "Rs 312.38 crore released",
+     "9 Feb 2026",
+     "fetched"
+    ],
+    [
+     "PMAY-U 2.0 ISS sanctions",
+     "1.36 lakh of 18.38 lakh PMAY-U 2.0 sanctions",
+     "NF",
+     "9 Aug 2026",
+     "fetched"
+    ],
+    [
+     "CRGFTLIH (NCGTC)",
+     "6,205 loans",
+     "Rs 614.76 crore guaranteed",
+     "31 Jan 2026",
+     "fetched"
+    ],
+    [
+     "RHISS (MoRD)",
+     "12,084 households",
+     "Rs 24.32 crore disbursed",
+     "30 Jun 2025",
+     "fetched"
+    ],
+    [
+     "NHB Affordable Housing Fund",
+     "36,300 households (FY25)",
+     "Rs 5,790.90 crore (FY25); Rs 55,743.25 crore since FY19",
+     "30 Jun 2025",
+     "fetched"
+    ],
+    [
+     "NHB Green Housing and Aspirational Districts window",
+     "NF",
+     "Rs 2,000 crore allocated",
+     "FY25",
+     "fetched"
+    ],
+    [
+     "SWAMIH-1",
+     "about 61,000 homes delivered",
+     "Corpus about Rs 15,530 crore",
+     "Dec 2025 to Jan 2026",
+     "snippet"
+    ]
+   ],
+   "source_ids": [
+    "finance-src12",
+    "finance-src13",
+    "finance-src14",
+    "finance-src30",
+    "finance-src32"
+   ]
+  },
+  {
+   "id": "finance-t2",
+   "title": "PSL housing loan limits (RBI 2025 Directions)",
+   "columns": [
+    "City population",
+    "Loan limit",
+    "Max dwelling cost",
+    "Repair loan limit"
+   ],
+   "rows": [
+    [
+     "50 lakh and above",
+     "Rs 50 lakh",
+     "Rs 63 lakh",
+     "Rs 15 lakh"
+    ],
+    [
+     "10 to 50 lakh",
+     "Rs 45 lakh",
+     "Rs 57 lakh",
+     "Rs 12 lakh"
+    ],
+    [
+     "Below 10 lakh",
+     "Rs 35 lakh",
+     "Rs 44 lakh",
+     "Rs 10 lakh"
+    ]
+   ],
+   "source_ids": [
+    "finance-src33"
+   ]
+  },
+  {
+   "id": "finance-t3",
+   "title": "DFI debt to affordable HFCs",
+   "columns": [
+    "Lender",
+    "Borrower",
+    "Amount",
+    "Date",
+    "Focus"
+   ],
+   "rows": [
+    [
+     "ADB",
+     "Aavas",
+     "up to USD 108 mn",
+     "Feb 2026",
+     "Affordable housing, MSME, green and women-owned homes"
+    ],
+    [
+     "ADB",
+     "Aadhar Housing",
+     "USD 60 mn NCD",
+     "Jun 2024",
+     "Low-income women"
+    ],
+    [
+     "IFC",
+     "Aadhar Housing",
+     "USD 100 mn or USD 50 mn (record conflicts)",
+     "CY25",
+     "Women, Uttar Pradesh"
+    ]
+   ],
+   "source_ids": [
+    "finance-src25",
+    "finance-src26",
+    "finance-src27"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Bank housing loans: RBI vs NHB",
+   "values": [
+    "Rs 34.28 lakh crore (RBI bank series, Jul 2026)",
+    "Rs 32.63 lakh crore (NHB PSB + private + RRB rows, Jul 2026, computed in notes)",
+    "Over Rs 40 lakh crore (Deccan Chronicle, internally inconsistent, not used)"
+   ],
+   "source_ids": [
+    "finance-src6",
+    "finance-src4",
+    "finance-src35"
+   ]
+  },
+  {
+   "topic": "Mortgage to GDP",
+   "values": [
+    "about 11% (Economic Survey 2025-26 as reported; Habitat primer)",
+    "11.23% FY25 (Ken Research)",
+    "12.18% FY25 (Home First blog)"
+   ],
+   "source_ids": [
+    "finance-src17",
+    "finance-src16",
+    "finance-src19",
+    "finance-src18"
+   ]
+  },
+  {
+   "topic": "Affordable HFC share of HFC loans",
+   "values": [
+    "15% at Mar 2026 (ICRA, on-book)",
+    "18% at Mar 2025 (CareEdge, AUM, different sample)"
+   ],
+   "source_ids": [
+    "finance-src10",
+    "finance-src11"
+   ]
+  },
+  {
+   "topic": "SWAMIH homes delivered",
+   "values": [
+    "about 61,000 homes by 15 Dec 2025 (govt data via Business Today)",
+    "58,596 homes (PIB backgrounder 2026)"
+   ],
+   "source_ids": [
+    "finance-src30",
+    "finance-src31"
+   ]
+  },
+  {
+   "topic": "SWAMIH project count",
+   "values": [
+    "Rs 37,400 crore unlocked across 127 projects (Jan 2026)",
+    "148 projects committed (Mar 2026 reply)"
+   ],
+   "source_ids": [
+    "finance-src30",
+    "finance-src32"
+   ]
+  },
+  {
+   "topic": "IFC loan to Aadhar Housing (CY25)",
+   "values": [
+    "USD 100 mn",
+    "USD 50 mn"
+   ],
+   "source_ids": [
+    "finance-src27"
+   ]
+  },
+  {
+   "topic": "SBI green home loan concession",
+   "values": [
+    "5 bps",
+    "10 to 25 bps"
+   ],
+   "source_ids": [
+    "finance-src28",
+    "finance-src29"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: RBI sectoral housing figures for Sep to Nov 2026; NHB IHL tables from Sep 2026.",
+  "NF: official 2026 value share of loans below Rs 25 lakh or Rs 35 lakh.",
+  "NF: official mortgage to GDP for FY26 (NHB Trend and Progress PDF is scanned).",
+  "NF: housing GNPA by lender type and ticket size from a primary source.",
+  "NF: NHB Annual Report 2025-26 figures; AHF allocation for FY26 and FY27.",
+  "NF: final status of RBI HFC Directions 2025; count of RBI-registered HFCs in 2026.",
+  "NF: ISS released amount after Feb 2026; SWAMIH-2 first close and projects.",
+  "NF: housing microfinance or home-improvement loan totals (MFIN, Sa-Dhan) for 2025-26.",
+  "NF: green home loan volumes at any bank; EDGE-certified affordable units financed by HFCs.",
+  "NF: title insurance data; Bharat Griha Raksha policy counts; IMGC 2026 financials.",
+  "NF: bank or NBFC lending to rental housing and co-living.",
+  "NF: Rainmatter-linked housing finance work."
+ ],
+ "actors_mentioned": [
+  "RBI",
+  "NHB",
+  "MoHUA",
+  "MoRD",
+  "DFS",
+  "NCGTC",
+  "SBI Ventures",
+  "Public sector banks",
+  "Private banks",
+  "RRBs",
+  "HFCs",
+  "Home First",
+  "Aavas",
+  "Aptus",
+  "India Shelter",
+  "Aadhar Housing",
+  "Bajaj Housing",
+  "LIC Housing Finance",
+  "PNB Housing",
+  "IMGC",
+  "RMBS Development Company",
+  "ADB",
+  "IFC",
+  "World Bank",
+  "AFD",
+  "European Union",
+  "KfW",
+  "Sa-Dhan",
+  "MFIN",
+  "Habitat for Humanity Terwilliger Center",
+  "Mahila Housing Trust",
+  "SEWA",
+  "CRIF High Mark",
+  "ICRA",
+  "CRISIL",
+  "CareEdge",
+  "Blackstone",
+  "Property Share"
+ ],
+ "sources": [
+  {
+   "id": "finance-src1",
+   "title": "NHB individual housing loan data, Jun 2025",
+   "publisher": "National Housing Bank",
+   "date": "2025-07",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2025/07/Website-Publication-format-Jun25.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src2",
+   "title": "NHB individual housing loan data, Feb 2026",
+   "publisher": "National Housing Bank",
+   "date": "2026-03",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2026/03/Website-Publication-format-Feb26-1.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src3",
+   "title": "NHB individual housing loan data, Jun 2026",
+   "publisher": "National Housing Bank",
+   "date": "2026-08",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2026/08/Website-Publication-format-June26.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src4",
+   "title": "NHB individual housing loan data, Jul 2026",
+   "publisher": "National Housing Bank",
+   "date": "2026-08",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2026/08/Website-Publication-format-July26.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src5",
+   "title": "NHB individual housing loan data, Aug 2026",
+   "publisher": "National Housing Bank",
+   "date": "2026-10",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2026/10/Website-Publication-format-Aug26.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src6",
+   "title": "RBI Bulletin Table 15: Deployment of Gross Bank Credit",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-09-25",
+   "url": "https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24464",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src7",
+   "title": "Retail credit is changing faster than household risk (RBI FSR Jun 2026 coverage)",
+   "publisher": "The Policy Edge",
+   "date": "2026-06",
+   "url": "https://www.policyedge.in/p/retail-credit-is-changing-faster-than-household-risk-rbi",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src8",
+   "title": "How India Lends (Q1 FY27)",
+   "publisher": "CRIF High Mark",
+   "date": "2026",
+   "url": "https://www.crifhighmark.com/media/6802/how-india-lends-report-may-2026.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src9",
+   "title": "HFC update: cost of funding expected to increase in FY2027",
+   "publisher": "ICRA",
+   "date": "2026-10-30",
+   "url": "https://www.icra.in/Research/ViewResearchReport/cost-of-funding-expected-to-increase-in-fy2027-growing-share-of-nhl-to-cushion-margin-pressure/7048",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src10",
+   "title": "AHFC report on performance until March 2026",
+   "publisher": "ICRA",
+   "date": "2026-08-31",
+   "url": "https://www.icra.in/Research/ViewResearchReport/report-on-performance-until-march-2026/7092",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src11",
+   "title": "Affordable Housing Finance, projecting steady growth",
+   "publisher": "CareEdge Ratings",
+   "date": "2026-03-12",
+   "url": "https://www.careratings.com/uploads/newsfiles/1773306493_Affordable%20Housing%20Finance,%20projecting%20steady%20growth.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src12",
+   "title": "NHB Annual Report 2024-25",
+   "publisher": "National Housing Bank",
+   "date": "2026-01",
+   "url": "https://www.nhb.org.in/wp-content/uploads/2026/01/NHB-Annual-Report-2024-25-English-final.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src13",
+   "title": "PIB release on PMAY-U 2.0 ISS and CRGFTLIH",
+   "publisher": "PIB",
+   "date": "2026-02-09",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225505",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src14",
+   "title": "PIB release on PMAY-U 2.0 sanctions",
+   "publisher": "PIB",
+   "date": "2026-08-09",
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2296797",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src15",
+   "title": "IMGC crosses Rs 500 bn in home loan guarantees",
+   "publisher": "Fintech BizNews",
+   "date": "2026-08",
+   "url": "https://fintechbiznews.com/lenders-hfcs/imgc-crosses-rs500-bn-in-home-loan-guarantees",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src16",
+   "title": "A Primer on Deepening Access to Low-Income Housing Finance in India",
+   "publisher": "Habitat for Humanity Terwilliger Center, Sa-Dhan",
+   "date": "2025-11",
+   "url": "https://www.habitat.org/media/37271/view",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src17",
+   "title": "Outstanding home loans rise to INR 37 lakh crore (Economic Survey 2025-26)",
+   "publisher": "PropNewsTime",
+   "date": "2026",
+   "url": "https://propnewstime.com/getdetailsStories/MjU3NzA=/outstanding-home-loans-rise-sharply-to-inr-37-lakh-crore-showing-stronger-credit-driven-housing-demand",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src18",
+   "title": "India affordable housing finance market 2026 (lender blog)",
+   "publisher": "Home First Finance",
+   "date": "2026",
+   "url": "https://homefirstindia.com/blog/article/india-affordable-housing-finance-market-2026/",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src19",
+   "title": "India housing finance market",
+   "publisher": "Ken Research",
+   "date": "NF",
+   "url": "https://www.kenresearch.com/india-housing-finance-market",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src20",
+   "title": "Home First Q2 FY27 investor presentation",
+   "publisher": "Home First Finance (NSE filing)",
+   "date": "2026-10-27",
+   "url": "https://nsearchives.nseindia.com/corporate/HOMEFIRST_27102026180127_Investor_Presentation.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src21",
+   "title": "Aavas Financiers Q2 FY27 concall",
+   "publisher": "Sovrenn",
+   "date": "2026-10",
+   "url": "https://www.sovrenn.com/knowledge/aavas-financiers-q2-fy27-concall-rs-248-billion-aum-20-cagr-outlook-outlook",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src22",
+   "title": "Aptus Value Housing Finance Q2 FY27",
+   "publisher": "Equitybulls",
+   "date": "2026-10",
+   "url": "https://www.equitybulls.com/news/378529/aptus-value-housing-finance-reports-20-aum-growth-and-18-pat-growth-in-q2-fy27",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src23",
+   "title": "India Shelter Finance Q2 FY27 AUM",
+   "publisher": "Devdiscourse",
+   "date": "2026-10",
+   "url": "https://www.devdiscourse.com/article/business/4002569-india-shelter-finance-corporation-reports-rs-11997-cr-aum-in-q2fy27-up-23-percent-yoy-pat-rises-19-percent-to-146-cr",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src24",
+   "title": "Aadhar Housing Finance Q2 FY27 earnings call",
+   "publisher": "Investywise",
+   "date": "2026-10",
+   "url": "https://www.investywise.com/aadhar-housing-finance-ltd-earnings-call-transcript-q2-fy27/",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src25",
+   "title": "ADB partners with Aavas Financiers",
+   "publisher": "Tribune/ANI",
+   "date": "2026-02",
+   "url": "https://www.tribuneindia.com/news/business/adb-partners-with-aavas-financiers-to-expand-affordable-housing-msme-lending-in-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src26",
+   "title": "ADB, AHFL sign USD 60 million deal",
+   "publisher": "ADB",
+   "date": "2024-06",
+   "url": "https://www.adb.org/news/adb-ahfl-sign-60-million-deal-expand-womens-access-housing-loans-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src27",
+   "title": "IFC-51201 Aadhar CY25",
+   "publisher": "Early Warning System (Rights in Development)",
+   "date": "NF",
+   "url": "https://ewsdata.rightsindevelopment.org/projects/IFC-51201/",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src28",
+   "title": "Top banks offering green home loans in 2026",
+   "publisher": "Trade Brains",
+   "date": "2026",
+   "url": "https://tradebrains.in/money/top-5-banks-offering-green-home-loans-at-the-lowest-interest-rates-in-2026/",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src29",
+   "title": "Green home loan",
+   "publisher": "BankBazaar",
+   "date": "NF",
+   "url": "https://www.bankbazaar.com/home-loan/green-home-loan.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src30",
+   "title": "SWAMIH fund delivers 61,000 homes (govt data)",
+   "publisher": "Business Today",
+   "date": "2026-01-08",
+   "url": "https://www.businesstoday.in/personal-finance/real-estate/story/swamih-fund-revives-stalled-housing-delivers-61000-homes-and-creates-36000-jobs-govt-data-510113-2026-01-08",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src31",
+   "title": "PIB backgrounder on SWAMIH",
+   "publisher": "PIB",
+   "date": "2026",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239597",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src32",
+   "title": "SWAMIH fund scheme explainer (148 projects)",
+   "publisher": "Organiser",
+   "date": "2026-03-15",
+   "url": "https://organiser.org/2026/03/15/344153/bharat/do-you-know-about-govts-swamih-fund-scheme-that-has-delivered-over-58000-homes-to-waiting-homebuyers/",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src33",
+   "title": "RBI Master Directions: Priority Sector Lending 2025",
+   "publisher": "Reserve Bank of India",
+   "date": "2025-03-24",
+   "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12799",
+   "verify": "fetched"
+  },
+  {
+   "id": "finance-src34",
+   "title": "India's insurance penetration flat at 3.7% in 2024-25",
+   "publisher": "Business Standard",
+   "date": "2026-01",
+   "url": "https://www.business-standard.com/amp/finance/insurance/india-s-insurance-penetration-needle-remains-flat-at-3-7-in-2024-25-126010900679_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "finance-src35",
+   "title": "Public sector banks now hold 52% market share in home loans",
+   "publisher": "Deccan Chronicle",
+   "date": "NF",
+   "url": "https://deccanchronicle.com/business/public-sector-banks-now-hold-52-market-share-in-home-loans-1923029",
+   "verify": "snippet"
+  }
+ ]
+}

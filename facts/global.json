@@ -1,0 +1,1313 @@
+{
+  "lens": "global",
+  "title": "India vs the world",
+  "takeaways": [
+    "Indians have about 13 square metres of home per person; Chinese have about 41.",
+    "India used 102.6 kg of finished steel per person in 2024, about half the world average.",
+    "Buildings cause 34% of global CO2 and about 25.6% of India's greenhouse gas emissions.",
+    "India's official 5.41% slum share is a national figure and does not compare with peers.",
+    "India ranks 15th of 25 on efficiency because its residential building code is voluntary."
+  ],
+  "headline_stats": [
+    {
+      "id": "global-s1",
+      "label": "Residential floor area per person, India",
+      "value": "13",
+      "unit": "m2 per person",
+      "as_of": "NF (cited 2025)",
+      "source_ids": [
+        "global-src2"
+      ],
+      "verify": "snippet",
+      "note": "China 41 m2; IEA data via East Asia Forum."
+    },
+    {
+      "id": "global-s2",
+      "label": "India total residential floor space",
+      "value": "19",
+      "unit": "billion m2",
+      "as_of": "2019",
+      "source_ids": [
+        "global-src1"
+      ],
+      "verify": "fetched",
+      "note": "IEA projects over 50 billion m2 by 2040."
+    },
+    {
+      "id": "global-s3",
+      "label": "Per capita residential floorspace growth to 2070",
+      "value": "about 3.2x",
+      "unit": "of 2022 level",
+      "as_of": "2025 study",
+      "source_ids": [
+        "global-src3"
+      ],
+      "verify": "fetched",
+      "note": "Fastest of 14 economies (BAU)."
+    },
+    {
+      "id": "global-s4",
+      "label": "Finished steel use per person, India",
+      "value": "102.6",
+      "unit": "kg",
+      "as_of": "2024",
+      "source_ids": [
+        "global-src4"
+      ],
+      "verify": "fetched",
+      "note": "World 214.7 kg; China 601.1 kg."
+    },
+    {
+      "id": "global-s5",
+      "label": "Cement use per person, India",
+      "value": "about 290",
+      "unit": "kg",
+      "as_of": "2025-26 (Economic Survey)",
+      "source_ids": [
+        "global-src5"
+      ],
+      "verify": "snippet",
+      "note": "Global average about 540 kg."
+    },
+    {
+      "id": "global-s6",
+      "label": "Buildings share of global CO2",
+      "value": "34",
+      "unit": "%",
+      "as_of": "2023",
+      "source_ids": [
+        "global-src8"
+      ],
+      "verify": "snippet",
+      "note": "And 32% of global energy (GlobalABC GSR 2024/25)."
+    },
+    {
+      "id": "global-s7",
+      "label": "Buildings share of India's GHG emissions",
+      "value": "25.6",
+      "unit": "%",
+      "as_of": "Aug 2024",
+      "source_ids": [
+        "global-src9"
+      ],
+      "verify": "fetched",
+      "note": "42% of building carbon is embodied."
+    },
+    {
+      "id": "global-s8",
+      "label": "Global urban population in slums",
+      "value": "24.8",
+      "unit": "%",
+      "as_of": "2022",
+      "source_ids": [
+        "global-src10"
+      ],
+      "verify": "fetched",
+      "note": "1.12 billion people."
+    },
+    {
+      "id": "global-s9",
+      "label": "India SDG 11.1.1 slum share (country-reported)",
+      "value": "5.41",
+      "unit": "% of urban population",
+      "as_of": "2019",
+      "source_ids": [
+        "global-src12"
+      ],
+      "verify": "fetched",
+      "note": "MoSPI figure; not a UN-Habitat estimate."
+    },
+    {
+      "id": "global-s10",
+      "label": "ACEEE efficiency scorecard, India",
+      "value": "15th of 25 (42.25/100)",
+      "unit": "",
+      "as_of": "2025 scorecard",
+      "source_ids": [
+        "global-src13"
+      ],
+      "verify": "fetched",
+      "note": "Global average 53/100."
+    },
+    {
+      "id": "global-s11",
+      "label": "Countries with residential energy codes",
+      "value": "85",
+      "unit": "countries",
+      "as_of": "2024",
+      "source_ids": [
+        "global-src18"
+      ],
+      "verify": "snippet",
+      "note": "Over half of new construction has no code."
+    },
+    {
+      "id": "global-s12",
+      "label": "India housing loans to GDP",
+      "value": "11.29",
+      "unit": "% of GDP",
+      "as_of": "2023-24",
+      "source_ids": [
+        "global-src31"
+      ],
+      "verify": "snippet",
+      "note": "NHB; 6.60% in 2011-12. China about 18 to 30%."
+    }
+  ],
+  "charts": [
+    {
+      "id": "global-c1",
+      "title": "Finished steel use per person, 2024",
+      "type": "hbar",
+      "unit": "kg per person",
+      "x_label": "Country/region",
+      "series": [
+        {
+          "name": "2024",
+          "points": [
+            {
+              "x": "China",
+              "y": 601.1
+            },
+            {
+              "x": "World",
+              "y": 214.7
+            },
+            {
+              "x": "Brazil",
+              "y": 119.3
+            },
+            {
+              "x": "India",
+              "y": 102.6
+            },
+            {
+              "x": "Other Asia (incl. Indonesia)",
+              "y": 80.3
+            },
+            {
+              "x": "South Africa",
+              "y": 70.6
+            },
+            {
+              "x": "Africa",
+              "y": 25.4
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src4"
+      ],
+      "note": "worldsteel, apparent finished steel use."
+    },
+    {
+      "id": "global-c2",
+      "title": "Steel use per person, India vs world, 2020 to 2024",
+      "type": "line",
+      "unit": "kg per person",
+      "x_label": "Year",
+      "series": [
+        {
+          "name": "India",
+          "points": [
+            {
+              "x": "2020",
+              "y": 64.0
+            },
+            {
+              "x": "2022",
+              "y": 82.0
+            },
+            {
+              "x": "2023",
+              "y": 93.0
+            },
+            {
+              "x": "2024",
+              "y": 102.6
+            }
+          ]
+        },
+        {
+          "name": "World",
+          "points": [
+            {
+              "x": "2020",
+              "y": 228.4
+            },
+            {
+              "x": "2022",
+              "y": 223.1
+            },
+            {
+              "x": "2023",
+              "y": 221.1
+            },
+            {
+              "x": "2024",
+              "y": 214.7
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src4"
+      ],
+      "note": "2021 not in the extracted table."
+    },
+    {
+      "id": "global-c3",
+      "title": "Urban population in slums (World Bank series)",
+      "type": "hbar",
+      "unit": "% of urban population",
+      "x_label": "Country",
+      "series": [
+        {
+          "name": "Latest year",
+          "points": [
+            {
+              "x": "Bangladesh (2022)",
+              "y": 51.5
+            },
+            {
+              "x": "Vietnam (2022)",
+              "y": 32.5
+            },
+            {
+              "x": "China (2022)",
+              "y": 26.3
+            },
+            {
+              "x": "South Africa (2022)",
+              "y": 24.2
+            },
+            {
+              "x": "World (2022)",
+              "y": 23.2
+            },
+            {
+              "x": "Indonesia (2022)",
+              "y": 19.4
+            },
+            {
+              "x": "Brazil (2022)",
+              "y": 14.9
+            },
+            {
+              "x": "India (2019)",
+              "y": 5.41
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src11"
+      ],
+      "note": "India value is country-reported; see conflicts."
+    },
+    {
+      "id": "global-c4",
+      "title": "ACEEE International Energy Efficiency Scorecard 2025",
+      "type": "hbar",
+      "unit": "score out of 100",
+      "x_label": "Country",
+      "series": [
+        {
+          "name": "Overall score",
+          "points": [
+            {
+              "x": "China",
+              "y": 72.5
+            },
+            {
+              "x": "Global average",
+              "y": 53
+            },
+            {
+              "x": "India",
+              "y": 42.25
+            },
+            {
+              "x": "South Africa",
+              "y": 36.25
+            },
+            {
+              "x": "Indonesia",
+              "y": 35.75
+            },
+            {
+              "x": "Brazil",
+              "y": 35.5
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src19",
+        "global-src13",
+        "global-src14",
+        "global-src15",
+        "global-src16",
+        "global-src17"
+      ],
+      "note": "Ranks: China 5, India 15, South Africa 18, Indonesia 19, Brazil 20."
+    },
+    {
+      "id": "global-c5",
+      "title": "Residential floor area per person, 2022",
+      "type": "bar",
+      "unit": "m2 per person",
+      "x_label": "Country",
+      "series": [
+        {
+          "name": "2022",
+          "points": [
+            {
+              "x": "US",
+              "y": 62.4
+            },
+            {
+              "x": "China",
+              "y": 39.5
+            },
+            {
+              "x": "Turkey",
+              "y": 36.7
+            },
+            {
+              "x": "South Korea",
+              "y": 35.8
+            },
+            {
+              "x": "Indonesia",
+              "y": 11.3
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src3"
+      ],
+      "note": "India 2022 value not stated in text; about 13 m2 elsewhere."
+    },
+    {
+      "id": "global-c6",
+      "title": "France RE2020 embodied carbon caps",
+      "type": "line",
+      "unit": "kg CO2e per m2",
+      "x_label": "Period",
+      "series": [
+        {
+          "name": "Collective housing",
+          "points": [
+            {
+              "x": "2022-24",
+              "y": 740
+            },
+            {
+              "x": "2025-27",
+              "y": 650
+            },
+            {
+              "x": "2028-30",
+              "y": 580
+            },
+            {
+              "x": "2031",
+              "y": 490
+            }
+          ]
+        },
+        {
+          "name": "Individual houses",
+          "points": [
+            {
+              "x": "2022-24",
+              "y": 640
+            },
+            {
+              "x": "2025-27",
+              "y": 530
+            },
+            {
+              "x": "2028-30",
+              "y": 475
+            },
+            {
+              "x": "2031",
+              "y": 415
+            }
+          ]
+        },
+        {
+          "name": "Offices",
+          "points": [
+            {
+              "x": "2022-24",
+              "y": 980
+            },
+            {
+              "x": "2025-27",
+              "y": 810
+            },
+            {
+              "x": "2028-30",
+              "y": 710
+            },
+            {
+              "x": "2031",
+              "y": 600
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src20"
+      ],
+      "note": "Ic construction average maximums; official consultation documents."
+    },
+    {
+      "id": "global-c7",
+      "title": "Household debt to GDP, Dec 2025",
+      "type": "hbar",
+      "unit": "% of GDP",
+      "x_label": "",
+      "series": [
+        {
+          "name": "Household debt",
+          "points": [
+            {
+              "x": "China",
+              "y": 58.0
+            },
+            {
+              "x": "India",
+              "y": 47.8
+            },
+            {
+              "x": "Brazil",
+              "y": 37.6
+            },
+            {
+              "x": "South Africa",
+              "y": 33.5
+            },
+            {
+              "x": "Indonesia",
+              "y": 15.5
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src33"
+      ],
+      "note": "Aggregator figures (secondary).",
+      "auto": "viz1",
+      "derived_from": [
+        "global-t3"
+      ]
+    },
+    {
+      "id": "global-c8",
+      "title": "Slum share: UN SDG database vs World Bank series",
+      "type": "hbar",
+      "unit": "% of urban population",
+      "x_label": "",
+      "series": [
+        {
+          "name": "UN SDG database",
+          "points": [
+            {
+              "x": "India (2019)",
+              "y": 5.41
+            },
+            {
+              "x": "Brazil (2022)",
+              "y": 8.1
+            },
+            {
+              "x": "China (2022)",
+              "y": 26.32
+            },
+            {
+              "x": "Bangladesh (2022)",
+              "y": 2.96
+            },
+            {
+              "x": "Indonesia (2022)",
+              "y": 19.41
+            },
+            {
+              "x": "South Africa (2022)",
+              "y": 10.8
+            },
+            {
+              "x": "World (2022)",
+              "y": 24.8
+            }
+          ]
+        },
+        {
+          "name": "World Bank series",
+          "points": [
+            {
+              "x": "India (2019)",
+              "y": 5.41
+            },
+            {
+              "x": "Brazil (2022)",
+              "y": 14.9
+            },
+            {
+              "x": "China (2022)",
+              "y": 26.3
+            },
+            {
+              "x": "Bangladesh (2022)",
+              "y": 51.5
+            },
+            {
+              "x": "Indonesia (2022)",
+              "y": 19.4
+            },
+            {
+              "x": "South Africa (2022)",
+              "y": 24.2
+            },
+            {
+              "x": "World (2022)",
+              "y": 23.2
+            }
+          ]
+        }
+      ],
+      "source_ids": [
+        "global-src12",
+        "global-src11"
+      ],
+      "note": "Two official series give different values for the same country and year. Neither is averaged.",
+      "auto": "viz1",
+      "derived_from": [
+        "global-t2"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "global-t1",
+      "title": "Housing programmes compared (metrics differ)",
+      "columns": [
+        "Programme",
+        "Reported total",
+        "What is counted"
+      ],
+      "rows": [
+        [
+          "China shantytown redevelopment",
+          "21.57 million, 2016 to 2019",
+          "Construction starts"
+        ],
+        [
+          "South Africa RDP/BNG",
+          "more than 3.4 million, 1994 to Feb 2022",
+          "Housing units"
+        ],
+        [
+          "Indonesia One Million Houses",
+          "9,206,369, 2015 to 2023",
+          "Units across all channels"
+        ],
+        [
+          "Singapore HDB",
+          "75.7% of residents, FY2025",
+          "Share living in HDB flats"
+        ],
+        [
+          "Brazil MCMV",
+          "4.5 million, to Sep 2018",
+          "Homes built and distributed"
+        ],
+        [
+          "India PMAY",
+          "more than 15 million, six years to Mar 2020",
+          "Houses constructed"
+        ]
+      ],
+      "source_ids": [
+        "global-src25",
+        "global-src27",
+        "global-src29",
+        "global-src30",
+        "global-src35",
+        "global-src1"
+      ]
+    },
+    {
+      "id": "global-t2",
+      "title": "Slum share: UN SDG database vs World Bank series",
+      "columns": [
+        "Country",
+        "UN SDG database (%)",
+        "World Bank series (%)"
+      ],
+      "rows": [
+        [
+          "India",
+          "5.41 (2019, MoSPI)",
+          "5.41 (2019)"
+        ],
+        [
+          "Brazil",
+          "8.10 (2022)",
+          "14.9 (2022)"
+        ],
+        [
+          "China",
+          "26.32 (2022)",
+          "26.3 (2022)"
+        ],
+        [
+          "Bangladesh",
+          "2.96 (2022)",
+          "51.5 (2022)"
+        ],
+        [
+          "Indonesia",
+          "19.41 (2022)",
+          "19.4 (2022)"
+        ],
+        [
+          "South Africa",
+          "10.80 (2022)",
+          "24.2 (2022)"
+        ],
+        [
+          "World",
+          "24.80 (2022)",
+          "23.2 (2022)"
+        ]
+      ],
+      "source_ids": [
+        "global-src12",
+        "global-src11"
+      ]
+    },
+    {
+      "id": "global-t3",
+      "title": "Household debt to GDP, Dec 2025 (aggregator)",
+      "columns": [
+        "Country",
+        "% of GDP"
+      ],
+      "rows": [
+        [
+          "China",
+          "58.0"
+        ],
+        [
+          "India",
+          "47.8"
+        ],
+        [
+          "Brazil",
+          "37.6"
+        ],
+        [
+          "South Africa",
+          "33.5"
+        ],
+        [
+          "Indonesia",
+          "15.5"
+        ]
+      ],
+      "source_ids": [
+        "global-src33"
+      ]
+    },
+    {
+      "id": "global-t4",
+      "title": "Homeownership rates (Wikipedia compilation, mostly unsourced)",
+      "columns": [
+        "Country",
+        "Rate",
+        "Year"
+      ],
+      "rows": [
+        [
+          "India",
+          "86.6%",
+          "2011"
+        ],
+        [
+          "China",
+          "96.0%",
+          "2022"
+        ],
+        [
+          "Brazil",
+          "70.8%",
+          "2022"
+        ],
+        [
+          "Indonesia",
+          "84.0%",
+          "2019"
+        ],
+        [
+          "South Africa",
+          "69.7%",
+          "2021"
+        ],
+        [
+          "Vietnam",
+          "89.7%",
+          "2024"
+        ],
+        [
+          "Singapore",
+          "87.9%",
+          "2020"
+        ],
+        [
+          "EU",
+          "69.2%",
+          "2023"
+        ]
+      ],
+      "source_ids": [
+        "global-src34"
+      ]
+    },
+    {
+      "id": "global-t5",
+      "title": "Low-carbon materials rules abroad",
+      "columns": [
+        "Country",
+        "Rule",
+        "Status"
+      ],
+      "rows": [
+        [
+          "France",
+          "RE2020 embodied carbon caps tighten about 35%, 2022 to 2031",
+          "In force, three-yearly steps"
+        ],
+        [
+          "Denmark",
+          "BR18 limit 12 kg CO2e/m2/yr (2023), buildings over 1,000 m2",
+          "Tighter steps scheduled 2025, 2027, 2029"
+        ],
+        [
+          "Netherlands",
+          "MPG limit for homes 1.0 to 0.8 (Jul 2021)",
+          "System stays until at least 2030"
+        ],
+        [
+          "Bangladesh",
+          "Blocks in public works: 20%, 30%, 60%, 100% by FY2024-25",
+          "Target missed (Jan 2026)"
+        ],
+        [
+          "Nepal",
+          "NBC 204 earthen building guideline (1994, revised 2015)",
+          "Up to 2 storeys"
+        ]
+      ],
+      "source_ids": [
+        "global-src20",
+        "global-src37",
+        "global-src21",
+        "global-src22",
+        "global-src23",
+        "global-src24",
+        "global-src38"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "India slum share",
+      "values": [
+        "5.41%, 2019 (UN SDG database, MoSPI-reported)",
+        "49%, 2020 (Statista citing World Bank, unverified)",
+        "more than 150 million in informal settlements (IEA citing MoHUA 2020)"
+      ],
+      "source_ids": [
+        "global-src12",
+        "global-src36",
+        "global-src1"
+      ]
+    },
+    {
+      "topic": "World urban slum share 2022",
+      "values": [
+        "24.8% (UN SDG report)",
+        "23.2% (World Bank series)"
+      ],
+      "source_ids": [
+        "global-src10",
+        "global-src11"
+      ]
+    },
+    {
+      "topic": "Peer slum shares by database",
+      "values": [
+        "Bangladesh 2.96% (UN SDG) vs 51.5% (World Bank)",
+        "Brazil 8.10% vs 14.9%",
+        "South Africa 10.80% vs 24.2%"
+      ],
+      "source_ids": [
+        "global-src12",
+        "global-src11"
+      ]
+    },
+    {
+      "topic": "India cement per capita",
+      "values": [
+        "about 290 kg (CemNet citing Economic Survey 2025-26)",
+        "290 to 340 kg (HDFC Tru)"
+      ],
+      "source_ids": [
+        "global-src5",
+        "global-src6"
+      ]
+    },
+    {
+      "topic": "India steel per capita, by basis",
+      "values": [
+        "102.6 kg finished steel, 2024 (worldsteel table)",
+        "125.3 kg crude steel equivalent (worldsteel infographic)"
+      ],
+      "source_ids": [
+        "global-src4"
+      ]
+    },
+    {
+      "topic": "Mortgage depth",
+      "values": [
+        "India 11.29%, 2023-24 (NHB via Vision IAS)",
+        "India about 11% vs China about 30% (Bernstein)",
+        "China 18% (older RBI/ICRA-based)"
+      ],
+      "source_ids": [
+        "global-src31",
+        "global-src32"
+      ]
+    },
+    {
+      "topic": "India household debt to GDP",
+      "values": [
+        "47.8%, Dec 2025 (TheGlobalEconomy)",
+        "45.5%, Sep 2025 (other tracker)",
+        "42.6%, Jun 2025 (other tracker)"
+      ],
+      "source_ids": [
+        "global-src33"
+      ]
+    },
+    {
+      "topic": "France collective housing RE2020 cap",
+      "values": [
+        "740 falling to 490 (ministry deck)",
+        "560 falling to 520 (one search result, scope unclear)"
+      ],
+      "source_ids": [
+        "global-src20"
+      ]
+    },
+    {
+      "topic": "Denmark 2025 limit",
+      "values": [
+        "7.1 kg CO2e/m2/yr average (EEA, step unconfirmed)",
+        "10.5 (2025) forecast (OneClick LCA)"
+      ],
+      "source_ids": [
+        "global-src38",
+        "global-src40"
+      ]
+    },
+    {
+      "topic": "Netherlands MPG housing limit",
+      "values": [
+        "0.8 since Jul 2021 (Circle Economy)",
+        "reset from 0.5 to 1.0 under new method (VSK)"
+      ],
+      "source_ids": [
+        "global-src21",
+        "global-src39"
+      ]
+    },
+    {
+      "topic": "South Africa housing backlog",
+      "values": [
+        "2.1 million (2018)",
+        "2.5 million households on Needs Register"
+      ],
+      "source_ids": [
+        "global-src26"
+      ]
+    }
+  ],
+  "gaps": [
+    "NF: Floor area per capita for India, Brazil, South Africa and world from one consistent 2022 source.",
+    "NF: Cement per capita for Brazil, Indonesia, Vietnam, Bangladesh, South Africa.",
+    "NF: Buildings share of national emissions for peer countries.",
+    "NF: Indonesia-specific steel use per capita.",
+    "NF: UN-Habitat modelled slum estimate for India and the MoSPI method behind 5.41%.",
+    "NF: Mortgage-only debt to GDP for China, Indonesia, South Africa.",
+    "NF: Renter shares for China, Brazil, Indonesia, South Africa.",
+    "NF: India buildings-chapter score in ACEEE scorecard.",
+    "NF: China completed-unit total for 2015 to 2020.",
+    "NF: Official RE2020 arrete text and bio-based LCA mechanism."
+  ],
+  "actors_mentioned": [
+    "IEA",
+    "worldsteel",
+    "GlobalABC",
+    "UNEP",
+    "AEEE",
+    "Saint-Gobain Research India",
+    "UN-Habitat",
+    "UN Statistics Division",
+    "World Bank",
+    "MoSPI",
+    "ACEEE",
+    "National Housing Bank",
+    "Bernstein",
+    "LBNL",
+    "Chongqing University",
+    "French Ministry of Ecological Transition",
+    "EEA",
+    "College van Rijksadviseurs",
+    "Bangladesh Ministry of Housing and Public Works",
+    "Nepal Department of Urban Development and Building Construction",
+    "Singapore HDB",
+    "Caixa Economica Federal",
+    "PUPR (Indonesia)"
+  ],
+  "sources": [
+    {
+      "id": "global-src1",
+      "title": "India Energy Outlook 2021",
+      "publisher": "IEA",
+      "date": "Feb 2021",
+      "url": "https://www.iea.org/reports/india-energy-outlook-2021",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src2",
+      "title": "India's burgeoning population lead over China will not be enough to fully close the resource demand gap",
+      "publisher": "East Asia Forum",
+      "date": "7 Aug 2025",
+      "url": "https://eastasiaforum.org/2025/08/07/indias-burgeoning-population-lead-over-china-will-not-be-enough-to-fully-close-the-resource-demand-gap/",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src3",
+      "title": "Building floorspace and stock measurement: a review of global efforts (Ma et al.)",
+      "publisher": "arXiv 2503.05824v2",
+      "date": "2025",
+      "url": "https://arxiv.org/pdf/2503.05824v2",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src4",
+      "title": "World Steel in Figures 2025",
+      "publisher": "worldsteel",
+      "date": "2025",
+      "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2025.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src5",
+      "title": "India's per capita cement consumption rises",
+      "publisher": "CemNet",
+      "date": "2026",
+      "url": "https://www.cemnet.com/News/story/180762/india-s-per-capita-cement-consumption-rises.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src6",
+      "title": "Cementing India's future: demand dynamics",
+      "publisher": "HDFC Tru",
+      "date": "NF",
+      "url": "https://hdfc-tru.com/resources/primer/primer-listing/cementing-indias-future-demand-dynamics/",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src7",
+      "title": "Cement consumption per capita by country",
+      "publisher": "IndexBox",
+      "date": "NF",
+      "url": "https://www.indexbox.io/search/cement-consumption-per-capita-by-country/",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src8",
+      "title": "Global Status Report for Buildings and Construction 2024/2025",
+      "publisher": "GlobalABC / UNEP",
+      "date": "17 Mar 2025",
+      "url": "https://globalabc.org/resources/publications/global-status-report-buildings-and-construction-20242025-not-just-another",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src9",
+      "title": "Life Cycle Assessment of Carbon Emissions: Progress and Barriers in Indian Building Sector",
+      "publisher": "AEEE and Saint-Gobain Research India",
+      "date": "Aug 2024",
+      "url": "https://aeee.in/",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src10",
+      "title": "SDG Extended Report 2024, Goal 11",
+      "publisher": "UN Statistics Division",
+      "date": "2024",
+      "url": "https://unstats.un.org/sdgs/report/2024/extended-report/Extended-Report_Goal-11.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src11",
+      "title": "EN.POP.SLUM.UR.ZS, population living in slums (% of urban)",
+      "publisher": "World Bank API (UN-Habitat)",
+      "date": "queried 24 Dec 2026",
+      "url": "https://api.worldbank.org/v2/country/IND;CHN;BRA;IDN;BGD;ZAF;VNM;WLD/indicator/EN.POP.SLUM.UR.ZS?format=json",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src12",
+      "title": "UN SDG Global Database, series EN_LND_SLUM (India)",
+      "publisher": "UN Statistics Division",
+      "date": "queried 24 Dec 2026",
+      "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=EN_LND_SLUM&areaCode=356&pageSize=50",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src13",
+      "title": "India 2025 Fact Sheet, International Energy Efficiency Scorecard",
+      "publisher": "ACEEE",
+      "date": "Jul 2026",
+      "url": "https://www.aceee.org/wp-content/uploads/2026/07/India%202025%20Fact%20Sheet.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src14",
+      "title": "China 2025 Fact Sheet",
+      "publisher": "ACEEE",
+      "date": "Jul 2026",
+      "url": "https://www.aceee.org/wp-content/uploads/2026/07/China%202025%20Fact%20Sheet.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src15",
+      "title": "South Africa 2025 Fact Sheet",
+      "publisher": "ACEEE",
+      "date": "Jul 2026",
+      "url": "https://www.aceee.org/wp-content/uploads/2026/07/South%20Africa%202025%20Fact%20Sheet.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src16",
+      "title": "Indonesia 2025 Fact Sheet",
+      "publisher": "ACEEE",
+      "date": "Jul 2026",
+      "url": "https://www.aceee.org/wp-content/uploads/2026/07/Indonesia%202025%20Fact%20Sheet.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src17",
+      "title": "Brazil 2025 Fact Sheet",
+      "publisher": "ACEEE",
+      "date": "Jul 2026",
+      "url": "https://www.aceee.org/wp-content/uploads/2026/07/Brazil%202025%20Fact%20Sheet.pdf",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src18",
+      "title": "GSR 2024-2025 Key Messages",
+      "publisher": "UNEP",
+      "date": "2025",
+      "url": "https://wedocs.unep.org/rest/api/core/bitstreams/5f1246f5-f7a3-45f5-8caf-8d9a1b30b9e4/content",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src19",
+      "title": "International Energy Efficiency Scorecard",
+      "publisher": "ACEEE",
+      "date": "2025/2026",
+      "url": "https://www.aceee.org/international-scorecard",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src20",
+      "title": "RE2020 concertation deck",
+      "publisher": "French Ministry (developpement-durable.gouv.fr)",
+      "date": "20 Dec 2024",
+      "url": "https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/2024-12-20_concertation_aer.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src21",
+      "title": "MPG tightening for new homes",
+      "publisher": "Circle Economy knowledge hub",
+      "date": "NF",
+      "url": "https://circle-economy.prod.circularity-gap.world/knowledge-hub/article/22918",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src22",
+      "title": "Eco-friendly blocks made mandatory in govt projects",
+      "publisher": "The Daily Star",
+      "date": "2019",
+      "url": "https://www.thedailystar.net/node/1840870",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src23",
+      "title": "Brickmaking keeps eating farmland as Bangladesh misses clean build goal",
+      "publisher": "Mongabay",
+      "date": "Jan 2026",
+      "url": "https://news.mongabay.com/2026/01/brickmaking-keeps-eating-farmland-as-bangladesh-misses-clean-build-goal/",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src24",
+      "title": "NBC 204:2015 Guidelines for Earthquake Resistant Building Construction: Earthen Building",
+      "publisher": "Nepal DUDBC (Itahari municipality copy)",
+      "date": "2015",
+      "url": "https://ebps.itaharimun.gov.np/UploadImage/Asset/ReferenceDoc/3/NBC_204_2015_Guidelines_for_Earthquake_Resistant_Building_Construction.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src25",
+      "title": "Shantytown redevelopment under 13th Five-Year Plan",
+      "publisher": "gov.cn",
+      "date": "17 Dec 2020",
+      "url": "https://english.www.gov.cn/statecouncil/ministries/202012/17/content_WS5fdaab99c6d0f72576942054.html",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src26",
+      "title": "Frequently asked questions about housing in South Africa",
+      "publisher": "Africa Check",
+      "date": "2018 to 2023",
+      "url": "https://www.africacheck.org/index.ph%70/fact-checks/factsheets/frequently-asked-questions-about-housing-south-africa",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src27",
+      "title": "Human Settlements chapter, SA Yearbook 2021/22",
+      "publisher": "GCIS",
+      "date": "2022",
+      "url": "https://www.gcis.gov.za/sites/default/files/docs/gcis/11.%20Human%20Settlements.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src28",
+      "title": "SA's low-cost housing programme on shaky ground",
+      "publisher": "The Outlier",
+      "date": "24 Jun 2024",
+      "url": "https://theoutlier.co.za/economy/2024-06-24/87849/sas-low-cost-housing-programme-on-shaky-ground",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src29",
+      "title": "Manakar realisasi janji Program Sejuta Rumah",
+      "publisher": "Kontan",
+      "date": "NF",
+      "url": "https://nasional.kontan.co.id/news/manakar-realisasi-janji-program-sejuta-rumah-era-presiden-jokowi",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src30",
+      "title": "HDB Key Statistics 2025",
+      "publisher": "Singapore HDB",
+      "date": "2025",
+      "url": "https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB_Key-Statistics-2025.pdf",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src31",
+      "title": "Trends and Progress of Housing in India 2024 (NHB) summary",
+      "publisher": "Vision IAS",
+      "date": "13 Mar 2025",
+      "url": "https://visionias.in/current-affairs/news-today/2025-03-13/economy/trends-and-progress-of-housing-in-india-2024-report-released-by-national-housing-bank-nhb",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src32",
+      "title": "India's retail credit growth will be driven mainly by housing loans: Bernstein",
+      "publisher": "Times of Oman",
+      "date": "NF",
+      "url": "https://timesofoman.com/article/160304-indias-retail-credit-growth-will-be-driven-mainly-by-housing-loans-credit-per-borrower-to-rise-bernstein",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src33",
+      "title": "Household debt to GDP rankings",
+      "publisher": "TheGlobalEconomy",
+      "date": "Dec 2025",
+      "url": "https://www.theglobaleconomy.com/rankings/household_debt_gdp/",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src34",
+      "title": "List of countries by home ownership rate",
+      "publisher": "Wikipedia",
+      "date": "accessed Dec 2026",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_by_home_ownership_rate",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src35",
+      "title": "Minha Casa, Minha Vida",
+      "publisher": "Wikipedia",
+      "date": "accessed Dec 2026",
+      "url": "https://en.wikipedia.org/wiki/Minha_Casa,_Minha_Vida",
+      "verify": "fetched"
+    },
+    {
+      "id": "global-src36",
+      "title": "Share of urban population living in slums",
+      "publisher": "Statista",
+      "date": "NF",
+      "url": "https://statista.com/chart/amp/30755/share-of-urban-population-living-in-slums",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src37",
+      "title": "New thresholds from 1 Jan 2025 for RE2020 buildings",
+      "publisher": "FFB",
+      "date": "2025",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/nouveaux-seuils-1er-janvier-2025-pour-batiments-soumis-re-2020",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src38",
+      "title": "Decreasing threshold limit values for carbon footprint from buildings (Denmark)",
+      "publisher": "EEA",
+      "date": "NF",
+      "url": "https://www.eea.europa.eu/en/circularity/knowledge/circular-economy-country-pages/copy_of_rules-and-standards/decreasing-threshold-limit-values-for-carbon-footprint-from-buildings-and-strategy-for-a-holistic-building-regulation-hob-1",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src39",
+      "title": "Change in MPG calculation method",
+      "publisher": "VSK",
+      "date": "NF",
+      "url": "https://vsk.nl/en/?p=14957",
+      "verify": "snippet"
+    },
+    {
+      "id": "global-src40",
+      "title": "Denmark Bygningsreglementet BR18 and LCA",
+      "publisher": "OneClick LCA",
+      "date": "NF",
+      "url": "https://help.oneclicklca.com/en/articles/275707-denmark-bygningsreglementet-br18-and-lca",
+      "verify": "snippet"
+    }
+  ]
+}
