@@ -79,7 +79,7 @@ details.how>summary::-webkit-details-marker{display:none}
   .tabs{display:none}
   .brand small{display:none}
   .bar .wrap{justify-content:space-between}
-  .dock{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;
+  .dock{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:30;
     background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);
     padding:4px max(4px,env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px))}
   .dock a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;text-decoration:none;color:var(--muted);font:600 10px/1.1 var(--body);border-radius:10px;text-align:center}
@@ -1031,10 +1031,11 @@ const NAV = M.nav;
 const TABK = {}; NAV.forEach(t => { TABK[t.key] = t; });
 const SEC_TAB = {}, SEC_CH = {};
 NAV.forEach(t => t.chapters.forEach(c => c.sections.forEach(k => { SEC_TAB[k] = t.key; SEC_CH[k] = c.title; })));
-const SHORT = {start: "Start", map: "Map", building: "Building", climate: "Climate", rules: "Rules", money: "Money", who: "Who", sources: "Sources", more: "More"};
+const SHORT = {start: "Start", map: "Map", building: "Building", materials: "Materials", climate: "Climate", rules: "Rules", money: "Money", who: "Who", sources: "Sources", more: "More"};
 const ICON = {
   start: '<path d="M4 12h14M12 5l7 7-7 7"/>',
   map: '<path d="M12 21s-6.5-6-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/>',
+  materials: '<path d="M3 20h18"/><rect x="4" y="14" width="7" height="6" rx="1"/><rect x="13" y="14" width="7" height="6" rx="1"/><rect x="8.5" y="7" width="7" height="6" rx="1"/>',
   building: '<path d="M3 21h18M5 21V9l6-4v16M11 21V11h8v10"/><path d="M14 14h2M14 17h2M7.5 11h1M7.5 14h1M7.5 17h1"/>',
   climate: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>',
   rules: '<path d="M12 4v16M7 20h10M4.5 8h15M7 8l-2.8 6h5.6zM17 8l-2.8 6h5.6z"/>',

@@ -33,9 +33,9 @@ TABS = [
     ("map", "Map", "@states", []),
     ("building", "Building", None, [
         ("Homes", ["housing", "selfbuilt", "rental", "equity", "health", "wash", "public"]),
-        ("Making buildings", ["materials", "matfinance", "contech"]),
         ("People who build", ["workers", "safety", "skills", "education"]),
     ]),
+    ("materials", "Materials", None, [("Materials", ["materials", "matfinance", "contech"])]),
     ("climate", "Climate", None, [("Climate", ["carbon", "energy", "heat", "climate", "regional"])]),
     ("rules", "Rules", None, [("Rules", ["institutions", "schemes", "codes", "land", "windows"])]),
     ("money", "Money", None, [("Money", ["money", "finance", "market", "commitments"])]),
@@ -51,6 +51,7 @@ TAB_BLURBS = {
     "start": "The eight things to know first, and the big picture.",
     "map": "How states compare on homes, water, money and more.",
     "building": "What India builds, who lives in it, and who builds it.",
+    "materials": "What buildings are made of, who pays for better materials, and new building methods.",
     "climate": "How buildings add to climate change, and how climate harms buildings.",
     "rules": "Who is in charge, what schemes deliver, and which rules apply.",
     "money": "Where the money comes from, who lends, what sells, and what was promised.",
