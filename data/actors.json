@@ -8649,36 +8649,6 @@
    "group": "F_funders"
   },
   {
-   "id": "BE303",
-   "name": "United States Agency for International Development",
-   "acronym": "USAID",
-   "type_group": "Funder",
-   "type": "bilateral",
-   "sub_sectors": [
-    "buildings",
-    "cooling_energy_efficiency"
-   ],
-   "roles": [
-    "fund",
-    "research"
-   ],
-   "hq_city": "NF",
-   "hq_state": "NF",
-   "states_of_operation": [
-    "NF"
-   ],
-   "founding_year": "NF",
-   "what_they_do": "Closed in July 2025; its remaining programmes moved to the US State Department. Past funder of the ECO-III building energy code project (2000s). Left out of the role map counts. Historical: ECO-III programme with the Government of India supported Energy Conservation Building Code implementation.",
-   "scale_metric": "NF",
-   "rainmatter_partner": "No",
-   "website": "NF",
-   "source_url": "https://eta.lbl.gov/sites/default/files/seminars/eco-iii_presentation_at_lbnl-dc_7_july_10-_final.pdf",
-   "source_url_2": "https://www.npr.org/2025/07/01/nx-s1-5451372/usaid-officially-shuts-down-and-merges-remaining-operations-with-state-department",
-   "verification": "snippet",
-   "group": "F_funders",
-   "status": "closed"
-  },
-  {
    "id": "BE304",
    "name": "United Nations Development Programme",
    "acronym": "UNDP",

@@ -75,7 +75,7 @@ A second adversarial review (Dec 2026, parts A, B and C, 93 findings) was fixed 
 - Honesty: an unsourced blog cost bar and an unclear hospital fire audit figure were dropped. New "Figures disagree" rows include the TERI paper that calls the NBCS 2026 data centre annex a mandate. Undivided Andhra Pradesh, J&K with Ladakh and the disputed Delhi BOCW value are blank on the map.
 - Charts: line charts now space points by date.
 - Network: duplicate bodies and edges are merged, PMAY-G money goes through the state account, and unlinked state bodies stay in the table.
-- Who's involved: three Rainmatter partners were confirmed on rainmatter.org/partners. RBI, SEBI, IBBI, DFS and NABARD were added. USAID is marked closed. Name matching is better.
+- Who's involved: three Rainmatter partners were confirmed on rainmatter.org/partners. RBI, SEBI, IBBI, DFS and NABARD were added. USAID (closed July 2025) was removed. Name matching is better.
 - Page and sources: doctype and charset, print styles, a glossary of about 40 more short forms, real titles for commitment sources, chips for URL cells, and archive copies for dead links.
 
 Still open: the primary Anarock Q3 2026 PDF, the latest BLC completion count, the Tamil Nadu housing department's own site, the eparlib.sansad.in links (the host timed out when tested), the ITPI website (DNS failure), one dead oaji.net link, and a build check against the Rainmatter partner list. The fix log is kept in the research notes.
