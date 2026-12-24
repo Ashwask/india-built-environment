@@ -9,7 +9,8 @@
   --line:#d3dbe6; --soft:#e7edf5; --accent:#1f6fd6; --accent-ink:#1656ad; --on-accent:#ffffff;
   --grid:rgba(31,111,214,.075); --ghost:#7d97b9; --solid:#1d3d66; --solid2:#2b5a94; --glow:rgba(31,111,214,.16);
   --shadow:0 1px 2px rgba(10,20,40,.06),0 8px 28px rgba(10,30,60,.07);
-  --c1:#2a78d6; --c2:#1baf7a; --c3:#6250d6; --c4:#e87ba4;
+  --c1:#2a78d6; --c2:#1baf7a; --c3:#6250d6; --c4:#e87ba4; --c5:#eb6834; --c6:#eda100;
+  --lit:#f2b632; --ac:#eef2f7; --heat:#d9622b;
   --s1:#cde2fb; --s2:#9ec5f4; --s3:#5598e7; --s4:#256abf; --s5:#0d366b;
   --nf:#c5ced9; --nf-bg:#eef1f5; --w-ink:#0a5a63; --w-bg:#e2f3f4; --w-line:#2c8f99; --conf:#5a4bc4; --conf-bg:#efedfb; --gap-bg:#eef2f6;
   --display:"Avenir Next Condensed","DIN Condensed","Bahnschrift SemiCondensed","Bahnschrift","Roboto Condensed","Arial Narrow",sans-serif;
@@ -25,7 +26,8 @@
     --line:#233042; --soft:#192433; --accent:#5b9cf0; --accent-ink:#8dbcf5; --on-accent:#08121f;
     --grid:rgba(91,156,240,.06); --ghost:#4d6688; --solid:#8fbaf2; --solid2:#5b9cf0; --glow:rgba(91,156,240,.18);
     --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
-    --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181;
+    --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#d95926; --c6:#c98500;
+    --lit:#ffd46e; --ac:#dfe7f1; --heat:#f08a4b;
     --s1:#1d3550; --s2:#1c5cab; --s3:#2a78d6; --s4:#6da7ec; --s5:#b7d3f6;
     --nf:#3a4655; --nf-bg:#1d2632; --w-ink:#93dbe1; --w-bg:#123238; --w-line:#4fb3bc; --conf:#b2a9f2; --conf-bg:#211f38; --gap-bg:#172130;
     color-scheme:dark;
@@ -36,7 +38,8 @@
   --line:#233042; --soft:#192433; --accent:#5b9cf0; --accent-ink:#8dbcf5; --on-accent:#08121f;
   --grid:rgba(91,156,240,.06); --ghost:#4d6688; --solid:#8fbaf2; --solid2:#5b9cf0; --glow:rgba(91,156,240,.18);
   --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
-  --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181;
+  --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#d95926; --c6:#c98500;
+    --lit:#ffd46e; --ac:#dfe7f1; --heat:#f08a4b;
   --s1:#1d3550; --s2:#1c5cab; --s3:#2a78d6; --s4:#6da7ec; --s5:#b7d3f6;
   --nf:#3a4655; --nf-bg:#1d2632; --w-ink:#93dbe1; --w-bg:#123238; --w-line:#4fb3bc; --conf:#b2a9f2; --conf-bg:#211f38; --gap-bg:#172130;
   color-scheme:dark;
@@ -234,25 +237,95 @@ svg.dim .node.on{opacity:1}
 
 /* ---- start: skyline hero ---- */
 .hero{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,var(--card),var(--bg2));box-shadow:var(--shadow);display:flex;flex-direction:column}
-.hero .copy{position:relative;z-index:2;padding:clamp(16px,2.4vw,26px) clamp(18px,3vw,34px) 0;display:flex;flex-direction:column;gap:10px}
+.hero .top{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:12px 24px;align-items:start;padding:clamp(16px,2.4vw,24px) clamp(18px,3vw,34px) 0}
+.hero .copy{display:flex;flex-direction:column;gap:8px;min-width:0}
 .hero h1{font:800 clamp(24px,2.8vw,36px)/1.12 var(--display);margin:0;letter-spacing:.002em}
 .hero h1 .l2{display:block;color:var(--accent-ink)}
 .hero .sub{font-size:15px;color:var(--ink2);margin:0;max-width:46ch}
-.sky{position:relative;z-index:1;pointer-events:none;margin-top:-8px}
-.sky svg{display:block;width:100%;height:auto}
+.story{display:flex;flex-direction:column;gap:8px;min-width:0}
+.acts{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--card) 80%,transparent);width:max-content;max-width:100%}
+.act{position:relative;overflow:hidden;font:600 12.5px/1 var(--body);color:var(--ink2);background:none;border:0;border-radius:999px;padding:7px 12px;cursor:pointer;white-space:nowrap}
+.act:hover{color:var(--ink);background:var(--soft)}
+.act[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.act::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2px;border-radius:2px;background:currentColor;opacity:.55;transform:scaleX(0);transform-origin:left}
+.hero.auto .act[aria-pressed="true"]::after{animation:actbar var(--dur,3.5s) linear forwards}
+.hero.auto.paused .act[aria-pressed="true"]::after{animation-play-state:paused}
+@keyframes actbar{to{transform:scaleX(1)}}
+.capwrap{display:flex;flex-direction:column;gap:4px;min-height:58px}
+.cap{margin:0;font:600 14.5px/1.38 var(--body);color:var(--ink);text-wrap:pretty}
+.cap b{font-family:var(--num);font-weight:700;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+.capsrc{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.sky{position:relative;z-index:1;pointer-events:none;margin-top:-6px}
+.sky svg{display:block;width:100%;height:auto;overflow:hidden}
 .sky .b{fill:var(--solid)}
 .sky .b2{fill:var(--solid2)}
 .sky .g{fill:none;stroke:var(--ghost);stroke-width:1.2;stroke-dasharray:4 4}
-.sky .w{fill:var(--card);opacity:.55}
+.sky .gq{fill:url(#ibe-q);opacity:0}
+.sky .w{fill:var(--card);opacity:.55;transition:fill .35s,opacity .35s}
 .sky .ground{stroke:var(--ink);stroke-width:1.5}
+.sky .lay{opacity:0;transition:opacity .6s ease}
+.sky .mat{transform:scaleY(0);transform-box:view-box;transform-origin:0 128px;transition:transform 1.4s cubic-bezier(.3,.7,.2,1)}
+.sky .mat rect{stroke:var(--card);stroke-width:.8}
+.sky .acu{fill:var(--ac);stroke:var(--ink2);stroke-width:.8;transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.sky .pw{fill:none;stroke:var(--accent);stroke-width:1.2;opacity:.45}
+.sky .pulse{fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:60 1240}
+.sky .haze path{fill:none;stroke:var(--heat);stroke-width:1.1;opacity:.3}
+.sky .plume path{fill:none;stroke-linecap:round;opacity:.55;stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.8s ease-out}
+.sky .plume text{font:600 12px var(--body);fill:var(--ink2)}
+.sky .tint{fill:url(#ibe-heat)}
+.hero[data-act="1"] .gq{opacity:1;transition:opacity .8s}
+.hero[data-act="1"] .mat,.hero[data-act="c"] .mat{transform:scaleY(1)}
+.hero[data-act="1"] .w{opacity:0}
+.hero[data-act="2"] .w,.hero[data-act="c"] .w{fill:var(--lit);opacity:1;transition-delay:var(--d,0ms)}
+.hero[data-act="2"] .acu,.hero[data-act="c"] .acu{transform:scale(1);transition-delay:calc(var(--d,0ms) + 500ms)}
+.hero[data-act="1"] .l1,.hero[data-act="2"] .l2,.hero[data-act="3"] .l3,.hero[data-act="c"] .l1,.hero[data-act="c"] .l3p{opacity:1}
+.hero[data-act="3"] .plume path,.hero[data-act="c"] .plume path{stroke-dashoffset:0}
+.coolro{position:absolute;left:clamp(14px,3vw,34px);top:10px;display:flex;flex-direction:column;gap:1px;padding:6px 10px;border-radius:10px;background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--line);font-size:11.5px;line-height:1.25;color:var(--ink2);opacity:0;transition:opacity .4s}
+.coolro b{font:700 22px/1 var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
+.coolro b small{font:600 12px var(--body);color:var(--ink2);margin-left:3px}
+.hero[data-act="2"] .coolro{opacity:1}
 @media (prefers-reduced-motion:no-preference){
   .sky .g{animation:draw 2.4s ease-out both}
   @keyframes draw{from{stroke-dashoffset:120;opacity:.2}to{stroke-dashoffset:0;opacity:1}}
+  .hero[data-act="2"] .pulse{animation:pulse 2.2s linear infinite}
+  @keyframes pulse{from{stroke-dashoffset:1300}to{stroke-dashoffset:0}}
+  .hero[data-act="3"] .haze path{animation:haze 3.2s linear infinite}
+  .hero[data-act="3"] .haze path:nth-child(2){animation-duration:4.1s;animation-direction:reverse}
+  .hero[data-act="3"] .haze path:nth-child(3){animation-duration:5s}
+  @keyframes haze{from{transform:translateX(0)}to{transform:translateX(-60px)}}
+  .hero[data-act="3"] .sun{animation:glow 3s ease-in-out infinite alternate}
+  @keyframes glow{to{opacity:.7}}
 }
-.skylegend{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding:10px clamp(16px,3vw,32px) 12px;font-size:12.5px;color:var(--ink2);background:color-mix(in srgb,var(--card) 86%,transparent);border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){
+  .sky *,.coolro,.act::after{transition:none!important;animation:none!important}
+}
+.skylegend{position:relative;z-index:2;padding:9px clamp(16px,3vw,32px) 10px;font-size:12.5px;color:var(--ink2);background:color-mix(in srgb,var(--card) 86%,transparent);border-top:1px solid var(--line)}
+.skylegend > div{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.skylegend > div[hidden]{display:none}
+.skylegend span{white-space:nowrap}
+.skylegend .nt{white-space:normal;color:var(--muted)}
 .skylegend i{display:inline-block;width:16px;height:12px;margin-right:6px;vertical-align:-2px;border-radius:2px}
 .skylegend i.s{background:var(--solid)}
 .skylegend i.d{border:1.5px dashed var(--ghost)}
+.skylegend i.q{border:1.5px dashed var(--ghost);background:repeating-linear-gradient(45deg,transparent 0 3px,color-mix(in srgb,var(--ghost) 45%,transparent) 3px 4px)}
+.skylegend i.wl{width:8px;height:10px;background:var(--lit);border-radius:1px;box-shadow:0 0 0 2px var(--solid)}
+.skylegend i.ac{width:12px;height:8px;background:var(--ac);border:1px solid var(--ink2);border-radius:1px}
+.skylegend i.pl{height:2px;background:var(--accent);border-radius:1px;vertical-align:3px}
+.skylegend i.st{height:6px;border-radius:3px;vertical-align:1px;opacity:.8}
+.skylegend i.hz{height:8px;background:repeating-linear-gradient(90deg,var(--heat) 0 2px,transparent 2px 5px);opacity:.7}
+.skylegend b{font-family:var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
+@media (max-width:900px){
+  .hero .top{grid-template-columns:minmax(0,1fr)}
+  .acts{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .acts::-webkit-scrollbar{display:none}
+  .capwrap{min-height:0}
+}
+@media (max-width:700px){
+  .sky svg{height:92px}
+  .sky .plume text{display:none}
+  .coolro{top:4px;left:8px;flex-direction:row;align-items:baseline;gap:6px;padding:3px 8px;font-size:11px}
+  .coolro b{font-size:16px}
+}
 .proofs{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:700px){.proofs{grid-template-columns:minmax(0,1fr)}}
 .proof{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px;display:flex;flex-direction:column;gap:4px}
@@ -1064,35 +1137,193 @@ const HERO = {
   ]
 };
 const HERO_IDS = new Set(HERO.proof.flatMap(p => [p.id].concat((p.more || []).map(m => m.id))));
-function skyline(unbuiltPct) {
-  const W = 1200, H = 130, G = 128, N = 46;
+/* Hero story: four acts drawn on one skyline. Every number is read from the facts at render time. */
+const MAT_COL = {cement: "var(--c1)", steel: "var(--c5)", bricks: "var(--c2)", aluminium: "var(--c6)", glass: "var(--c4)"};
+const MAT_ORDER = ["var(--c1)", "var(--c5)", "var(--c2)", "var(--c6)", "var(--c4)"];
+const num = v => { const m = String(v == null ? "" : v).replace(/,/g, "").match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
+const yearIn = (s, i) => { const m = String(s || "").match(/\b(1[89]\d\d|20\d\d)\b/g); return m && m[i || 0] ? m[i || 0] : ""; };
+function heroMaterials() {
+  // Embodied carbon by material: the carbon table with a Material column and an emissions column.
+  const L = LENS.carbon; if (!L) return null;
+  const t = (L.tables || []).find(x => x.id === "carbon-t1") || (L.tables || []).find(x => /embodied/i.test(x.title || "") && /material/i.test((x.columns || [])[0] || ""));
+  if (!t) return null;
+  const ci = t.columns.findIndex(c => /emission/i.test(c)); if (ci < 0) return null;
+  const rows = t.rows.filter(r => !/total/i.test(r[0])).map(r => ({name: r[0], v: num(r[ci])})).filter(r => isFinite(r.v) && r.v > 0);
+  if (!rows.length) return null;
+  const sum = rows.reduce((a, r) => a + r.v, 0);
+  rows.forEach((r, i) => { r.col = MAT_COL[r.name.toLowerCase()] || MAT_ORDER[i % MAT_ORDER.length]; r.share = r.v / sum; });
+  return {rows, sum, src: t.source_ids || [], unit: "MtCO2e", year: yearIn(t.title)};
+}
+function heroCooling() {
+  const L = LENS.carbon; if (!L) return null;
+  const c = (L.charts || []).find(x => x.id === "carbon-c4") || (L.charts || []).find(x => /cooling electricity/i.test(x.title || ""));
+  const p = c && c.series[0] && c.series[0].points.find(q => String(q.x).trim() === "2020");
+  return p && isFinite(+p.y) ? {y: +p.y, year: "2020", src: c.source_ids || []} : null;
+}
+function heroActs() {
+  const g = (l, i) => getStat(l, i);
+  const s5 = g("carbon", "carbon-s5"), s4 = g("carbon", "carbon-s4"), s3 = g("carbon", "carbon-s3"), s2 = g("carbon", "carbon-s2"),
+    s7 = g("carbon", "carbon-s7"), s9 = g("carbon", "carbon-s9"), e11 = g("energy", "energy-s11"), h1 = g("heat", "heat-s1");
+  const B = x => "<b>" + esc(x) + "</b>";
+  const acts = [];
+  const pct = s5 ? num(s5.value) : NaN;
+  // Act 0: built
+  if (isFinite(pct)) acts.push({key: "built", name: "Built", stats: [s5],
+    cap: B(dval(s5) + "%") + " of the buildings India will have in " + esc(yearIn(s5.label) || "the future") + " do not exist yet.",
+    aria: "Skyline. Solid buildings are built. Dashed outlines are the " + dval(s5) + "% not built yet."});
+  // Act 1: materials
+  const mat = heroMaterials();
+  if (mat || s4) {
+    const top = mat ? mat.rows.reduce((a, r) => (r.v > a.v ? r : a)) : null;
+    const tot = s4 ? dval(s4) + " " + unitTxt(s4) : fmtNum(mat.sum) + " " + mat.unit;
+    acts.push({key: "materials", name: "Materials", stats: [s4].filter(Boolean), src: mat ? mat.src : [], mat,
+      cap: (s4 && yearIn(s4.as_of) ? "In " + esc(yearIn(s4.as_of)) + ", m" : "M") + "aterials for buildings emitted " + B(tot) + "." + (top ? " " + esc(top.name) + " made " + B(Math.round(top.share * 100) + "%") + " of it." : ""),
+      aria: "Built buildings fill with bands for each material's share of embodied carbon" + (top ? ", led by " + top.name : "") + ". Unbuilt outlines are hatched: their materials are not chosen yet."});
+  }
+  // Act 2: energy
+  if (e11 || s7) {
+    const ac = s9 ? num(s9.value) : NaN;
+    acts.push({key: "energy", name: "Energy", stats: [e11, s7, s9].filter(Boolean), src: [], ac: isFinite(ac) ? ac : null, s7, cool: s7 ? heroCooling() : null, s9,
+      cap: (e11 ? "Buildings use " + B(dval(e11) + "%") + " of India's energy. " : "") + (s7 ? "Cooling could need " + B(dval(s7) + " " + unitTxt(s7)) + (yearIn(s7.label) ? " by " + esc(yearIn(s7.label)) : "") + " under current policy." : ""),
+      aria: "Windows light up" + (isFinite(ac) ? ", " + ac + " in every 100 homes get an air conditioner" : "") + (s7 ? ", and cooling electricity rises to " + dval(s7) + " " + unitTxt(s7) : "") + "."});
+  }
+  // Act 3: climate
+  if (s2 || h1 || (s3 && s4)) {
+    const y = h1 ? yearIn(h1.label) : "", since = h1 ? yearIn(h1.label, 1) : "";
+    acts.push({key: "climate", name: "Climate", stats: [s2, h1, s3, s4].filter(Boolean), src: [], s3, s4, h1,
+      cap: (s2 ? "Buildings cause " + B(dval(s2) + "%") + " of India's emissions. " : "") + (h1 && y ? esc(y) + " was the warmest year" + (since ? " since " + esc(since) : "") + ": " + B(dval(h1) + " deg C") + "." : ""),
+      aria: "Heat haze over the skyline" + (s3 && s4 ? ". Two emission strands rise: operational " + dval(s3) + " and embodied " + dval(s4) + " " + unitTxt(s4) : "") + "."});
+  }
+  acts.forEach((a, i) => { a.i = i; a.srcIds = uniq(a.stats.flatMap(s => s.source_ids || []).concat(a.src || [])); a.unv = a.stats.some(s => s.verify === "snippet"); });
+  return {acts, pct};
+}
+function skyline(unbuiltPct, A) {
+  const W = 1200, H = 140, G = 128, N = 46;
   let seed = 7; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
   const nBuilt = Math.max(1, Math.round(N * (100 - unbuiltPct) / 100));
   const built = new Set(); for (let j = 0; j < nBuilt; j++) built.add(Math.floor((j + 0.5) * N / nBuilt));
-  const slot = W / N;
-  let solid = "", ghost = "", win = "";
+  const by = k => A.acts.find(a => a.key === k);
+  const mat = by("materials") && by("materials").mat, en = by("energy"), cl = by("climate");
+  const acP = en && en.ac != null ? en.ac / 100 : 0;
+  const slot = W / N, f = n => n.toFixed(1), R = (c, x, y, w, h, ex) => '<rect class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" width="' + f(w) + '" height="' + f(h) + '"' + (ex || "") + "/>";
+  let solid = "", ghost = "", gq = "", win = "", acs = "", mats = "", nWin = 0, nAc = 0;
+  const tops = [], used = new Set();
   for (let i = 0; i < N; i++) {
     const w = slot * (0.62 + rnd() * 0.3), x = i * slot + (slot - w) / 2;
     const h = 22 + Math.pow(i / N, 1.2) * 70 + rnd() * 30, y = G - h;
     if (built.has(i)) {
-      solid += '<rect class="' + (i % 2 ? "b" : "b2") + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + h.toFixed(1) + '"/>';
-      for (let wy = y + 8; wy < G - 10; wy += 12) for (let wx = x + 4; wx < x + w - 6; wx += 8) win += '<rect class="w" x="' + wx.toFixed(1) + '" y="' + wy.toFixed(1) + '" width="3.5" height="5"/>';
+      tops.push({x, y, w, h});
+      solid += R(i % 2 ? "b" : "b2", x, y, w, h);
+      if (mat) { let yy = G; mat.rows.forEach(r => { const bh = h * r.share; yy -= bh; mats += R("", x, yy, w, bh, ' fill="' + r.col + '"'); }); }
+      for (let wy = y + 8; wy < G - 10; wy += 12) for (let wx = x + 4; wx < x + w - 6; wx += 8) {
+        const d = Math.round(rnd() * 900);
+        win += R("w", wx, wy, 3.5, 5, ' style="--d:' + d + 'ms"');
+        // One window stands for one home: an AC box on the same share of windows as homes that own one.
+        if (acP && Math.floor((nWin + 1) * acP) > Math.floor(nWin * acP)) {
+          const side = (nAc % 2 ? "r" : "l") + i + ":" + wy, alt = (nAc % 2 ? "l" : "r") + i + ":" + wy;
+          const k = !used.has(side) ? side : !used.has(alt) ? alt : null;
+          const ax = k ? (k[0] === "l" ? x - 5 : x + w) : wx;
+          if (k) used.add(k);
+          acs += R("acu", ax, wy + 1, 5, 4, ' style="--d:' + d + 'ms"'); nAc++;
+        }
+        nWin++;
+      }
     } else {
-      ghost += '<rect class="g" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + h.toFixed(1) + '"/>';
+      ghost += R("g", x, y, w, h); gq += R("gq", x, y, w, h);
     }
   }
-  // one crane over the unbuilt part
   const cx = W * 0.83, ct = 6;
   ghost += '<path class="g" d="M' + cx + "," + G + "V" + ct + "M" + (cx - 50) + "," + (ct + 8) + "H" + (cx + 130) + "M" + cx + "," + ct + "L" + (cx - 50) + "," + (ct + 8) + "M" + cx + "," + ct + "L" + (cx + 130) + "," + (ct + 8) + "M" + (cx + 104) + "," + (ct + 8) + "V" + (ct + 60) + '"/>';
-  return '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Skyline: ' + nBuilt + " of " + N + ' buildings are solid; the rest are dashed outlines of buildings not yet built.">' + ghost + solid + win + '<line class="ground" x1="0" x2="' + W + '" y1="' + G + '" y2="' + G + '"/></svg>';
+  const defs = '<defs><pattern id="ibe-q" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--ghost)" opacity=".06"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--ghost)" stroke-width="1.4" opacity=".55"/></pattern>' +
+    '<linearGradient id="ibe-heat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--heat)" stop-opacity=".15"/><stop offset="1" stop-color="var(--heat)" stop-opacity="0"/></linearGradient>' +
+    '<radialGradient id="ibe-sun"><stop offset="0" stop-color="var(--heat)" stop-opacity=".9"/><stop offset=".25" stop-color="var(--heat)" stop-opacity=".55"/><stop offset="1" stop-color="var(--heat)" stop-opacity="0"/></radialGradient></defs>';
+  let l2 = "", l3 = "", l3p = "";
+  if (en) l2 = '<g class="lay l2"><line class="pw" x1="0" x2="' + W + '" y1="134" y2="134"/><line class="pulse" x1="0" x2="' + W + '" y1="134" y2="134"/></g>';
+  if (cl) {
+    let haze = "";
+    [44, 30, 17].forEach(hy => { let d = "M-60," + hy; for (let x = -60; x < W + 60; x += 30) d += "q15,-4 30,0"; haze += '<path d="' + d + '"/>'; });
+    l3 = '<g class="lay l3"><rect class="tint" x="0" y="0" width="' + W + '" height="' + G + '"/><circle class="sun" cx="' + W * 0.55 + '" cy="20" r="46" fill="url(#ibe-sun)"/><g class="haze">' + haze + "</g></g>";
+    const o = cl.s3 ? num(cl.s3.value) : NaN, e = cl.s4 ? num(cl.s4.value) : NaN;
+    if (isFinite(o) && isFinite(e) && tops.length) {
+      const src = tops[Math.min(tops.length - 1, Math.floor(tops.length / 2) - 1 < 0 ? 0 : Math.floor(tops.length / 2) - 1)];
+      const mx = Math.max(o, e), sw = v => (16 * v / mx).toFixed(1), x0 = src.x + src.w / 2, y0 = src.y - 2;
+      const strand = (dx, ex, ey, v, col) => '<path d="M' + f(x0 + dx) + "," + f(y0) + "C" + f(x0 + dx) + "," + f(y0 - 40) + " " + f(ex + 80) + "," + f(ey + 6) + " " + f(ex) + "," + f(ey) + '" stroke="' + col + '" stroke-width="' + sw(v) + '"/>';
+      l3p = '<g class="lay l3 l3p plume">' + strand(-7, x0 - 230, 40, o, "var(--c1)") + strand(7, x0 - 200, 16, e, "var(--c2)") +
+        '<text x="' + f(x0 - 236) + '" y="44" text-anchor="end">Operational ' + esc(dval(cl.s3)) + '</text><text x="' + f(x0 - 206) + '" y="20" text-anchor="end">Embodied ' + esc(dval(cl.s4)) + "</text></g>";
+    }
+  }
+  const svg = '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMidYMax slice" role="img" aria-label="' + esc(A.acts[0] ? A.acts[0].aria : "") + '">' + defs + l3 +
+    '<g class="lay l1">' + gq + "</g>" + ghost + solid + (mats ? '<g class="mat">' + mats + "</g>" : "") + win + '<g class="lay l2 l1-ac">' + acs + "</g>" + l2 + l3p +
+    '<line class="ground" x1="0" x2="' + W + '" y1="' + G + '" y2="' + G + '"/></svg>';
+  return {svg, nWin, nAc, nBuilt, N};
+}
+function heroLegend(a, A, sk) {
+  const sw = (c, t) => "<span><i" + c + "></i>" + t + "</span>";
+  if (a.key === "built") return sw(' class="s"', "Built") + sw(' class="d"', "Not built yet") + '<span class="nt">' + sk.nBuilt + " of " + sk.N + " buildings are solid, to match the " + esc(dval(a.stats[0])) + "% not built yet.</span>";
+  if (a.key === "materials") return (a.mat ? a.mat.rows.map(r => sw(' class="st" style="background:' + r.col + ';height:12px;border-radius:2px"', esc(r.name) + " <b>" + esc(fmtNum(r.v)) + "</b>")).join("") + '<span class="nt">' + esc(a.mat.unit) + (a.mat.year ? ", " + esc(a.mat.year) : "") + ". Band height = share.</span>" : "") + sw(' class="q"', "Not built yet: materials not chosen");
+  if (a.key === "energy") return sw(' class="wl"', "Lit window = one home") + (a.ac != null ? sw(' class="ac"', "AC: <b>" + esc(fmtNum(a.ac)) + "</b> in 100 homes (" + sk.nAc + " of " + sk.nWin + " windows)") : "") + sw(' class="pl"', "Power line");
+  if (a.key === "climate") return (a.s3 && a.s4 ? sw(' class="st" style="background:var(--c1)"', "Operational <b>" + esc(dval(a.s3)) + "</b>") + sw(' class="st" style="background:var(--c2)"', "Embodied <b>" + esc(dval(a.s4)) + "</b>") + '<span class="nt">' + esc(unitTxt(a.s4)) + ", " + esc(a.s4.as_of || "") + ". Strand width = size.</span>" : "") + (a.h1 ? sw(' class="hz"', "Heat haze: " + esc(yearIn(a.h1.label)) + " at <b>" + esc(dval(a.h1)) + "</b> deg C") : "");
+  return "";
 }
 function heroBlock() {
-  const s = getStat(HERO.sky.lens, HERO.sky.id);
-  const pct = s ? parseFloat(s.value) : NaN;
-  const sky = isFinite(pct) ? skyline(pct) : "";
-  return '<section class="hero" aria-label="Headline"><div class="copy"><h1>' + esc(HERO.l1) + '<span class="l2">' + esc(HERO.l2) + '</span></h1><p class="sub">Every number links to its source.</p></div>' +
-    '<div class="sky" aria-hidden="false">' + sky + "</div>" +
-    (s ? '<div class="skylegend"><span><i class="s"></i>Built</span><span><i class="d"></i>Not built yet</span><span>Drawn to the share of 2070 buildings not built yet (first tile below).</span></div>' : "") + "</section>";
+  const A = heroActs();
+  const sk = isFinite(A.pct) && A.acts.length ? skyline(A.pct, A) : null;
+  if (!sk) return '<section class="hero" aria-label="Headline"><div class="top"><div class="copy"><h1>' + esc(HERO.l1) + '<span class="l2">' + esc(HERO.l2) + '</span></h1><p class="sub">Every number links to its source.</p></div></div></section>';
+  HERO_A = A;
+  const en = A.acts.find(a => a.key === "energy");
+  const ro = en && en.s7 ? '<div class="coolro" aria-hidden="true"><span>Cooling electricity</span><b id="ro-v">' + esc(en.cool ? fmtNum(en.cool.y) : dval(en.s7)) + "<small>" + esc(unitTxt(en.s7)) + '</small></b><span id="ro-y">' + esc(en.cool ? en.cool.year : yearIn(en.s7.label) + ", current policy") + "</span></div>" : "";
+  return '<section class="hero" aria-label="Headline" data-act="0"><div class="top"><div class="copy"><h1>' + esc(HERO.l1) + '<span class="l2">' + esc(HERO.l2) + '</span></h1><p class="sub">Every number links to its source.</p></div>' +
+    '<div class="story"><div class="acts" role="group" aria-label="Story: choose a topic">' + A.acts.map((a, i) => '<button type="button" class="act" data-act="' + i + '" aria-pressed="' + (i === 0) + '">' + esc(a.name) + "</button>").join("") + "</div>" +
+    '<div class="capwrap"><p class="cap" aria-live="polite">' + A.acts[0].cap + '</p><span class="capsrc">' + heroSrc(A.acts[0]) + "</span></div></div></div>" +
+    '<div class="sky">' + sk.svg + ro + "</div>" +
+    '<div class="skylegend">' + A.acts.map((a, i) => '<div data-leg="' + i + '"' + (i ? " hidden" : "") + ">" + heroLegend(a, A, sk) + "</div>").join("") + "</div></section>";
+}
+let HERO_A = null;
+const heroSrc = a => '<span>' + esc(a.stats.map(s => s.as_of).filter(Boolean).filter((v, i, x) => x.indexOf(v) === i).slice(0, 2).join(", ")) + "</span>" + (a.unv ? badge("snippet") : "") + chips(a.srcIds);
+function heroInit() {
+  const hero = $(".hero[data-act]"); if (!hero || !HERO_A) return;
+  const A = HERO_A, n = A.acts.length, DUR = 3500;
+  const svg = $(".sky svg", hero), cap = $(".cap", hero), src = $(".capsrc", hero), btns = $$(".act", hero);
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let cur = 0, timer = null, hover = false, focus = false, user = false, raf = 0, vis = true;
+  hero.style.setProperty("--dur", DUR + "ms");
+  const count = a => {
+    const v = $("#ro-v"), y = $("#ro-y"); if (!v || !a.s7) return;
+    cancelAnimationFrame(raf);
+    const to = num(a.s7.value), u = "<small>" + esc(unitTxt(a.s7)) + "</small>", endY = (yearIn(a.s7.label) || "") + ", current policy";
+    const from = a.cool ? a.cool.y : to;
+    if (reduce || from === to) { v.innerHTML = esc(dval(a.s7)) + u; y.textContent = endY; return; }
+    const t0 = performance.now(), T = 1800;
+    y.textContent = a.cool.year;
+    const step = t => { const k = Math.min(1, (t - t0) / T), e = 1 - Math.pow(1 - k, 3); v.innerHTML = esc(fmtNum(Math.round(from + (to - from) * e))) + u; if (k < 1) raf = requestAnimationFrame(step); else { v.innerHTML = esc(dval(a.s7)) + u; y.textContent = endY; } };
+    raf = requestAnimationFrame(step);
+  };
+  const show = i => {
+    cur = i; const a = A.acts[i];
+    hero.setAttribute("data-act", i === "c" ? "c" : a.i);
+    const ax = i === "c" ? A.acts[0] : a;
+    btns.forEach((b, k) => b.setAttribute("aria-pressed", String(k === i)));
+    cap.innerHTML = ax.cap; src.innerHTML = heroSrc(ax);
+    svg.setAttribute("aria-label", i === "c" ? "Skyline showing all parts at once: built and unbuilt buildings, material bands, lit windows with air conditioners, and two emission strands." : ax.aria);
+    $$("[data-leg]", hero).forEach(d => { d.hidden = i === "c" ? false : +d.getAttribute("data-leg") !== i; });
+    if (i !== "c" && a.key === "energy") count(a);
+  };
+  const paused = () => hover || focus || !vis || document.hidden;
+  const tick = () => { clearTimeout(timer); if (user || reduce) return; timer = setTimeout(() => { if (!hero.isConnected) return; if (paused()) { tick(); return; } show((cur + 1) % n); tick(); }, DUR); };
+  const sync = () => { hero.classList.toggle("paused", paused()); };
+  btns.forEach((b, k) => b.addEventListener("click", () => { user = true; clearTimeout(timer); hero.classList.remove("auto"); show(k); }));
+  $(".acts", hero).addEventListener("keydown", e => {
+    const k = btns.indexOf(document.activeElement); if (k < 0) return;
+    const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return;
+    e.preventDefault(); const j = (k + d + n) % n; btns[j].focus(); btns[j].click();
+  });
+  hero.addEventListener("pointerenter", () => { hover = true; sync(); });
+  hero.addEventListener("pointerleave", () => { hover = false; sync(); tick(); });
+  hero.addEventListener("focusin", () => { focus = true; sync(); });
+  hero.addEventListener("focusout", e => { if (!hero.contains(e.relatedTarget)) { focus = false; sync(); tick(); } });
+  if ("IntersectionObserver" in window) new IntersectionObserver(es => { vis = es[0].isIntersecting; sync(); }).observe(hero);
+  if (reduce) { show("c"); return; }
+  hero.classList.add("auto"); show(0); tick();
 }
 function proofRow() {
   return '<div class="proofs">' + HERO.proof.map(p => {
@@ -1300,6 +1531,7 @@ function renderNav(key) {
 }
 function afterRender(key) {
   hydrate();
+  if (key === "start") heroInit();
   if ($("#cm-body")) { bind("cm-type", CM, "type", cmRender); bind("cm-status", CM, "status", cmRender); cmRender(); }
   if ($("#sc-body")) { bind("sc-cat", SC, "cat", scRender); bind("sc-level", SC, "level", scRender); bind("sc-state", SC, "state", scRender); bind("sc-q", SC, "q", scRender, "input"); scRender(); }
   if ($("#co-body")) { bind("co-cat", CO, "cat", coRender); coRender(); }
