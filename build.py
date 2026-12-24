@@ -587,6 +587,25 @@ def build_datasets(book):
 
     # institutions + definitions
     inst = load(os.path.join(DATA, "institutions.json"))
+    # State-level additions (optional file): append nodes and edges, keep ids unique.
+    add_path = os.path.join(DATA, "institutions_state_additions.json")
+    if os.path.exists(add_path):
+        add = load(add_path)
+        ids = {n["id"] for n in inst["nodes"]}
+        for n in add.get("nodes") or []:
+            if n.get("id") in ids:
+                warn("institutions additions: node id %s already used, skipped" % n.get("id"))
+                continue
+            ids.add(n["id"])
+            inst["nodes"].append(n)
+        seen = {(e.get("source"), e.get("target"), e.get("relationship")) for e in inst["edges"]}
+        for e in add.get("edges") or []:
+            k = (e.get("source"), e.get("target"), e.get("relationship"))
+            if e.get("source") not in ids or e.get("target") not in ids:
+                warn("institutions additions: edge %s to %s has an unknown node, skipped" % k[:2])
+            elif k not in seen:
+                seen.add(k)
+                inst["edges"].append(e)
     ds["institutions"] = {"nodes": inst["nodes"], "edges": inst["edges"],
                           "src": [book.add("datasets", inst["meta"]["title"], "Compiled register",
                                            inst["meta"].get("as_of"), "", "notes")]}
