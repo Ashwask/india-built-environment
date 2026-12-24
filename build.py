@@ -572,7 +572,12 @@ def build_datasets(book):
                        "urbanmorph/schemes", "2026-12-04", sm.get("source_url"), "fetched")
     skeep = ["name", "level", "state", "ministry_or_department", "primary_category",
              "categories", "budget_2026_27_cr", "url"]
-    ds["schemes"] = {"rows": [{k: x.get(k) for k in skeep} for x in sc["schemes"]],
+    # transport and mobility are out of scope (user instruction): drop metro/rail rows
+    transport = re.compile(r"\b(MRTS|metro|rapid transit|rail)\b", re.I)
+    kept = [x for x in sc["schemes"] if not transport.search(x.get("name") or "")]
+    if len(kept) < len(sc["schemes"]):
+        warn("schemes register: %d transport rows dropped by scope" % (len(sc["schemes"]) - len(kept)))
+    ds["schemes"] = {"rows": [{k: x.get(k) for k in skeep} for x in kept],
                      "src": [sch_sid], "method": sm.get("method", "")}
     return ds
 
