@@ -649,6 +649,26 @@ function niceTicks(min, max, n) {
   const out = []; for (let v = lo; v <= hi + step / 2; v += step) out.push(Math.round(v / step) * step);
   return out;
 }
+// Time position of an x label, in years, or NaN if it is not a date.
+// Reads 2024, 2024-05, 2024-05-30, Mar 2024, 25 Jul 2025, 2023-24 and
+// FY 2023-24 (financial years sit at their mid point). Text in brackets is ignored.
+const MONTHS = {jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12};
+function timeOf(x) {
+  const t = String(x).replace(/\(.*?\)/g, "").replace(/^FY\s*/i, "").trim();
+  let m;
+  if ((m = t.match(/^(\d{4})$/))) return +m[1] + 0.5;
+  if ((m = t.match(/^(\d{4})-(\d{2})$/))) {
+    const y = +m[1], b = +m[2];
+    if (b === (y + 1) % 100) return y + 0.75;
+    return b >= 1 && b <= 12 ? y + (b - 0.5) / 12 : NaN;
+  }
+  if ((m = t.match(/^(\d{4})-(\d{2})-(\d{2})$/))) return +m[1] + ((+m[2] - 1) * 30.44 + +m[3]) / 365.25;
+  if ((m = t.match(/^(?:(\d{1,2})\s+)?([A-Za-z]{3})[a-z]*\.?\s+(\d{4})$/)) && MONTHS[m[2].toLowerCase()]) {
+    const mo = MONTHS[m[2].toLowerCase()];
+    return +m[3] + (m[1] ? ((mo - 1) * 30.44 + +m[1]) / 365.25 : (mo - 0.5) / 12);
+  }
+  return NaN;
+}
 function cats(c) { const seen = []; c.series.forEach(s => s.points.forEach(p => { if (!seen.includes(p.x)) seen.push(p.x); })); return seen; }
 function val(s, x) { const p = s.points.find(q => q.x === x); return p ? p.y : null; }
 function trunc(s, n) { s = String(s); return s.length > n ? s.slice(0, Math.max(1, n - 1)) + "\u2026" : s; }
@@ -775,7 +795,9 @@ function drawRows(el, c, stacked) {
 function drawLine(el, c) {
   const W = Math.max(260, el.clientWidth), H = 230;
   const cs = cats(c), k = c.series.length;
-  const numeric = cs.every(x => /^\d{4}(\.\d+)?$/.test(String(x)));
+  // Space points by date when every x label is a date, so uneven gaps show as uneven.
+  const numeric = cs.length > 1 && cs.every(x => isFinite(timeOf(x)));
+  const tv = x => timeOf(x);
   let lo = Infinity, hi = -Infinity;
   c.series.forEach(s => s.points.forEach(p => { lo = Math.min(lo, p.y); hi = Math.max(hi, p.y); }));
   if (lo > 0 && lo / hi < 0.5) lo = 0; else lo = lo - (hi - lo) * 0.1;
@@ -785,18 +807,26 @@ function drawLine(el, c) {
   const endLab = k >= 2 && k <= 4 && W > 420;
   const R = endLab ? Math.min(120, Math.max(...c.series.map(s => Math.min(16, s.name.length))) * CH + 14) : 18;
   const L = axW, T = 12, B = 26, pw = W - L - R, ph = H - T - B;
-  const xs = numeric ? cs.map(Number) : null;
+  const xs = numeric ? cs.map(tv) : null;
   const xmin = numeric ? Math.min(...xs) : 0, xmax = numeric ? Math.max(...xs) : cs.length - 1;
-  const X = x => L + (numeric ? (Number(x) - xmin) / ((xmax - xmin) || 1) : cs.indexOf(x) / ((cs.length - 1) || 1)) * pw;
+  const X = x => L + (numeric ? (tv(x) - xmin) / ((xmax - xmin) || 1) : cs.indexOf(x) / ((cs.length - 1) || 1)) * pw;
   const Y = v => T + ph - (v - tk[0]) / (tk[tk.length - 1] - tk[0]) * ph;
   let g = "";
   tk.forEach(t => { g += '<line x1="' + L + '" x2="' + (L + pw) + '" y1="' + Y(t) + '" y2="' + Y(t) + '" stroke="var(--line)" stroke-width="0.6"/><text x="' + (L - 6) + '" y="' + (Y(t) + 3.5) + '" text-anchor="end" font-size="10.5" fill="var(--muted)">' + esc(fmtNum(t)) + "</text>"; });
   const maxLab = Math.max(...cs.map(x => String(x).length)) * CH + 10;
   const every = Math.max(1, Math.ceil(cs.length / Math.max(1, Math.floor(pw / maxLab))));
-  const sorted = numeric ? cs.slice().sort((a, b) => a - b) : cs;
-  sorted.forEach((x, i) => { if (i % every === 0 || i === sorted.length - 1 && (sorted.length - 1) % every > every / 2) g += '<text x="' + X(x) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="11" fill="var(--muted)">' + esc(x) + "</text>"; });
+  const sorted = numeric ? cs.slice().sort((a, b) => tv(a) - tv(b)) : cs;
+  const xlab = x => '<text x="' + X(x) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="11" fill="var(--muted)">' + esc(x) + "</text>";
+  if (numeric) {
+    // Date axis: keep labels that do not overlap; the last label always shows.
+    const keep = [];
+    sorted.forEach(x => { if (!keep.length || X(x) - X(keep[keep.length - 1]) >= maxLab) keep.push(x); });
+    const last = sorted[sorted.length - 1];
+    if (keep[keep.length - 1] !== last) { while (keep.length && X(last) - X(keep[keep.length - 1]) < maxLab) keep.pop(); keep.push(last); }
+    keep.forEach(x => { g += xlab(x); });
+  } else sorted.forEach((x, i) => { if (i % every === 0 || i === sorted.length - 1 && (sorted.length - 1) % every > every / 2) g += xlab(x); });
   c.series.forEach((s, j) => {
-    const pts = s.points.slice().sort((a, b) => numeric ? a.x - b.x : cs.indexOf(a.x) - cs.indexOf(b.x));
+    const pts = s.points.slice().sort((a, b) => numeric ? tv(a.x) - tv(b.x) : cs.indexOf(a.x) - cs.indexOf(b.x));
     const d = pts.map((p, i) => (i ? "L" : "M") + X(p.x).toFixed(1) + "," + Y(p.y).toFixed(1)).join("");
     if (k === 1 && pts.length > 1) g += '<path d="' + d + "L" + X(pts[pts.length - 1].x).toFixed(1) + "," + Y(tk[0]) + "L" + X(pts[0].x).toFixed(1) + "," + Y(tk[0]) + 'Z" fill="' + col(j) + '" fill-opacity="0.10"/>';
     g += '<path d="' + d + '" fill="none" stroke="' + col(j) + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>';
@@ -1260,7 +1290,7 @@ function heroActs() {
   if (s2 || h1 || (s3 && s4)) {
     const y = h1 ? yearIn(h1.label) : "", since = h1 ? yearIn(h1.label, 1) : "";
     acts.push({key: "climate", stats: [s2, h1, s3, s4].filter(Boolean), src: [], s3, s4, h1,
-      cap: (s2 ? "Buildings cause " + B(dval(s2) + "%") + " of India's emissions. " : "") + (h1 && y ? esc(y) + " was India's warmest year" + (since ? " since records began in " + esc(since) : "") + ": " + B(dval(h1) + " deg C") + " above the 1991 to 2020 average. " : "") +
+      cap: (s2 ? "Buildings cause " + B(dval(s2) + "%") + " of India's emissions, counting cooking. " : "") + (h1 && y ? esc(y) + " was India's warmest year" + (since ? " since records began in " + esc(since) : "") + ": " + B(dval(h1) + " deg C") + " above the 1991 to 2020 average. " : "") +
         (s3 && s4 ? "Operational " + B(dval(s3)) + " and embodied " + B(dval(s4) + " " + unitTxt(s4)) + " rise from the skyline." : "")});
   }
   acts.forEach(a => { a.srcIds = uniq(a.stats.flatMap(s => s.source_ids || []).concat(a.src || [])); a.unv = a.stats.some(s => s.verify === "snippet"); });
