@@ -1,11 +1,11 @@
 {
   "lens": "equity",
-  "title": "Equity and exclusion",
+  "title": "Who is left out",
   "takeaways": [
-    "Most PMAY-G houses in women's names are joint titles; women hold sole title in about one in four.",
+    "Most PMAY rural housing scheme houses in women's names are joint titles; women hold sole title in about one in four.",
     "Muslim and Scheduled Caste neighbourhoods get worse schools, clinics, water and sewerage in the same cities.",
     "Over 38% of Scheduled Tribe members lived in kutcha houses in 2020-21, against 8.5% of others.",
-    "HLRN recorded 5,15,752 people evicted in 2023, the highest since its series began in 2017.",
+    "Housing and Land Rights Network (HLRN) recorded 5,15,752 people evicted in 2023, the highest since its series began in 2017.",
     "The Supreme Court in November 2024 barred demolition without a 15-day show-cause notice."
   ],
   "headline_stats": [
@@ -20,11 +20,11 @@
         "equity-src2"
       ],
       "verify": "snippet",
-      "note": "NFHS-5; combined house-or-land measure. Up from 38.4%."
+      "note": "National family health survey (NFHS-5); combined house-or-land measure. Up from 38.4%."
     },
     {
       "id": "equity-s2",
-      "label": "PMAY-G completed houses owned by women",
+      "label": "PMAY rural housing scheme completed houses owned by women",
       "value": "73",
       "unit": "%",
       "as_of": "13 Dec 2024",
@@ -36,7 +36,7 @@
     },
     {
       "id": "equity-s3",
-      "label": "PMAY-U houses in women's names",
+      "label": "PMAY urban housing scheme houses in women's names",
       "value": "more than 89",
       "unit": "lakh",
       "as_of": "5 Aug 2024",
@@ -56,7 +56,7 @@
         "equity-src9"
       ],
       "verify": "fetched",
-      "note": "HLRN; 2,22,686 in 2022."
+      "note": "Housing and Land Rights Network (HLRN); 2,22,686 in 2022."
     },
     {
       "id": "equity-s5",
@@ -68,7 +68,7 @@
         "equity-src10"
       ],
       "verify": "snippet",
-      "note": "HLRN; highest since 2017."
+      "note": "Housing and Land Rights Network (HLRN); highest since 2017."
     },
     {
       "id": "equity-s6",
@@ -80,7 +80,7 @@
         "equity-src9"
       ],
       "verify": "fetched",
-      "note": "HLRN estimate (1.7 crore)."
+      "note": "Housing and Land Rights Network (HLRN) estimate (1.7 crore)."
     },
     {
       "id": "equity-s7",
@@ -120,7 +120,7 @@
     },
     {
       "id": "equity-s10",
-      "label": "PMAY-G landless beneficiaries sanctioned houses",
+      "label": "PMAY rural housing scheme landless beneficiaries sanctioned houses",
       "value": "2,68,480",
       "unit": "beneficiaries",
       "as_of": "25 Jul 2025",
@@ -132,7 +132,7 @@
     },
     {
       "id": "equity-s11",
-      "label": "SVAMITVA property cards prepared",
+      "label": "Village property cards (SVAMITVA) prepared",
       "value": "about 3.10 crore",
       "unit": "cards",
       "as_of": "19 Mar 2026",
@@ -180,7 +180,7 @@
       "source_ids": [
         "equity-src9"
       ],
-      "note": "HLRN. Over 1.68 million evicted 2017 to 2023."
+      "note": "Housing and Land Rights Network (HLRN). Over 1.68 million evicted 2017 to 2023."
     },
     {
       "id": "equity-c2",
@@ -214,11 +214,11 @@
       "source_ids": [
         "equity-src13"
       ],
-      "note": "ST value is 'over 38%'. NSS 78 MIS via CEDA."
+      "note": "ST value is 'over 38%'. National sample survey (NSS 78 MIS) via CEDA."
     },
     {
       "id": "equity-c3",
-      "title": "PMAY-U ownership by gender, Aug 2024",
+      "title": "PMAY urban housing scheme ownership by gender, Aug 2024",
       "type": "donut",
       "unit": "lakh houses",
       "x_label": "Owner",
@@ -248,7 +248,7 @@
     },
     {
       "id": "equity-c4",
-      "title": "PMAY-G houses owned by women, Dec 2024",
+      "title": "PMAY rural housing scheme houses owned by women, Dec 2024",
       "type": "bar",
       "unit": "lakh houses",
       "x_label": "Title type",
@@ -540,7 +540,7 @@
     },
     {
       "id": "equity-t2",
-      "title": "SVAMITVA progress",
+      "title": "Village property cards (SVAMITVA) progress",
       "columns": [
         "Date",
         "Villages drone-surveyed",
@@ -649,7 +649,7 @@
     },
     {
       "id": "equity-t5",
-      "title": "State homestead land support for PMAY-G landless (Jul 2025)",
+      "title": "State homestead land support for PMAY rural housing scheme landless (Jul 2025)",
       "columns": [
         "State",
         "Scheme",
@@ -684,7 +684,7 @@
   ],
   "conflicts": [
     {
-      "topic": "NFHS-5 women owning house or land",
+      "topic": "National family health survey (NFHS-5) women owning house or land",
       "values": [
         "43.3% all-India final (ForumIAS, Next IAS)",
         "41.6% Phase 1, 32 states/UTs (Scroll)"
@@ -695,7 +695,7 @@
       ]
     },
     {
-      "topic": "PMAY-U 2.0 share allotted to women",
+      "topic": "PMAY urban housing scheme 2.0 share allotted to women",
       "values": [
         "92%, 17.19 of 18.77 lakh, Sep 2026 (PIB)",
         "97%, PIB release 17 Jun 2026 (search summary, PRID not identified)"
@@ -748,7 +748,7 @@
       ]
     },
     {
-      "topic": "PMAY-G landless beneficiaries given land",
+      "topic": "PMAY rural housing scheme landless beneficiaries given land",
       "values": [
         "3,60,837 of 5,73,311 identified (Rajya Sabha, presumed Feb 2024)",
         "3.26 lakh of 5.62 lakh had land or assistance (Organiser, Aug 2026)"
@@ -791,19 +791,19 @@
     }
   ],
   "gaps": [
-    "NF: PMAY-U 2.0 sole vs joint split for women.",
+    "NF: PMAY urban housing scheme 2.0 sole vs joint split for women.",
     "NF: Stamp duty rates verified from state notifications (2025-26).",
     "NF: Single women and widows' housing schemes and outcomes.",
     "NF: Safetipin audit findings.",
-    "NF: NSS 76 or NFHS-5 housing condition by social group from primary tables.",
+    "NF: national sample survey (NSS 76) or national family health survey (NFHS-5) housing condition by social group from primary tables.",
     "NF: Gujarat Disturbed Areas Act coverage and permissions.",
     "NF: Muslim ghettoisation figures for Ahmedabad (Juhapura) and Mumbai.",
-    "NF: ARHC occupancy and Model 2 progress for 2025-26.",
-    "NF: HLRN eviction figures for 2024 and 2025.",
+    "NF: affordable rental housing complexes (ARHC) occupancy and Model 2 progress for 2025-26.",
+    "NF: Housing and Land Rights Network (HLRN) eviction figures for 2024 and 2025.",
     "NF: Compliance with Nov 2024 Supreme Court guidelines.",
     "NF: Disability housing data (RPwD s.37 outcomes).",
     "NF: Old age homes and residents (AVYAY/IPSrC).",
-    "NF: Women's names on SVAMITVA property cards.",
+    "NF: Women's names on village property cards (SVAMITVA).",
     "NF: Post-2011 official homeless count."
   ],
   "actors_mentioned": [

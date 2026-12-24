@@ -83,7 +83,7 @@
     },
     {
       "id": "global-s7",
-      "label": "Buildings share of India's GHG emissions",
+      "label": "Buildings share of India's greenhouse gas emissions",
       "value": "25.6",
       "unit": "%",
       "as_of": "Aug 2024",
@@ -115,7 +115,7 @@
         "global-src12"
       ],
       "verify": "fetched",
-      "note": "MoSPI figure; not a UN-Habitat estimate."
+      "note": "Statistics ministry figure; not a UN-Habitat estimate."
     },
     {
       "id": "global-s10",
@@ -151,7 +151,7 @@
         "global-src31"
       ],
       "verify": "snippet",
-      "note": "NHB; 6.60% in 2011-12. China about 18 to 30%."
+      "note": "National Housing Bank; 6.60% in 2011-12. China about 18 to 30%."
     }
   ],
   "charts": [
@@ -956,7 +956,7 @@
     "NF: Cement per capita for Brazil, Indonesia, Vietnam, Bangladesh, South Africa.",
     "NF: Buildings share of national emissions for peer countries.",
     "NF: Indonesia-specific steel use per capita.",
-    "NF: UN-Habitat modelled slum estimate for India and the MoSPI method behind 5.41%.",
+    "NF: UN-Habitat modelled slum estimate for India and the statistics ministry method behind 5.41%.",
     "NF: Mortgage-only debt to GDP for China, Indonesia, South Africa.",
     "NF: Renter shares for China, Brazil, Indonesia, South Africa.",
     "NF: India buildings-chapter score in ACEEE scorecard.",

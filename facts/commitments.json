@@ -1,12 +1,12 @@
 {
  "lens": "commitments",
- "title": "Commitments",
+ "title": "Promises and targets",
  "takeaways": [
   "The register lists 60 forward commitments; government makes 26 of them.",
   "55 of 60 commitments have no published on-track or behind status.",
-  "AMRUT 2.0, PM Surya Ghar and fly ash use are the only sourced 'behind' rows.",
-  "The 16th FC urban grants and PMAY-G 2.0 are the largest dated public commitments.",
-  "Few CSR or philanthropy pledges carry a date, a target and a rupee amount."
+  "Urban infrastructure mission (AMRUT) 2.0, PM Surya Ghar and fly ash use are the only sourced 'behind' rows.",
+  "The 16th Finance Commission urban grants and PMAY rural housing scheme 2.0 are the largest dated public commitments.",
+  "Few company CSR or philanthropy pledges carry a date, a target and a rupee amount."
  ],
  "headline_stats": [
   {
@@ -76,11 +76,11 @@
     "commitments-src17"
    ],
    "verify": "snippet",
-   "note": "AMRUT 2.0, PM Surya Ghar, fly ash utilisation."
+   "note": "Urban infrastructure mission (AMRUT) 2.0, PM Surya Ghar, fly ash utilisation."
   },
   {
    "id": "commitments-s5",
-   "label": "PMAY-G 2.0 outlay",
+   "label": "PMAY rural housing scheme 2.0 outlay",
    "value": 306137,
    "unit": "Rs crore",
    "as_of": "FY2024-25 to FY2028-29",
@@ -92,7 +92,7 @@
   },
   {
    "id": "commitments-s6",
-   "label": "PMAY-U 2.0 central assistance",
+   "label": "PMAY urban housing scheme 2.0 central assistance",
    "value": 230000,
    "unit": "Rs crore",
    "as_of": "FY2024-25 to FY2028-29",
@@ -104,7 +104,7 @@
   },
   {
    "id": "commitments-s7",
-   "label": "16th FC grants to urban local bodies",
+   "label": "16th Finance Commission grants to urban local bodies",
    "value": 356257,
    "unit": "Rs crore",
    "as_of": "2026-27 to 2030-31",
@@ -148,7 +148,7 @@
     "commitments-src17"
    ],
    "verify": "snippet",
-   "note": "Target 100%. CEA says more effort is needed."
+   "note": "Target 100%. Central Electricity Authority (CEA) says more effort is needed."
   },
   {
    "id": "commitments-s11",
@@ -437,7 +437,7 @@
     "commitments-src60",
     "commitments-src4"
    ],
-   "note": "PM Surya Ghar FY26 to 15 Feb 2026; cumulative to about 22 Dec 2026. PMAY-G completed 3.12 crore of 4.95 crore target (3 Aug 2026). PM-JANMAN 2,50,374 completed (31 Dec 2025)."
+   "note": "PM Surya Ghar FY26 to 15 Feb 2026; cumulative to about 22 Dec 2026. PMAY rural housing scheme completed 3.12 crore of 4.95 crore target (3 Aug 2026). PM-JANMAN tribal housing scheme 2,50,374 completed (31 Dec 2025)."
   }
  ],
  "tables": [
@@ -1220,7 +1220,7 @@
  ],
  "conflicts": [
   {
-   "topic": "PMAY-U 2.0 central assistance",
+   "topic": "PMAY urban housing scheme 2.0 central assistance",
    "values": [
     "Rs 2,30,000 crore (PIB, Cabinet)",
     "Rs 2,50,000 crore (one pmaymis page)"
@@ -1230,7 +1230,7 @@
    ]
   },
   {
-   "topic": "PMAY-G FY27 allocation",
+   "topic": "PMAY rural housing scheme FY27 allocation",
    "values": [
     "Rs 54,917 crore (PRS, PIB)",
     "Rs 32,500 crore (AngelOne)"
@@ -1240,7 +1240,7 @@
    ]
   },
   {
-   "topic": "PMAY-U FY27 BE",
+   "topic": "PMAY urban housing scheme FY27 budget estimate",
    "values": [
     "Rs 18,625 crore (secondary, register note)",
     "Rs 22,025 crore combined PMAY-U line (PRS, see money lens)"
@@ -1250,7 +1250,7 @@
    ]
   },
   {
-   "topic": "AMRUT 2.0 outlay",
+   "topic": "Urban infrastructure mission (AMRUT) 2.0 outlay",
    "values": [
     "Rs 2,99,000 crore indicative",
     "about Rs 2.87 lakh crore (other source)"
@@ -1260,7 +1260,7 @@
    ]
   },
   {
-   "topic": "15th FC ULB grants (baseline for 16th FC)",
+   "topic": "15th Finance Commission city government grants (baseline for 16th Finance Commission)",
    "values": [
     "Rs 1.55 lakh crore (Business Standard)",
     "Rs 1.2 to 1.3 lakh crore (other source)"
@@ -1311,12 +1311,12 @@
   }
  ],
  "gaps": [
-  "NF: physical progress of PMAY-G 2.0 alone; UCF sanctions; first-year 16th FC ULB releases; PMAY-U 2.0 central assistance released.",
-  "NF: official ICAP progress report; ECSBC and ENS 2024 state adoption count; numeric LT-LEDS building targets; verified CCTS FY26 results.",
+  "NF: physical progress of PMAY rural housing scheme 2.0 alone; urban challenge fund (UCF) sanctions; first-year 16th Finance Commission city government releases; PMAY urban housing scheme 2.0 central assistance released.",
+  "NF: official India Cooling Action Plan (ICAP) progress report; energy and sustainable building code (ECSBC) and energy code for homes (ENS) 2024 state adoption count; numeric long-term low-emission strategy (LT-LEDS) building targets; verified carbon credit trading scheme (CCTS) FY26 results.",
   "NF: Karnataka housing target; state heat or cool-roof targets beyond Telangana and Thane.",
   "NF: SBTi or net zero targets for DLF, Prestige, Brigade, Godrej Properties, Shree Cement, JK Cement.",
-  "NF: HFC or bank green housing portfolio targets beyond IFC deals.",
-  "NF: multi-year CSR pledges with amounts for housing, slum, WASH or construction workers (Tata Steel, L&T, Godrej, ITC, Infosys Foundation, Adani Foundation).",
+  "NF: housing finance company or bank green housing portfolio targets beyond IFC deals.",
+  "NF: multi-year company CSR pledges with amounts for housing, slum, water and sanitation or construction workers (Tata Steel, L&T, Godrej, ITC, Infosys Foundation, Adani Foundation).",
   "NF: India-specific pledges with amounts from major philanthropies (Rohini Nilekani, Tata Trusts, Azim Premji, ClimateWorks, Bloomberg, Gates, Laudes, Ford, ICC funders).",
   "NF: Habitat for Humanity India 2030 targets.",
   "NF: AIIB, UK and EU forward India urban or buildings envelopes; urban share of the World Bank CPF; GCF India buildings or cooling project.",

@@ -1,6 +1,6 @@
 {
   "lens": "futures",
-  "title": "Futures and alternatives",
+  "title": "Future options",
   "takeaways": [
     "Official projections put urban India at 594 million people, about 39%, by 2036.",
     "Most buildings India will have by 2070 are not yet built.",
@@ -20,7 +20,7 @@
         "futures-src2"
       ],
       "verify": "snippet",
-      "note": "NCP Technical Group (MoHFW), not MoHUA. World Bank: about 600 million, 40%."
+      "note": "NCP Technical Group (MoHFW), not housing and urban affairs ministry. World Bank: about 600 million, 40%."
     },
     {
       "id": "futures-s2",
@@ -94,7 +94,7 @@
         "futures-src12"
       ],
       "verify": "snippet",
-      "note": "Rs 8,000 crore (15th FC) to be subsumed in the Urban Challenge Fund. 26 proposals had been received."
+      "note": "Rs 8,000 crore (15th Finance Commission) to be subsumed in the Urban Challenge Fund. 26 proposals had been received."
     },
     {
       "id": "futures-s8",
@@ -131,7 +131,7 @@
         "futures-src22"
       ],
       "verify": "snippet",
-      "note": "1,53,820 homes demolished. 35% due to development projects. HLRN says these are underestimates."
+      "note": "1,53,820 homes demolished. 35% due to development projects. Housing and Land Rights Network (HLRN) says these are underestimates."
     },
     {
       "id": "futures-s11",
@@ -288,7 +288,7 @@
       "source_ids": [
         "futures-src22"
       ],
-      "note": "2023 highest since 2017. HLRN figures are underestimates."
+      "note": "2023 highest since 2017. Housing and Land Rights Network (HLRN) figures are underestimates."
     }
   ],
   "tables": [
@@ -457,7 +457,7 @@
       ]
     },
     {
-      "topic": "Affordable Rental Housing units under PMAY-U 2.0",
+      "topic": "Affordable Rental Housing units under PMAY urban housing scheme 2.0",
       "values": [
         "12,846 (MoHUA, 2026)",
         "13,046 (another PIB release)"
@@ -507,7 +507,7 @@
     "NF: Census 2027 results.",
     "NF: Current status of GIFT City, Dholera and Amaravati build-out.",
     "NF: Cooperative housing and community land trust data for India.",
-    "NF: HLRN eviction data for 2024 and 2025.",
+    "NF: Housing and Land Rights Network (HLRN) eviction data for 2024 and 2025.",
     "NF: Net-zero building counts and circular construction data."
   ],
   "actors_mentioned": [

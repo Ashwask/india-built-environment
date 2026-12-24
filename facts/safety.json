@@ -1,6 +1,6 @@
 {
  "lens": "safety",
- "title": "Safety and collapses",
+ "title": "Building safety",
  "takeaways": [
   "Structure collapses killed 1,525 people in India in 2024, down from 1,644 in 2023.",
   "Homes cause most collapse deaths: 988 of 1,525 in 2024.",
@@ -19,7 +19,7 @@
     "safety-src1"
    ],
    "verify": "official",
-   "note": "1,435 accidents, 151 injured. NCRB ADSI 2024, Table 1.7."
+   "note": "1,435 accidents, 151 injured. NCRB accidental deaths report (ADSI) 2024, Table 1.7."
   },
   {
    "id": "safety-s2",
@@ -43,7 +43,7 @@
     "safety-src1"
    ],
    "verify": "official",
-   "note": "Computed from 988 residential collapse deaths and 1,525 collapse deaths (NCRB ADSI 2024).",
+   "note": "Computed from 988 residential collapse deaths and 1,525 collapse deaths (NCRB accidental deaths report (ADSI) 2024).",
    "computed": true,
    "derived_from": [
     "safety-s2",
@@ -90,7 +90,7 @@
   },
   {
    "id": "safety-s6",
-   "label": "Delhi PGs with fire NOC",
+   "label": "Delhi paying-guest homes (PGs) with fire safety clearance (NOC)",
    "value": "1.2",
    "unit": "%",
    "as_of": "Sep 2026",
@@ -98,7 +98,7 @@
     "safety-src8"
    ],
    "verify": "fetched",
-   "note": "31 of 2,453 PGs; only 8 had structural stability certificates."
+   "note": "31 of 2,453 paying-guest homes (PGs); only 8 had structural stability certificates."
   },
   {
    "id": "safety-s7",
@@ -150,7 +150,7 @@
   },
   {
    "id": "safety-s11",
-   "label": "OSH Code safety officer threshold, construction",
+   "label": "Workplace safety code (OSH Code) safety officer threshold, construction",
    "value": "250",
    "unit": "workers",
    "as_of": "8 May 2026",
@@ -224,7 +224,7 @@
     "safety-src1",
     "safety-src3"
    ],
-   "note": "NCRB ADSI primary tables. Under-construction sites are not a separate category."
+   "note": "NCRB accidental deaths report (ADSI) primary tables. Under-construction sites are not a separate category."
   },
   {
    "id": "safety-c2",
@@ -391,7 +391,7 @@
     "safety-src14",
     "safety-src12"
    ],
-   "note": "Workers incl. contract workers, per BRSR. DLF reports no workers."
+   "note": "Workers incl. contract workers, per company sustainability filings (BRSR). DLF reports no workers."
   },
   {
    "id": "safety-c6",
@@ -661,7 +661,7 @@
   "NF: National construction worker death or injury series; DGFASLI does not cover construction.",
   "NF: NCRB primary state-wise collapse table for 2024 and national deaths for 2015 to 2022.",
   "NF: Final inquiry findings for Mustafabad, Surat Sachin, Ennore and Gambhira bridge.",
-  "NF: State OSH rules status and number of construction safety officers appointed.",
+  "NF: State workplace safety (OSH) rules status and number of construction safety officers appointed.",
   "NF: Conviction counts in building collapse cases; trial status of Rajkot fire case.",
   "NF: Bengaluru and Hyderabad structural audit mandates; third-party proof-checking rules.",
   "NF: UltraTech FY26 contract-worker fatalities; CREDAI safety programme data."

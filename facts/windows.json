@@ -1,17 +1,17 @@
 {
   "lens": "windows",
-  "title": "Windows and evidence",
+  "title": "Upcoming decisions",
   "takeaways": [
     "The 16th Finance Commission gives cities Rs 3,56,257 crore for 2026 to 2031.",
     "Its grants set no housing, building or energy code condition.",
     "The Urban Challenge Fund includes in-situ slum redevelopment and needs 75% non-central money.",
-    "National codes moved toward deregulation in 2026; NDC 3.0 sets no building target.",
+    "National codes moved toward deregulation in 2026; national climate pledge (NDC) 3.0 sets no building target.",
     "Property cards and co-ownership show gains; distant relocation shows harm."
   ],
   "headline_stats": [
     {
       "id": "windows-s1",
-      "label": "16th FC grants to urban local bodies",
+      "label": "16th Finance Commission grants to urban local bodies",
       "value": "3,56,257",
       "unit": "Rs crore (2026 to 2031)",
       "as_of": "2026-02-01",
@@ -20,7 +20,7 @@
         "windows-src2"
       ],
       "verify": "fetched",
-      "note": "Basic Rs 2,32,125 cr; performance Rs 58,032 cr; Special Infrastructure Rs 56,100 cr; Urbanisation Premium Rs 10,000 cr. ULB share of local body grants rises to 45% from 36% (snippet)."
+      "note": "Basic Rs 2,32,125 cr; performance Rs 58,032 cr; Special Infrastructure Rs 56,100 cr; Urbanisation Premium Rs 10,000 cr. City government share of local body grants rises to 45% from 36% (snippet)."
     },
     {
       "id": "windows-s2",
@@ -36,7 +36,7 @@
     },
     {
       "id": "windows-s3",
-      "label": "UCF projects approved, cumulative value",
+      "label": "Urban challenge fund (UCF) projects approved, cumulative value",
       "value": "about 57,000",
       "unit": "Rs crore (18 states/UTs)",
       "as_of": "2026-12-02",
@@ -56,11 +56,11 @@
         "windows-src1"
       ],
       "verify": "fetched",
-      "note": "For merging peri-urban villages into ULBs and a Rural to Urban Transition Policy."
+      "note": "For merging peri-urban villages into cities and a Rural to Urban Transition Policy."
     },
     {
       "id": "windows-s5",
-      "label": "SDRF plus SDMF corpus, 2026 to 2031",
+      "label": "State disaster response fund (SDRF) plus state disaster mitigation fund (SDMF) corpus, 2026 to 2031",
       "value": "2,04,401",
       "unit": "Rs crore",
       "as_of": "2026-02-01",
@@ -72,7 +72,7 @@
     },
     {
       "id": "windows-s6",
-      "label": "Quantified building target in NDC 3.0",
+      "label": "Quantified building target in national climate pledge (NDC) 3.0",
       "value": "None",
       "unit": "",
       "as_of": "2026-04-24",
@@ -92,7 +92,7 @@
         "windows-src14"
       ],
       "verify": "snippet",
-      "note": "Indian Staffing Federation count. Central rules notified 8 May 2026; BOCW cess set at 1%."
+      "note": "Indian Staffing Federation count. Central rules notified 8 May 2026; construction worker welfare cess set at 1%."
     },
     {
       "id": "windows-s11",
@@ -125,7 +125,7 @@
     },
     {
       "id": "windows-s9",
-      "label": "CSR to slum area development, FY2023-24",
+      "label": "Company CSR to slum area development, FY2023-24",
       "value": "38.82",
       "unit": "Rs crore",
       "as_of": "FY2023-24",
@@ -151,7 +151,7 @@
   "charts": [
     {
       "id": "windows-c1",
-      "title": "16th FC grants to urban local bodies, by component",
+      "title": "16th Finance Commission grants to urban local bodies, by component",
       "type": "donut",
       "unit": "Rs crore",
       "x_label": "Component",
@@ -219,7 +219,7 @@
     },
     {
       "id": "windows-c3",
-      "title": "CSR spend on slum area development",
+      "title": "Company CSR spend on slum area development",
       "type": "bar",
       "unit": "Rs crore",
       "x_label": "Financial year",
@@ -245,11 +245,11 @@
       "source_ids": [
         "windows-src41"
       ],
-      "note": "Total CSR FY2023-24 was Rs 34,908.75 crore."
+      "note": "Total company CSR FY2023-24 was Rs 34,908.75 crore."
     },
     {
       "id": "windows-c4",
-      "title": "C&D rules: producer recycling targets",
+      "title": "Construction and demolition waste rules: producer recycling targets",
       "type": "line",
       "unit": "% of previous year's waste",
       "x_label": "Year",
@@ -653,13 +653,13 @@
     }
   ],
   "gaps": [
-    "NF: UCF city-wise sanction list and number of slum/EWS redevelopment projects.",
-    "NF: NBCS 2026 full contents (seismic, accessibility, sustainability parts).",
+    "NF: urban challenge fund (UCF) city-wise sanction list and number of slum/EWS redevelopment projects.",
+    "NF: national building standards (NBCS 2026) full contents (seismic, accessibility, sustainability parts).",
     "NF: Census 2027 housing table release schedule.",
-    "NF: Revised NDMA heat guidelines after May 2025.",
-    "NF: Independent PMAY-U or PMAY-G impact study with published effect sizes.",
+    "NF: Revised national disaster authority (NDMA) heat guidelines after May 2025.",
+    "NF: Independent PMAY urban housing scheme or PMAY rural housing scheme impact study with published effect sizes.",
     "NF: Odisha JAGA independent impact evaluation.",
-    "NF: Total philanthropic or CSR money to housing and cooling as one figure.",
+    "NF: Total philanthropic or company CSR money to housing and cooling as one figure.",
     "NF: National data on building stock, construction worker count and construction deaths."
   ],
   "actors_mentioned": [

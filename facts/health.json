@@ -1,8 +1,8 @@
 {
  "lens": "health",
- "title": "Health and indoor environment",
+ "title": "Health at home",
  "takeaways": [
-  "The last national clean cooking figure is 58.6% from 2019-21; NFHS-6 dropped it.",
+  "The last national clean cooking figure is 58.6% from 2019-21; national family health survey (NFHS-6) dropped it.",
   "Ujjwala homes buy under five LPG refills a year, so many still burn solid fuel.",
   "In 2023, 90% of 51 tested home paints broke the 90 ppm lead limit.",
   "India still imports chrysotile asbestos, mainly for roofs, and has no national ban.",
@@ -20,11 +20,11 @@
     "health-src3"
    ],
    "verify": "snippet",
-   "note": "Latest national figure: NFHS-6 fact sheets (May 2026) dropped this indicator."
+   "note": "Latest national figure: national family health survey (NFHS-6) fact sheets (May 2026) dropped this indicator."
   },
   {
    "id": "health-s2",
-   "label": "PMUY LPG refills per beneficiary a year",
+   "label": "Free cooking gas scheme (PMUY) LPG refills per beneficiary a year",
    "value": "4.71",
    "unit": "14.2 kg cylinders",
    "as_of": "FY 2025-26",
@@ -175,7 +175,7 @@
  "charts": [
   {
    "id": "health-c1",
-   "title": "PMUY LPG refills per beneficiary per year",
+   "title": "Free cooking gas scheme (PMUY) LPG refills per beneficiary per year",
    "type": "line",
    "unit": "14.2 kg cylinders",
    "x_label": "Fiscal year",
@@ -257,7 +257,7 @@
    "source_ids": [
     "health-src27"
    ],
-   "note": "16 households, 4 to 10 Oct 2017. Tin vs asbestos ranking flips between sets; both hotter than RCC."
+   "note": "16 households, 4 to 10 Oct 2017. Tin vs asbestos ranking flips between sets; both hotter than reinforced concrete (RCC)."
   },
   {
    "id": "health-c3",
@@ -317,11 +317,11 @@
    "source_ids": [
     "health-src1"
    ],
-   "note": "NFHS-6 dropped the indicator."
+   "note": "National family health survey (NFHS-6) dropped the indicator."
   },
   {
    "id": "health-c5",
-   "title": "Lowest clean cooking fuel use, NFHS-5 phase 1 states",
+   "title": "Lowest clean cooking fuel use, national family health survey (NFHS-5) phase 1 states",
    "type": "hbar",
    "unit": "% of households",
    "x_label": "",
@@ -516,7 +516,7 @@
    ]
   },
   {
-   "topic": "PMUY refills FY 2025-26",
+   "topic": "Free cooking gas scheme (PMUY) refills FY 2025-26",
    "values": [
     "4.71 (Lok Sabha reply via Kashmir Life)",
     "about 4.85 pro-rated (Free Press Journal)"
@@ -561,7 +561,7 @@
   "NF: official national count of hospital fires 2020 to 2024 and audit results.",
   "NF: final Gazette notification of mandatory building accessibility rules.",
   "NF: elderly and age-friendly housing data.",
-  "NF: IGBC Health and Well-being certified count; dated WELL totals."
+  "NF: Indian Green Building Council (IGBC) Health and Well-being certified count; dated WELL totals."
  ],
  "actors_mentioned": [
   "MoHFW",

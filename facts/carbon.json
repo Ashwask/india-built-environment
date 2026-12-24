@@ -1,17 +1,17 @@
 {
  "lens": "carbon",
- "title": "Carbon",
+ "title": "Carbon and emissions",
  "takeaways": [
   "Buildings cause about 30% of India's greenhouse gas emissions, including cooking, says NITI Aayog.",
-  "In 2025, building operations emitted 482 MtCO2e and building materials emitted 453 MtCO2e.",
+  "In 2025, building operations emitted 482 million tonnes CO2e and building materials emitted 453 million tonnes CO2e.",
   "India has not yet built about 86% of the building stock that will exist in 2070.",
   "Cooling electricity can grow from 129 TWh in 2020 to 915 TWh by 2070 under current policy.",
-  "Cement and steel cause most material emissions: 357 of 453 MtCO2e in 2025."
+  "Cement and steel cause most material emissions: 357 of 453 million tonnes CO2e in 2025."
  ],
  "headline_stats": [
   {
    "id": "carbon-s1",
-   "label": "Building sector GHG emissions, 2025",
+   "label": "Building sector greenhouse gas emissions, 2025",
    "value": "935",
    "unit": "MtCO2e",
    "as_of": "2025",
@@ -19,11 +19,11 @@
     "carbon-src1"
    ],
    "verify": "official",
-   "note": "Operational 482 plus embodied 453 (five materials). Excludes refrigerants (about 15 MtCO2e) and captive fossil generation."
+   "note": "Operational 482 plus embodied 453 (five materials). Excludes refrigerants (about 15 million tonnes CO2e) and captive fossil generation."
   },
   {
    "id": "carbon-s2",
-   "label": "Buildings' share of national GHG emissions",
+   "label": "Buildings' share of national greenhouse gas emissions",
    "value": "30",
    "unit": "%",
    "as_of": "2025",
@@ -67,7 +67,7 @@
     "carbon-src1"
    ],
    "verify": "official",
-   "note": "Computed from 453 MtCO2e embodied and 935 MtCO2e total (NITI, 2025).",
+   "note": "Computed from 453 million tonnes CO2e embodied and 935 million tonnes CO2e total (NITI, 2025).",
    "computed": true,
    "derived_from": [
     "carbon-s4",
@@ -113,7 +113,7 @@
   },
   {
    "id": "carbon-s8",
-   "label": "Room AC electricity use, 2025",
+   "label": "Room air conditioner electricity use, 2025",
    "value": "71",
    "unit": "TWh",
    "as_of": "2025",
@@ -125,7 +125,7 @@
   },
   {
    "id": "carbon-s9",
-   "label": "Households owning an AC",
+   "label": "Households owning an air conditioner",
    "value": "13",
    "unit": "%",
    "as_of": "2024 survey",
@@ -480,7 +480,7 @@
    "source_ids": [
     "carbon-src1"
    ],
-   "note": "Parts add to the 935 MtCO2e total (NITI Table 3.1).",
+   "note": "Parts add to the 935 million tonnes CO2e total (NITI Table 3.1).",
    "auto": "viz1",
    "derived_from": [
     "carbon-s3",
@@ -672,7 +672,7 @@
     "Material",
     "Production (Mt)",
     "Share to buildings (%)",
-    "MtCO2e"
+    "Emissions (million tonnes CO2e)"
    ],
    "rows": [
     [
@@ -1078,7 +1078,7 @@
    ]
   },
   {
-   "topic": "Room AC stock projections",
+   "topic": "Room air conditioner stock projections",
    "values": [
     "about 66 million (2022-23) to 345 million (2036-37) and 956 million (2046-47) (CEEW)",
     "over 265 million by 2046-47 (TERI)",
@@ -1093,7 +1093,7 @@
    ]
   },
   {
-   "topic": "Household AC ownership",
+   "topic": "Household air conditioner ownership",
    "values": [
     "about 7% national, 13% urban, 4% rural (NITI estimate for 2020)",
     "13% (CLASP and BEE 2024 survey)",
@@ -1131,19 +1131,19 @@
  ],
  "gaps": [
   "NF: Buildings' share of total final energy (all fuels) in a 2024 or 2025 official energy balance.",
-  "NF: Official CEA category table for FY2024-25.",
+  "NF: Official Central Electricity Authority (CEA) category table for FY2024-25.",
   "NF: Per capita residential energy or emissions vs global average.",
   "NF: IEA World Energy Outlook 2025 India buildings figures.",
   "NF: BUR-4 or BTR-1 residential and commercial fuel combustion line items.",
   "NF: Time series of building operational emissions, 2015 to 2025.",
   "NF: tCO2/t for bricks, glass and aluminium in Indian primary sources.",
   "NF: National embodied carbon totals from RMI, WRI India, GBPN, Shakti or CSE.",
-  "NF: LC3 production volume in India.",
-  "NF: Nationally representative kgCO2/m2 for RCC frame with fired brick housing.",
-  "NF: Buildings-specific targets in India's updated NDC and LT-LEDS.",
+  "NF: low-carbon cement (LC3) production volume in India.",
+  "NF: Nationally representative kgCO2/m2 for reinforced concrete (RCC) frame with fired brick housing.",
+  "NF: Buildings-specific targets in India's updated national climate pledge (NDC) and long-term low-emission strategy (LT-LEDS).",
   "NF: Net zero building counts beyond about 500 BEE-rated buildings.",
-  "NF: Nationally representative 2024 to 2026 AC ownership (NFHS-6 or HCES).",
-  "NF: CCTS gazette per-plant cement targets (not read)."
+  "NF: Nationally representative 2024 to 2026 air conditioner ownership (NFHS-6 or HCES).",
+  "NF: carbon credit trading scheme (CCTS) gazette per-plant cement targets (not read)."
  ],
  "actors_mentioned": [
   "NITI Aayog",

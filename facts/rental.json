@@ -4,9 +4,9 @@
   "takeaways": [
     "About one in three urban households rented in 2018, and most had no written contract.",
     "The poorest urban renters are the most informal: 90.4% in the lowest spending decile lacked a contract.",
-    "Big-city rents rose about 14% in a year to early 2026, while official CPI housing rose about 2%.",
+    "Big-city rents rose about 14% in a year to early 2026, while official consumer price index (CPI) housing rose about 2%.",
     "Only six states adopted the Model Tenancy Act by December 2025; Delhi still uses its 1958 law.",
-    "Public rental schemes are small: ARHC completed 36,450 units by February 2026."
+    "Public rental schemes are small: affordable rental housing complexes (ARHC) completed 36,450 units by February 2026."
   ],
   "headline_stats": [
     {
@@ -32,7 +32,7 @@
         "rental-src4"
       ],
       "verify": "fetched",
-      "note": "NSS 76; 35.4% in 2012."
+      "note": "National sample survey (NSS 76); 35.4% in 2012."
     },
     {
       "id": "rental-s3",
@@ -44,7 +44,7 @@
         "rental-src3"
       ],
       "verify": "fetched",
-      "note": "HUDCO calculation on NSS 76. See conflicts."
+      "note": "HUDCO calculation on national sample survey (NSS 76). See conflicts."
     },
     {
       "id": "rental-s4",
@@ -68,11 +68,11 @@
         "rental-src7"
       ],
       "verify": "fetched",
-      "note": "Magicbricks; supply up 12% YoY."
+      "note": "Magicbricks; supply up 12% year on year."
     },
     {
       "id": "rental-s6",
-      "label": "CPI housing inflation (base 2024)",
+      "label": "Consumer price index (CPI) housing inflation (base 2024)",
       "value": "2.22",
       "unit": "% YoY",
       "as_of": "Jul 2026",
@@ -108,7 +108,7 @@
     },
     {
       "id": "rental-s9",
-      "label": "ARHC units completed",
+      "label": "Affordable rental housing complexes (ARHC) units completed",
       "value": "36,450",
       "unit": "units",
       "as_of": "Feb 2026",
@@ -120,7 +120,7 @@
     },
     {
       "id": "rental-s13",
-      "label": "ARHC units completed, share of sanctioned",
+      "label": "Affordable rental housing complexes (ARHC) units completed, share of sanctioned",
       "value": "43.8",
       "unit": "%",
       "as_of": "Feb 2026",
@@ -137,7 +137,7 @@
     },
     {
       "id": "rental-s10",
-      "label": "PMAY-U 2.0 rental (ARH) units sanctioned",
+      "label": "PMAY urban housing scheme 2.0 rental (ARH) units sanctioned",
       "value": "13,046",
       "unit": "units",
       "as_of": "2026 (8th CSMC)",
@@ -145,7 +145,7 @@
         "rental-src15"
       ],
       "verify": "snippet",
-      "note": "Against 18.77 lakh total PMAY-U 2.0 sanctions."
+      "note": "Against 18.77 lakh total PMAY urban housing scheme 2.0 sanctions."
     },
     {
       "id": "rental-s11",
@@ -169,7 +169,7 @@
         "rental-src4"
       ],
       "verify": "fetched",
-      "note": "NSS 76; rural Rs 1,424."
+      "note": "National sample survey (NSS 76); rural Rs 1,424."
     }
   ],
   "charts": [
@@ -208,7 +208,7 @@
       "title": "Urban renters with no written contract, by spending decile",
       "type": "bar",
       "unit": "% of urban renters",
-      "x_label": "MPCE group",
+      "x_label": "Monthly spending per person (MPCE) group",
       "series": [
         {
           "name": "No written contract",
@@ -231,14 +231,14 @@
       "source_ids": [
         "rental-src3"
       ],
-      "note": "NSS 76 (2018), HUDCO calculation."
+      "note": "National sample survey (NSS 76) (2018), HUDCO calculation."
     },
     {
       "id": "rental-c3",
       "title": "Share of households renting, by spending decile",
       "type": "bar",
       "unit": "% of households",
-      "x_label": "MPCE group",
+      "x_label": "Monthly spending per person (MPCE) group",
       "series": [
         {
           "name": "Rented",
@@ -401,7 +401,7 @@
       "source_ids": [
         "rental-src4"
       ],
-      "note": "MoSPI Report 584, Statement 20."
+      "note": "Statistics ministry Report 584, Statement 20."
     }
   ],
   "tables": [
@@ -459,7 +459,7 @@
     },
     {
       "id": "rental-t2",
-      "title": "ARHC outcomes over time",
+      "title": "Affordable rental housing complexes (ARHC) outcomes over time",
       "columns": [
         "Date",
         "Sanctioned/approved",
@@ -622,7 +622,7 @@
       ]
     },
     {
-      "topic": "Bengaluru rent growth, Q1 2026 YoY",
+      "topic": "Bengaluru rent growth, Q1 2026 year on year",
       "values": [
         "12.5% (secondary)",
         "16.4% (Construction World)"
@@ -632,7 +632,7 @@
       ]
     },
     {
-      "topic": "ARHC Model-2 location",
+      "topic": "Affordable rental housing complexes (ARHC) Model-2 location",
       "values": [
         "82,273 units in 7 states (Rajya Sabha annexure)",
         "all 82,273 in Tamil Nadu (Construction World)"
@@ -643,7 +643,7 @@
       ]
     },
     {
-      "topic": "PMAY-U 2.0 ARH sanctions",
+      "topic": "PMAY urban housing scheme 2.0 affordable rental housing (ARH) sanctions",
       "values": [
         "12,846 (6th CSMC)",
         "13,046 (8th CSMC)"

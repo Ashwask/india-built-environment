@@ -8,7 +8,7 @@ template.html and writes index.html. No network access.
 Checks (build fails on any of these):
   * em-dash or en-dash anywhere in index.html (dash guard)
   * a source chip id that does not resolve to an entry in the Sources tab
-  * tab count not equal to lenses present plus special views
+  * tab count not equal to the TABS list, or a lens not in exactly one tab
 """
 import csv
 import glob
@@ -25,38 +25,139 @@ TEMPLATE = os.path.join(ROOT, "template.html")
 
 DASHES = ("\u2014", "\u2013")
 
-# Navigation: group key, label, lens keys in order. Special views are named
-# with a leading "@". Lenses found in facts/ but not listed here go to "More".
-GROUPS = [
-    ("start", "Start here", ["@start", "@overview"]),
-    ("people", "People and homes", ["housing", "equity", "rental", "selfbuilt", "health"]),
-    ("money", "Money and actors", ["money", "finance", "market", "commitments", "@actors", "pioneers"]),
-    ("gov", "Governance", ["institutions", "schemes", "codes", "land", "windows"]),
-    ("materials", "Materials and work", ["carbon", "materials", "contech", "workers", "safety", "skills", "education"]),
-    ("climate", "Climate", ["climate", "energy", "heat", "wash", "public", "regional"]),
-    ("world", "World and futures", ["global", "futures"]),
-    ("states", "States", ["@states"]),
-    ("sources", "Sources", ["@sources"]),
+# Navigation: one row of tabs. Each tab is one page made of sections, one
+# section per lens. Special views are named with a leading "@". Lenses found
+# in facts/ but not listed here go to an extra "More" tab (with a warning).
+TABS = [
+    ("start", "Start here", "@start", [("The big picture", ["futures", "global"])]),
+    ("map", "Map", "@states", []),
+    ("building", "Building", None, [
+        ("Homes", ["housing", "selfbuilt", "rental", "equity", "health", "wash", "public"]),
+        ("Making buildings", ["materials", "contech"]),
+        ("People who build", ["workers", "safety", "skills", "education"]),
+    ]),
+    ("climate", "Climate", None, [("Climate", ["carbon", "energy", "heat", "climate", "regional"])]),
+    ("rules", "Rules", None, [("Rules", ["institutions", "schemes", "codes", "land", "windows"])]),
+    ("money", "Money", None, [("Money", ["money", "finance", "market", "commitments"])]),
+    ("who", "Who's involved", "@actors", [("Pioneers", ["pioneers"])]),
+    ("sources", "Sources", "@sources", []),
 ]
-SPECIAL = {
-    "@start": ("start", "Start here"),
-    "@overview": ("overview", "Overview"),
-    "@actors": ("actors", "Actors"),
-    "@states": ("states", "States"),
-    "@sources": ("sources", "Sources"),
+SPECIAL = {"@start": "start", "@states": "states", "@actors": "actors", "@sources": "sources"}
+# Old hash routes that now point somewhere else.
+REDIRECTS = {"overview": "start", "states": "map", "actors": "who"}
+
+# One line per tab for the "What each tab answers" list on Start here.
+TAB_BLURBS = {
+    "start": "The eight things to know first, and the big picture.",
+    "map": "How states compare on homes, water, money and more.",
+    "building": "What India builds, who lives in it, and who builds it.",
+    "climate": "How buildings add to climate change, and how climate harms buildings.",
+    "rules": "Who is in charge, what schemes deliver, and which rules apply.",
+    "money": "Where the money comes from, who lends, what sells, and what was promised.",
+    "who": "The organisations that work on India's buildings, and the pioneers.",
+    "sources": "Every source on this page, listed once, and the words we use.",
 }
+
+# Each lens section opens with a plain question and a short plain answer.
+QUESTIONS = {
+    "housing": "Is there enough housing, and is it good enough?",
+    "equity": "Who is left out?",
+    "rental": "What about people who rent?",
+    "selfbuilt": "Who builds India's homes?",
+    "health": "Are homes healthy?",
+    "wash": "Do homes have water and toilets?",
+    "public": "What state are schools, clinics and public buildings in?",
+    "money": "Where does the money come from and go?",
+    "finance": "Can people get home loans?",
+    "market": "What do developers build and sell?",
+    "institutions": "Who is in charge of what?",
+    "schemes": "What do government schemes deliver?",
+    "codes": "Which rules exist, and are they used?",
+    "land": "How is land planned and recorded?",
+    "materials": "What are buildings made of?",
+    "carbon": "How much do buildings pollute?",
+    "contech": "Is construction modernising?",
+    "workers": "Are construction workers protected?",
+    "safety": "Are buildings and sites safe?",
+    "skills": "Are there enough skilled people?",
+    "education": "How are architects trained?",
+    "climate": "How does climate damage buildings?",
+    "energy": "How much energy do buildings use?",
+    "heat": "How hot are homes and cities getting?",
+    "regional": "How do regions and disasters differ?",
+    "windows": "What decisions are coming up?",
+    "commitments": "What has been promised?",
+    "futures": "What will the next decades look like?",
+    "global": "How does India compare?",
+    "pioneers": "Who has shown other ways to build?",
+}
+
+# Plain answers, rewritten from each lens's first takeaways (same figures).
+ANSWERS = {
+    "housing": "The only official shortage count is from 2012: 18.78 million urban and 43.12 million rural homes. Most of the urban gap is crowded homes.",
+    "equity": "Most PMAY rural houses in women's names are joint titles. Women alone hold about one in four.",
+    "rental": "About one in three urban households rented in 2018. Most had no written contract.",
+    "selfbuilt": "No current official figure counts self-built homes. In 2018, 84.8% of households that built or bought a home paid mainly from their own funds.",
+    "health": "The last national clean cooking figure is 58.6%, from 2019-21. The newest national health survey dropped this question.",
+    "wash": "Rural tap coverage reached 82.73% by December 2026. But only 76% of taps fully work.",
+    "public": "India has 14.7 lakh schools. Only 36.8% have toilets for disabled children.",
+    "money": "The PMAY urban housing scheme spent only Rs 5,865 crore in FY25. Since FY18 it has spent 34% less than its budget, on average.",
+    "finance": "Home loans reached Rs 40.42 lakh crore in August 2026. Banks hold about 81%. Housing finance companies hold about 19%.",
+    "market": "28 listed developers sold about Rs 1.95 lakh crore of homes in FY26. In the top 7 cities, sales fell 14% in 2025.",
+    "institutions": "The Constitution does not list housing or town planning as subjects. Land, local government and water are State subjects.",
+    "schemes": "The PMAY urban housing scheme sanctioned 129.21 lakh houses. It completed 100.87 lakh by 14 Dec 2026.",
+    "codes": "In April 2026, new national building standards replaced the 2016 code. Reports call the new standards voluntary.",
+    "land": "Only 2,216 of 7,933 towns had an approved master plan in 2021. Nobody has counted again since.",
+    "materials": "India made about 453 million tonnes of cement in FY25. Housing and construction use about 43% of India's steel.",
+    "carbon": "Buildings cause about 30% of India's greenhouse gas emissions, including cooking. Running buildings and making materials each cause about half.",
+    "contech": "Factory-made (precast) building is only about 1 to 2% of construction. This is a plant supplier's own estimate.",
+    "workers": "Construction employs about 12% of India's workers, about 70 million people. Welfare boards spent only Rs 68,166 crore of Rs 1,18,060 crore collected.",
+    "safety": "Structure collapses killed 1,525 people in 2024. Homes caused 988 of these deaths.",
+    "skills": "State town planning departments had up to 42% of 3,945 posts empty in 2021.",
+    "education": "India has 91,519 registered architects, and 46% are women. Only about 2% work for government.",
+    "climate": "Disasters damaged 3.70 lakh houses in 2024-25. That is about three times the 2023-24 count.",
+    "energy": "Homes used about 24% of India's electricity in 2023-24. Shops and offices used about 8%.",
+    "heat": "2024 was India's warmest year on record, with 536 heatwave days in summer. Agencies count heat deaths in different ways.",
+    "regional": "After the 2001 Gujarat earthquake, 93.3% of families who rebuilt their own homes were satisfied. Only 22.8% in contractor-built relocation were.",
+    "windows": "The 16th Finance Commission gives cities Rs 3,56,257 crore for 2026 to 2031. Its grants set no housing, building or energy code condition.",
+    "commitments": "The register lists 60 promises with future dates. 55 of them have no published progress status.",
+    "futures": "Official projections put urban India at 594 million people, about 39%, by 2036. Most buildings India will have by 2070 are not built yet.",
+    "global": "Indians have about 13 square metres of home per person. People in China have about 41.",
+    "pioneers": "Baker, Doshi, Correa and Didi Contractor laid the base for low-cost, local building. Earth and bamboo groups have built thousands of homes.",
+}
+
+# Key charts shown open in each section (the rest go in "See all figures").
+# Stat tiles: the first KEY_STATS headline stats are shown open.
+KEY_CHARTS = {
+    "housing": ["housing-c1", "housing-c4"], "equity": ["equity-c2", "equity-c9"],
+    "rental": ["rental-c1", "rental-c2"], "selfbuilt": ["selfbuilt-c1", "selfbuilt-c3"],
+    "health": ["health-c4", "health-c1"], "wash": ["wash-c1", "wash-c2"],
+    "public": ["public-c1", "public-c4"], "money": ["money-c2", "money-c1"],
+    "finance": ["finance-c1", "finance-c3"], "market": ["market-c2", "market-c4"],
+    "institutions": ["institutions-c3", "institutions-c1"], "schemes": ["schemes-c1", "schemes-c7"],
+    "codes": ["codes-c1", "codes-c3"], "land": ["land-c1", "land-c3"],
+    "materials": ["materials-c1", "materials-c2"], "carbon": ["carbon-c7", "carbon-c1"],
+    "contech": ["contech-c1", "contech-c3"], "workers": ["workers-c1", "workers-c4"],
+    "safety": ["safety-c1", "safety-c2"], "skills": ["skills-c5", "skills-c2"],
+    "education": ["education-c3", "education-c1"], "climate": ["climate-c1", "climate-c3"],
+    "energy": ["energy-c1", "energy-c2"], "heat": ["heat-c1", "heat-c4"],
+    "regional": ["regional-c1", "regional-c2"], "windows": ["windows-c1", "windows-c2"],
+    "commitments": ["commitments-c2", "commitments-c3"], "futures": ["futures-c1", "futures-c3"],
+    "global": ["global-c1", "global-c5"], "pioneers": ["pioneers-c2", "pioneers-c1"],
+}
+KEY_STATS = 3
 OUT_OF_SCOPE = {"transport", "mobility"}
 
 # Start here: plain findings for a first-time reader. Each finding shows
-# sourced stat tiles from the lens files and links to its tab.
+# sourced stat tiles from the lens files and links to its section.
 START = [
     ("Most buildings India needs are not built yet.",
      "Choices made now on design, materials and rules will last for decades.",
-     ["carbon-s5"], "carbon"),
+     ["carbon-s5"], "futures"),
     ("Families build most homes themselves.",
      "Few use bank loans. Small loans for building in stages are hard to get.",
      ["selfbuilt-s3"], "selfbuilt"),
-    ("A pucca house is often not a decent home.",
+    ("A brick-and-concrete (pucca) house is often not a decent home.",
      "Many pucca homes lack a kitchen, toilet, bathroom or drain.",
      ["housing-s7"], "housing"),
     ("New homes in big cities target richer buyers.",
@@ -69,19 +170,43 @@ START = [
      "No state has adopted the 2024 energy codes. The new building standards are voluntary.",
      ["codes-s5", "codes-s2"], "codes"),
     ("Money for construction workers is not reaching them.",
-     "Welfare boards hold a large unspent balance from the building cess.",
+     "Welfare boards hold a large unspent balance from the construction worker cess.",
      ["workers-s5"], "workers"),
     ("Private giving barely reaches housing.",
-     "CSR to slum development is very small next to total CSR.",
+     "Company CSR spending on slums is tiny next to total CSR.",
      ["money-s8"], "money"),
 ]
 
-# Overview tiles: picked for decision relevance and recency. Missing ids are
-# skipped with a warning, so the build never invents a tile.
-OVERVIEW_TILES = [
-    "carbon-s1", "carbon-s5", "housing-s1", "housing-s7", "schemes-s2",
-    "schemes-s5", "finance-s1", "money-s3", "workers-s2", "workers-s5",
-    "climate-s1", "heat-s12",
+# Display overrides for big-number spots (hero tiles, findings, section anchors).
+# They change only how a stat is shown; the facts value and source stay as is.
+DISPLAY = {
+    "codes-s2": {"display_value": "Voluntary", "display_unit": "",
+                 "display_label": "National building standards 2026 (in force from 30 Apr 2026)"},
+}
+
+# Words used: short forms that stay on the page, shown on the Sources tab.
+GLOSSARY = [
+    ("NF", "Not found. We looked for the figure in public sources and did not find it."),
+    ("PMAY", "Pradhan Mantri Awas Yojana, the national housing scheme. It has an urban part and a rural part."),
+    ("CSR", "Corporate social responsibility. By law, large companies spend part of their profit on social causes."),
+    ("RERA", "The real estate regulator. Each state has one under the 2016 real estate law."),
+    ("NCRB", "National Crime Records Bureau. It also publishes data on accidental deaths."),
+    ("NITI Aayog", "The national government's policy think tank."),
+    ("PRS", "PRS Legislative Research, an independent group that tracks budgets and laws."),
+    ("PIB", "Press Information Bureau, the national government's press office."),
+    ("RBI", "Reserve Bank of India, the central bank."),
+    ("HUDCO", "Housing and Urban Development Corporation, a public lender for housing and city projects."),
+    ("SDG", "Sustainable Development Goals, the United Nations goals for 2030."),
+    ("FY", "Financial year, April to March. FY26 runs from April 2025 to March 2026."),
+    ("Lakh and crore", "One lakh is 100,000. One crore is 10 million."),
+    ("CO2e", "Carbon dioxide equivalent. It counts all greenhouse gases as if they were CO2."),
+    ("Pucca and kutcha", "A pucca house has walls and roof of brick, stone or concrete. A kutcha house uses mud, thatch or bamboo."),
+    ("Budget and revised estimate", "The budget estimate is the plan at the start of the year. The revised estimate is the mid-year update."),
+    ("Embodied carbon", "Emissions from making materials and building, before anyone moves in."),
+    ("GW, MW and TWh", "Units of power and energy. One gigawatt (GW) is 1,000 megawatts (MW). TWh is a terawatt-hour of electricity."),
+    ("Q1 to Q4 and H1", "Quarters and the first half of a year. Q2 2026 means April to June 2026."),
+    ("Scope 1 and 2", "A company's own emissions (Scope 1) and emissions from the power it buys (Scope 2)."),
+    ("Union and State", "Union means the national government. State means a state government."),
 ]
 
 REQUIRED_LENS_KEYS = ["lens", "title", "takeaways", "headline_stats", "charts",
@@ -159,14 +284,56 @@ def validate_lens(d, path):
     return ok
 
 
+# Build-time display names for chart categories, series names, units and
+# state indicator labels. Short plain words; numbers are never touched.
+SHORT = [
+    (r"\bPMAY-G\b", "PMAY rural"), (r"\bPMAY-U\b", "PMAY urban"),
+    (r"\(MoRD\)", "(Rural Development ministry)"), (r"\(MoHUA\)", "(Housing ministry)"),
+    (r"\(MNRE\)", "(Renewable Energy ministry)"), (r"\bMoHFW\b", "Health ministry"),
+    (r"\bMoSPI\b", "Statistics ministry"), (r"\bAHFC share\b", "Affordable housing finance company share"),
+    (r"\bHFCs\b", "Housing finance companies"), (r"\bPSBs\b", "Public sector banks"),
+    (r"\bRRBs\b", "Regional rural banks"), (r"\bSFBs\b", "small finance banks"),
+    (r"\bAUM\b", "loans outstanding"), (r"\bBE\b", "budget estimate"), (r"(?<=FY\d\d )RE\b", "revised estimate"),
+    (r"(?<=\d\d )RE\b", "revised estimate"),
+    (r"\b(1[56]th) FC\b", r"\1 Finance Commission"), (r"\bULBs\b", "cities"), (r"\bULB\b", "city"),
+    (r"\bRWH\b", "rainwater harvesting"), (r"\bRoom AC\b", "Room air conditioner"),
+    (r"% with FHTC", "% with a household tap"), (r"\bAWCs\b", "Anganwadi centres"),
+    (r"\bSUH\b", "homeless shelters"), (r"\bCIRPs\b", "insolvency cases"),
+    (r"\bSBM-(?:Urban|U)\b", "Urban sanitation mission"), (r"\bSBM-G\b", "Rural sanitation mission"),
+    (r"\bDDWS\b", "Drinking water department"), (r"\bTG-12\b", "2012 official estimate"),
+    (r"\bPACs\b", "certificates"), (r"\bMtCO2e\b", "million tonnes CO2e"), (r"\bMLD\b", "million litres a day"),
+    (r"\bMTPA\b", "million tonnes a year"), (r"(?<![\w/])MT\b", "million tonnes"),
+    (r"\bNDRF\+NDMF\b", "National disaster funds"), (r"\bSDRF\+SDMF\b", "State disaster funds"),
+    (r"\bCSR spend\b", "Company CSR spend"), (r"\bNCRB ADSI\b", "NCRB accidental deaths report"),
+    (r"\bNCDC/IDSP\b", "Disease control centre"), (r"\bAMRUT\b", "AMRUT urban mission"),
+    (r"\bJJM\b", "Rural tap water mission"), (r"\bEPR\b", "producer responsibility"),
+]
+SHORT_RX = [(re.compile(a), b) for a, b in SHORT]
+SCOPE_RX = re.compile(r"MRTS|\bMetro\b", re.I)
+
+
+def short_plain(t):
+    if not isinstance(t, str):
+        return t
+    for rx, rep in SHORT_RX:
+        t = rx.sub(rep, t)
+    return re.sub(r"\b(\w+) \1\b", r"\1", t)
+
+
 def clean_chart(c, lens):
     if c.get("type") not in CHART_TYPES:
         warn("%s %s: unknown chart type %r, drawn as bar" % (lens, c.get("id"), c.get("type")))
         c["type"] = "bar"
     good = []
+    dropped = False
+    c["unit"] = short_plain(c.get("unit"))
+    c["x_label"] = short_plain(c.get("x_label"))
     for s in c.get("series") or []:
         pts = []
         for p in s.get("points") or []:
+            if SCOPE_RX.search(str(p.get("x"))):
+                dropped = True  # transport and mobility are out of scope
+                continue
             y = p.get("y")
             if isinstance(y, str):
                 try:
@@ -176,10 +343,12 @@ def clean_chart(c, lens):
                     continue
             if y is None:
                 continue
-            pts.append({"x": str(p.get("x")), "y": y})
+            pts.append({"x": short_plain(str(p.get("x"))), "y": y})
         if pts:
-            good.append({"name": str(s.get("name", "")), "points": pts})
+            good.append({"name": short_plain(str(s.get("name", ""))), "points": pts})
     c["series"] = good
+    if dropped:
+        c["note"] = ((c.get("note") or "") + " Transport lines excluded by scope.").strip()
     return bool(good)
 
 
@@ -213,6 +382,7 @@ def build_facts(book):
 
         for s in d["headline_stats"]:
             remap(s, s.get("id"))
+            s["unit"] = short_plain(s.get("unit"))
         charts = []
         for c in d["charts"]:
             remap(c, c.get("id"))
@@ -229,7 +399,8 @@ def build_facts(book):
                     warn("%s %s: row length %d != %d columns" % (key, t.get("id"), len(r), ncol))
         for cf in d["conflicts"]:
             remap(cf, cf.get("topic"))
-        for f in d.get("flows") or []:
+        d["flows"] = [f for f in d.get("flows") or [] if not SCOPE_RX.search(str(f.get("to", "")))]
+        for f in d["flows"]:
             remap(f, "flow")
         d["interest_disclosure_source_ids"] = [
             local[s] for s in d.get("interest_disclosure_source_ids") or [] if s in local]
@@ -299,6 +470,8 @@ def project_geo():
 
 
 def build_datasets(book):
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from plain_language import plain
     ds = {}
     # state indicators: one source entry per indicator URL
     rows, meta, numeric, categorical = read_states()
@@ -307,7 +480,7 @@ def build_datasets(book):
         m = meta["indicators"].get(c, {})
         sid = book.add("datasets", m.get("source", c), "State indicators", m.get("year"),
                        m.get("url"), "fetched" if "fetched" in (m.get("tag") or "") else "snippet")
-        ind[c] = {"label": m.get("label", c), "unit": m.get("unit", ""), "year": m.get("year") or "NF",
+        ind[c] = {"label": short_plain(plain(m.get("label", c))), "unit": m.get("unit", ""), "year": m.get("year") or "NF",
                   "note": m.get("notes", ""), "src": [sid], "kind": "num" if c in numeric else "cat"}
     srows = []
     for r in rows:
@@ -331,7 +504,7 @@ def build_datasets(book):
         for mode in ("latest", "total"):
             key = "csr_%s_%s" % (slug, mode)
             csr_ind[key] = {
-                "label": "CSR spend: %s (%s)" % (sec, "FY" + latest if mode == "latest" else "cumulative FY2014-15 to FY" + latest),
+                "label": "Company CSR spend: %s (%s)" % (sec, "FY" + latest if mode == "latest" else "cumulative FY2014-15 to FY" + latest),
                 "unit": "Rs crore", "year": latest if mode == "latest" else "2014-15 to " + latest,
                 "note": " ".join(cm.get("honesty_flags", [])[:3]), "src": [csr_sid], "kind": "num"}
             for o in srows:
@@ -465,24 +638,28 @@ def match_actors(lenses, actors):
 # ---------------------------------------------------------------- nav
 def build_nav(lenses):
     nav = []
-    placed = set()
-    for gkey, glabel, items in GROUPS:
-        tabs = []
-        for it in items:
-            if it.startswith("@"):
-                key, label = SPECIAL[it]
-                tabs.append({"key": key, "label": label, "special": True})
-            elif it in lenses:
-                tabs.append({"key": it, "label": lenses[it]["title"], "special": False})
-                placed.add(it)
-        if tabs:
-            nav.append({"key": gkey, "label": glabel, "tabs": tabs})
+    placed = []
+    for key, label, special, chapters in TABS:
+        tab = {"key": key, "label": label, "blurb": TAB_BLURBS.get(key, ""),
+               "special": SPECIAL[special] if special else None, "chapters": []}
+        for title, items in chapters:
+            secs = []
+            for it in items:
+                if it in lenses:
+                    secs.append(it)
+                    placed.append(it)
+                else:
+                    warn("tab %s: lens %s not found in facts/, skipped" % (key, it))
+            if secs:
+                tab["chapters"].append({"title": title, "sections": secs})
+        nav.append(tab)
     extra = [k for k in sorted(lenses) if k not in placed]
     if extra:
-        more = {"key": "more", "label": "More",
-                "tabs": [{"key": k, "label": lenses[k]["title"], "special": False} for k in extra]}
-        nav.insert(len(nav) - 2, more)
-    return nav
+        warn("lenses not placed in a tab, shown under More: %s" % ", ".join(extra))
+        nav.insert(len(nav) - 1, {"key": "more", "label": "More", "blurb": "", "special": None,
+                                  "chapters": [{"title": "More", "sections": extra}]})
+        placed += extra
+    return nav, placed
 
 
 def collect_ids(obj, acc):
@@ -505,16 +682,33 @@ def main():
     match_actors(lenses, datasets["actors"]["rows"])
     women_total, women_tabs = tag_women(lenses) if WOMEN_MARKER else (0, 0)
     sources = book.finish()
-    nav = build_nav(lenses)
+    nav, placed = build_nav(lenses)
+    for k in lenses:
+        if k not in QUESTIONS:
+            warn("lens %s has no question, title used" % k)
+        if k not in ANSWERS:
+            warn("lens %s has no plain answer, first takeaway used" % k)
+    sections = {}
+    for k, d in lenses.items():
+        ids = {c.get("id") for c in d["charts"]}
+        key_charts = [c for c in KEY_CHARTS.get(k, []) if c in ids]
+        for c in KEY_CHARTS.get(k, []):
+            if c not in ids:
+                warn("key chart %s not found, skipped" % c)
+        if not key_charts:
+            key_charts = [c.get("id") for c in d["charts"][:2]]
+        sections[k] = {"q": QUESTIONS.get(k, d["title"]),
+                       "a": ANSWERS.get(k, (d["takeaways"] or [""])[0]),
+                       "stats": [s_["id"] for s_ in d["headline_stats"][:KEY_STATS]],
+                       "charts": key_charts[:1]}
 
-    tiles = []
     stat_index = {s["id"]: (k, s) for k, d in lenses.items() for s in d["headline_stats"]}
-    for tid in OVERVIEW_TILES:
-        if tid in stat_index:
-            tiles.append({"lens": stat_index[tid][0], "id": tid})
-        else:
-            warn("overview tile %s not found, skipped" % tid)
 
+    for sid, over in DISPLAY.items():
+        if sid in stat_index:
+            stat_index[sid][1].update(over)
+        else:
+            warn("display override %s: stat not found" % sid)
     start = []
     for head, line, sids, lens in START:
         found = [{"lens": stat_index[s][0], "id": s} for s in sids if s in stat_index]
@@ -532,11 +726,13 @@ def main():
 
     model = {
         "lenses": lenses,
-        "order": [t["key"] for g in nav for t in g["tabs"] if not t["special"]],
+        "order": placed,
         "nav": nav,
+        "sections": sections,
+        "redirects": REDIRECTS,
         "sources": sources,
         "datasets": datasets,
-        "overview_tiles": tiles,
+        "glossary": GLOSSARY,
         "start": start,
         "disclosure": disclosure,
         "women": {"items": women_total, "tabs": women_tabs} if WOMEN_MARKER else None,
@@ -550,14 +746,15 @@ def main():
     missing = sorted(ids - known)
     assert not missing, "source chips without a Sources entry: %s" % missing
 
-    # tab check: lenses present plus special views
-    tab_keys = [t["key"] for g in nav for t in g["tabs"]]
-    n_special = sum(1 for g in nav for t in g["tabs"] if t["special"])
+    # tab check: one row of tabs; every lens is a section in exactly one tab
+    tab_keys = [t["key"] for t in nav]
+    n_special = sum(1 for t in nav if t["special"])
     assert len(tab_keys) == len(set(tab_keys)), "duplicate tab keys"
-    assert len(tab_keys) == len(lenses) + len(SPECIAL), (
-        "tabs %d != lenses %d + special %d" % (len(tab_keys), len(lenses), len(SPECIAL)))
-    assert n_special == len(SPECIAL)
-    assert set(model["order"]) == set(lenses), "a lens is missing from the nav"
+    assert len(tab_keys) == len(TABS) + (1 if "more" in tab_keys else 0), (
+        "tabs %d != %d" % (len(tab_keys), len(TABS)))
+    assert n_special == len(SPECIAL), "a special view is missing from the tabs"
+    assert sorted(placed) == sorted(lenses), "a lens is missing from the tabs or placed twice"
+    # Tab keys win over lens keys in the hash (#money is the tab); sections use #q-<lens>.
 
     blob = json.dumps(model, ensure_ascii=True, separators=(",", ":"))
     blob = blob.replace("</", "<\\/")
@@ -581,7 +778,7 @@ def main():
     n_stats = sum(len(d["headline_stats"]) for d in lenses.values())
     n_charts = sum(len(d["charts"]) for d in lenses.values())
     n_tables = sum(len(d["tables"]) for d in lenses.values())
-    print("lenses: %d  tabs: %d (%d special)" % (len(lenses), len(tab_keys), n_special))
+    print("lenses: %d  tabs: %d (%d special)  sections: %d" % (len(lenses), len(tab_keys), n_special, len(placed)))
     print("stats: %d  charts: %d  tables: %d  sources: %d (deduped)" % (n_stats, n_charts, n_tables, len(sources)))
     n_cmp = sum(1 for d in lenses.values() for x in d["headline_stats"] + d["charts"] if x.get("computed"))
     print("computed items (stats and charts): %d" % n_cmp)

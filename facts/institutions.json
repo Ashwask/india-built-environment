@@ -1,10 +1,10 @@
 {
   "lens": "institutions",
-  "title": "Who holds what",
+  "title": "Who governs what",
   "takeaways": [
     "The Constitution does not list housing or town planning as separate subjects.",
     "Land, local government and water are State subjects; electricity and labour are Concurrent.",
-    "The 74th Amendment lists 18 municipal functions, but a CAG audit found only 4 fully devolved.",
+    "The 74th Amendment lists 18 municipal functions, but a national auditor (CAG) audit found only 4 fully devolved.",
     "Discoms control meters, connections and rooftop solar approval under state regulators.",
     "Affordable housing has at least five different price definitions across agencies."
   ],
@@ -59,7 +59,7 @@
     },
     {
       "id": "institutions-s5",
-      "label": "Smart meters sanctioned under RDSS",
+      "label": "Smart meters sanctioned under power grid upgrade scheme (RDSS)",
       "value": "20.33",
       "unit": "crore meters",
       "as_of": "2026-06-30",
@@ -67,11 +67,11 @@
         "institutions-src9"
       ],
       "verify": "snippet",
-      "note": "19.79 crore consumer, 52.53 lakh DT, 2.05 lakh feeder. RDSS sunset 31 Mar 2028."
+      "note": "19.79 crore consumer, 52.53 lakh DT, 2.05 lakh feeder. Power grid upgrade scheme (RDSS) sunset 31 Mar 2028."
     },
     {
       "id": "institutions-s6",
-      "label": "Smart meters installed under RDSS",
+      "label": "Smart meters installed under power grid upgrade scheme (RDSS)",
       "value": "about 6.00",
       "unit": "crore meters (29.5%)",
       "as_of": "2026-08",
@@ -79,7 +79,7 @@
         "institutions-src10"
       ],
       "verify": "snippet",
-      "note": "5.73 crore under RDSS and 7.24 crore under all schemes per 30 Jun 2026 reply (see conflicts)."
+      "note": "5.73 crore under power grid upgrade scheme (RDSS) and 7.24 crore under all schemes per 30 Jun 2026 reply (see conflicts)."
     },
     {
       "id": "institutions-s7",
@@ -91,7 +91,7 @@
         "institutions-src11"
       ],
       "verify": "snippet",
-      "note": "During heatwaves. RE incl. hydro 34% of peak."
+      "note": "During heatwaves. Renewables incl. hydro 34% of peak."
     },
     {
       "id": "institutions-s8",
@@ -107,7 +107,7 @@
     },
     {
       "id": "institutions-s9",
-      "label": "States with ECBC in municipal bye-laws",
+      "label": "States with energy code for commercial buildings (ECBC) in municipal bye-laws",
       "value": "13",
       "unit": "states (about 476 ULBs)",
       "as_of": "2024-12",
@@ -310,11 +310,11 @@
         "institutions-src6",
         "institutions-src24"
       ],
-      "note": "PMAY-U 2.0, GST and 80-IBA also cap carpet area at 60 sqm (metros) or 90 sqm (elsewhere). Knight Frank uses a below Rs 50 lakh band with no formal label."
+      "note": "PMAY urban housing scheme 2.0, GST and 80-IBA also cap carpet area at 60 sqm (metros) or 90 sqm (elsewhere). Knight Frank uses a below Rs 50 lakh band with no formal label."
     },
     {
       "id": "institutions-c5",
-      "title": "RDSS smart meters",
+      "title": "Power grid upgrade scheme (RDSS) smart meters",
       "type": "bar",
       "unit": "crore meters",
       "x_label": "Measure",
@@ -337,7 +337,7 @@
         "institutions-src9",
         "institutions-src10"
       ],
-      "note": "Installed value is 'about 6.00 crore' per IMPRI citing the RDSS dashboard."
+      "note": "Installed value is 'about 6.00 crore' per IMPRI citing the power grid upgrade scheme (RDSS) dashboard."
     }
   ],
   "tables": [
@@ -599,7 +599,7 @@
   ],
   "conflicts": [
     {
-      "topic": "States that notified ECBC",
+      "topic": "States that notified energy code for commercial buildings (ECBC)",
       "values": [
         "25 states/UTs by Dec 2024 (IMPRI)",
         "24 states (SEEI 2024, PIB 29 Aug 2025)"
@@ -622,7 +622,7 @@
       ]
     },
     {
-      "topic": "Where the BOCW Welfare Cess Act maps under labour codes",
+      "topic": "Where the construction worker welfare cess law (construction worker welfare) maps under labour codes",
       "values": [
         "Listed as repealed; sources differ on which Code it maps to"
       ],
@@ -632,12 +632,12 @@
     }
   ],
   "gaps": [
-    "NF: Text of RERA, Electricity Act and EC Act sections on buildings.",
+    "NF: Text of real estate regulator (RERA), Electricity Act and EC Act sections on buildings.",
     "NF: State Town and Country Planning Acts and Rent Control Acts.",
     "NF: DM Amendment Act 2025 commencement date.",
-    "NF: State housing boards, slum acts and BOCW boards outside Delhi.",
+    "NF: State housing boards, slum acts and construction worker welfare boards outside Delhi.",
     "NF: Discom demand-side management programmes for buildings; new-connection day counts after 2024 rules.",
-    "NF: SEBI/REIT affordable definition; NSS katcha wording; PLFS construction definition.",
+    "NF: SEBI/REIT affordable definition; national sample survey (NSS) katcha wording; labour force survey (PLFS) construction definition.",
     "NF: CREDAI and NAREDCO formal consultation roles."
   ],
   "actors_mentioned": [
