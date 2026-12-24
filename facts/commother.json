@@ -1,0 +1,722 @@
+{
+ "lens": "commother",
+ "title": "Shops, warehouses, hotels and data centres",
+ "takeaways": [
+  "Data centres run about 1.6 to 1.8 GW of IT load. The pipeline is about 8 GW.",
+  "About 75% of data centres sit in water-short areas. No state makes them report water use.",
+  "Data centre cooling water may rise from 150 to 358 billion litres a year by 2030.",
+  "Grade A malls are about 95% full, but 74 of 365 shopping centres are over 40% empty.",
+  "Warehouse stock is about 610 million sq ft. Leasing hit records in 2025 and 2026."
+ ],
+ "headline_stats": [
+  {
+   "id": "commother-s1",
+   "label": "Data centre operating capacity, top 7 markets",
+   "value": 1789,
+   "unit": "MW",
+   "as_of": "H1 2026",
+   "source_ids": [
+    "commother-src3"
+   ],
+   "verify": "snippet",
+   "note": "Cushman and Wakefield. Mumbai has 890 MW, half the total."
+  },
+  {
+   "id": "commother-s2",
+   "label": "Data centre operating capacity, national",
+   "value": 1575,
+   "unit": "MW",
+   "as_of": "2026-08",
+   "source_ids": [
+    "commother-src2"
+   ],
+   "verify": "fetched",
+   "note": "TERI and Grundfos, citing MeitY. About 8 GW projected by 2030."
+  },
+  {
+   "id": "commother-s3",
+   "label": "Data centre pipeline",
+   "value": 8.33,
+   "unit": "GW",
+   "as_of": "2026-06",
+   "source_ids": [
+    "commother-src4"
+   ],
+   "verify": "snippet",
+   "note": "Knight Frank. Mumbai 3.75, Hyderabad 1.93, Chennai 1.36 GW."
+  },
+  {
+   "id": "commother-s4",
+   "label": "Data centre cooling water, now",
+   "value": 150,
+   "unit": "billion litres per year",
+   "as_of": "2026",
+   "source_ids": [
+    "commother-src2"
+   ],
+   "verify": "fetched",
+   "note": "About figure. Projected 358 billion litres by 2030."
+  },
+  {
+   "id": "commother-s5",
+   "label": "Data centres in water-short regions",
+   "value": 75,
+   "unit": "%",
+   "as_of": "2026",
+   "source_ids": [
+    "commother-src2"
+   ],
+   "verify": "fetched",
+   "note": "About figure. Chennai, Bengaluru and Hyderabad named."
+  },
+  {
+   "id": "commother-s6",
+   "label": "Data centre electricity by 2030",
+   "value": 45,
+   "unit": "TWh per year",
+   "as_of": "2030 (projection)",
+   "source_ids": [
+    "commother-src2"
+   ],
+   "verify": "fetched",
+   "note": "Could approach this. Assumes PUE 1.6 and 40% use."
+  },
+  {
+   "id": "commother-s7",
+   "label": "Sourced data centre facilities, user repo",
+   "value": 191,
+   "unit": "facilities",
+   "as_of": "2026-07-21",
+   "source_ids": [
+    "commother-src1"
+   ],
+   "verify": "fetched",
+   "note": "140 operational, 30 being built, 17 proposed, 4 community reported."
+  },
+  {
+   "id": "commother-s8",
+   "label": "Grade A mall vacancy, top 7 cities",
+   "value": 5,
+   "unit": "%",
+   "as_of": "H1 2026",
+   "source_ids": [
+    "commother-src6"
+   ],
+   "verify": "snippet",
+   "note": "Anarock. Was 15.5% in 2021."
+  },
+  {
+   "id": "commother-s9",
+   "label": "Grade A mall stock, top 7 cities",
+   "value": 73.06,
+   "unit": "million sq ft",
+   "as_of": "H1 2026",
+   "source_ids": [
+    "commother-src6"
+   ],
+   "verify": "snippet",
+   "note": "About figure. NCR largest at 19.42."
+  },
+  {
+   "id": "commother-s10",
+   "label": "Warehousing stock, India",
+   "value": 610,
+   "unit": "million sq ft",
+   "as_of": "CY2025",
+   "source_ids": [
+    "commother-src9"
+   ],
+   "verify": "snippet",
+   "note": "JLL. Top 8 cities hold 82%. Grade A is 53%."
+  },
+  {
+   "id": "commother-s11",
+   "label": "Warehouse leasing, top 8 markets, H1 2026",
+   "value": 36.8,
+   "unit": "million sq ft",
+   "as_of": "Jan to Jun 2026",
+   "source_ids": [
+    "commother-src14"
+   ],
+   "verify": "snippet",
+   "note": "Knight Frank, up 15%. Mumbai 10.7."
+  },
+  {
+   "id": "commother-s12",
+   "label": "Branded hotel rooms, India",
+   "value": 216000,
+   "unit": "rooms",
+   "as_of": "CY2025",
+   "source_ids": [
+    "commother-src17"
+   ],
+   "verify": "snippet",
+   "note": "Horwath HTL. About 19,000 added in 2025."
+  }
+ ],
+ "charts": [
+  {
+   "id": "commother-c1",
+   "title": "Data centre operating capacity by city",
+   "type": "bar",
+   "unit": "MW",
+   "x_label": "City",
+   "series": [
+    {
+     "name": "H1 2026",
+     "points": [
+      {
+       "x": "Mumbai",
+       "y": 890
+      },
+      {
+       "x": "Chennai",
+       "y": 214
+      },
+      {
+       "x": "Hyderabad",
+       "y": 151
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commother-src3"
+   ],
+   "note": "Cushman and Wakefield. Other cities not given in source summary."
+  },
+  {
+   "id": "commother-c2",
+   "title": "Data centre pipeline by city",
+   "type": "bar",
+   "unit": "GW",
+   "x_label": "City",
+   "series": [
+    {
+     "name": "Pipeline",
+     "points": [
+      {
+       "x": "Mumbai",
+       "y": 3.75
+      },
+      {
+       "x": "Hyderabad",
+       "y": 1.93
+      },
+      {
+       "x": "Chennai",
+       "y": 1.36
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commother-src4"
+   ],
+   "note": "Knight Frank, June 2026. Total pipeline 8.33 GW."
+  },
+  {
+   "id": "commother-c3",
+   "title": "Operating data centres by state, user repo",
+   "type": "bar",
+   "unit": "facilities",
+   "x_label": "State",
+   "series": [
+    {
+     "name": "Operational facilities",
+     "points": [
+      {
+       "x": "Maharashtra",
+       "y": 56
+      },
+      {
+       "x": "Uttar Pradesh",
+       "y": 18
+      },
+      {
+       "x": "Tamil Nadu",
+       "y": 16
+      },
+      {
+       "x": "Karnataka",
+       "y": 13
+      },
+      {
+       "x": "Telangana",
+       "y": 11
+      },
+      {
+       "x": "Gujarat",
+       "y": 6
+      },
+      {
+       "x": "West Bengal",
+       "y": 5
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commother-src1"
+   ],
+   "note": "Count of sourced rows, not MW. Only 51 of 140 rows give MW."
+  },
+  {
+   "id": "commother-c4",
+   "title": "Data centre capacity path",
+   "type": "line",
+   "unit": "GW",
+   "x_label": "Year",
+   "series": [
+    {
+     "name": "Operating capacity",
+     "points": [
+      {
+       "x": "2020",
+       "y": 0.375
+      },
+      {
+       "x": "Aug 2026",
+       "y": 1.575
+      },
+      {
+       "x": "2030 (projected)",
+       "y": 8
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commother-src2"
+   ],
+   "note": "TERI and Grundfos citing MeitY. 2030 is a projection."
+  },
+  {
+   "id": "commother-c5",
+   "title": "Warehouse leasing in 2025: firms disagree",
+   "type": "bar",
+   "unit": "million sq ft",
+   "x_label": "Firm and coverage",
+   "series": [
+    {
+     "name": "2025",
+     "points": [
+      {
+       "x": "Savills, 24 cities",
+       "y": 76.5
+      },
+      {
+       "x": "JLL",
+       "y": 73.7
+      },
+      {
+       "x": "Knight Frank, 8 markets",
+       "y": 72.5
+      },
+      {
+       "x": "Colliers, Grade A, 8 cities",
+       "y": 36.9
+      }
+     ]
+    }
+   ],
+   "source_ids": [
+    "commother-src12",
+    "commother-src10",
+    "commother-src11",
+    "commother-src13"
+   ],
+   "note": "Coverage and definitions differ."
+  }
+ ],
+ "tables": [
+  {
+   "id": "commother-t1",
+   "title": "Warehousing and retail snapshot",
+   "columns": [
+    "Item",
+    "Value",
+    "As of",
+    "Firm"
+   ],
+   "rows": [
+    [
+     "Warehousing stock",
+     "610 msf",
+     "2025",
+     "JLL"
+    ],
+    [
+     "Industrial and warehousing stock",
+     "514 msf",
+     "Q1 2026",
+     "JLL (different scope)"
+    ],
+    [
+     "Warehouse leasing H1 2026",
+     "36.8 msf",
+     "H1 2026",
+     "Knight Frank"
+    ],
+    [
+     "Warehouse leasing H1 2026",
+     "36.2 msf",
+     "H1 2026",
+     "Cushman and Wakefield"
+    ],
+    [
+     "Warehouse leasing H1 2026",
+     "About 22 msf",
+     "H1 2026",
+     "Colliers"
+    ],
+    [
+     "All mall stock",
+     "93.5 msf",
+     "Q3 2026",
+     "JLL"
+    ],
+    [
+     "Grade A mall stock, top 7",
+     "73.06 msf",
+     "H1 2026",
+     "Anarock"
+    ],
+    [
+     "Ghost malls (over 40% vacant)",
+     "74 of 365",
+     "2026",
+     "Knight Frank"
+    ]
+   ],
+   "source_ids": [
+    "commother-src9",
+    "commother-src10",
+    "commother-src14",
+    "commother-src15",
+    "commother-src16",
+    "commother-src7",
+    "commother-src6",
+    "commother-src8"
+   ]
+  },
+  {
+   "id": "commother-t2",
+   "title": "Hotels: supply and pipeline, 2025",
+   "columns": [
+    "Measure",
+    "Value",
+    "Firm"
+   ],
+   "rows": [
+    [
+     "Branded rooms open",
+     "216,000",
+     "Horwath HTL"
+    ],
+    [
+     "Rooms added in 2025",
+     "About 19,000",
+     "Horwath HTL"
+    ],
+    [
+     "Pipeline",
+     "144,000 rooms",
+     "Horwath HTL"
+    ],
+    [
+     "Branded signings 2025",
+     "51,647 rooms in 424 hotels",
+     "JLL"
+    ],
+    [
+     "Signings (year not confirmed)",
+     "About 64,118 keys",
+     "HVS Anarock"
+    ]
+   ],
+   "source_ids": [
+    "commother-src17",
+    "commother-src18",
+    "commother-src19"
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Data centre operating capacity",
+   "values": [
+    "1,789 MW, top 7 (Cushman and Wakefield, H1 2026)",
+    "1,575 MW national (TERI citing MeitY, Aug 2026)",
+    "1,280 MW, about 100 centres (H1 2025, cited by TERI)"
+   ],
+   "source_ids": [
+    "commother-src3",
+    "commother-src2"
+   ]
+  },
+  {
+   "topic": "Data centre pipeline",
+   "values": [
+    "8.33 GW (Knight Frank)",
+    "3,860 MW to 2030 (Cushman and Wakefield)"
+   ],
+   "source_ids": [
+    "commother-src4",
+    "commother-src3"
+   ]
+  },
+  {
+   "topic": "Warehousing stock",
+   "values": [
+    "610 msf national (JLL via IANS)",
+    "514 msf industrial and warehousing (JLL via NBM&CW)"
+   ],
+   "source_ids": [
+    "commother-src9",
+    "commother-src10"
+   ]
+  },
+  {
+   "topic": "Warehouse leasing H1 2026",
+   "values": [
+    "36.8 msf (Knight Frank)",
+    "36.2 msf (Cushman and Wakefield)",
+    "About 22 msf (Colliers)"
+   ],
+   "source_ids": [
+    "commother-src14",
+    "commother-src15",
+    "commother-src16"
+   ]
+  },
+  {
+   "topic": "Branded hotel signings 2025",
+   "values": [
+    "51,647 rooms (JLL)",
+    "About 64,118 keys (HVS Anarock)"
+   ],
+   "source_ids": [
+    "commother-src18",
+    "commother-src19"
+   ]
+  }
+ ],
+ "gaps": [
+  "NF: hospital bed growth as commercial buildings, with sources.",
+  "NF: facility-level water use of data centres; operators do not disclose it.",
+  "NF: MW for 89 of 140 operational rows in the user's data centre repo.",
+  "NF: warehousing share of 2025 institutional investment.",
+  "NF: total India mall stock outside the top cities.",
+  "NF: unbranded hotel room supply."
+ ],
+ "actors_mentioned": [
+  "TERI",
+  "Grundfos",
+  "MeitY",
+  "Cushman and Wakefield",
+  "Knight Frank",
+  "CBRE",
+  "JLL",
+  "Colliers",
+  "Savills",
+  "Anarock",
+  "Horwath HTL",
+  "HVS Anarock",
+  "STT GDC India",
+  "NTT Global Data Centers",
+  "Nxtra by Airtel",
+  "Sify",
+  "CtrlS",
+  "AdaniConneX",
+  "Blackstone",
+  "Nexus Select Trust",
+  "Phoenix Mills"
+ ],
+ "sources": [
+  {
+   "id": "commother-src1",
+   "title": "India Datacenter Watch dataset (data/datacenters.csv, commit of 21 Jul 2026)",
+   "publisher": "Ashwask (GitHub)",
+   "date": "2026-07-21",
+   "url": "https://github.com/Ashwask/india-datacenter-watch",
+   "verify": "fetched"
+  },
+  {
+   "id": "commother-src2",
+   "title": "Managing the Water-Energy Nexus in India's Rapidly Digitalizing Economy",
+   "publisher": "TERI and Grundfos",
+   "date": "2026-12",
+   "url": "https://www.teriin.org/sites/default/files/2026-12/Grundfos_Whitepaper_Updated.pdf",
+   "verify": "fetched"
+  },
+  {
+   "id": "commother-src3",
+   "title": "India data centre H1 2026 update",
+   "publisher": "Cushman and Wakefield",
+   "date": "2026-09",
+   "url": "https://www.cushmanwakefield.com/en/india/news/2026/09/india-data-centre-h1-2026-update",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src4",
+   "title": "India's data centre pipeline stands at 8.33 GW: Knight Frank India",
+   "publisher": "YourStory",
+   "date": "2026-06",
+   "url": "https://yourstory.com/2026/06/indias-data-centre-pipeline-knight-frank-india",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src5",
+   "title": "India data centre capacity to jump 30% in 2026: CBRE",
+   "publisher": "Business Today",
+   "date": "2026-04-01",
+   "url": "https://www.businesstoday.in/technology/story/india-data-centre-capacity-to-jump-30-in-2026-500-mw-supply-boost-expected-cbre-report-523529-2026-04-01",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src6",
+   "title": "India's Grade A mall vacancy falls to 5 per cent in H1 2026 (Anarock)",
+   "publisher": "Construction World",
+   "date": "2026",
+   "url": "https://www.constructionworld.in/policy-updates-and-economic-news/indias-grade-a-mall-vacancy-falls-to-5-per-cent-in-h1-2026/97724",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src7",
+   "title": "India Retail Market Dynamics Q3 2026",
+   "publisher": "JLL",
+   "date": "2026-10",
+   "url": "https://www.jll.com/en-in/insights/market-dynamics/india-retail",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src8",
+   "title": "One out of five shopping centres vacant over 40% across 32 cities: Knight Frank",
+   "publisher": "Telangana Today",
+   "date": "2026",
+   "url": "https://telanganatoday.com/one-out-of-five-shopping-centres-vacant-over-40-pc-across-32-cities-knight-frank",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src9",
+   "title": "India's warehousing stock reaches 610 million sq ft in 2025 (JLL)",
+   "publisher": "IANS",
+   "date": "2026-02-05",
+   "url": "https://ianslive.in/indias-warehousing-stock-reaches-610-million-sq-ft-in-2025-tier-2-cities-witness-boom--20260205114255",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src10",
+   "title": "India's industrial and warehousing leasing grows 13% to 18.3 mn sq ft in Q1 2026: JLL",
+   "publisher": "NBM&CW",
+   "date": "2026-04",
+   "url": "https://www.nbmcw.com/article-report/logistics-specialized-transport/indias-industrial-warehousing-leasing-grows-13-to-18-3-mn-sq-ft-in-q1-2026-jll.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src11",
+   "title": "India's industrial and warehousing demand surges 29% (Knight Frank 2025)",
+   "publisher": "Apparel Resources",
+   "date": "2026-01",
+   "url": "https://apparelresources.com/business-news/sourcing/indias-industrial-warehousing-demand-surges-29-manufacturing-drives-supply-chain-shift/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src12",
+   "title": "Industrial, logistics space demand hits record 76.5 mn sq ft this year (Savills)",
+   "publisher": "Business Standard",
+   "date": "2025-12-25",
+   "url": "https://www.business-standard.com/industry/news/industrial-logistics-space-demand-hits-record-76-5-mn-sq-ft-this-year-125122500413_1.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src13",
+   "title": "Large-ticket deals drive India's industrial leasing to record highs in 2025: Colliers India",
+   "publisher": "Tribune India",
+   "date": "2026-01",
+   "url": "https://www.tribuneindia.com/news/business/large-ticket-deals-drive-indias-industrial-leasing-to-record-highs-in-2025-colliers-india/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src14",
+   "title": "India Warehousing Market Report H1 2026",
+   "publisher": "Knight Frank",
+   "date": "2026-08",
+   "url": "https://content.knightfrank.com/research/3131/documents/en/india-warehousing-market-report-h1-2026-12992.pdf",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src15",
+   "title": "India logistics and industrial leasing in H1 2026",
+   "publisher": "Cushman and Wakefield",
+   "date": "2026-08",
+   "url": "https://www.cushmanwakefield.com/en/india/news/2026/08/india-logistics-and-industrial-leasing-hits-in-h1-2026",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src16",
+   "title": "Delhi NCR, Chennai lead industrial and warehousing leasing in H1 2026: Colliers",
+   "publisher": "NBM&CW",
+   "date": "2026-07",
+   "url": "https://www.nbmcw.com/news/reports-insights/delhi-ncr-chennai-lead-industrial-and-warehousing-leasing-in-h1-2026-colliers.html",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src17",
+   "title": "Indian hotels add 19,000 rooms as ADR rises 8.6 per cent in 2025: Horwath HTL",
+   "publisher": "BW Hotelier",
+   "date": "2026",
+   "url": "https://www.bwhotelier.com/article/indian-hotels-add-19-000-rooms-as-adr-rises-8-6-per-cent-in-2025-horwath-htl-report-593575",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src18",
+   "title": "India's hotel boom moves beyond the megacities (JLL signings 2025)",
+   "publisher": "Hotel Online",
+   "date": "2026",
+   "url": "https://www.hotel-online.com/news/indias-hotel-boom-moves-beyond-the-megacities",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src19",
+   "title": "HVS Anarock India Hospitality Industry Overview 2025",
+   "publisher": "HVS Anarock",
+   "date": "NF",
+   "url": "https://www.hvs.com/article/10451-hvs-anarock-india-hospitality-industry-overview-2025",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src20",
+   "title": "Thirsty data centres, thin regulation: who is watching India's water?",
+   "publisher": "Down To Earth",
+   "date": "2026",
+   "url": "https://www.downtoearth.org.in/science-technology/thirsty-data-centres-thin-regulation-who-is-watching-indias-water",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src21",
+   "title": "Blackstone Real Estate acquires premium industrial and logistics assets in India",
+   "publisher": "Blackstone",
+   "date": "NF",
+   "url": "https://www.blackstone.com/news/press/blackstone-real-estate-acquires-premium-industrial-and-logistics-assets-helping-reinforce-position-as-one-of-indias-top-investors/",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src22",
+   "title": "Nexus Select Trust raises Rs 700 crore via India's first retail REIT sustainability-linked bond",
+   "publisher": "Franchise India",
+   "date": "NF",
+   "url": "https://www.franchiseindia.com/index.php/insights/en/news/nexus-select-trust-raises-700-crore-via-indias-first-retail-reit-sustainability-linked-bond.58306",
+   "verify": "snippet"
+  },
+  {
+   "id": "commother-src23",
+   "title": "Phoenix Mills to expand retail space to 14 mn sq ft by 2027",
+   "publisher": "Construction World",
+   "date": "2025",
+   "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/phoenix-mills-to-expand-retail-space-to-14-mn-sq-ft-by-2027/73460",
+   "verify": "snippet"
+  }
+ ]
+}
